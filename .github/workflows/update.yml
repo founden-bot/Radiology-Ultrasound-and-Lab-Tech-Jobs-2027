@@ -24,7 +24,7 @@ jobs:
           git push
       - name: Tell search engines which pages changed (IndexNow)
         run: |
-          python3 -c "import json;u=[l.strip() for l in open('data/pages.txt') if l.strip()];print(json.dumps({'host':'founden-bot.github.io','key':'7d167e47c2556e9ca9932f97945cfcf7','keyLocation':u[0]+'7d167e47c2556e9ca9932f97945cfcf7.txt','urlList':u}))" > /tmp/indexnow.json
+          python3 -c "import json;u=[l.strip() for l in open('data/pages.txt') if l.strip()];print(json.dumps({'host':'founden-bot.github.io','key':'3b5fd71ff5323e93eb9275c2e2184205','keyLocation':u[0]+'3b5fd71ff5323e93eb9275c2e2184205.txt','urlList':u}))" > /tmp/indexnow.json
           # A new list's key is refused (403) until they have read its file, so it is asked again.
           for wait in 60 120 0; do
             code=$(curl -s -X POST https://api.indexnow.org/indexnow -H "Content-Type: application/json; charset=utf-8" --data @/tmp/indexnow.json -o /dev/null -w "%{http_code}" || true)
