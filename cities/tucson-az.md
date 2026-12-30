@@ -1,0 +1,40 @@
+---
+title: "Radiology, Ultrasound and Lab Tech Jobs in Tucson, AZ (2027)"
+description: "25 open imaging and laboratory jobs in Tucson, Arizona, with the pay each posting states. Updated every day."
+---
+
+# Radiology, Ultrasound and Lab Tech Jobs in Tucson, AZ (2027)
+
+**25 open imaging and laboratory jobs in Tucson, AZ, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Arizona: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list).
+
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[This list in Arizona](../states/arizona.md) · [All imaging and laboratory jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| Sonora Quest Laboratories | [Mobile Phlebotomist - Southern AZ](https://carejobs.now/jobs/sonora-quest-laboratories/mobile-phlebotomist-southern-az?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
+| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
+| SimonMed Imaging | [Ultrasound Technologist - Non ARDMS](https://carejobs.now/jobs/simonmed-imaging/ultrasound-technologist-non-ardms?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
+| TRS Healthcare | [Travel X-ray Tech - Radiology - General X-Ray - Tucson, AZ](https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-radiology-general-x-ray-tucson-az?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,024-$2,042/wk | Dec 27 |
+| CHS (Community Health Systems) | [Echo Tech PRN](https://carejobs.now/jobs/chs-community-health-systems/echo-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 21 |
+| Nutex Health | [Ultrasound Technologist](https://carejobs.now/jobs/nutex-health/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 21 |
+| Solis Mammography | [Lead Mammography Tech](https://carejobs.now/jobs/solis-mammography/lead-mammography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 17 |
+| CHS (Community Health Systems) | [Medical Lab Technologist Nights](https://carejobs.now/jobs/chs-community-health-systems/medical-lab-technologist-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 16 |
+| CHS (Community Health Systems) | [Medical Lab Technologist Part-Time](https://carejobs.now/jobs/chs-community-health-systems/medical-lab-technologist-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 16 |
+| Tucson Medical Center | [Imaging Technologist I - Pain Clinic - Tucson, AZ](https://carejobs.now/jobs/tucson-medical-center/imaging-technologist-i-pain-clinic-tucson-az?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 16 |
+| Tucson Medical Center | [Phlebotomist I Per Diem - Tucson, AZ](https://carejobs.now/jobs/tucson-medical-center/phlebotomist-i-per-diem-tucson-az?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 16 |
+| Unified Women's Healthcare | [Mammography Technologist Part-Time](https://carejobs.now/jobs/unified-womens-healthcare/mammography-technologist-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 14 |
+| CHS (Community Health Systems) | [Medical Lab Technician](https://carejobs.now/jobs/chs-community-health-systems/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 11 |
+| Tucson Medical Center | [Phlebotomist - TMC Rincon - Tucson, AZ](https://carejobs.now/jobs/tucson-medical-center/phlebotomist-tmc-rincon-tucson-az?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 9 |
+| El Rio Health | [Phlebotomist (Float) Part-Time - Manning - Laboratory](https://carejobs.now/jobs/el-rio-health/phlebotomist-float-part-time-manning-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 5 |
+| Banner Health | [Acute MRI Technologist PRN](https://carejobs.now/jobs/banner-health/acute-mri-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 4 |
+| Tucson Medical Center | [Phlebotomist - Full Time - Mid Shift - Tucson, AZ](https://carejobs.now/jobs/tucson-medical-center/phlebotomist-full-time-mid-shift-tucson-az?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 23 |
+| CHS (Community Health Systems) | [MRI Technologist](https://carejobs.now/jobs/chs-community-health-systems/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 20 |
+| Tenet Healthcare | [Echo Tech](https://carejobs.now/jobs/tenet-healthcare/echo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 13 |
+| Banner Health | [Acute Ultrasound Technologist I](https://carejobs.now/jobs/banner-health/acute-ultrasound-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 12 |
+| Tucson Medical Center | [TMCOne MFM/OB-GYN Sonographer - Tucson, AZ](https://carejobs.now/jobs/tucson-medical-center/tmcone-mfm-ob-gyn-sonographer-tucson-az?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 11 |
+| Tenet Healthcare | [MRI Tech](https://carejobs.now/jobs/tenet-healthcare/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 9 |
+| El Rio Health | [Phlebotomist (Float) - Manning - Laboratory](https://carejobs.now/jobs/el-rio-health/phlebotomist-float-manning-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 3 |
+| CHS (Community Health Systems) | [Lead Phlebotomist](https://carejobs.now/jobs/chs-community-health-systems/lead-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 2 |
+| El Rio Health | [Phlebotomist (Float) - Congress - Laboratory](https://carejobs.now/jobs/el-rio-health/phlebotomist-float-congress-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Sep 5 |

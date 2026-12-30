@@ -1,0 +1,25 @@
+---
+title: "Radiology, Ultrasound and Lab Tech Jobs in Lakewood, CO (2027)"
+description: "10 open imaging and laboratory jobs in Lakewood, Colorado, with the pay each posting states. Updated every day."
+---
+
+# Radiology, Ultrasound and Lab Tech Jobs in Lakewood, CO (2027)
+
+**10 open imaging and laboratory jobs in Lakewood, CO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Colorado: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/colorado?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/colorado?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/colorado?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/colorado?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/colorado?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/colorado?utm_source=github&utm_medium=imaging-lab-jobs-list).
+
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[This list in Colorado](../states/colorado.md) · [All imaging and laboratory jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| TRS Healthcare | [Travel X-ray Tech - Radiology - General X-Ray - Lakewood, CO](https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-radiology-general-x-ray-lakewood-co?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1974.6/wk | Dec 26 |
+| Ventura MedStaff | [Travel MRI Tech - Lakewood, CO](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-lakewood-co?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1919/wk | Dec 24 |
+| Advantis Medical | [Travel MRI Tech - Lakewood, CO](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-lakewood-co?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1964/wk | Dec 21 |
+| TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Lakewood, CO](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-lakewood-co?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2001.6/wk | Dec 19 |
+| CommonSpirit Health | [Diagnostic Medical Sonographer](https://carejobs.now/jobs/commonspirit-health/diagnostic-medical-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | $33.19-$66.27/hr | Dec 16 |
+| CommonSpirit Health | [Radiology Tech](https://carejobs.now/jobs/commonspirit-health/radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $24.94-$52.28/hr | Dec 14 |
+| CommonSpirit Health | [MRI Tech](https://carejobs.now/jobs/commonspirit-health/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $33.11-$64.80/hr | Dec 11 |
+| CommonSpirit Health | [Phlebotomist](https://carejobs.now/jobs/commonspirit-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $15.67-$28.83/hr | Dec 11 |
+| CommonSpirit Health | [Medical Lab Scientist](https://carejobs.now/jobs/commonspirit-health/medical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $26.53-$53.55/hr | Dec 3 |
+| CommonSpirit Health | [MRI Tech Weekend Option](https://carejobs.now/jobs/commonspirit-health/mri-tech-weekend-option?utm_source=github&utm_medium=imaging-lab-jobs-list) | $37.4-$61.71/hr | Jul 10 |

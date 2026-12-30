@@ -1,0 +1,39 @@
+---
+title: "Radiology, Ultrasound and Lab Tech Jobs in Manchester, NH (2027)"
+description: "24 open imaging and laboratory jobs in Manchester, New Hampshire, with the pay each posting states. Updated every day."
+---
+
+# Radiology, Ultrasound and Lab Tech Jobs in Manchester, NH (2027)
+
+**24 open imaging and laboratory jobs in Manchester, NH, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in New Hampshire: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list).
+
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[This list in New Hampshire](../states/new-hampshire.md) · [All imaging and laboratory jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| Quest Diagnostics | [Phlebotomist I](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
+| Ventura MedStaff | [Travel Ultrasound - Manchester, NH](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-manchester-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2316/wk | Dec 27 |
+| Ventura MedStaff | [Travel Interventional Radiology Tech - Manchester, NH](https://carejobs.now/jobs/ventura-medstaff/travel-interventional-radiology-tech-manchester-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | $3113/wk | Dec 26 |
+| SolutionHealth | [Interventional Radiology Technologist- IR- Full Time](https://carejobs.now/jobs/solutionhealth/interventional-radiology-technologist-ir-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 23 |
+| SolutionHealth | [Radiology Technologist- Radiology- Full Time](https://carejobs.now/jobs/solutionhealth/radiology-technologist-radiology-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 23 |
+| SolutionHealth | [Cardiac Sonographer I- Full Time (40 hrs/wk)](https://carejobs.now/jobs/solutionhealth/cardiac-sonographer-i-full-time-40-hrs-wk?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 22 |
+| Cross Country Healthcare | [Travel Ultrasonographer General - Manchester, NH](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-manchester-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,344-$3,301/wk | Dec 21 |
+| ARMStaffing | [Travel Radiology Interventional Radiology (IR Tech) - Manchester, NH - $2985 Est. Wkly - Manchester, NH](https://carejobs.now/jobs/armstaffing/travel-radiology-interventional-radiology-ir-tech-manchester-nh-2985-est-wkly-manchester?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2985.48/wk | Dec 20 |
+| ARMStaffing | [Travel Radiology Ultrasound - Sonographer - Manchester, NH - $2290 Est. Wkly - Manchester, NH](https://carejobs.now/jobs/armstaffing/travel-radiology-ultrasound-sonographer-manchester-nh-2290-est-wkly-manchester-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2290.8/wk | Dec 20 |
+| SolutionHealth | [Mammo Interventional Technologist- Mammography Rivers Edge- Full time](https://carejobs.now/jobs/solutionhealth/mammo-interventional-technologist-mammography-rivers-edge-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 18 |
+| Advantis Medical | [Travel Ultrasound Tech - Manchester, NH](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-manchester-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,415-$3,189/wk | Dec 17 |
+| Dartmouth Health | [Ultrasonographer](https://carejobs.now/jobs/dartmouth-health/ultrasonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 17 |
+| TRS Healthcare | [Travel Sono/US Tech - Radiology - Manchester, NH](https://carejobs.now/jobs/trs-healthcare/travel-sono-us-tech-radiology-manchester-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,400-$3,196/wk | Dec 17 |
+| Life Line Screening | [Sonographer (Ultrasound Technologist)](https://carejobs.now/jobs/life-line-screening/sonographer-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 14 |
+| TRS Healthcare | [Travel Interventional Rad Tech - Interventional Radiology - Manchester, NH](https://carejobs.now/jobs/trs-healthcare/travel-interventional-rad-tech-interventional-radiology-manchester-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | $3047.7/wk | Dec 11 |
+| ARMStaffing | [Travel Radiology MRI - Manchester, NH - $2398 Est. Wkly - Manchester, NH](https://carejobs.now/jobs/armstaffing/travel-radiology-mri-manchester-nh-2398-est-wkly-manchester-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2398.8/wk | Dec 8 |
+| Ventura MedStaff | [Travel MRI Tech - Manchester, NH](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-manchester-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2442/wk | Dec 7 |
+| Cross Country Healthcare | [Travel MRI Technologist - Manchester, NH](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-manchester-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2473/wk | Nov 30 |
+| Advantis Medical | [Travel MRI Tech - Manchester, NH](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-manchester-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2529/wk | Nov 27 |
+| TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Manchester, NH](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-manchester-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2534.04/wk | Nov 27 |
+| ConvenientMD | [Lab Technician](https://carejobs.now/jobs/convenientmd/lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 6 |
+| ConvenientMD | [Lab Technician - Per Diem](https://carejobs.now/jobs/convenientmd/lab-technician-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 6 |
+| Dartmouth Health | [Phlebotomist - Lab-South: DHMC Southern Region Clinics](https://carejobs.now/jobs/dartmouth-health/phlebotomist-lab-south-dhmc-southern-region-clinics?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 19 |
+| DOCS Health | [Phlebotomist](https://carejobs.now/jobs/docs-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Apr 24 |
