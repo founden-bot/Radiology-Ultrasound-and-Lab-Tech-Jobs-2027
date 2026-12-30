@@ -256,8 +256,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (699), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| University Health System - San Antonio | [Phlebotomist PRN](https://carejobs.now/jobs/university-health-system-san-antonio/phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX | $18-$22/hr | Dec 21 |
-| University Health System - San Antonio | [Phlebotomist](https://carejobs.now/jobs/university-health-system-san-antonio/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX | $18-$20.25/hr | Dec 21 |
 | CHRISTUS Health | [Phlebotomist - Lab AdminGeneral - Texarkana, TX](https://carejobs.now/jobs/christus-health/phlebotomist-lab-admingeneral-texarkana-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Texarkana, TX |  | Nov 11 |
 | CHRISTUS Health | [Phlebotomist - General Lab - Texarkana, TX](https://carejobs.now/jobs/christus-health/phlebotomist-general-lab-texarkana-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Texarkana, TX |  | Sep 3 |
 | Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plano, San Antonio and 4 more, TX |  | Dec 29 |
@@ -294,6 +292,8 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (699), [MRI techn
 | PathGroup | [Traveling Phlebotomist](https://carejobs.now/jobs/pathgroup/traveling-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Abilene, TX |  | Dec 21 |
 | Graham Hospital District | [Certified Phlebotomist - YCFC](https://carejobs.now/jobs/graham-hospital-district/certified-phlebotomist-ycfc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Texas |  | Dec 21 |
 | Methodist Health System (Dallas) | [Phlebotomist - Laboratory Support Specialist - Part time](https://carejobs.now/jobs/methodist-health-system-dallas/phlebotomist-laboratory-support-specialist-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX |  | Dec 21 |
+| University Health System - San Antonio | [Phlebotomist](https://carejobs.now/jobs/university-health-system-san-antonio/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX | $18-$20.25/hr | Dec 21 |
+| University Health System - San Antonio | [Phlebotomist PRN](https://carejobs.now/jobs/university-health-system-san-antonio/phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX | $18-$22/hr | Dec 21 |
 | BioLife Plasma Services | [Plasma Center Technician](https://carejobs.now/jobs/biolife-plasma-services/plasma-center-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corpus Christi, North Richland Hills and 4 more, TX |  | Dec 18 |
 | Houston Methodist | [Phlebotomist II - Baytown, TX](https://carejobs.now/jobs/houston-methodist/phlebotomist-ii-baytown-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baytown, TX |  | Dec 18 |
 

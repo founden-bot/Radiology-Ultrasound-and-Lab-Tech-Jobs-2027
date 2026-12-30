@@ -21,12 +21,12 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (521), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Geisinger | [CT Technologist - Part Time Days](https://carejobs.now/jobs/geisinger/ct-technologist-part-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Dec 17 |
-| Geisinger | [CT Technologist - Weekender Evenings](https://carejobs.now/jobs/geisinger/ct-technologist-weekender-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Dec 17 |
-| Geisinger | [CT Technologist - Nights](https://carejobs.now/jobs/geisinger/ct-technologist-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre and Scranton, PA |  | Dec 16 |
 | Geisinger | [CT Technologist Per Diem](https://carejobs.now/jobs/geisinger/ct-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lewistown, Tunkhannock and 1 more, PA |  | Dec 16 |
-| Geisinger | [CT Technologist -Per Diem - Rotation](https://carejobs.now/jobs/geisinger/ct-technologist-per-diem-rotation?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Jan 28, 2026 |
+| Geisinger | [CT Technologist - Part Time Days](https://carejobs.now/jobs/geisinger/ct-technologist-part-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Dec 17 |
 | Geisinger | [CT Technologist - GLH - Per Diem - Rotation](https://carejobs.now/jobs/geisinger/ct-technologist-glh-per-diem-rotation?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lewistown, PA |  | Oct 4, 2024 |
+| Geisinger | [CT Technologist - Nights](https://carejobs.now/jobs/geisinger/ct-technologist-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre and Scranton, PA |  | Dec 16 |
+| Geisinger | [CT Technologist -Per Diem - Rotation](https://carejobs.now/jobs/geisinger/ct-technologist-per-diem-rotation?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Jan 28, 2026 |
+| Geisinger | [CT Technologist - Weekender Evenings](https://carejobs.now/jobs/geisinger/ct-technologist-weekender-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Dec 17 |
 | ARMStaffing | [Travel Radiology Interventional Radiology (IR Tech) - Pittsburgh, PA - $3320 Est. Wkly - Pittsburgh, PA](https://carejobs.now/jobs/armstaffing/travel-radiology-interventional-radiology-ir-tech-pittsburgh-pa-3320-est-wkly-pittsburgh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pittsburgh, PA | $3320/wk | Dec 30 |
 | ARMStaffing | [Travel Radiology X-Ray - Wilkes Barre, PA - $2499 Est. Wkly - Wilkes Barre, PA](https://carejobs.now/jobs/armstaffing/travel-radiology-x-ray-wilkes-barre-pa-2499-est-wkly-wilkes-barre-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA | $2499/wk | Dec 30 |
 | LifePoint Health | [Radiology Technician](https://carejobs.now/jobs/lifepoint-health/radiology-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Meyersdale and Roaring Spring, PA |  | Dec 29 |
@@ -68,10 +68,10 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (521), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Geisinger | [MRI Technologist - Per Diem](https://carejobs.now/jobs/geisinger/mri-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, Jersey Shore and 1 more, PA |  | Dec 7 |
-| Geisinger | [MRI Technologist - Evenings](https://carejobs.now/jobs/geisinger/mri-technologist-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bloomsburg, Danville and 1 more, PA |  | Nov 30 |
 | Geisinger | [MRI Technologist - Weekender Rotation](https://carejobs.now/jobs/geisinger/mri-technologist-weekender-rotation?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Jan 28, 2026 |
 | Geisinger | [MRI Technologist Weekend Nights](https://carejobs.now/jobs/geisinger/mri-technologist-weekend-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Nov 18, 2025 |
+| Geisinger | [MRI Technologist - Per Diem](https://carejobs.now/jobs/geisinger/mri-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, Jersey Shore and 1 more, PA |  | Dec 7 |
+| Geisinger | [MRI Technologist - Evenings](https://carejobs.now/jobs/geisinger/mri-technologist-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bloomsburg, Danville and 1 more, PA |  | Nov 30 |
 | Temple Health | [STAFF/MRI TECHNOLOGIST (FT; EVENINGS) - Temple Health/Fox Chase Cancer Center](https://carejobs.now/jobs/temple-health/staff-mri-technologist-ft-evenings-temple-health-fox-chase-cancer-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Philadelphia, PA |  | Dec 30 |
 | ARMStaffing | [Travel Radiology MRI - Sellersville, PA - $3139 Est. Wkly - Sellersville, PA](https://carejobs.now/jobs/armstaffing/travel-radiology-mri-sellersville-pa-3139-est-wkly-sellersville-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sellersville, PA | $3139/wk | Dec 30 |
 | WellSpan Health | [MRI Technologist Lead](https://carejobs.now/jobs/wellspan-health/mri-technologist-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | York, PA |  | Dec 29 |

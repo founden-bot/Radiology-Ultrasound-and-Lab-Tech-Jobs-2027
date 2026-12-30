@@ -13,8 +13,6 @@ description: "23 open imaging and laboratory jobs in San Antonio, Texas, with th
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| University Health System - San Antonio | [Phlebotomist](https://carejobs.now/jobs/university-health-system-san-antonio/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $18-$20.25/hr | Dec 21 |
-| University Health System - San Antonio | [Phlebotomist PRN](https://carejobs.now/jobs/university-health-system-san-antonio/phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | $18-$22/hr | Dec 21 |
 | Metro Vein Centers | [Registered Vascular Technologist](https://carejobs.now/jobs/metro-vein-centers/registered-vascular-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | UT Health San Antonio | [Sonographer - Senior](https://carejobs.now/jobs/ut-health-san-antonio/sonographer-senior?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
@@ -35,4 +33,6 @@ description: "23 open imaging and laboratory jobs in San Antonio, Texas, with th
 | University Health System - San Antonio | [Medical Lab Scientist MLS](https://carejobs.now/jobs/university-health-system-san-antonio/medical-lab-scientist-mls?utm_source=github&utm_medium=imaging-lab-jobs-list) | $24.5-$40/hr | Dec 22 |
 | ARMStaffing | [Travel Radiology MRI - San Antonio, TX - $2073 Est. Wkly - San Antonio, TX](https://carejobs.now/jobs/armstaffing/travel-radiology-mri-san-antonio-tx-2073-est-wkly-san-antonio-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2073.93/wk | Dec 21 |
 | University Health System - San Antonio | [MRI Technologist](https://carejobs.now/jobs/university-health-system-san-antonio/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $26.50-$55/hr | Dec 21 |
+| University Health System - San Antonio | [Phlebotomist](https://carejobs.now/jobs/university-health-system-san-antonio/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $18-$20.25/hr | Dec 21 |
+| University Health System - San Antonio | [Phlebotomist PRN](https://carejobs.now/jobs/university-health-system-san-antonio/phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | $18-$22/hr | Dec 21 |
 | University Health System - San Antonio | [Cardiac Sonographer](https://carejobs.now/jobs/university-health-system-san-antonio/cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | $30.50-$55/hr | Dec 18 |

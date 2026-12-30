@@ -76,8 +76,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| University Health System - San Antonio | [Phlebotomist](https://carejobs.now/jobs/university-health-system-san-antonio/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX | $18-$20.25/hr | Dec 21 |
-| University Health System - San Antonio | [Phlebotomist PRN](https://carejobs.now/jobs/university-health-system-san-antonio/phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX | $18-$22/hr | Dec 21 |
 | Sonora Quest Laboratories | [Phlebotomy Tech I](https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomy-tech-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sterling, CO |  | Dec 15 |
 | CHRISTUS Health | [Phlebotomist - Lab AdminGeneral - Texarkana, TX](https://carejobs.now/jobs/christus-health/phlebotomist-lab-admingeneral-texarkana-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Texarkana, TX |  | Nov 11 |
 | Sonora Quest Laboratories | [Phlebotomy Technician - NEW Cancer Clinic](https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomy-technician-new-cancer-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Scottsdale, AZ |  | Nov 3 |
@@ -276,3 +274,5 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Labcorp | [Phlebotomist - Lees Summit, MO](https://carejobs.now/jobs/labcorp/phlebotomist-lees-summit-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lee's Summit, MO |  | Dec 24 |
 | Labcorp | [Phlebotomist - Livingston, NJ](https://carejobs.now/jobs/labcorp/phlebotomist-livingston-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Livingston Township, NJ | $17.75 - $25.00/hour | Dec 24 |
 | Labcorp | [Phlebotomist - OB/GYN - Fort Wayne, IN](https://carejobs.now/jobs/labcorp/phlebotomist-ob-gyn-fort-wayne-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Wayne, IN | $17.75 - $22.00 per hour | Dec 24 |
+| Labcorp | [Phlebotomist - Orange, CA](https://carejobs.now/jobs/labcorp/phlebotomist-orange-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | Orange, CA | $23.00 - $33.00 per hour | Dec 24 |
+| Labcorp | [Phlebotomist - PT - Stamford, CT](https://carejobs.now/jobs/labcorp/phlebotomist-pt-stamford-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Stamford, CT | $17.75 - $21.00 per hour | Dec 24 |

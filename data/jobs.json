@@ -18544,6 +18544,20 @@
    "url": "https://carejobs.now/jobs/legacy-health/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
+   "title": "CT Technologist Per Diem",
+   "employer": "Geisinger",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Lewistown, Tunkhannock and 1 more, PA",
+   "states": [
+    "PA"
+   ],
+   "specialty": "CT tech",
+   "posted_on": "2026-12-16",
+   "url": "https://carejobs.now/jobs/geisinger/ct-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
    "title": "CT Technologist - Part Time Days",
    "employer": "Geisinger",
    "kinds": [
@@ -18558,18 +18572,18 @@
    "url": "https://carejobs.now/jobs/geisinger/ct-technologist-part-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
-   "title": "CT Technologist - Weekender Evenings",
+   "title": "CT Technologist - GLH - Per Diem - Rotation",
    "employer": "Geisinger",
    "kinds": [
     "radiologic-technologist"
    ],
-   "where": "Wilkes-Barre, PA",
+   "where": "Lewistown, PA",
    "states": [
     "PA"
    ],
    "specialty": "CT tech",
-   "posted_on": "2026-12-17",
-   "url": "https://carejobs.now/jobs/geisinger/ct-technologist-weekender-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list"
+   "posted_on": "2024-10-04",
+   "url": "https://carejobs.now/jobs/geisinger/ct-technologist-glh-per-diem-rotation?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "CT Technologist - Nights",
@@ -18586,20 +18600,6 @@
    "url": "https://carejobs.now/jobs/geisinger/ct-technologist-nights?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
-   "title": "CT Technologist Per Diem",
-   "employer": "Geisinger",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Lewistown, Tunkhannock and 1 more, PA",
-   "states": [
-    "PA"
-   ],
-   "specialty": "CT tech",
-   "posted_on": "2026-12-16",
-   "url": "https://carejobs.now/jobs/geisinger/ct-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
    "title": "CT Technologist -Per Diem - Rotation",
    "employer": "Geisinger",
    "kinds": [
@@ -18614,18 +18614,18 @@
    "url": "https://carejobs.now/jobs/geisinger/ct-technologist-per-diem-rotation?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
-   "title": "CT Technologist - GLH - Per Diem - Rotation",
+   "title": "CT Technologist - Weekender Evenings",
    "employer": "Geisinger",
    "kinds": [
     "radiologic-technologist"
    ],
-   "where": "Lewistown, PA",
+   "where": "Wilkes-Barre, PA",
    "states": [
     "PA"
    ],
    "specialty": "CT tech",
-   "posted_on": "2024-10-04",
-   "url": "https://carejobs.now/jobs/geisinger/ct-technologist-glh-per-diem-rotation?utm_source=github&utm_medium=imaging-lab-jobs-list"
+   "posted_on": "2026-12-17",
+   "url": "https://carejobs.now/jobs/geisinger/ct-technologist-weekender-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Travel Radiology Interventional Radiology (IR Tech) — Pittsburgh, PA — $3320 Est. Wkly - Pittsburgh, PA",
@@ -35262,32 +35262,6 @@
    "url": "https://carejobs.now/jobs/samaritan-health-services/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
-   "title": "MRI Technologist - Per Diem",
-   "employer": "Geisinger",
-   "kinds": [
-    "mri-technologist"
-   ],
-   "where": "Wilkes-Barre, Jersey Shore and 1 more, PA",
-   "states": [
-    "PA"
-   ],
-   "posted_on": "2026-12-07",
-   "url": "https://carejobs.now/jobs/geisinger/mri-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "MRI Technologist - Evenings",
-   "employer": "Geisinger",
-   "kinds": [
-    "mri-technologist"
-   ],
-   "where": "Bloomsburg, Danville and 1 more, PA",
-   "states": [
-    "PA"
-   ],
-   "posted_on": "2026-11-30",
-   "url": "https://carejobs.now/jobs/geisinger/mri-technologist-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
    "title": "MRI Technologist - Weekender Rotation",
    "employer": "Geisinger",
    "kinds": [
@@ -35312,6 +35286,32 @@
    ],
    "posted_on": "2025-11-18",
    "url": "https://carejobs.now/jobs/geisinger/mri-technologist-weekend-nights?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "MRI Technologist - Per Diem",
+   "employer": "Geisinger",
+   "kinds": [
+    "mri-technologist"
+   ],
+   "where": "Wilkes-Barre, Jersey Shore and 1 more, PA",
+   "states": [
+    "PA"
+   ],
+   "posted_on": "2026-12-07",
+   "url": "https://carejobs.now/jobs/geisinger/mri-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "MRI Technologist - Evenings",
+   "employer": "Geisinger",
+   "kinds": [
+    "mri-technologist"
+   ],
+   "where": "Bloomsburg, Danville and 1 more, PA",
+   "states": [
+    "PA"
+   ],
+   "posted_on": "2026-11-30",
+   "url": "https://carejobs.now/jobs/geisinger/mri-technologist-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "STAFF/MRI TECHNOLOGIST (FT; EVENINGS) - Temple Health/Fox Chase Cancer Center",
@@ -98900,34 +98900,6 @@
    "url": "https://carejobs.now/jobs/macon-community-hospital/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
-   "title": "Phlebotomist PRN",
-   "employer": "University Health System - San Antonio",
-   "kinds": [
-    "phlebotomist"
-   ],
-   "where": "San Antonio, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$18-$22/hr",
-   "posted_on": "2026-12-21",
-   "url": "https://carejobs.now/jobs/university-health-system-san-antonio/phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Phlebotomist",
-   "employer": "University Health System - San Antonio",
-   "kinds": [
-    "phlebotomist"
-   ],
-   "where": "San Antonio, TX",
-   "states": [
-    "TX"
-   ],
-   "pay": "$18-$20.25/hr",
-   "posted_on": "2026-12-21",
-   "url": "https://carejobs.now/jobs/university-health-system-san-antonio/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
    "title": "Phlebotomist - Lab AdminGeneral - Texarkana, TX",
    "employer": "CHRISTUS Health",
    "kinds": [
@@ -99201,6 +99173,34 @@
    ],
    "posted_on": "2026-12-21",
    "url": "https://carejobs.now/jobs/methodist-health-system-dallas/phlebotomist-laboratory-support-specialist-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Phlebotomist",
+   "employer": "University Health System - San Antonio",
+   "kinds": [
+    "phlebotomist"
+   ],
+   "where": "San Antonio, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$18-$20.25/hr",
+   "posted_on": "2026-12-21",
+   "url": "https://carejobs.now/jobs/university-health-system-san-antonio/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Phlebotomist PRN",
+   "employer": "University Health System - San Antonio",
+   "kinds": [
+    "phlebotomist"
+   ],
+   "where": "San Antonio, TX",
+   "states": [
+    "TX"
+   ],
+   "pay": "$18-$22/hr",
+   "posted_on": "2026-12-21",
+   "url": "https://carejobs.now/jobs/university-health-system-san-antonio/phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Phlebotomist II - Baytown, TX",

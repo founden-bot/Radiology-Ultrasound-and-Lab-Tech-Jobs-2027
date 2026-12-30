@@ -517,7 +517,7 @@ A few from every state: one of each employer, each kind of job in turn, first th
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Geisinger | [CT Technologist - Part Time Days](https://carejobs.now/jobs/geisinger/ct-technologist-part-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Dec 17 |
+| Geisinger | [CT Technologist Per Diem](https://carejobs.now/jobs/geisinger/ct-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lewistown, Tunkhannock and 1 more, PA |  | Dec 16 |
 | Allegheny Health Network | [Medical Technologist - Casual - Evening Hours - Pittsburgh - Pittsburgh, PA](https://carejobs.now/jobs/allegheny-health-network/medical-technologist-casual-evening-hours-pittsburgh-pittsburgh-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pittsburgh, PA |  | Dec 29 |
 | Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Whitehall and Erie, PA |  | Dec 29 |
 | St. Luke's University Health Network | [Breast Ultrasound Technologist](https://carejobs.now/jobs/st-lukes-university-health-network/breast-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bethlehem, PA |  | Dec 30 |
@@ -568,7 +568,7 @@ A few from every state: one of each employer, each kind of job in turn, first th
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | The Rose | [Full-Time Mobile Mammographer Needed](https://carejobs.now/jobs/the-rose/full-time-mobile-mammographer-needed?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Apr 29, 2025 |
-| University Health System - San Antonio | [Phlebotomist PRN](https://carejobs.now/jobs/university-health-system-san-antonio/phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX | $18-$22/hr | Dec 21 |
+| CHRISTUS Health | [Phlebotomist - Lab AdminGeneral - Texarkana, TX](https://carejobs.now/jobs/christus-health/phlebotomist-lab-admingeneral-texarkana-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Texarkana, TX |  | Nov 11 |
 | Ascension | [Vascular Technologist](https://carejobs.now/jobs/ascension/vascular-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Waco, TX | $38.58-$53.76/hr | Dec 29 |
 | Baylor Scott & White Health | [Medical Laboratory Scientist II](https://carejobs.now/jobs/baylor-scott-and-white-health/medical-laboratory-scientist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, Fort Worth and 1 more, TX |  | Dec 29 |
 | CHS (Community Health Systems) | [Medical Lab Tech PRN](https://carejobs.now/jobs/chs-community-health-systems/medical-lab-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lufkin, TX |  | Dec 29 |
