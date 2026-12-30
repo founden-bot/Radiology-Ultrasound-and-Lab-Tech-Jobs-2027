@@ -5,16 +5,16 @@ description: "28 open imaging and laboratory jobs in Wilmington, Delaware, with 
 
 # Radiology, Ultrasound and Lab Tech Jobs in Wilmington, DE (2027)
 
-**28 open imaging and laboratory jobs in Wilmington, DE, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Delaware: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**28 open imaging and laboratory jobs in Wilmington, DE, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Delaware: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Delaware](../states/delaware.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Nemours Children's Health | [CT Technologist (Casual/PRN)](https://carejobs.now/jobs/nemours/ct-technologist-casual-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | $50.00/hr | Dec 29 |
 | Aculabs | [Mobile Phlebotomist](https://carejobs.now/jobs/aculabs/mobile-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $16.13-$24/hr | Dec 28 |
-| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | B Positive National Blood Services | [Plasma Center Specialist/Phlebotomist](https://carejobs.now/jobs/b-positive-national-blood-services/plasma-center-specialist-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 24 |
 | Trinity Health | [MRI Tech - Per Diem](https://carejobs.now/jobs/trinity-health/mri-tech-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 23 |
 | ChristianaCare | [MRI Technologist - Part Time / 2- 12's per week - Day/Eve - Springside](https://carejobs.now/jobs/christianacare/mri-technologist-part-time-2-12-s-per-week-day-eve-springside?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 22 |
@@ -36,8 +36,8 @@ description: "28 open imaging and laboratory jobs in Wilmington, Delaware, with 
 | Biodesix | [Mobile Phlebotomy (Contract)](https://carejobs.now/jobs/biodesix/mobile-phlebotomy-contract?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 19 |
 | Trinity Health | [Medical Technologist, Microbiology- Per Diem](https://carejobs.now/jobs/trinity-health/medical-technologist-microbiology-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 12 |
 | Nemours Children's Health | [Interventional RAD Tech (Casual/PRN)](https://carejobs.now/jobs/nemours/interventional-rad-tech-casual-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 13 |
+| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 13 |
 | Nemours Children's Health | [Pediatric Phlebotomist (Full-Time)](https://carejobs.now/jobs/nemours/pediatric-phlebotomist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 12 |
-| Nemours Children's Health | [RAD Tech (Casual/PRN)](https://carejobs.now/jobs/nemours/rad-tech-casual-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Sep 21 |
 | Nemours Children's Health | [Cardiac Sonographer](https://carejobs.now/jobs/nemours/cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | May 26 |
 | Nemours Children's Health | [Echocardiography Operational & Clinical Specialist, Cardiology](https://carejobs.now/jobs/nemours/echocardiography-operational-clinical-specialist-cardiology?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Feb 24, 2026 |
 | Nemours Children's Health | [MRI Technologist (part-time)](https://carejobs.now/jobs/nemours/mri-technologist-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 10, 2025 |

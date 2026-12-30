@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at Prime Healthcare, with the pay
 
 # Prime Healthcare: imaging and laboratory jobs (2027)
 
-**41 open imaging and laboratory jobs at Prime Healthcare on this list. Updated Dec 29, 2026.** [Prime Healthcare on CareJobs.Now](https://carejobs.now/employers/prime-healthcare?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**40 open imaging and laboratory jobs at Prime Healthcare on this list. Updated Dec 30, 2026.** [Prime Healthcare on CareJobs.Now](https://carejobs.now/employers/prime-healthcare?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -15,7 +15,6 @@ description: "Open imaging and laboratory jobs at Prime Healthcare, with the pay
 |---|---|---|---|
 | [CT Tech](https://carejobs.now/jobs/prime-healthcare/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Aurora, Joliet and 1 more, IL |  | Dec 17 |
 | [CT Technologist](https://carejobs.now/jobs/prime-healthcare/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Riverdale, GA |  | Dec 17 |
-| [Interventional Radiology Tech](https://carejobs.now/jobs/prime-healthcare/interventional-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Joliet, IL | $37-$57.41/hr | Dec 17 |
 | [MRI Tech](https://carejobs.now/jobs/prime-healthcare/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Dimas, CA |  | Dec 17 |
 | [Phlebotomy Technician](https://carejobs.now/jobs/prime-healthcare/phlebotomy-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, KS |  | Dec 17 |
 | [Radiology Tech](https://carejobs.now/jobs/prime-healthcare/radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Woonsocket, RI |  | Dec 17 |
@@ -26,10 +25,11 @@ description: "Open imaging and laboratory jobs at Prime Healthcare, with the pay
 | [Lead MRI Tech](https://carejobs.now/jobs/prime-healthcare/lead-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Joliet, IL | $35.93 - $52.05/hour | Dec 16 |
 | [MRI Technologist](https://carejobs.now/jobs/prime-healthcare/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Redding and Inglewood, CA |  | Dec 16 |
 | [Radiology Tech I](https://carejobs.now/jobs/prime-healthcare/radiology-tech-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lewiston, ME |  | Dec 16 |
-| [Clinical Laboratory Scientist (CLS II)](https://carejobs.now/jobs/prime-healthcare/clinical-laboratory-scientist-cls-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Victorville, Anaheim and 1 more, CA |  | Dec 15 |
+| [Clinical Laboratory Scientist (CLS II)](https://carejobs.now/jobs/prime-healthcare/clinical-laboratory-scientist-cls-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reno, NV |  | Dec 15 |
 | [Radiology Technologist](https://carejobs.now/jobs/prime-healthcare/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Garden City, MI |  | Dec 15 |
 | [CLS II](https://carejobs.now/jobs/prime-healthcare/cls-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bloomington, IN |  | Dec 12 |
 | [Certified Lab Scientist - Clinical Lab](https://carejobs.now/jobs/prime-healthcare/certified-lab-scientist-clinical-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Aurora, IL |  | Dec 12 |
+| [Certified Phlebotomy Tech](https://carejobs.now/jobs/prime-healthcare/certified-phlebotomy-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $17.33-$43.25/hr | Dec 12 |
 | [Clinical Lab Scientist](https://carejobs.now/jobs/prime-healthcare/clinical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL |  | Dec 12 |
 | [Medical Lab Tech II](https://carejobs.now/jobs/prime-healthcare/medical-lab-tech-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago and Olympia Fields, IL |  | Dec 12 |
 | [Phlebotomist/Processor](https://carejobs.now/jobs/prime-healthcare/phlebotomist-processor?utm_source=github&utm_medium=imaging-lab-jobs-list) | Woonsocket, RI |  | Dec 12 |
@@ -47,7 +47,6 @@ description: "Open imaging and laboratory jobs at Prime Healthcare, with the pay
 | [Vascular Ultrasound Tech](https://carejobs.now/jobs/prime-healthcare/vascular-ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL |  | Dec 2 |
 | [Medical Technician / Medical Technologist](https://carejobs.now/jobs/prime-healthcare/medical-technician-medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Philadelphia, PA |  | Nov 26 |
 | [Clinical Laboratory Scientist](https://carejobs.now/jobs/prime-healthcare/clinical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rumford, ME |  | Nov 24 |
-| [Ultrasound Technologist - Perinatology](https://carejobs.now/jobs/prime-healthcare/ultrasound-technologist-perinatology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Passaic, NJ |  | Nov 24 |
 | [Medical Technologist / Medical Technician](https://carejobs.now/jobs/prime-healthcare/medical-technologist-medical-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Philadelphia, PA |  | Nov 23 |
 | [Medical Laboratory Technician (MLT)](https://carejobs.now/jobs/prime-healthcare/medical-laboratory-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bridgton, ME | $31.24 - $43.30/hour | Nov 12 |
 | [Clinical Laboratory Scientist III](https://carejobs.now/jobs/prime-healthcare/clinical-laboratory-scientist-iii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Leavenworth, KS |  | Nov 6 |

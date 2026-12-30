@@ -1,73 +1,75 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Illinois (2027)"
-description: "1,014 open imaging and laboratory jobs in Illinois, at Endeavor Health, Northwestern Medicine, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "1,024 open imaging and laboratory jobs in Illinois, at Endeavor Health, Northwestern Medicine, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Illinois (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Chicago](../cities/chicago-il.md) (37), [Rockford](../cities/rockford-il.md) (14), [Joliet](../cities/joliet-il.md) (9), [Peoria](../cities/peoria-il.md) (9), [New Lenox](../cities/new-lenox-il.md) (7), [Springfield](../cities/springfield-il.md) (7), [Evanston](../cities/evanston-il.md) (6), [La Grange](../cities/la-grange-il.md) (6), [Hoffman Estates](../cities/hoffman-estates-il.md) (5), [Naperville](../cities/naperville-il.md) (5), [Urbana](../cities/urbana-il.md) (5)
+By city: [Chicago](../cities/chicago-il.md) (34), [Rockford](../cities/rockford-il.md) (16), [Peoria](../cities/peoria-il.md) (10), [Springfield](../cities/springfield-il.md) (8), [Evanston](../cities/evanston-il.md) (7), [Hoffman Estates](../cities/hoffman-estates-il.md) (7), [New Lenox](../cities/new-lenox-il.md) (7), [Joliet](../cities/joliet-il.md) (6), [Arlington Heights](../cities/arlington-heights-il.md) (5), [Glendale Heights](../cities/glendale-heights-il.md) (5), [Hinsdale](../cities/hinsdale-il.md) (5), [La Grange](../cities/la-grange-il.md) (5)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (469), [MRI technologists](#mri-technologists) (91), [Sonographers](#sonographers) (163), [Medical laboratory scientists](#medical-laboratory-scientists) (114), [Medical laboratory technicians](#medical-laboratory-technicians) (35), [Phlebotomists](#phlebotomists) (142)
+Jump to: [Radiologic technologists](#radiologic-technologists) (475), [MRI technologists](#mri-technologists) (94), [Sonographers](#sonographers) (164), [Medical laboratory scientists](#medical-laboratory-scientists) (114), [Medical laboratory technicians](#medical-laboratory-technicians) (34), [Phlebotomists](#phlebotomists) (143)
 
 ## Radiologic technologists
 
-**469 open in Illinois. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.70 and $43.50, with $39.85 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**475 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.70 and $43.50, with $39.85 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Endeavor Health | [CT Technologist Lead](https://carejobs.now/jobs/endeavor-health/ct-technologist-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $41.69 - $64.62/hour | Nov 30 |
+| Ventura MedStaff | [Travel X-Ray - Olympia Fields, IL](https://carejobs.now/jobs/ventura-medstaff/travel-x-ray-olympia-fields-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olympia Fields, IL | $1892/wk | Dec 30 |
+| Advantis Medical | [Travel X-Ray Tech - Winfield, IL](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-winfield-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winfield, IL | $2194/wk | Dec 29 |
+| Springfield Clinic | [Special Procedures Technologist I - Cath Lab](https://carejobs.now/jobs/springfield-clinic/special-procedures-technologist-i-cath-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, IL | $33.21-$49.83/hr | Dec 29 |
+| Advantis Medical | [Travel X-Ray Tech - Rockford, IL](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-rockford-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockford, IL | $2,158-$2,616/wk | Dec 29 |
+| Cross Country Healthcare | [Travel Xray Technologist - Rockford, IL](https://carejobs.now/jobs/cross-country-healthcare/travel-xray-technologist-rockford-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockford, IL | $2142/wk | Dec 29 |
+| SimonMed Imaging | [CT Technologist](https://carejobs.now/jobs/simonmed-imaging/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tinley Park, IL |  | Dec 29 |
+| TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Urbana, IL](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-urbana-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Urbana, IL | $2607.84/wk | Dec 29 |
+| Cross Country Healthcare | [Travel Xray Technologist - Peoria, IL](https://carejobs.now/jobs/cross-country-healthcare/travel-xray-technologist-peoria-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Peoria, IL | $2755/wk | Dec 29 |
+| TRS Healthcare | [Travel X-ray Tech - Radiology - General X-Ray - Rockford, IL](https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-radiology-general-x-ray-rockford-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockford, IL | $2101.98/wk | Dec 29 |
+| AdventHealth | [Radiology Technologist](https://carejobs.now/jobs/adventhealth/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hinsdale and Glendale Heights, IL | $19.42-$52.52/hr | Dec 29 |
+| City of Hope | [CT Technologist, PRN](https://carejobs.now/jobs/city-of-hope/ct-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Zion, IL |  | Dec 29 |
+| Endeavor Health | [CT Technologist II - Evenings](https://carejobs.now/jobs/endeavor-health/ct-technologist-ii-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Arlington Heights, IL | $36.42 - $56.45/hour | Dec 29 |
+| Endeavor Health | [CT Technologist II - Nights](https://carejobs.now/jobs/endeavor-health/ct-technologist-ii-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Arlington Heights, IL | $36.42 - $56.45/hour | Dec 29 |
+| Endeavor Health | [CT Technologist- Per Diem](https://carejobs.now/jobs/endeavor-health/ct-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Highland Park and Chicago, IL | $36.42 - $56.45/hour | Dec 29 |
+| Northwestern Medicine | [Radiology Technician Assistant-Imaging Part Time Evenings](https://carejobs.now/jobs/northwestern-medicine/radiology-technician-assistant-imaging-part-time-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Palos Heights, IL |  | Dec 29 |
+| Northwestern Medicine | [Radiology Technician Assistant-Imaging Part Time Nights](https://carejobs.now/jobs/northwestern-medicine/radiology-technician-assistant-imaging-part-time-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Palos Heights, IL |  | Dec 29 |
+| Northwestern Medicine | [Radiology Technologist-Imaging Full Time Weekend Days](https://carejobs.now/jobs/northwestern-medicine/radiology-technologist-imaging-full-time-weekend-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vernon Hills, IL |  | Dec 29 |
+| ScionHealth | [PRN - Computed Tomography. CT Tech - Days](https://carejobs.now/jobs/scionhealth/prn-computed-tomography-ct-tech-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Northlake, IL | $40/hour | Dec 29 |
 | Ventura MedStaff | [Travel CT Tech - Chicago, IL](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-chicago-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $2920/wk | Dec 29 |
 | Advantis Medical | [Travel X-Ray Tech - Peoria, IL](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-peoria-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Peoria, IL | $2647/wk | Dec 28 |
 | Ascension | [CT Tech](https://carejobs.now/jobs/ascension/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hoffman Estates and Elk Grove Village, IL | $30.72-$52.27/hr | Dec 28 |
 | Cross Country Healthcare | [Travel Xray Technologist - Springfield, IL](https://carejobs.now/jobs/cross-country-healthcare/travel-xray-technologist-springfield-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, IL | $2084/wk | Dec 28 |
 | UChicago Medicine | [Radiology Technologist, Full-Time 2nd Shift](https://carejobs.now/jobs/uchicago-medicine/radiology-technologist-full-time-2nd-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $36.78-$55.58/hr | Dec 28 |
 | TRS Healthcare | [Travel X-ray Tech - Radiology - General X-Ray - Peoria, IL](https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-radiology-general-x-ray-peoria-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Peoria, IL | $2639.1/wk | Dec 28 |
-| Cross Country Healthcare | [Travel Interventional Radiology Technologist - Interventional Radiology CL - Chicago, IL](https://carejobs.now/jobs/cross-country-healthcare/travel-interventional-radiology-technologist-interventional-radiology-cl-chicago-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $3079/wk | Dec 28 |
 | AdventHealth | [Radiologic Technologist](https://carejobs.now/jobs/adventhealth/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | La Grange and Glendale Heights, IL | $20.58-$52.52/hr | Dec 28 |
-| Northwestern Medicine | [Radiologic Technologist ICC Locations-Full-time](https://carejobs.now/jobs/northwestern-medicine/radiologic-technologist-icc-locations-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Aurora, IL |  | Dec 28 |
-| Northwestern Medicine | [Radiologic Technologist Part-time Days](https://carejobs.now/jobs/northwestern-medicine/radiologic-technologist-part-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sycamore, IL |  | Dec 28 |
-| Northwestern Medicine | [Radiologic Technologist Part-time Rotating](https://carejobs.now/jobs/northwestern-medicine/radiologic-technologist-part-time-rotating?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sycamore, IL |  | Dec 28 |
 | Silver Cross Hospital | [CT Scan Technologist - Registry Level I](https://carejobs.now/jobs/silver-cross-hospital/ct-scan-technologist-registry-level-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Homer Glen, IL | $42.00 - $42.00/hour | Dec 28 |
 | Ventura MedStaff | [Travel Interventional Radiology Tech - Chicago, IL](https://carejobs.now/jobs/ventura-medstaff/travel-interventional-radiology-tech-chicago-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $2900/wk | Dec 25 |
-| Advantis Medical | [Travel IR Tech - Chicago, IL](https://carejobs.now/jobs/advantis-medical/travel-ir-tech-chicago-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $2861/wk | Dec 24 |
-| TRS Healthcare | [Travel Interventional Rad Tech - Interventional Radiology - Chicago, IL](https://carejobs.now/jobs/trs-healthcare/travel-interventional-rad-tech-interventional-radiology-chicago-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $2819.1/wk | Dec 24 |
-| TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Urbana, IL](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-urbana-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Urbana, IL | $2607.84/wk | Dec 24 |
 | AdventHealth | [Interventional Radiology Technologist](https://carejobs.now/jobs/adventhealth/interventional-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | La Grange and Hinsdale, IL | $31.34-$64.12/hr | Dec 24 |
 | Duly Health and Care | [Mammography Technologist](https://carejobs.now/jobs/duly-health-and-care/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glen Ellyn, Bloomingdale and 2 more, IL | $35.00 - $52.00/hour | Dec 24 |
 | Duly Health and Care | [Mammography Technologist- Part-Time](https://carejobs.now/jobs/duly-health-and-care/mammography-technologist-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glen Ellyn, IL | $35.00 - $52.00/hour | Dec 24 |
 | Duly Health and Care | [X-Ray Technologist - Part-Time](https://carejobs.now/jobs/duly-health-and-care/x-ray-technologist-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Naperville, IL | $29.00 - $43.00/hour | Dec 24 |
-| Ventura MedStaff | [Travel CT Tech - Urbana, IL](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-urbana-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Urbana, IL | $2437/wk | Dec 24 |
 | WellNow Urgent Care | [Radiologic Technologist (X-Ray)](https://carejobs.now/jobs/wellnow-urgent-care/radiologic-technologist-x-ray?utm_source=github&utm_medium=imaging-lab-jobs-list) | Freeport, New Lenox and 9 more, IL | $29-$33.50/hr | Dec 24 |
 | UChicago Medicine | [Radiology Technologist, Full-Time 2nd Shift - Cancer Pavilion](https://carejobs.now/jobs/uchicago-medicine/radiology-technologist-full-time-2nd-shift-cancer-pavilion?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $36.78-$42.91/hr | Dec 23 |
-| Advantis Medical | [Travel X-Ray Tech - Rockford, IL](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-rockford-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockford, IL | $2,158-$2,616/wk | Dec 23 |
 | UChicago Medicine | [CT/Xray Technologist, Full-Time Nights (12 hour shifts)](https://carejobs.now/jobs/uchicago-medicine/ct-xray-technologist-full-time-nights-12-hour-shifts?utm_source=github&utm_medium=imaging-lab-jobs-list) | Harvey, Flossmoor and 2 more, IL | $47.12-$54.97/hr | Dec 23 |
-| Cross Country Healthcare | [Travel CT Technologist - Melrose Park, IL](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-melrose-park-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Melrose Park, IL | $2699/wk | Dec 23 |
-| AdventHealth | [CT Technologist](https://carejobs.now/jobs/adventhealth/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glendale Heights and La Grange, IL | $28.68-$61.10/hr | Dec 23 |
 | Morris Hospital | [CT TECHNOLOGIST](https://carejobs.now/jobs/morris-hospital/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Morris, IL | $32.14-$48.21/hr | Dec 23 |
-| SimonMed Imaging | [CT Technologist](https://carejobs.now/jobs/simonmed-imaging/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tinley Park, IL |  | Dec 22 |
 | Illinois Bone and Joint Institute | [Radiologic Technologist](https://carejobs.now/jobs/illinois-bone-and-joint-institute/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Lenox, Westmont and 2 more, IL | $26-$36/hr | Dec 22 |
 | Deaconess Health System | [IL CT Technologist I](https://carejobs.now/jobs/deaconess-health-system/il-ct-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marion, IL | $29.50 - $44.25/hour | Dec 19 |
 | Fort Jesse Imaging Center | [Mammography Technologist, PRN, Outpatient](https://carejobs.now/jobs/fort-jesse-imaging-center/mammography-technologist-prn-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Normal, IL |  | Dec 18 |
 | Advocate Health | [Radiologic Technologist - Rad Tech](https://carejobs.now/jobs/advocate-health/radiologic-technologist-rad-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Downers Grove, IL | $28.55-$42.85/hr | Dec 18 |
-| Endeavor Health | [Imaging Technician Specialist](https://carejobs.now/jobs/endeavor-health/imaging-technician-specialist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Evanston, IL | $47.72 - $73.97/hour | Dec 18 |
 | Prime Healthcare | [CT Tech](https://carejobs.now/jobs/prime-healthcare/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Aurora, Joliet and 1 more, IL |  | Dec 17 |
-| Prime Healthcare | [CT Technologist](https://carejobs.now/jobs/prime-healthcare/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, Des Plaines and 1 more, IL |  | Dec 17 |
-| Prime Healthcare | [Interventional Radiology Tech](https://carejobs.now/jobs/prime-healthcare/interventional-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Joliet, IL | $37-$57.41/hr | Dec 17 |
-| BJC HealthCare | [CT Technologist - PRN (Memorial Belleville, IL)](https://carejobs.now/jobs/bjc-healthcare/ct-technologist-prn-memorial-belleville-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Belleville, IL | $33-$49.5/hr | Dec 17 |
-| BJC HealthCare | [CT Technologist (Weekend Option Premium Pay) - Part-Time](https://carejobs.now/jobs/bjc-healthcare/ct-technologist-weekend-option-premium-pay-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Belleville, IL | $33-$49.5/hr | Dec 17 |
 
 ## MRI technologists
 
-**91 open in Illinois. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $41.76 and $46.94, with $44.34 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**94 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $42.17 and $47.00, with $44.34 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Ascension | [MRI Tech](https://carejobs.now/jobs/ascension/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hoffman Estates, IL | $33.45-$56.45/hr | Dec 30 |
+| TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Evanston, IL](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-evanston-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Evanston, IL | $2367.66/wk | Dec 29 |
 | Cross Country Healthcare | [Travel MRI Technologist - Springfield, IL](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-springfield-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, IL | $2579/wk | Dec 28 |
 | Akumin | [MRI Technologist](https://carejobs.now/jobs/akumin/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Crystal Lake, IL |  | Dec 28 |
 | City of Hope | [MRI Technologist](https://carejobs.now/jobs/city-of-hope/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Zion, IL |  | Dec 28 |
@@ -104,19 +106,20 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (469), [MRI techn
 | Southern Illinois Healthcare | [MRI Technologist](https://carejobs.now/jobs/southern-illinois-healthcare/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Herrin, IL | $32.44 - $50.28/hour | Dec 7 |
 | Illinois Bone and Joint Institute | [MRI Technologist Float - Gurnee, Bannockburn & Libertyville](https://carejobs.now/jobs/illinois-bone-and-joint-institute/mri-technologist-float-gurnee-bannockburn-libertyville?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gurnee, IL | $38-$50/hr | Dec 3 |
 | Advantis Medical | [Travel MRI Tech - Joliet, IL](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-joliet-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Joliet, IL | $1928/wk | Dec 3 |
-| TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Joliet, IL](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-joliet-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Joliet, IL | $1861.5/wk | Dec 3 |
 | Ventura MedStaff | [Travel MRI Tech - Joliet, IL](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-joliet-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Joliet, IL | $1895/wk | Dec 3 |
 | UChicago Medicine | [MRI Technologist, Full-Time Evenings](https://carejobs.now/jobs/uchicago-medicine/mri-technologist-full-time-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $46.64-$54.42/hr | Dec 1 |
-| Northwestern Medicine | [MRI Technologist-Full-time Night Shift](https://carejobs.now/jobs/northwestern-medicine/mri-technologist-full-time-night-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winfield, IL |  | Nov 30 |
 
 ## Sonographers
 
-**163 open in Illinois. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $44.67 and $49.68, with $47.08 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**164 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.38 and $49.68, with $47.03 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Ascension | [Sonography Tech](https://carejobs.now/jobs/ascension/sonography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bartlett and Hoffman Estates, IL | $39.58-$62.71/hr | Dec 29 |
+| UChicago Medicine | [Perinatal Sonographer II](https://carejobs.now/jobs/uchicago-medicine/perinatal-sonographer-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $25.4-$29.63/hr | Dec 29 |
+| AdventHealth | [Ultrasound Technologist](https://carejobs.now/jobs/adventhealth/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glendale Heights and Bolingbrook, IL | $28.97-$61.10/hr | Dec 29 |
+| Northwestern Medicine | [Cardiac Sonographer-Imaging Full Time Days](https://carejobs.now/jobs/northwestern-medicine/cardiac-sonographer-imaging-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lake Forest, IL |  | Dec 29 |
 | Endeavor Health | [Ultrasound/Vascular Technologist](https://carejobs.now/jobs/endeavor-health/ultrasound-vascular-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $36.42 - $56.45/hour | Dec 28 |
-| AdventHealth | [Ultrasound Technologist](https://carejobs.now/jobs/adventhealth/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glendale Heights and Bolingbrook, IL | $28.97-$61.10/hr | Dec 27 |
 | Hospital Sisters Health System | [Sonographer I-Cardiac](https://carejobs.now/jobs/hospital-sisters-health-system/sonographer-i-cardiac?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, IL | $35.92-$56.57/hr | Dec 26 |
 | Mercyhealth | [Sonographer, Maternal-Fetal Medicine](https://carejobs.now/jobs/mercyhealth/sonographer-maternal-fetal-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockford, IL | $36.56 - $61.77/hour | Dec 24 |
 | Northwestern Medicine | [General Sonographer-Imaging Full Time Nights](https://carejobs.now/jobs/northwestern-medicine/general-sonographer-imaging-full-time-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Palos Heights, IL |  | Dec 24 |
@@ -132,7 +135,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (469), [MRI techn
 | Cross Country Healthcare | [Travel Ultrasonographer General - East Saint Louis, IL](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-east-saint-louis-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | East St. Louis, IL | $2482/wk | Dec 17 |
 | TRS Healthcare | [Travel Sono/US Tech - Radiology - Centreville, IL](https://carejobs.now/jobs/trs-healthcare/travel-sono-us-tech-radiology-centreville-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Centreville, IL | $2383.86/wk | Dec 17 |
 | RAYUS Radiology | [Sonographer](https://carejobs.now/jobs/rayus-radiology/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Geneva, IL |  | Dec 17 |
-| Cross Country Healthcare | [Travel Ultrasonographer General - Kildeer, IL](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-kildeer-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kildeer, IL | $1,785-$1,967/wk | Dec 17 |
+| Cross Country Healthcare | [Travel Ultrasonographer General - Kildeer, IL](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-kildeer-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kildeer, IL | $1785/wk | Dec 17 |
 | Trinity Health | [Sonographer PRN](https://carejobs.now/jobs/trinity-health/sonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Melrose Park, IL |  | Dec 17 |
 | Duly Health and Care | [Maternal Fetal Med Sonographer](https://carejobs.now/jobs/duly-health-and-care/maternal-fetal-med-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Lenox and Glen Ellyn, IL | $41.16 - $61.74/hour | Dec 16 |
 | UChicago Medicine | [Radiology Sonographer, PRN 2nd Shift](https://carejobs.now/jobs/uchicago-medicine/radiology-sonographer-prn-2nd-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $52.75/hr | Dec 15 |
@@ -148,23 +151,22 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (469), [MRI techn
 | Duly Health and Care | [Echo Technician](https://carejobs.now/jobs/duly-health-and-care/echo-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Joliet and Winfield, IL |  | Dec 10 |
 | Global Diagnostic Services | [Mobile Ultrasound Technologist](https://carejobs.now/jobs/global-diagnostic-services/mobile-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dixon, Springfield and 1 more, IL |  | Dec 10 |
 | Northwestern Medicine | [General Sonographer Weekend Part time Nights](https://carejobs.now/jobs/northwestern-medicine/general-sonographer-weekend-part-time-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Geneva, IL |  | Dec 10 |
-| Ascension | [Sonography Tech](https://carejobs.now/jobs/ascension/sonography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hoffman Estates, IL | $39.58-$62.71/hr | Dec 9 |
 | Touchette Regional Hospital | [Ultrasound Technologist](https://carejobs.now/jobs/touchette-regional-hospital/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Belleville, IL | $37.41-$56.11/hr | Dec 9 |
 | Advocate Health | [Cardiac Sonographer](https://carejobs.now/jobs/advocate-health/cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago and Libertyville, IL | $35.5-$53.25/hr | Dec 8 |
 | Southern Illinois Healthcare | [Ultrasound Technologist](https://carejobs.now/jobs/southern-illinois-healthcare/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Carbondale, IL | $34.43 - $53.37/hour | Dec 8 |
 | Springfield Clinic | [Advanced Practice Sonographer](https://carejobs.now/jobs/springfield-clinic/advanced-practice-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, IL | $80558.4-$120868.8/yr | Dec 7 |
-| United Vein & Vascular Centers | [Vascular Technologist/ Sonographer](https://carejobs.now/jobs/united-vein-and-vascular-centers/vascular-technologist-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Naperville, IL |  | Dec 7 |
-| Carle Health | [ECHO Technologist - BroMenn](https://carejobs.now/jobs/carle-health/echo-technologist-bromenn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Normal, IL | $36.78per hour - $63.26per hour | Dec 7 |
 
 ## Medical laboratory scientists
 
-**114 open in Illinois. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.08 and $40.12, with $37.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**114 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.08 and $39.79, with $38.04 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| AdventHealth | [Medical Lab Scientist](https://carejobs.now/jobs/adventhealth/medical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | La Grange, IL | $27.68-$58.29/hr | Dec 29 |
+| AdventHealth | [Medical Laboratory Scientist I](https://carejobs.now/jobs/adventhealth/medical-laboratory-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glendale Heights, IL | $28.97-$58.29/hr | Dec 29 |
+| AdventHealth | [Medical Laboratory Scientist II](https://carejobs.now/jobs/adventhealth/medical-laboratory-scientist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hinsdale, IL | $20.80-$58.29/hr | Dec 29 |
+| Northwestern Medicine | [Medical Laboratory Scientist-Lab Casual Rotating Shift](https://carejobs.now/jobs/northwestern-medicine/medical-laboratory-scientist-lab-casual-rotating-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grayslake, IL |  | Dec 29 |
 | UChicago Medicine | [Medical Technologist, Chemistry Lab - Full-Time, Evening Shift](https://carejobs.now/jobs/uchicago-medicine/medical-technologist-chemistry-lab-full-time-evening-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $38.94-$45.43/hr | Dec 28 |
-| AdventHealth | [Medical Lab Scientist](https://carejobs.now/jobs/adventhealth/medical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | La Grange, IL | $28.97-$58.29/hr | Dec 28 |
-| AdventHealth | [Medical Laboratory Scientist](https://carejobs.now/jobs/adventhealth/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hinsdale, IL | $28.97-$58.29/hr | Dec 28 |
 | Quest Diagnostics | [Medical Laboratory Scientist I](https://carejobs.now/jobs/quest-diagnostics/medical-laboratory-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wood Dale, IL |  | Dec 28 |
 | Silver Cross Hospital | [Medical Technologist](https://carejobs.now/jobs/silver-cross-hospital/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pav A and New Lenox, IL | $28.17-$37.79/hr | Dec 28 |
 | Morris Hospital | [Medical Technologist](https://carejobs.now/jobs/morris-hospital/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Morris, IL | $31.1-$46.65/hr | Dec 24 |
@@ -178,7 +180,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (469), [MRI techn
 | Endeavor Health | [Medical Laboratory Scientist (MLS) - Evenings](https://carejobs.now/jobs/endeavor-health/medical-laboratory-scientist-mls-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plainfield, IL | $31.06 - $46.59/hour | Dec 21 |
 | UW Health | [Medical Lab Technician/Medical Laboratory Scientist, Generalist](https://carejobs.now/jobs/uw-health/medical-lab-technician-medical-laboratory-scientist-generalist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockford, IL | $27.74-$48.61/hr | Dec 21 |
 | Hospital Sisters Health System | [Medical Laboratory Scientist/Medical Laboratory Technician (MLS/MLT)-Days](https://carejobs.now/jobs/hospital-sisters-health-system/medical-laboratory-scientist-medical-laboratory-technician-mls-mlt-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | O'Fallon, IL | $24.31 - $36.47/hour | Dec 18 |
-| McDonough District Hospital | [Medical Laboratory Scientist (MLS)](https://carejobs.now/jobs/mcdonough-district-hospital/medical-laboratory-scientist-mls?utm_source=github&utm_medium=imaging-lab-jobs-list) | Macomb, IL | $27.88-$41.83/hr | Dec 18 |
 | Vitalant | [Medical Lab Scientist](https://carejobs.now/jobs/vitalant/medical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rosemont, IL |  | Dec 18 |
 | Cross Country Healthcare | [Travel Medical Laboratory Technologist - Rockford, IL](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-rockford-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockford, IL | $1,447-$1,639/wk | Dec 17 |
 | Cross Country Healthcare | [Travel Medical Laboratory Technologist - Jacksonville, IL](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-jacksonville-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jacksonville, IL | $1929/wk | Dec 17 |
@@ -188,7 +189,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (469), [MRI techn
 | Sarah Bush Lincoln | [Medical Laboratory Scientist](https://carejobs.now/jobs/sarah-bush-lincoln/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Illinois | $30.56 - $47.37/hour | Dec 17 |
 | The US Oncology Network | [Medical Laboratory Technologist](https://carejobs.now/jobs/the-us-oncology-network/medical-laboratory-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Peoria, IL | $30.00-$36.00 per hour | Dec 16 |
 | Prime Healthcare | [Clinical Laboratory Scientist I](https://carejobs.now/jobs/prime-healthcare/clinical-laboratory-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Evanston, IL |  | Dec 16 |
-| Advocate Health | [Medical Technologist or Medical Lab Technician - Transfusion Services/Full-Time/3rd Shift/Christ](https://carejobs.now/jobs/advocate-health/medical-technologist-or-medical-lab-technician-transfusion-services-full-time-3rd-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oak Lawn, IL | $24.1-$46.05/hr | Dec 16 |
 | OSF HealthCare | [Clinical Lab Scientist/MT I](https://carejobs.now/jobs/osf-healthcare/clinical-lab-scientist-mt-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Galesburg, Evergreen Park and 4 more, IL | $25.98-$42.91/hr | Dec 15 |
 | Advocate Health | [Medical Technologist or Medical Lab Technician/Full-Time/3rd Shift/Condell](https://carejobs.now/jobs/advocate-health/medical-technologist-or-medical-lab-technician-full-time-3rd-shift-condell?utm_source=github&utm_medium=imaging-lab-jobs-list) | Libertyville, IL | $24.1-$46.05/hr | Dec 15 |
 | UW Health | [Medical Lab Technician/Medical Laboratory Scientist, Chemistry](https://carejobs.now/jobs/uw-health/medical-lab-technician-medical-laboratory-scientist-chemistry?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockford, IL | $32.41-$48.61/hr | Dec 15 |
@@ -197,21 +197,20 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (469), [MRI techn
 | Prime Healthcare | [Certified Lab Scientist - Clinical Lab](https://carejobs.now/jobs/prime-healthcare/certified-lab-scientist-clinical-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Aurora, IL |  | Dec 12 |
 | Prime Healthcare | [Clinical Lab Scientist](https://carejobs.now/jobs/prime-healthcare/clinical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL |  | Dec 12 |
 | Southern Illinois Healthcare | [Lab Point of Care Coordinator (MLT/MLS, ASCP or Equivalent)](https://carejobs.now/jobs/southern-illinois-healthcare/lab-point-of-care-coordinator-mlt-mls-ascp-or-equivalent?utm_source=github&utm_medium=imaging-lab-jobs-list) | Illinois | $63585.6 - $98550.4/year | Dec 10 |
-| Northwestern Medicine | [Medical Laboratory Scientist – Hematology, Full-Time, Nights](https://carejobs.now/jobs/northwestern-medicine/medical-laboratory-scientist-hematology-full-time-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL |  | Dec 9 |
 | Alverno Laboratories | [MT/MLT/Laboratory Scientist: 40 Hours Per Week (AM)](https://carejobs.now/jobs/alverno-laboratories/mt-mlt-laboratory-scientist-40-hours-per-week-am?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago and Elk Grove Village, IL |  | Dec 8 |
 | Lurie Children's Hospital of Chicago | [Cytogenetic Technologist](https://carejobs.now/jobs/lurie-childrens/cytogenetic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lincoln Park, IL | $31.50-$51.50 Hourly | Dec 8 |
 | Endeavor Health | [Medical Laboratory Scientist (MLS) - Per Diem](https://carejobs.now/jobs/endeavor-health/medical-laboratory-scientist-mls-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, Skokie and 1 more, IL | $30.46-$46.59/hr | Dec 7 |
 | Endeavor Health | [Medical Laboratory Scientist (MLS) - Blood Bank](https://carejobs.now/jobs/endeavor-health/medical-laboratory-scientist-mls-blood-bank?utm_source=github&utm_medium=imaging-lab-jobs-list) | Evanston, IL | $31.06 - $46.59/hour | Dec 4 |
+| Hospital Sisters Health System | [Medical Laboratory Scientist/Medical Laboratory Technician (MLS/MLT)](https://carejobs.now/jobs/hospital-sisters-health-system/medical-laboratory-scientist-medical-laboratory-technician-mls-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | O'Fallon, IL | $24.31 - $36.47/hour | Dec 4 |
 
 ## Medical laboratory technicians
 
-**35 open in Illinois. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.81 and $35.14, with $30.52 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**34 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $29.84 and $35.14, with $30.52 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Crawford Memorial Hospital | [Medical Laboratory Technician- Nights, Rotating weekends](https://carejobs.now/jobs/crawford-memorial-hospital/medical-laboratory-technician-nights-rotating-weekends?utm_source=github&utm_medium=imaging-lab-jobs-list) | Robinson, IL | $26.5-$33.12/hr | Dec 22 |
 | Southern Illinois Healthcare | [Chemistry Lead - Medical Lab Tech or Scientist](https://carejobs.now/jobs/southern-illinois-healthcare/chemistry-lead-medical-lab-tech-or-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Carbondale, IL | $26.62 - $41.26/hour | Dec 21 |
-| Southern Illinois Healthcare | [Medical Lab Tech - Part Time](https://carejobs.now/jobs/southern-illinois-healthcare/medical-lab-tech-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Carbondale, IL | $22.29 - $34.55/hour | Dec 21 |
 | TRS Healthcare | [Travel Medical Lab Tech - General - Rockford, IL](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-rockford-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockford, IL | $1,535-$1,647/wk | Dec 17 |
 | SSM Health | [Medical Laboratory Technician](https://carejobs.now/jobs/ssm-health/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Centralia, IL |  | Dec 16 |
 | BJC HealthCare | [Lab Technician Coordinator – Anatomic Pathology (FT)](https://carejobs.now/jobs/bjc-healthcare/lab-technician-coordinator-anatomic-pathology-ft?utm_source=github&utm_medium=imaging-lab-jobs-list) | Belleville, IL | $34.67-$57.56/hr | Dec 15 |
@@ -233,35 +232,34 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (469), [MRI techn
 | Carle Health | [Medical Lab Tech Weekend (MLT)- Richland](https://carejobs.now/jobs/carle-health/medical-lab-tech-weekend-mlt-richland?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olney, IL | $28.09per hour - $46.91per hour | Nov 23 |
 | Blessing Hospital | [Medical Lab Technician Cert](https://carejobs.now/jobs/blessing-hospital/medical-lab-technician-cert?utm_source=github&utm_medium=imaging-lab-jobs-list) | Quincy, IL | $23.55 - $35.33/hour | Nov 12 |
 | Sarah Bush Lincoln | [Lab Tech Lead](https://carejobs.now/jobs/sarah-bush-lincoln/lab-tech-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vandalia, IL |  | Nov 12 |
-| Deaconess Health System | [IL Medical Lab Technician/MT- Night Shift](https://carejobs.now/jobs/deaconess-health-system/il-medical-lab-technician-mt-night-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Red Bud, IL | $23.88 - $35.82/hour | Oct 29 |
-| Hospital Sisters Health System | [Medical Laboratory Technician (MLT) - PRN](https://carejobs.now/jobs/hospital-sisters-health-system/medical-laboratory-technician-mlt-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Highland, IL | $24.31 - $36.47/hour | Aug 24 |
+| Deaconess Health System | [IL Medical Lab Technician - MLT](https://carejobs.now/jobs/deaconess-health-system/il-medical-lab-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anna, IL | $23.88 - $35.82/hour | Oct 29 |
+| Hospital Sisters Health System | [Medical Laboratory Technician (MLT) - PRN](https://carejobs.now/jobs/hospital-sisters-health-system/medical-laboratory-technician-mlt-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Highland, IL | $24.31 - $36.47/hour | Oct 19 |
+| Southern Illinois Healthcare | [Medical Laboratory Tech - PRN Variable Shifts](https://carejobs.now/jobs/southern-illinois-healthcare/medical-laboratory-tech-prn-variable-shifts?utm_source=github&utm_medium=imaging-lab-jobs-list) | Murphysboro, IL | $19.02 - $28.53/hour | Oct 2 |
 | Carle Health | [Medical Lab Tech (MLT) - Eureka](https://carejobs.now/jobs/carle-health/medical-lab-tech-mlt-eureka?utm_source=github&utm_medium=imaging-lab-jobs-list) | Eureka, IL | $28.09per hour - $46.91per hour | Aug 3 |
 | Carle Health | [Medical Lab Tech Lead - Chemistry](https://carejobs.now/jobs/carle-health/medical-lab-tech-lead-chemistry?utm_source=github&utm_medium=imaging-lab-jobs-list) | Urbana, IL | $32.75per hour - $56.33per hour | Jun 22 |
 
 ## Phlebotomists
 
-**142 open in Illinois. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.88 and $24.00, with $21.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**143 open in Illinois. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.88 and $23.65, with $21.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, Lansing and 1 more, IL |  | Dec 29 |
+| PathGroup | [Patient Services Technician/Phlebotomist](https://carejobs.now/jobs/pathgroup/patient-services-technician-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maryville, IL |  | Dec 29 |
 | American Health Associates | [Phlebotomist](https://carejobs.now/jobs/american-health-associates/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Vernon, Springfield and 2 more, IL |  | Dec 29 |
-| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, Lansing and 1 more, IL |  | Dec 28 |
-| PathGroup | [Patient Services Technician/Phlebotomist](https://carejobs.now/jobs/pathgroup/patient-services-technician-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maryville, IL |  | Dec 28 |
+| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairview Heights, IL |  | Dec 29 |
+| Duly Health and Care | [Lead Phlebotomist - North Region](https://carejobs.now/jobs/duly-health-and-care/lead-phlebotomist-north-region?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hoffman Estates and Schaumburg, IL |  | Dec 29 |
+| Duly Health and Care | [Phlebotomist](https://carejobs.now/jobs/duly-health-and-care/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tinley Park, Schaumburg and 3 more, IL |  | Dec 29 |
 | AdventHealth | [Phlebotomist](https://carejobs.now/jobs/adventhealth/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | La Grange, IL | $16.02-$28.22/hr | Dec 28 |
-| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairview Heights, IL |  | Dec 28 |
-| CVS Health | [Medical Assistant/Phlebotomist](https://carejobs.now/jobs/cvs-health/medical-assistant-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Moline and East St. Louis, IL | $18.50-$38.82/hr | Dec 28 |
 | Northwestern Medicine | [Client Office Phlebotomist FLOAT-Full-time Days CM](https://carejobs.now/jobs/northwestern-medicine/client-office-phlebotomist-float-full-time-days-cm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Crystal Lake and McHenry, IL |  | Dec 28 |
 | Northwestern Medicine | [Client Office Phlebotomist-Full-time Days JBO](https://carejobs.now/jobs/northwestern-medicine/client-office-phlebotomist-full-time-days-jbo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Northbrook, IL |  | Dec 28 |
 | Northwestern Medicine | [Client Office Phlebotomist-Full-time Days SD](https://carejobs.now/jobs/northwestern-medicine/client-office-phlebotomist-full-time-days-sd?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL |  | Dec 28 |
-| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Barrington, Columbia and 12 more, IL |  | Dec 28 |
 | CVS Health | [Medical Assistant/Phlebotomist - Spanish Required](https://carejobs.now/jobs/cvs-health/medical-assistant-phlebotomist-spanish-required?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockford, IL | $18.50 - $35.29/hour | Dec 27 |
-| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL |  | Dec 24 |
 | Labcorp | [Phlebotomist - South Holland, IL](https://carejobs.now/jobs/labcorp/phlebotomist-south-holland-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | South Holland, IL | $17.75 - $24.50 per hour | Dec 24 |
 | Deaconess Health System | [IL Phlebotomist](https://carejobs.now/jobs/deaconess-health-system/il-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marion, IL | $17 - $25.50/hour | Dec 24 |
 | Labcorp | [Phlebotomist Rover - Rockford, IL](https://carejobs.now/jobs/labcorp/phlebotomist-rover-rockford-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockford, IL | $17.75 - $24.00 per hour | Dec 24 |
 | Labcorp | [Float Phlebotomist - Shiloh, IL](https://carejobs.now/jobs/labcorp/float-phlebotomist-shiloh-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shiloh, IL |  | Dec 23 |
 | BioLife Plasma Services | [Plasma Center Technician / Entry Level Phlebotomist](https://carejobs.now/jobs/biolife-plasma-services/plasma-center-technician-entry-level-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Harwood Heights, IL | $16-$21/hr | Dec 23 |
-| Endeavor Health | [Phlebotomist Lead -Outpatient](https://carejobs.now/jobs/endeavor-health/phlebotomist-lead-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Naperville, IL | $21.10 - $30.60/hour | Dec 23 |
 | Cross Country Healthcare | [Travel Phlebotomist - Phlebotomy - Hoffman Estates, IL](https://carejobs.now/jobs/cross-country-healthcare/travel-phlebotomist-phlebotomy-hoffman-estates-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hoffman Estates, IL | $1539/wk | Dec 22 |
 | UChicago Medicine | [Phlebotomist, Inpatient - Full-Time, Night Shift](https://carejobs.now/jobs/uchicago-medicine/phlebotomist-inpatient-full-time-night-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $22.33-$26.05/hr | Dec 22 |
 | Octapharma Plasma | [Donor Center Technician 3](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-3?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL |  | Dec 22 |
@@ -274,9 +272,9 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (469), [MRI techn
 | Alverno Laboratories | [Phlebotomist: 36 Hours Per Week (AM)](https://carejobs.now/jobs/alverno-laboratories/phlebotomist-36-hours-per-week-am?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hoffman Estates, IL |  | Dec 21 |
 | UChicago Medicine | [Phlebotomist, Multi-Specialty - Full-Time, Days](https://carejobs.now/jobs/uchicago-medicine/phlebotomist-multi-specialty-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $22.33-$26.05/hr | Dec 18 |
 | BioLife Plasma Services | [Plasma Center Technician](https://carejobs.now/jobs/biolife-plasma-services/plasma-center-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bolingbrook, IL |  | Dec 18 |
-| Duly Health and Care | [Phlebotomist](https://carejobs.now/jobs/duly-health-and-care/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tinley Park, Joliet and 2 more, IL |  | Dec 18 |
 | Endeavor Health | [Phlebotomist I](https://carejobs.now/jobs/endeavor-health/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, Evanston and 6 more, IL | $18.84-$27.87/hr | Dec 18 |
 | Endeavor Health | [Phlebotomist II](https://carejobs.now/jobs/endeavor-health/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Evanston, Arlington Heights and 1 more, IL | $19.31-$28.58/hr | Dec 18 |
+| Endeavor Health | [Phlebotomist Lead](https://carejobs.now/jobs/endeavor-health/phlebotomist-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Evanston, Chicago and 4 more, IL | $21.10 - $30.60/hour | Dec 18 |
 | Silver Cross Hospital | [Phlebotomist Registry](https://carejobs.now/jobs/silver-cross-hospital/phlebotomist-registry?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Lenox, IL | $18.71 - $18.71/hour | Dec 18 |
 | Advocate Health | [Phlebotomist](https://carejobs.now/jobs/advocate-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Batavia, IL | $18.85-$29.70/hr | Dec 17 |
 | Alverno Laboratories | [Phlebotomist: 40 Hours Per Week (PM)](https://carejobs.now/jobs/alverno-laboratories/phlebotomist-40-hours-per-week-pm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hoffman Estates, IL |  | Dec 17 |
@@ -284,4 +282,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (469), [MRI techn
 | OSF HealthCare | [Phlebotomist II](https://carejobs.now/jobs/osf-healthcare/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockford and Evergreen Park, IL | $18.73 - $20.80/hour | Dec 15 |
 | UW Health | [Phlebotomist (Level 1)](https://carejobs.now/jobs/uw-health/phlebotomist-level-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockford, IL | $18.91-$25.53/hr | Dec 15 |
 | Carle Health | [Phlebotomist - Clinic](https://carejobs.now/jobs/carle-health/phlebotomist-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Urbana, IL | $17.46per hour - $28.29per hour | Dec 14 |
+| ImpactLife | [Mobile Phlebotomist Charge](https://carejobs.now/jobs/impactlife/mobile-phlebotomist-charge?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairview Heights, IL | $21.5/hr | Dec 14 |
+| Prime Healthcare | [Certified Phlebotomy Tech](https://carejobs.now/jobs/prime-healthcare/certified-phlebotomy-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $17.33-$43.25/hr | Dec 12 |
 

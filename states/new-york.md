@@ -1,33 +1,34 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in New York (2027)"
-description: "1,263 open imaging and laboratory jobs in New York, at Northwell Health, NYU Langone Health, Trinity Health and others, with the pay each posting states. Updated every day."
+description: "1,269 open imaging and laboratory jobs in New York, at Northwell Health, NYU Langone Health, Trinity Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in New York (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [New York](../cities/new-york-ny.md) (32), [Rochester](../cities/rochester-ny.md) (16), [Albany](../cities/albany-ny.md) (11), [Troy](../cities/troy-ny.md) (11), [Binghamton](../cities/binghamton-ny.md) (10), [Syracuse](../cities/syracuse-ny.md) (9), [Glens Falls](../cities/glens-falls-ny.md) (8), [Mount Kisco](../cities/mount-kisco-ny.md) (5)
+By city: [New York](../cities/new-york-ny.md) (32), [Rochester](../cities/rochester-ny.md) (19), [Binghamton](../cities/binghamton-ny.md) (11), [Albany](../cities/albany-ny.md) (9), [Syracuse](../cities/syracuse-ny.md) (9), [Glens Falls](../cities/glens-falls-ny.md) (8), [Troy](../cities/troy-ny.md) (8)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (577), [MRI technologists](#mri-technologists) (143), [Sonographers](#sonographers) (226), [Medical laboratory scientists](#medical-laboratory-scientists) (140), [Medical laboratory technicians](#medical-laboratory-technicians) (20), [Phlebotomists](#phlebotomists) (157)
+Jump to: [Radiologic technologists](#radiologic-technologists) (577), [MRI technologists](#mri-technologists) (148), [Sonographers](#sonographers) (222), [Medical laboratory scientists](#medical-laboratory-scientists) (140), [Medical laboratory technicians](#medical-laboratory-technicians) (22), [Phlebotomists](#phlebotomists) (160)
 
 ## Radiologic technologists
 
-**577 open in New York. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $39.68 and $55.72, with $46.06 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**577 open in New York. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $39.67 and $55.97, with $46.11 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Glens Falls Hospital | [CT Technologist - CT Scan](https://carejobs.now/jobs/glens-falls-hospital/ct-technologist-ct-scan?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glens Falls, NY | $33.08 - $49.62/ hour | Nov 13 |
-| Glens Falls Hospital | [Radiologic Technologist - Radiology](https://carejobs.now/jobs/glens-falls-hospital/radiologic-technologist-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glens Falls, NY | $30.00 - $46.62/ hour | Oct 21 |
+| Glens Falls Hospital | [CT Technologist - CT Scan](https://carejobs.now/jobs/glens-falls-hospital/ct-technologist-ct-scan?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glens Falls, NY | $33.08 - $49.62/ hour | Dec 29 |
+| Glens Falls Hospital | [Radiologic Technologist - Radiology](https://carejobs.now/jobs/glens-falls-hospital/radiologic-technologist-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glens Falls, NY | $30.00 - $46.62/ hour | Nov 13 |
+| Oswego Health | [X-Ray Technologist, Full Time](https://carejobs.now/jobs/oswego-health/x-ray-technologist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oswego, NY | $32.00-$43.44/hr | Dec 30 |
+| Stony Brook Medicine | [Medical Radiographer-Radiology Diagnostic](https://carejobs.now/jobs/stony-brook-medicine/medical-radiographer-radiology-diagnostic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Stony Brook, NY |  | Dec 30 |
+| UPMC | [Mammographer](https://carejobs.now/jobs/upmc/mammographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jamestown, NY | $31.61-$47.65/hr | Dec 29 |
 | ARMStaffing | [Travel Radiology Interventional Radiology (IR Tech) - Albany, NY - $2805 Est. Wkly - Albany, NY](https://carejobs.now/jobs/armstaffing/travel-radiology-interventional-radiology-ir-tech-albany-ny-2805-est-wkly-albany-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Albany, NY | $2805/wk | Dec 29 |
 | ARMStaffing | [Travel Radiology Interventional Radiology (IR Tech) - Rochester, NY - $3224 Est. Wkly - Rochester, NY](https://carejobs.now/jobs/armstaffing/travel-radiology-interventional-radiology-ir-tech-rochester-ny-3224-est-wkly-rochester-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NY | $3224/wk | Dec 29 |
-| ARMStaffing | [Travel Radiology X-Ray - Troy, NY - $2121 Est. Wkly - Troy, NY](https://carejobs.now/jobs/armstaffing/travel-radiology-x-ray-troy-ny-2121-est-wkly-troy-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Troy, NY | $2121.8/wk | Dec 29 |
 | Ventura MedStaff | [Travel Interventional Radiology Tech - Rochester, NY](https://carejobs.now/jobs/ventura-medstaff/travel-interventional-radiology-tech-rochester-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NY | $3512/wk | Dec 29 |
-| Ventura MedStaff | [Travel X-Ray - Troy, NY](https://carejobs.now/jobs/ventura-medstaff/travel-x-ray-troy-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Troy, NY | $2147/wk | Dec 29 |
 | Northwell Health | [Radiology Technologist - Reg](https://carejobs.now/jobs/northwell-health/radiology-technologist-reg?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Kisco, NY | $45.82-$55.96/hr | Dec 28 |
 | Cross Country Healthcare | [Travel Xray Technologist - Troy, NY](https://carejobs.now/jobs/cross-country-healthcare/travel-xray-technologist-troy-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Troy, NY | $2148/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Interventional Radiology Technologist - Interventional Radiology CL - Albany, NY](https://carejobs.now/jobs/cross-country-healthcare/travel-interventional-radiology-technologist-interventional-radiology-cl-albany-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Albany, NY | $2943/wk | Dec 28 |
@@ -39,10 +40,11 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (577), [MRI techn
 | Cross Country Healthcare | [Travel Xray Technologist - White Plains, NY](https://carejobs.now/jobs/cross-country-healthcare/travel-xray-technologist-white-plains-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | White Plains, NY | $2897/wk | Dec 28 |
 | TRS Healthcare | [Travel Interventional Rad Tech - Interventional Radiology - Rochester, NY](https://carejobs.now/jobs/trs-healthcare/travel-interventional-rad-tech-interventional-radiology-rochester-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NY | $3295.02/wk | Dec 28 |
 | TRS Healthcare | [Travel Interventional Rad Tech - Interventional Radiology - Albany, NY](https://carejobs.now/jobs/trs-healthcare/travel-interventional-rad-tech-interventional-radiology-albany-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Albany, NY | $2873.82/wk | Dec 28 |
-| TRS Healthcare | [Travel X-ray Tech - Radiology - General X-Ray - Troy, NY](https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-radiology-general-x-ray-troy-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Troy, NY | $2242.08/wk | Dec 28 |
 | Montefiore Einstein | [Mammography Technologist](https://carejobs.now/jobs/montefiore-einstein/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York |  | Dec 28 |
 | Saratoga Hospital | [Medical Imaging Technologist - Malta Med Emergent Care](https://carejobs.now/jobs/saratoga-hospital/medical-imaging-technologist-malta-med-emergent-care?utm_source=github&utm_medium=imaging-lab-jobs-list) | Malta, NY | $28.88 - $47.41 hourly | Dec 28 |
 | Northwell Health | [Special Procedures Technologist](https://carejobs.now/jobs/northwell-health/special-procedures-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Manhasset, NY | $59.72-$70.65/hr | Dec 27 |
+| ARMStaffing | [Travel Radiology CT Tech - Corning, NY - $2859 Est. Wkly - Corning, NY](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-corning-ny-2859-est-wkly-corning-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corning, NY | $2859/wk | Dec 27 |
+| TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Corning, NY](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-corning-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corning, NY | $2983.62/wk | Dec 25 |
 | American Family Care | [X-Ray Technologist](https://carejobs.now/jobs/american-family-care/x-ray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Buffalo and Scarsdale, NY |  | Dec 25 |
 | Northwell Health | [DIC Mammography Tech](https://carejobs.now/jobs/northwell-health/dic-mammography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Islip, NY | $65.47/hr | Dec 24 |
 | Finger Lakes Health | [Rad Tech Internal Agency Local Contract 13 week contract](https://carejobs.now/jobs/finger-lakes-health/rad-tech-internal-agency-local-contract-13-week-contract?utm_source=github&utm_medium=imaging-lab-jobs-list) | Geneva, NY | $60.00-$65.00 hourly | Dec 24 |
@@ -59,17 +61,20 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (577), [MRI techn
 | Advantis Medical | [Travel CT Tech - Troy, NY](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-troy-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Troy, NY | $2860/wk | Dec 22 |
 | Guthrie | [Mammography Technologist - Full Time](https://carejobs.now/jobs/guthrie/mammography-technologist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Binghamton, NY | $35.85 - $56.79/hour | Dec 22 |
 | Guthrie | [Mammography Technologist - FT 36-hour work week](https://carejobs.now/jobs/guthrie/mammography-technologist-ft-36-hour-work-week?utm_source=github&utm_medium=imaging-lab-jobs-list) | Binghamton, NY | $35.85 - $56.79/hour | Dec 22 |
-| Champlain Valley Physicians Hospital | [Radiologic Technologist - Rad-Diagnostic](https://carejobs.now/jobs/champlain-valley-physicians-hospital/radiologic-technologist-rad-diagnostic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plattsburgh, NY | $32.33 - $46.88/hour | Dec 22 |
-| NewYork-Presbyterian | [Per Diem X-Ray Technologist - Morgan Stanley Children's Hospital](https://carejobs.now/jobs/newyork-presbyterian/per-diem-x-ray-technologist-morgan-stanley-children-s-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $55.00/Hourly | Dec 22 |
 
 ## MRI technologists
 
-**143 open in New York. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $44.57 and $64.89, with $54.43 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**148 open in New York. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.84 and $65.00, with $55.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| ARMStaffing | [Travel Radiology MRI - White Plains, NY - $3212 Est. Wkly - White Plains, NY](https://carejobs.now/jobs/armstaffing/travel-radiology-mri-white-plains-ny-3212-est-wkly-white-plains-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | White Plains, NY | $3212/wk | Dec 30 |
+| Northwell Health | [$75/HR - MRI Technologist Contract - FlexStaff](https://carejobs.now/jobs/northwell-health/75-hr-mri-technologist-contract-flexstaff?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $60-$75/hr | Dec 29 |
+| Northwell Health | [$3,943/Weekly - MRI Technologist Contract - FlexStaff](https://carejobs.now/jobs/northwell-health/3-943-weekly-mri-technologist-contract-flexstaff?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY |  | Dec 29 |
+| Cross Country Healthcare | [Travel MRI Technologist - Rochester, NY](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-rochester-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NY | $2310/wk | Dec 29 |
+| Memorial Sloan Kettering Cancer Center | [MRI Technician / BAIC](https://carejobs.now/jobs/memorial-sloan-kettering/mri-technician-baic?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $52.26 - $83.69/hour | Dec 29 |
+| Memorial Sloan Kettering Cancer Center | [MRI Technologist](https://carejobs.now/jobs/memorial-sloan-kettering/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $47.23 - $75.59/hour | Dec 29 |
 | Northwell Health | [$3,943/Weekly - Travel MRI Technologist - FlexStaff](https://carejobs.now/jobs/northwell-health/3-943-weekly-travel-mri-technologist-flexstaff?utm_source=github&utm_medium=imaging-lab-jobs-list) | Huntington, NY |  | Dec 28 |
-| Northwell Health | [$70/HR - MRI Technologist (Contract or Per-Diem) - FlexStaff](https://carejobs.now/jobs/northwell-health/70-hr-mri-technologist-contract-or-per-diem-flexstaff?utm_source=github&utm_medium=imaging-lab-jobs-list) | Huntington, NY | $60-$70/hr | Dec 28 |
 | Akumin | [MRI Technologist](https://carejobs.now/jobs/akumin/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Medina and Mount Kisco, NY |  | Dec 28 |
 | Memorial Sloan Kettering Cancer Center | [MRI Tech](https://carejobs.now/jobs/memorial-sloan-kettering/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $58.00 - $92.77/hour | Dec 28 |
 | Saratoga Hospital | [MRI Technologist](https://carejobs.now/jobs/saratoga-hospital/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Saratoga Springs and Malta, NY | $33.43-$60.51/hr | Dec 28 |
@@ -78,10 +83,8 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (577), [MRI techn
 | ColumbiaDoctors | [Senior MRI Technologist \#Full Time](https://carejobs.now/jobs/columbiadoctors/senior-mri-technologist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York and Scarsdale, NY | $60.27 - $72.41/hour | Dec 24 |
 | ARMStaffing | [Travel Radiology MRI - Auburn, NY - $2644 Est. Wkly - Auburn, NY](https://carejobs.now/jobs/armstaffing/travel-radiology-mri-auburn-ny-2644-est-wkly-auburn-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Auburn, NY | $2644/wk | Dec 23 |
 | Akumin | [PRN MRI Technologist](https://carejobs.now/jobs/akumin/prn-mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sidney, Delhi and 1 more, NY |  | Dec 22 |
-| ARMStaffing | [Travel Radiology MRI - Auburn, NY - $2386 Est. Wkly - Auburn, NY](https://carejobs.now/jobs/armstaffing/travel-radiology-mri-auburn-ny-2386-est-wkly-auburn-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Auburn, NY | $2386.8/wk | Dec 22 |
 | NewYork-Presbyterian | [Per Diem MRI Technologist - Weekends - Allen](https://carejobs.now/jobs/newyork-presbyterian/per-diem-mri-technologist-weekends-allen?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $72.00/Hourly | Dec 22 |
 | Albany Med Health System | [MRI Technologist](https://carejobs.now/jobs/albany-med-health-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Albany, NY | $59,066.00 - $88,599.00/year | Dec 21 |
-| Northwell Health | [MRI Technologist](https://carejobs.now/jobs/northwell-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Kisco and Riverhead, NY | $50.86-$66.06/hr | Dec 19 |
 | Finger Lakes Health | [MRI TECHNOLOGIST](https://carejobs.now/jobs/finger-lakes-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Geneva, NY |  | Dec 18 |
 | Trinity Health | [MRI Technologist](https://carejobs.now/jobs/trinity-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Syracuse, NY |  | Dec 17 |
 | RadNet | [MRI Technologist](https://carejobs.now/jobs/radnet/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, Freeport and 8 more, NY | $25-$60/hr | Dec 16 |
@@ -95,7 +98,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (577), [MRI techn
 | NYU Langone Health | [MRI Technologist, Per Diem - Manhasset](https://carejobs.now/jobs/nyu-langone-health/mri-technologist-per-diem-manhasset?utm_source=github&utm_medium=imaging-lab-jobs-list) | Great Neck, NY | $61/hr | Dec 9 |
 | NewYork-Presbyterian | [Per Diem MRI Technologist - Morgan Stanley Children's Hospital](https://carejobs.now/jobs/newyork-presbyterian/per-diem-mri-technologist-morgan-stanley-children-s-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $72.00/Hourly | Dec 9 |
 | Trinity Health | [Full-Time Days MRI Tech- Outpatient Office](https://carejobs.now/jobs/trinity-health/full-time-days-mri-tech-outpatient-office?utm_source=github&utm_medium=imaging-lab-jobs-list) | Albany, NY | $37.60 - $52.26/hour | Dec 9 |
-| Cross Country Healthcare | [Travel MRI Technologist - New York, NY](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-new-york-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $2,666-$2,979/wk | Dec 7 |
 | Mount Sinai Health System | [MRI Technologist (Lead)-Radiology FPA - Mount Sinai West (787 11th Ave) - Full Time - Monday-Thursday, 7:30 AM - 5:30 PM](https://carejobs.now/jobs/mount-sinai-health-system/mri-technologist-lead-radiology-fpa-mount-sinai-west-787-11th-ave-full-time-monday?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $63.93 - $63.93 Hourly | Dec 2 |
 | Mount Sinai Health System | [Per Diem MRI Technician- Mount Sinai Union Square- Weekends Days](https://carejobs.now/jobs/mount-sinai-health-system/per-diem-mri-technician-mount-sinai-union-square-weekends-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $72.00 - $72.00 Hourly | Dec 2 |
 | NewYork-Presbyterian | [Certified MRI Technologist - Full-Time - Evenings - Allen - Offering Competitive Sign-on Bonus!](https://carejobs.now/jobs/newyork-presbyterian/certified-mri-technologist-full-time-evenings-allen-offering-competitive-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $59.75-$70.65/Hourly | Dec 2 |
@@ -106,23 +108,23 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (577), [MRI techn
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Watertown, NY](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-watertown-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Watertown, NY | $2783.88/wk | Nov 24 |
 | Mount Sinai Health System | [MRI Technologist - Mount Sinai Brooklyn - Radiology - Full-time - Day](https://carejobs.now/jobs/mount-sinai-health-system/mri-technologist-mount-sinai-brooklyn-radiology-full-time-day?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brooklyn, NY | $60.04 - $67.85 Hourly | Nov 23 |
 | Rochester Regional Health | [MRI Technologist – Magnetic Resonance Imaging (MRI) / Per Diem, Days - Canandaigua, NY](https://carejobs.now/jobs/rochester-regional-health/mri-technologist-magnetic-resonance-imaging-mri-per-diem-days-canandaigua-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Canandaigua, NY |  | Nov 23 |
-| Shared Imaging | [MRI Technologist - PRN Opportunity - New York, NY](https://carejobs.now/jobs/shared-imaging/mri-technologist-prn-opportunity-new-york-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $65-$70/hr | Nov 23 |
-| Garnet Health | [MRI Technologist](https://carejobs.now/jobs/garnet-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Middletown, NY | $51.47 - $60.53 hourly | Nov 21 |
 
 ## Sonographers
 
-**226 open in New York. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $44.64 and $60.00, with $48.56 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**222 open in New York. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.58 and $60.00, with $48.34 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Glens Falls Hospital | [Cardiac Sonographer - Adirondack Cardiology (Echocardiology)](https://carejobs.now/jobs/glens-falls-hospital/cardiac-sonographer-adirondack-cardiology-echocardiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Queensbury and Glens Falls, NY | $37.07 - $55.61 / hour | Nov 13 |
+| Glens Falls Hospital | [Cardiac Sonographer - Adirondack Cardiology (Echocardiology)](https://carejobs.now/jobs/glens-falls-hospital/cardiac-sonographer-adirondack-cardiology-echocardiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Queensbury and Glens Falls, NY | $37.07 - $55.61 / hour | Dec 29 |
 | Glens Falls Hospital | [Ultrasound Technologist - Breast Center](https://carejobs.now/jobs/glens-falls-hospital/ultrasound-technologist-breast-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glens Falls, NY | $37.07 - $55.61 / hour | Nov 13 |
-| Northwell Health | [Lead Echocardiography Technologist](https://carejobs.now/jobs/northwell-health/lead-echocardiography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $85090-$147220/yr | Dec 28 |
+| Northwell Health | [$70/HR - Breast Sonographer/Ultrasound Technologist (Part-Time)- FlexStaff](https://carejobs.now/jobs/northwell-health/70-hr-breast-sonographer-ultrasound-technologist-part-time-flexstaff?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Hyde Park, NY | $60-$70/hr | Dec 29 |
+| NYU Langone Health | [Cardiac Sonographer (FGP) - Manhattan, Chelsea](https://carejobs.now/jobs/nyu-langone-health/cardiac-sonographer-fgp-manhattan-chelsea?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $121101.44-$133489.13/yr | Dec 29 |
+| Saratoga Hospital | [Ultrasonographer](https://carejobs.now/jobs/saratoga-hospital/ultrasonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Saratoga Springs, NY | $40.64 - $60.11 hourly | Dec 29 |
 | Northwell Health | [Echocardiography Technologist](https://carejobs.now/jobs/northwell-health/echocardiography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York and Glendale, NY | $85090-$147220/yr | Dec 28 |
 | Montefiore Einstein | [MNR-Echo Technician](https://carejobs.now/jobs/montefiore-einstein/mnr-echo-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York | $45.74/hour | Dec 28 |
 | NewYork-Presbyterian | [Per Diem Diag Med Sonographer I- Radiology- Hudson Valley Hospital](https://carejobs.now/jobs/newyork-presbyterian/per-diem-diag-med-sonographer-i-radiology-hudson-valley-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cortlandt Manor, NY | $69.10/Hourly | Dec 28 |
 | Ventura MedStaff | [Travel Ultrasound - Saranac Lake, NY](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-saranac-lake-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Saranac Lake, NY | $2937/wk | Dec 25 |
-| Northwell Health | [Ultrasound Technologist](https://carejobs.now/jobs/northwell-health/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bethpage, Riverhead and 1 more, NY |  | Dec 24 |
+| Northwell Health | [Ultrasound Technologist](https://carejobs.now/jobs/northwell-health/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bethpage and Riverhead, NY |  | Dec 24 |
 | NYU Langone Health | [Senior Ultrasound Technologist - Fort Hamilton](https://carejobs.now/jobs/nyu-langone-health/senior-ultrasound-technologist-fort-hamilton?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brooklyn, NY | $116928.76-$130352.04/yr | Dec 23 |
 | Guthrie | [Cardiac Sonographer - Per Diem](https://carejobs.now/jobs/guthrie/cardiac-sonographer-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cortland, NY |  | Dec 23 |
 | ARMStaffing | [Travel Radiology Ultrasound - Sonographer - Glens Falls, NY - $2661 Est. Wkly - Glens Falls, NY](https://carejobs.now/jobs/armstaffing/travel-radiology-ultrasound-sonographer-glens-falls-ny-2661-est-wkly-glens-falls-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glens Falls, NY | $2661/wk | Dec 23 |
@@ -135,33 +137,33 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (577), [MRI techn
 | Trinity Health | [Breast Sonographer](https://carejobs.now/jobs/trinity-health/breast-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Syracuse, NY | $39.45 - $59.20/hour | Dec 22 |
 | Trinity Health | [Ultrasound Technologist](https://carejobs.now/jobs/trinity-health/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Syracuse, NY |  | Dec 22 |
 | United Health Services (New York) | [Ultrasonographer](https://carejobs.now/jobs/united-health-services-new-york/ultrasonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Johnson City, NY | $37.00 - $55.50 per hour | Dec 22 |
-| NYU Langone Health | [Ultrasound Technologist - Manhattan, OB/GYN (Maternal Fetal Medicine)](https://carejobs.now/jobs/nyu-langone-health/ultrasound-technologist-manhattan-ob-gyn-maternal-fetal-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $117600.36/yr | Dec 21 |
 | Cross Country Healthcare | [Travel Ultrasonographer General - New York, NY](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-new-york-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $2,276-$3,262/wk | Dec 21 |
 | Auburn Community Hospital | [CV Lab Echocardiography Tech](https://carejobs.now/jobs/auburn-community-hospital/cv-lab-echocardiography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Auburn, NY | $32.90-$52.85/hr | Dec 21 |
 | Trinity Health | [Ultrasound Technologist Per Diem](https://carejobs.now/jobs/trinity-health/ultrasound-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Syracuse, NY |  | Dec 21 |
 | Advantis Medical | [Travel Ultrasound Tech - New York, NY](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-new-york-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $2,383-$2,523/wk | Dec 18 |
 | Cross Country Healthcare | [Travel Ultrasonographer General - Potsdam, NY](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-potsdam-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Potsdam, NY | $2581/wk | Dec 17 |
 | Cross Country Healthcare | [Travel Ultrasonographer General - Cobleskill, NY](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-cobleskill-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cobleskill, NY | $2952/wk | Dec 17 |
-| ARMStaffing | [Travel Radiology Ultrasound - Sonographer - Cobleskill, NY - $2779 Est. Wkly - Cobleskill, NY](https://carejobs.now/jobs/armstaffing/travel-radiology-ultrasound-sonographer-cobleskill-ny-2779-est-wkly-cobleskill-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cobleskill, NY | $2779/wk | Dec 17 |
 | RadNet | [Ultrasound Technologist](https://carejobs.now/jobs/radnet/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bronx, New York and 5 more, NY | $24-$65/hr | Dec 16 |
 | Guthrie | [Ultrasound Tech - Per Diem](https://carejobs.now/jobs/guthrie/ultrasound-tech-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cortland, NY | $35.85 - $56.79/hour | Dec 16 |
 | Mount Sinai Health System | [Ultrasound Technologist-Mount Sinai Union Square-Sat + Sun 8 am- 4pm , Monday, Thurs, Friday 12 pm - 8 pm](https://carejobs.now/jobs/mount-sinai-health-system/ultrasound-technologist-mount-sinai-union-square-sat-sun-8-am-4pm-monday-thurs-friday-12?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $57.52 - $62.77 Hourly | Dec 16 |
-| Ventura MedStaff | [Travel Ultrasound - Cobleskill, NY](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-cobleskill-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cobleskill, NY | $2927/wk | Dec 16 |
 | Stony Brook Medicine Clinical Practice Management Plan | [Sonographer](https://carejobs.now/jobs/stony-brook-medicine-clinical-practice-management-plan/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lake Grove, NY | $44.09-$55.45/hr | Dec 15 |
 | Champlain Valley Physicians Hospital | [Sonographer Level I - Rad-Ultrasound](https://carejobs.now/jobs/champlain-valley-physicians-hospital/sonographer-level-i-rad-ultrasound?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plattsburgh, NY | $46.47 - $67.38/hour | Dec 15 |
 | Ellis Medicine | [Ultrasound Technologist](https://carejobs.now/jobs/ellis-medicine/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Schenectady, NY | $36.07-$54.1/hr | Dec 15 |
 | Summit Health and CityMD | [Per Diem Ultrasound Tech - Women's Health](https://carejobs.now/jobs/summit-health-citymd/per-diem-ultrasound-tech-women-s-health?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rye, NY | $42.12 - $52.69 Hourly | Dec 15 |
 | Westchester Medical Center Health Network | [Echo Tech](https://carejobs.now/jobs/westchester-medical-center-health-network/echo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kingston, NY | $60.63/HR | Dec 14 |
-| Westchester Medical Center Health Network | [Lead Echocardiology Tech](https://carejobs.now/jobs/westchester-medical-center-health-network/lead-echocardiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kingston, NY | $45.92-$57.73/hr | Dec 14 |
 | Doral Medical and Multi Specialty Facility | [Vascular Ultrasound Technician (Part-time) - Brooklyn, NY](https://carejobs.now/jobs/doral-medical-and-multi-specialty-facility/vascular-ultrasound-technician-part-time-brooklyn-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brooklyn, NY | $40-$50/hr | Dec 11 |
 | Jones Memorial Hospital | [Ultrasonographer](https://carejobs.now/jobs/jones-memorial-hospital/ultrasonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wellsville, NY | $34.29-$45.39/hr | Dec 11 |
+| University of Rochester Medical Center | [Sonographer 1, Cardiology](https://carejobs.now/jobs/university-of-rochester-medical-center/sonographer-1-cardiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NY | $39.09 - $52.77/hour | Dec 11 |
+| University of Rochester Medical Center | [Sonographer Lead, Cardiology](https://carejobs.now/jobs/university-of-rochester-medical-center/sonographer-lead-cardiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NY | $45.00 - $60.75/hour | Dec 11 |
 
 ## Medical laboratory scientists
 
-**140 open in New York. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $39.71 and $61.41, with $46.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**140 open in New York. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $39.85 and $61.40, with $46.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Stony Brook Medicine | [Clinical Laboratory Technologist - Blood Bank Evening Shift](https://carejobs.now/jobs/stony-brook-medicine/clinical-laboratory-technologist-blood-bank-evening-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Stony Brook, NY |  | Dec 30 |
+| UPMC | [Medical Laboratory Scientist](https://carejobs.now/jobs/upmc/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jamestown, NY |  | Dec 28 |
 | Quest Diagnostics | [Medical Laboratory Scientist I](https://carejobs.now/jobs/quest-diagnostics/medical-laboratory-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Buffalo, NY |  | Dec 28 |
 | NYU Langone Health | [Clinical Lab Technologist - Hematology](https://carejobs.now/jobs/nyu-langone-health/clinical-lab-technologist-hematology?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $105659.78-$132724.12/yr | Dec 24 |
 | NYU Langone Health | [Clinical Lab Technologist - Hematopathology](https://carejobs.now/jobs/nyu-langone-health/clinical-lab-technologist-hematopathology?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $105659.78-$132724.12/yr | Dec 24 |
@@ -200,15 +202,15 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (577), [MRI techn
 | University of Rochester Medical Center | [Medical Technologist, Bone Marrow Specialist](https://carejobs.now/jobs/university-of-rochester-medical-center/medical-technologist-bone-marrow-specialist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NY | $38.64 - $52.16/hour | Dec 3 |
 | Mount Sinai Health System | [Specialty Laboratory Technologist - Special Chemistry - Mount Sinai Hospital - Full Time/Days (8am - 4pm incl wknds & hol)](https://carejobs.now/jobs/mount-sinai-health-system/specialty-laboratory-technologist-special-chemistry-mount-sinai-hospital-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $56.88 - $69.74 Hourly | Dec 2 |
 | St. John's Riverside Hospital | [Medical Technologist](https://carejobs.now/jobs/st-johns-riverside-hospital/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Yonkers, NY |  | Dec 2 |
-| Rochester Regional Health | [Medical Technologist - Massena Hospital (Full-Time, Variable Shifts) - Massena, NY](https://carejobs.now/jobs/rochester-regional-health/medical-technologist-massena-hospital-full-time-variable-shifts-massena-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Massena, NY |  | Dec 2 |
-| Sonic Healthcare USA | [Medical Technologist/Technician](https://carejobs.now/jobs/sonic-healthcare-usa/medical-technologist-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hicksville, NY | $38.00 to $54.00 per hour | Dec 2 |
 
 ## Medical laboratory technicians
 
-**20 open in New York. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $23.38 and $32.42, with $28.68 in the middle. The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**22 open in New York. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $23.38 and $33.12, with $28.68 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Stony Brook Medicine | [Clinin Lab Tech - Microbiology Lab - Part Time](https://carejobs.now/jobs/stony-brook-medicine/clinin-lab-tech-microbiology-lab-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Stony Brook, NY |  | Dec 30 |
+| Guthrie | [Medical Lab Technician -Laboratory Hematology - Full Time](https://carejobs.now/jobs/guthrie/medical-lab-technician-laboratory-hematology-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Binghamton, NY |  | Dec 29 |
 | Roswell Park Comprehensive Cancer Center | [Clinical Laboratory Technician I](https://carejobs.now/jobs/roswell-park/clinical-laboratory-technician-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York |  | Dec 23 |
 | WellNow Urgent Care | [Lab Technician](https://carejobs.now/jobs/wellnow-urgent-care/lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Liverpool, NY | $25/hr | Dec 23 |
 | United Health Services (New York) | [Certified Clinical Laboratory Technician](https://carejobs.now/jobs/united-health-services-new-york/certified-clinical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Johnson City, NY | $29.19 - $43.78 per hour | Dec 22 |
@@ -220,7 +222,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (577), [MRI techn
 | University of Rochester Medical Center | [Med Lab Technician](https://carejobs.now/jobs/university-of-rochester-medical-center/med-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NY | $28.66 - $38.69/hour | Nov 11 |
 | NYU Langone Health | [Staff Andrologist (FGP) - OB/GYN, IVF (Clinical Lab Tech License required)](https://carejobs.now/jobs/nyu-langone-health/staff-andrologist-fgp-ob-gyn-ivf-clinical-lab-tech-license-required?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $61288.35-$105722.27/yr | Nov 3 |
 | University of Rochester Medical Center | [Laboratory Technician I](https://carejobs.now/jobs/university-of-rochester-medical-center/laboratory-technician-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NY | $17.50 - $22.79/hour | Nov 3 |
-| United Health Services (New York) | [Certified Clinical Laboratory Technician - Per Diem](https://carejobs.now/jobs/united-health-services-new-york/certified-clinical-laboratory-technician-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Norwich, NY | $25.74 - $38.61 per hour | Sep 18 |
+| United Health Services (New York) | [Certified Clinical Laboratory Technician - Per Diem](https://carejobs.now/jobs/united-health-services-new-york/certified-clinical-laboratory-technician-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Norwich, NY | $26.13 - $40.53 per hour | Oct 19 |
 | Aizer Health | [Certified Medical Laboratory Technician Per-Diem](https://carejobs.now/jobs/aizer-health/certified-medical-laboratory-technician-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Monroe, NY | $30 per hour | Sep 3 |
 | United Health Services (New York) | [Clinical Lab Tech Education Incentive Program](https://carejobs.now/jobs/united-health-services-new-york/clinical-lab-tech-education-incentive-program?utm_source=github&utm_medium=imaging-lab-jobs-list) | Johnson City and Binghamton, NY |  | Sep 2 |
 | Guthrie | [Medical Lab Technician - Laboratory - Full Time](https://carejobs.now/jobs/guthrie/medical-lab-technician-laboratory-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cortland, NY | $24.38-$38.64 per hour | Aug 20 |
@@ -229,22 +231,25 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (577), [MRI techn
 
 ## Phlebotomists
 
-**157 open in New York. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.04 and $23.86, with $21.88 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**160 open in New York. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.06 and $25.00, with $21.88 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Northwell Health | [Phlebotomist- Per Diem](https://carejobs.now/jobs/northwell-health/phlebotomist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glen Cove, NY | $32.51-$36.21/hr | Dec 29 |
 | Labcorp | [Phlebotomist - Part Time w/ Benefits - Bellmore, NY](https://carejobs.now/jobs/labcorp/phlebotomist-part-time-w-benefits-bellmore-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bellmore, NY | $17.75 - $26.00 per hour | Dec 29 |
 | Labcorp | [Phlebotomist - Staten Island, NY](https://carejobs.now/jobs/labcorp/phlebotomist-staten-island-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Staten Island, NY | $17.75 - $26.00 per hour | Dec 29 |
 | Labcorp | [Phlebotomist Float - Part Time w/ Benefits - New York, NY](https://carejobs.now/jobs/labcorp/phlebotomist-float-part-time-w-benefits-new-york-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $17.75 - $26.00 per hour | Dec 29 |
+| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Albany, NY |  | Dec 29 |
+| Auburn Community Hospital | [PHLEBOTOMIST](https://carejobs.now/jobs/auburn-community-hospital/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Auburn, NY | $19.65-$22.55/hr | Dec 29 |
+| Catholic Health (Buffalo) | [Phlebotomist Processor Central Lab](https://carejobs.now/jobs/catholic-health-buffalo/phlebotomist-processor-central-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Buffalo, NY |  | Dec 29 |
+| Quest Diagnostics | [Phlebotomist II Part-Time](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Romulus, Comstock Corners and 3 more, NY | $20-$27.65/hr | Dec 29 |
+| University of Rochester Medical Center | [Phlebotomist](https://carejobs.now/jobs/university-of-rochester-medical-center/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NY | $19.08-$26.62/hr | Dec 29 |
 | Northwell Health | [Phlebotomist (PV)-PT](https://carejobs.now/jobs/northwell-health/phlebotomist-pv-pt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plainview, NY | $32.08-$33.97/hr | Dec 28 |
 | Aculabs | [Mobile Phlebotomist](https://carejobs.now/jobs/aculabs/mobile-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nyack and White Plains, NY | $16.13-$24/hr | Dec 28 |
-| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Albany, NY |  | Dec 28 |
 | Quest Diagnostics | [Phlebotomist Group Lead](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-group-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Buffalo, Coxsackie and 3 more, NY | $24.85-$38/hr | Dec 28 |
-| Quest Diagnostics | [Phlebotomist I](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cedarhurst, Buffalo and 15 more, NY |  | Dec 28 |
-| Quest Diagnostics | [Phlebotomist I Part-Time](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Center Moriches, NY | $20-$25.70/hr | Dec 28 |
+| Quest Diagnostics | [Phlebotomist II Territory](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-territory?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Seneca, Depew and 5 more, NY |  | Dec 28 |
 | UnitedHealth Group | [Phlebotomist Per Diem](https://carejobs.now/jobs/unitedhealth-group/phlebotomist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brewster and Mount Kisco, NY | $16-$29/hr | Dec 28 |
-| Summit Health and CityMD | [Phlebotomist](https://carejobs.now/jobs/summit-health-citymd/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Purchase and White Plains, NY | $17.60-$24.42/hr | Dec 24 |
-| University of Rochester Medical Center | [Phlebotomist](https://carejobs.now/jobs/university-of-rochester-medical-center/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NY | $19.08-$26.62/hr | Dec 24 |
+| Summit Health and CityMD | [Phlebotomist](https://carejobs.now/jobs/summit-health-citymd/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Purchase, NY | $19.28-$24.42/hr | Dec 24 |
 | Guthrie | [Phlebotomist I - Laboratory Collection - Part Time](https://carejobs.now/jobs/guthrie/phlebotomist-i-laboratory-collection-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Binghamton, NY | $17.34 - $24.32/hour | Dec 23 |
 | DocGo | [Mobile Phlebotomist](https://carejobs.now/jobs/docgo/mobile-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Syracuse, NY | $20-$32/hr | Dec 23 |
 | Sonic Healthcare USA | [Phlebotomist - Hauppauge PSC](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-hauppauge-psc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hauppauge, NY | $20.00-$24.00/hr | Dec 23 |
@@ -261,7 +266,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (577), [MRI techn
 | Ellis Medicine | [Phlebotomist/ Specimen Processor I](https://carejobs.now/jobs/ellis-medicine/phlebotomist-specimen-processor-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Schenectady, NY | $17.46-$25.32/hr | Dec 17 |
 | Oswego Health | [Phlebotomist, Full Time](https://carejobs.now/jobs/oswego-health/phlebotomist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oswego, NY | $16.32-$19.58/hour | Dec 16 |
 | Trinity Health | [Phlebotomist - Samaritan Hospital - Full Time](https://carejobs.now/jobs/trinity-health/phlebotomist-samaritan-hospital-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Troy, NY | $17.85 - $22.20/hour | Dec 16 |
-| Northwell Health | [Phlebotomist -Sleepy Hollow - FlexStaff](https://carejobs.now/jobs/northwell-health/phlebotomist-sleepy-hollow-flexstaff?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sleepy Hollow, NY | $24-$30/hr | Dec 15 |
 | Finger Lakes Health | [Phlebotomist](https://carejobs.now/jobs/finger-lakes-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Geneva, NY |  | Dec 15 |
 | UPMC | [Phlebotomist](https://carejobs.now/jobs/upmc/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jamestown, NY |  | Dec 14 |
 | Rochester Regional Health | [Registered Phlebotomist - Canton-Potsdam Hospital (Full-Time, Variable Shifts) - Potsdam, NY](https://carejobs.now/jobs/rochester-regional-health/registered-phlebotomist-canton-potsdam-hospital-full-time-variable-shifts-potsdam-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Potsdam, NY |  | Dec 14 |
@@ -271,6 +275,4 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (577), [MRI techn
 | Golden Hill Nursing and Rehabilitation Center | [Phlebotomist](https://carejobs.now/jobs/golden-hill-nursing-and-rehabilitation-center/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kingston, NY | $23-$27/hr | Dec 9 |
 | CSL Plasma | [Phlebotomist (Bilingual – English/Spanish) - Greece, NY](https://carejobs.now/jobs/csl-plasma/phlebotomist-bilingual-english-spanish-greece-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greece, NY | $18.68/hour | Dec 8 |
 | CSL Plasma | [Phlebotomist - Rochester, NY](https://carejobs.now/jobs/csl-plasma/phlebotomist-rochester-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NY | $18.68/hour | Dec 8 |
-| Albany Med Health System | [Senior Phlebotomist](https://carejobs.now/jobs/albany-med-health-system/senior-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Albany, NY | $46,215.00 - $60,080.00/year | Dec 7 |
-| Albany Med Health System | [Phlebotomist (Nights)](https://carejobs.now/jobs/albany-med-health-system/phlebotomist-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Albany, NY | $43,599.00 - $56,679.00/year | Dec 4 |
 

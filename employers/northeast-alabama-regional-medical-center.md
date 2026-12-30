@@ -5,16 +5,18 @@ description: "Open imaging and laboratory jobs at Northeast Alabama Regional Med
 
 # Northeast Alabama Regional Medical Center: imaging and laboratory jobs (2027)
 
-**6 open imaging and laboratory jobs at Northeast Alabama Regional Medical Center on this list. Updated Dec 29, 2026.** [Northeast Alabama Regional Medical Center on CareJobs.Now](https://carejobs.now/employers/northeast-alabama-regional-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**8 open imaging and laboratory jobs at Northeast Alabama Regional Medical Center on this list. Updated Dec 30, 2026.** [Northeast Alabama Regional Medical Center on CareJobs.Now](https://carejobs.now/employers/northeast-alabama-regional-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [X-Ray Biomedical Technician](https://carejobs.now/jobs/northeast-alabama-regional-medical-center/x-ray-biomedical-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anniston, AL |  | Dec 29 |
 | [Medical Technologist (MT-ASCP)](https://carejobs.now/jobs/northeast-alabama-regional-medical-center/medical-technologist-mt-ascp?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anniston, AL |  | Dec 17 |
-| [Phlebotomist](https://carejobs.now/jobs/northeast-alabama-regional-medical-center/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anniston, AL |  | Oct 16 |
+| [Phlebotomist](https://carejobs.now/jobs/northeast-alabama-regional-medical-center/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anniston, AL |  | Nov 12 |
+| [Radiographer (ARRT)](https://carejobs.now/jobs/northeast-alabama-regional-medical-center/radiographer-arrt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anniston, AL |  | Nov 12 |
 | [MRI Technologist](https://carejobs.now/jobs/northeast-alabama-regional-medical-center/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anniston, AL |  | Aug 5 |
 | [Ultrasound Technologist](https://carejobs.now/jobs/northeast-alabama-regional-medical-center/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anniston, AL |  | Aug 5 |
 | [MLT/MT](https://carejobs.now/jobs/northeast-alabama-regional-medical-center/mlt-mt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anniston, AL |  | Aug 4 |

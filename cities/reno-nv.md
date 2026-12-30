@@ -1,26 +1,28 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Reno, NV (2027)"
-description: "26 open imaging and laboratory jobs in Reno, Nevada, with the pay each posting states. Updated every day."
+description: "28 open imaging and laboratory jobs in Reno, Nevada, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Reno, NV (2027)
 
-**26 open imaging and laboratory jobs in Reno, NV, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Nevada: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**28 open imaging and laboratory jobs in Reno, NV, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Nevada: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Nevada](../states/nevada.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| SimonMed Imaging | [Mammography Technologist](https://carejobs.now/jobs/simonmed-imaging/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
+| SimonMed Imaging | [Mammography Technologist, $5,000 sign-on Bonus](https://carejobs.now/jobs/simonmed-imaging/mammography-technologist-5-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | Quest Diagnostics | [Phlebotomist Group Lead](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-group-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | $24.85-$38/hr | Dec 28 |
+| Quest Diagnostics | [Phlebotomist II Territory](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-territory?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | Renown Health | [MRI Technologist](https://carejobs.now/jobs/renown-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $41.8-$56.82/hr | Dec 28 |
 | Renown Health | [Radiology Technologist-OutPatient](https://carejobs.now/jobs/renown-health/radiology-technologist-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | $31.19-$43.68/hr | Dec 28 |
 | SimonMed Imaging | [Ultrasound Technologist](https://carejobs.now/jobs/simonmed-imaging/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | SimonMed Imaging | [Ultrasound Technologist - Non ARDMS](https://carejobs.now/jobs/simonmed-imaging/ultrasound-technologist-non-ardms?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | SimonMed Imaging | [MRI Technologist](https://carejobs.now/jobs/simonmed-imaging/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 23 |
-| Cross Country Healthcare | [Travel Medical Laboratory Technologist - Reno, NV](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-reno-nv?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,804-$2,478/wk | Dec 22 |
-| SimonMed Imaging | [Mammography Technologist](https://carejobs.now/jobs/simonmed-imaging/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 22 |
+| Cross Country Healthcare | [Travel Medical Laboratory Technologist - Reno, NV](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-reno-nv?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2478/wk | Dec 22 |
 | Renown Health | [Ultrasound Technologist-Inpatient](https://carejobs.now/jobs/renown-health/ultrasound-technologist-inpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | $46.08-$62.64/hr | Dec 18 |
 | Cross Country Healthcare | [Travel CT Technologist - Reno, NV](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-reno-nv?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2371/wk | Dec 17 |
 | Cross Country Healthcare | [Travel Mammographer - Reno, NV](https://carejobs.now/jobs/cross-country-healthcare/travel-mammographer-reno-nv?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2763/wk | Dec 17 |

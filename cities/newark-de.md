@@ -5,9 +5,9 @@ description: "17 open imaging and laboratory jobs in Newark, Delaware, with the 
 
 # Radiology, Ultrasound and Lab Tech Jobs in Newark, DE (2027)
 
-**17 open imaging and laboratory jobs in Newark, DE, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Delaware: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**17 open imaging and laboratory jobs in Newark, DE, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Delaware: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Delaware](../states/delaware.md) · [All imaging and laboratory jobs](../README.md)
 

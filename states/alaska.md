@@ -1,26 +1,27 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Alaska (2027)"
-description: "90 open imaging and laboratory jobs in Alaska, at Foundation Health Partners, Providence, Alaska Native Tribal Health Consortium and others, with the pay each posting states. Updated every day."
+description: "84 open imaging and laboratory jobs in Alaska, at Foundation Health Partners, Providence, Alaska Native Tribal Health Consortium and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Alaska (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Anchorage](../cities/anchorage-ak.md) (24), [Fairbanks](../cities/fairbanks-ak.md) (14), [Palmer](../cities/palmer-ak.md) (14), [Soldotna](../cities/soldotna-ak.md) (10)
+By city: [Anchorage](../cities/anchorage-ak.md) (24), [Fairbanks](../cities/fairbanks-ak.md) (14), [Palmer](../cities/palmer-ak.md) (12), [Soldotna](../cities/soldotna-ak.md) (8)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (33), [MRI technologists](#mri-technologists) (6), [Sonographers](#sonographers) (14), [Medical laboratory scientists](#medical-laboratory-scientists) (18), [Medical laboratory technicians](#medical-laboratory-technicians) (5), [Phlebotomists](#phlebotomists) (14)
+Jump to: [Radiologic technologists](#radiologic-technologists) (34), [MRI technologists](#mri-technologists) (6), [Sonographers](#sonographers) (14), [Medical laboratory scientists](#medical-laboratory-scientists) (16), [Phlebotomists](#phlebotomists) (14)
 
 ## Radiologic technologists
 
-**33 open in Alaska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.06 and $52.11, with $50.12 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/alaska?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**34 open in Alaska. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.10 and $52.11, with $51.11 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/alaska?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [Neurovascular and Interventional Radiology Technologist - Providence Anchorage](https://carejobs.now/jobs/providence/neurovascular-and-interventional-radiology-technologist-providence-anchorage?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage, AK | $46.81-$72.66/hr | Dec 29 |
 | Cross Country Healthcare | [Travel CT Technologist - Ketchikan, AK](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-ketchikan-ak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ketchikan, AK | $3148/wk | Dec 23 |
 | TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Ketchikan, AK](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-ketchikan-ak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ketchikan, AK | $3358.68/wk | Dec 23 |
 | Providence | [Xray CT MRI Technologist Per Diem - Providence Kodiak](https://carejobs.now/jobs/providence/xray-ct-mri-technologist-per-diem-providence-kodiak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kodiak, AK | $40.11-$60.13/hr | Dec 22 |
@@ -36,7 +37,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (33), [MRI techno
 | Foundation Health Partners | [Radiology Technologist](https://carejobs.now/jobs/foundation-health/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairbanks, AK |  | Dec 4 |
 | Advantis Medical | [Travel X-Ray Tech - Anchorage, AK](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-anchorage-ak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage, AK | $1636/wk | Dec 3 |
 | Providence | [CT Technologist - Providence Anchorage](https://carejobs.now/jobs/providence/ct-technologist-providence-anchorage?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage, AK | $44.12-$68.5/hr | Nov 26 |
-| Providence | [Radiology Technologist - Providence Alaska Medical Center](https://carejobs.now/jobs/providence/radiology-technologist-providence-alaska-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage, AK | $36.99-$57.44/hr | Nov 18 |
 | Advantis Medical | [Travel Mammo Tech - Bethel, AK](https://carejobs.now/jobs/advantis-medical/travel-mammo-tech-bethel-ak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bethel, AK | $2621/wk | Nov 4 |
 | CHS (Community Health Systems) | [Radiology Tech PRN](https://carejobs.now/jobs/chs-community-health-systems/radiology-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Palmer, AK |  | Oct 20 |
 | Alaska Native Tribal Health Consortium | [Radiology Technologist II - DOE](https://carejobs.now/jobs/alaska-native-tribal-health-consortium/radiology-technologist-ii-doe?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage, AK |  | Oct 20 |
@@ -52,7 +52,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (33), [MRI techno
 
 ## MRI technologists
 
-**6 open in Alaska. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/mri-technologist/alaska?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**6 open in Alaska. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/mri-technologist/alaska?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -65,7 +65,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (33), [MRI techno
 
 ## Sonographers
 
-**14 open in Alaska. Updated Dec 29, 2026.** The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/alaska?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**14 open in Alaska. Updated Dec 30, 2026.** The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/alaska?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -84,15 +84,14 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (33), [MRI techno
 
 ## Medical laboratory scientists
 
-**18 open in Alaska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $46.84 and $52.10, with $50.20 in the middle. The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/alaska?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**16 open in Alaska. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $46.84 and $52.10, with $50.20 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/alaska?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Cross Country Healthcare | [Travel Medical Technologist - Soldotna, AK](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-technologist-soldotna-ak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Soldotna, AK | $2,162-$2,311/wk | Dec 28 |
+| Cross Country Healthcare | [Travel Medical Technologist - Soldotna, AK](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-technologist-soldotna-ak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Soldotna, AK | $2311/wk | Dec 28 |
 | CHS (Community Health Systems) | [Medical Technologist $10,000 Sign-On Bonus](https://carejobs.now/jobs/chs-community-health-systems/medical-technologist-10-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Palmer, AK |  | Dec 28 |
 | Cross Country Healthcare | [Travel Medical Laboratory Technologist - Anchorage, AK](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-anchorage-ak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage, AK | $2097/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Medical Laboratory Technologist - Palmer, AK](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-palmer-ak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Palmer, AK | $1833/wk | Dec 28 |
-| ARMStaffing | [Travel Medical Technologist Medical Technologist - Palmer, AK - $1670 Est. Wkly - Palmer, AK](https://carejobs.now/jobs/armstaffing/travel-medical-technologist-medical-technologist-palmer-ak-1670-est-wkly-palmer-ak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Palmer, AK | $1670.8/wk | Dec 28 |
 | Providence | [Medical Laboratory Scientist - Core Lab and Blood Bank - Providence Anchorage](https://carejobs.now/jobs/providence/medical-laboratory-scientist-core-lab-and-blood-bank-providence-anchorage?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage, AK | $37.84-$58.75/hr | Dec 23 |
 | CHS (Community Health Systems) | [Medical Technologist PRN](https://carejobs.now/jobs/chs-community-health-systems/medical-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Palmer, AK |  | Dec 22 |
 | TRS Healthcare | [Travel Medical Technologist - Clinic/Outpatient - Palmer, AK](https://carejobs.now/jobs/trs-healthcare/travel-medical-technologist-clinic-outpatient-palmer-ak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Palmer, AK | $1856.88/wk | Dec 21 |
@@ -106,32 +105,20 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (33), [MRI techno
 | Bristol Bay Area Health Corporation | [Medical Technologist](https://carejobs.now/jobs/bristol-bay-area-health-corporation/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dillingham, AK |  | Sep 3 |
 | Alaska Native Tribal Health Consortium | [Medical Laboratory Scientist III - DOE - $7,500.00 Sign-on Bonus](https://carejobs.now/jobs/alaska-native-tribal-health-consortium/medical-laboratory-scientist-iii-doe-7-500-00-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage, AK |  | Jul 29 |
 
-## Medical laboratory technicians
-
-**5 open in Alaska. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-laboratory-technician/alaska?utm_source=github&utm_medium=imaging-lab-jobs-list).
-
-| Employer | Job | Where | Pay in the posting | Posted on |
-|---|---|---|---|---|
-| TRS Healthcare | [Travel Medical Lab Tech - General - Palmer, AK](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-palmer-ak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Palmer, AK | $1856.88/wk | Dec 27 |
-| Ventura MedStaff | [Travel MT/MLT - Soldotna, AK](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-soldotna-ak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Soldotna, AK | $1959/wk | Dec 8 |
-| Central Peninsula Hospital | [Medical Laboratory Technician](https://carejobs.now/jobs/central-peninsula-hospital/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Soldotna, AK | $31.10 - $38.03/hour | Nov 11 |
-| SEARHC | [Laboratory Technician/Phlebotomist - ELMC - Juneau, AK](https://carejobs.now/jobs/searhc/laboratory-technician-phlebotomist-elmc-juneau-ak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Juneau, AK |  | Oct 19 |
-| Kenaitze Indian Tribe | [Medical Laboratory Technician - Per Diem](https://carejobs.now/jobs/kenaitze-indian-tribe/medical-laboratory-technician-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kenai, AK | $26.51/hr | Nov 21, 2025 |
-
 ## Phlebotomists
 
-**14 open in Alaska. Updated Dec 29, 2026.** The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/alaska?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**14 open in Alaska. Updated Dec 30, 2026.** The 11 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/alaska?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Ideal Option | [Medical Assistant/Phlebotomist](https://carejobs.now/jobs/ideal-option/medical-assistant-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage and Fairbanks, AK | $15.85-$23.60/hr | Dec 29 |
 | Labcorp | [Phlebotomist - Fairbanks, AK](https://carejobs.now/jobs/labcorp/phlebotomist-fairbanks-ak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairbanks, AK |  | Dec 19 |
 | Labcorp | [Float Phlebotomist - Anchorage, AK](https://carejobs.now/jobs/labcorp/float-phlebotomist-anchorage-ak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage, AK |  | Dec 15 |
 | Labcorp | [Phlebotomist - Anchorage, AK](https://carejobs.now/jobs/labcorp/phlebotomist-anchorage-ak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage, AK |  | Dec 8 |
+| Premise Health | [Mobile Phlebotomist, PRN](https://carejobs.now/jobs/premise-health/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairbanks and Anchorage, AK |  | Dec 1 |
 | Biodesix | [Mobile Phlebotomy (Contract)](https://carejobs.now/jobs/biodesix/mobile-phlebotomy-contract?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage and Ketchikan, AK |  | Nov 19 |
-| Ideal Option | [Medical Assistant/Phlebotomist](https://carejobs.now/jobs/ideal-option/medical-assistant-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage and Fairbanks, AK | $15.85-$23.60/hr | Nov 17 |
 | Bristol Bay Area Health Corporation | [Phlebotomist](https://carejobs.now/jobs/bristol-bay-area-health-corporation/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dillingham, AK |  | Nov 5 |
 | Foundation Health Partners | [Certified Phlebotomist / Certified Medical Assistant](https://carejobs.now/jobs/foundation-health/certified-phlebotomist-certified-medical-assistant?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairbanks, AK | $21.07 - $30.34/hour | Nov 4 |
-| Premise Health | [Mobile Phlebotomist, PRN](https://carejobs.now/jobs/premise-health/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairbanks and Anchorage, AK |  | Oct 29 |
 | Foundation Health Partners | [Certified Phlebotomist](https://carejobs.now/jobs/foundation-health/certified-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairbanks, AK | $20 - $26.75/hour | Oct 19 |
 | Foundation Health Partners | [Phlebotomist I](https://carejobs.now/jobs/foundation-health/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairbanks, AK |  | Oct 19 |
 | DOCS Health | [Phlebotomist](https://carejobs.now/jobs/docs-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage, AK |  | Apr 24 |

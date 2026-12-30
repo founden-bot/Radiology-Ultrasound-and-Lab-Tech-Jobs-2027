@@ -5,15 +5,15 @@ description: "8 open imaging and laboratory jobs in Cookeville, Tennessee, with 
 
 # Radiology, Ultrasound and Lab Tech Jobs in Cookeville, TN (2027)
 
-**8 open imaging and laboratory jobs in Cookeville, TN, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Tennessee: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**8 open imaging and laboratory jobs in Cookeville, TN, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Tennessee: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Tennessee](../states/tennessee.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Cookeville Regional Medical Center | [Sonographer](https://carejobs.now/jobs/cookeville-regional-medical-center/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 21 |
+| Blood Assurance | [Mobile Phlebotomist - Full-Time](https://carejobs.now/jobs/blood-assurance/mobile-phlebotomist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | $17 per hour | Dec 29 |
 | Advantis Medical | [Travel MRI Tech - Cookeville, TN](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-cookeville-tn?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2390/wk | Dec 15 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Cookeville, TN](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-cookeville-tn?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2383.86/wk | Dec 15 |
 | Ventura MedStaff | [Travel MRI Tech - Cookeville, TN](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-cookeville-tn?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2387/wk | Dec 15 |

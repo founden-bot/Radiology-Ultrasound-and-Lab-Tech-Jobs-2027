@@ -1,31 +1,33 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Indiana (2027)"
-description: "600 open imaging and laboratory jobs in Indiana, at Deaconess Health System, IU Health, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
+description: "597 open imaging and laboratory jobs in Indiana, at Deaconess Health System, IU Health, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Indiana (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Indianapolis](../cities/indianapolis-in.md) (30), [Fort Wayne](../cities/fort-wayne-in.md) (22), [Lafayette](../cities/lafayette-in.md) (19), [Carmel](../cities/carmel-in.md) (12), [Evansville](../cities/evansville-in.md) (12), [Mishawaka](../cities/mishawaka-in.md) (11), [Newburgh](../cities/newburgh-in.md) (10), [Bloomington](../cities/bloomington-in.md) (5), [Crown Point](../cities/crown-point-in.md) (5), [Elkhart](../cities/elkhart-in.md) (5), [La Porte](../cities/la-porte-in.md) (5), [Terre Haute](../cities/terre-haute-in.md) (5)
+By city: [Indianapolis](../cities/indianapolis-in.md) (30), [Fort Wayne](../cities/fort-wayne-in.md) (24), [Lafayette](../cities/lafayette-in.md) (19), [Evansville](../cities/evansville-in.md) (13), [Mishawaka](../cities/mishawaka-in.md) (11), [Newburgh](../cities/newburgh-in.md) (10), [Carmel](../cities/carmel-in.md) (9), [La Porte](../cities/la-porte-in.md) (6), [Terre Haute](../cities/terre-haute-in.md) (6), [Bloomington](../cities/bloomington-in.md) (5), [Crown Point](../cities/crown-point-in.md) (5), [Elkhart](../cities/elkhart-in.md) (5), [South Bend](../cities/south-bend-in.md) (5)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (244), [MRI technologists](#mri-technologists) (42), [Sonographers](#sonographers) (111), [Medical laboratory scientists](#medical-laboratory-scientists) (82), [Medical laboratory technicians](#medical-laboratory-technicians) (22), [Phlebotomists](#phlebotomists) (99)
+Jump to: [Radiologic technologists](#radiologic-technologists) (241), [MRI technologists](#mri-technologists) (41), [Sonographers](#sonographers) (108), [Medical laboratory scientists](#medical-laboratory-scientists) (83), [Medical laboratory technicians](#medical-laboratory-technicians) (24), [Phlebotomists](#phlebotomists) (100)
 
 ## Radiologic technologists
 
-**244 open in Indiana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $36.66 and $42.75, with $40.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**241 open in Indiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $36.66 and $42.75, with $40.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Ascension | [Radiology Technologist](https://carejobs.now/jobs/ascension/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Evansville, IN | $27.56-$42.69/hr | Dec 30 |
+| Ascension | [Interventional Radiology Tech](https://carejobs.now/jobs/ascension/interventional-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Indianapolis, IN | $30.62-$53.76/hr | Dec 29 |
+| CHS (Community Health Systems) | [Rad Tech PRN](https://carejobs.now/jobs/chs-community-health-systems/rad-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | La Porte and Valparaiso, IN |  | Dec 29 |
 | RAYUS Radiology | [Radiologic Technologist](https://carejobs.now/jobs/rayus-radiology/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Carmel, IN |  | Dec 29 |
+| Baptist Health (Kentucky) | [Rad Tech/ Medical Assistant](https://carejobs.now/jobs/baptist-health-kentucky/rad-tech-medical-assistant?utm_source=github&utm_medium=imaging-lab-jobs-list) | Floyds Knobs, IN |  | Dec 29 |
 | Ascension | [CT Tech](https://carejobs.now/jobs/ascension/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Evansville and Carmel, IN | $30.72-$52.27/hr | Dec 28 |
-| Cross Country Healthcare | [Travel Interventional Radiology Technologist - Interventional Radiology CL - Elkhart, IN](https://carejobs.now/jobs/cross-country-healthcare/travel-interventional-radiology-technologist-interventional-radiology-cl-elkhart-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elkhart, IN | $2,819-$3,144/wk | Dec 28 |
-| Ascension | [XRay Tech Diagnostic Radiology](https://carejobs.now/jobs/ascension/xray-tech-diagnostic-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Indianapolis, Carmel and 1 more, IN | $30.62-$42.69/hr | Dec 28 |
-| Ascension | [CT Tech Computerized Tomography](https://carejobs.now/jobs/ascension/ct-tech-computerized-tomography?utm_source=github&utm_medium=imaging-lab-jobs-list) | Indianapolis, IN | $35.72-$49.78/hr | Dec 28 |
+| Cross Country Healthcare | [Travel Interventional Radiology Technologist - Interventional Radiology CL - Elkhart, IN](https://carejobs.now/jobs/cross-country-healthcare/travel-interventional-radiology-technologist-interventional-radiology-cl-elkhart-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elkhart, IN | $3144/wk | Dec 28 |
 | Parkview Health | [CT Scanner Tech](https://carejobs.now/jobs/parkview-health/ct-scanner-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lagrange, Fort Wayne and 6 more, IN |  | Dec 28 |
 | CHS (Community Health Systems) | [Radiologic Technologist - Part Time - Lakeshore Surgicare](https://carejobs.now/jobs/chs-community-health-systems/radiologic-technologist-part-time-lakeshore-surgicare?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chesterton, IN |  | Dec 28 |
 | Franciscan Health | [Clinical Concierge Rad Tech-.90 FTE](https://carejobs.now/jobs/franciscan-health/clinical-concierge-rad-tech-90-fte?utm_source=github&utm_medium=imaging-lab-jobs-list) | Indianapolis, IN |  | Dec 28 |
@@ -39,12 +41,11 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (244), [MRI techn
 | Parkview Health | [Mammography Tech](https://carejobs.now/jobs/parkview-health/mammography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Wayne, IN |  | Dec 23 |
 | TRS Healthcare | [Travel X-ray Tech - Interventional Radiology - Elkhart, IN](https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-interventional-radiology-elkhart-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elkhart, IN | $3221.94/wk | Dec 23 |
 | All-Stat Portable | [Radiologic Technologist](https://carejobs.now/jobs/all-stat-portable/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Merrillville, South Bend and 2 more, IN |  | Dec 23 |
-| Franciscan Health | [Imaging Technologist](https://carejobs.now/jobs/franciscan-health/imaging-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenwood, Munster and 5 more, IN |  | Dec 23 |
+| Franciscan Health | [Imaging Technologist](https://carejobs.now/jobs/franciscan-health/imaging-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenwood, Munster and 4 more, IN |  | Dec 23 |
 | Advantis Medical | [Travel X-Ray Tech - Muncie, IN](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-muncie-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Muncie, IN | $1951/wk | Dec 22 |
 | Advantis Medical | [Travel CT Tech - Paoli, IN](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-paoli-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Paoli, IN | $2314/wk | Dec 22 |
 | RAYUS Radiology | [CT Technologist - PRN](https://carejobs.now/jobs/rayus-radiology/ct-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, IN |  | Dec 22 |
 | Cross Country Healthcare | [Travel CT Technologist - Fort Wayne, IN](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-fort-wayne-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Wayne, IN | $3027/wk | Dec 21 |
-| CHS (Community Health Systems) | [Rad Tech](https://carejobs.now/jobs/chs-community-health-systems/rad-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Valparaiso, IN |  | Dec 21 |
 | TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Mooresville, IN](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-mooresville-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mooresville, IN | $2506.62/wk | Dec 21 |
 | IU Health | [Diagnostic Radiology Technologist Advanced](https://carejobs.now/jobs/iu-health/diagnostic-radiology-technologist-advanced?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, IN |  | Dec 21 |
 | Deaconess Health System | [Radiologic Technologist Inpatient](https://carejobs.now/jobs/deaconess-health-system/radiologic-technologist-inpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Princeton and Newburgh, IN |  | Dec 19 |
@@ -60,22 +61,21 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (244), [MRI techn
 | IU Health | [Interventional Radiology Technologist - Cardiac Cath Lab](https://carejobs.now/jobs/iu-health/interventional-radiology-technologist-cardiac-cath-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, IN |  | Dec 15 |
 | Norton Healthcare | [Registered Radiology Technologist, Nights, 6:30p - 7a](https://carejobs.now/jobs/norton-healthcare/registered-radiology-technologist-nights-6-30p-7a?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jeffersonville, IN |  | Dec 15 |
 | Norton Healthcare | [Registered Radiology Technologist PRN, As Needed](https://carejobs.now/jobs/norton-healthcare/registered-radiology-technologist-prn-as-needed?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jeffersonville, IN |  | Dec 15 |
-| Goshen Health | [Radiologic Technologist](https://carejobs.now/jobs/goshen-health/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Goshen, IN |  | Dec 15 |
 
 ## MRI technologists
 
-**42 open in Indiana. Updated Dec 29, 2026.** The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**41 open in Indiana. Updated Dec 30, 2026.** The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Ascension | [MRI Tech](https://carejobs.now/jobs/ascension/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Indianapolis, Carmel and 1 more, IN | $33.45-$53.76/hr | Dec 28 |
+| Ascension | [MRI Tech](https://carejobs.now/jobs/ascension/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Indianapolis, Carmel and 1 more, IN | $33.45-$56.45/hr | Dec 30 |
 | Advantis Medical | [Travel MRI Tech - Kokomo, IN](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-kokomo-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kokomo, IN | $1536/wk | Dec 26 |
 | Ascension | [MRI Technologist](https://carejobs.now/jobs/ascension/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kokomo, IN | $34.72-$56.45/hr | Dec 23 |
 | Cross Country Healthcare | [Travel MRI Technologist - Lafayette, IN](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-lafayette-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, IN | $2,340-$2,629/wk | Dec 23 |
 | Advantis Medical | [Travel MRI Tech - Lafayette, IN](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-lafayette-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, IN | $2338/wk | Dec 23 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Lafayette, IN](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-lafayette-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, IN | $2363.04/wk | Dec 23 |
+| Union Health | [TECH MRI NON-REG PRN OPT II-MRI](https://carejobs.now/jobs/union-health/tech-mri-non-reg-prn-opt-ii-mri?utm_source=github&utm_medium=imaging-lab-jobs-list) | Terre Haute, IN |  | Dec 21 |
 | OrthoIndy | [MRI Technologist](https://carejobs.now/jobs/orthoindy/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, IN |  | Dec 19 |
-| Advantis Medical | [Travel MRI Tech - Carmel, IN](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-carmel-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Carmel, IN | $2363/wk | Dec 18 |
 | RAYUS Radiology | [MRI Technologist](https://carejobs.now/jobs/rayus-radiology/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Noblesville, Fishers and 2 more, IN |  | Dec 18 |
 | Franciscan Health | [MRI Technologist](https://carejobs.now/jobs/franciscan-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. John, Lafayette and 4 more, IN |  | Dec 18 |
 | RadNet | [MRI Technologist](https://carejobs.now/jobs/radnet/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Carmel, IN | $25-$60/hr | Dec 16 |
@@ -106,10 +106,11 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (244), [MRI techn
 
 ## Sonographers
 
-**111 open in Indiana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $48.34 and $49.86, with $49.86 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**108 open in Indiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $48.02 and $49.86, with $49.86 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| All-Stat Portable | [Ultrasound Sonographer](https://carejobs.now/jobs/all-stat-portable/ultrasound-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Wayne and Indianapolis, IN |  | Dec 30 |
 | Ventura MedStaff | [Travel Ultrasound - Bedford, IN](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-bedford-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bedford, IN | $2493/wk | Dec 28 |
 | Ventura MedStaff | [Travel Ultrasound - Lafayette, IN](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-lafayette-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, IN | $2502/wk | Dec 28 |
 | TRS Healthcare | [Travel Sono/US Tech - Radiology - Lafayette, IN](https://carejobs.now/jobs/trs-healthcare/travel-sono-us-tech-radiology-lafayette-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, IN | $2438.94/wk | Dec 25 |
@@ -134,13 +135,12 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (244), [MRI techn
 | RAYUS Radiology | [Sonographer](https://carejobs.now/jobs/rayus-radiology/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Carmel, IN |  | Dec 17 |
 | Deaconess Health System | [Sonographer Inpatient PRN](https://carejobs.now/jobs/deaconess-health-system/sonographer-inpatient-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jasper, IN |  | Dec 16 |
 | Deaconess Health System | [Sonographer-Outpatient- Supplemental / As Needed](https://carejobs.now/jobs/deaconess-health-system/sonographer-outpatient-supplemental-as-needed?utm_source=github&utm_medium=imaging-lab-jobs-list) | Evansville, IN |  | Dec 15 |
-| Deaconess Health System | [Sonographer Inpatient](https://carejobs.now/jobs/deaconess-health-system/sonographer-inpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newburgh, IN |  | Dec 13 |
 | The Methodist Hospitals | [ULTRASONOGRAPHER](https://carejobs.now/jobs/the-methodist-hospitals/ultrasonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gary and Merrillville, IN |  | Dec 12 |
 | Advantis Medical | [Travel Ultrasound Tech - Evansville, IN](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-evansville-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Evansville, IN | $2139/wk | Dec 12 |
 | Marion Health | [Ultrasound Technologist](https://carejobs.now/jobs/marion-health/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marion, IN |  | Dec 11 |
+| Deaconess Health System | [Perinatal Sonographer I](https://carejobs.now/jobs/deaconess-health-system/perinatal-sonographer-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newburgh, IN |  | Dec 10 |
 | ARMStaffing | [Travel Radiology Echo - Cardiac Sonographer - Mishawaka, IN - $2339 Est. Wkly - Mishawaka, IN](https://carejobs.now/jobs/armstaffing/travel-radiology-echo-cardiac-sonographer-mishawaka-in-2339-est-wkly-mishawaka-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mishawaka, IN | $2339/wk | Dec 10 |
 | Advantis Medical | [Travel Echo Tech - Mishawaka, IN](https://carejobs.now/jobs/advantis-medical/travel-echo-tech-mishawaka-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mishawaka, IN | $2328/wk | Dec 9 |
-| All-Stat Portable | [Ultrasound Sonographer](https://carejobs.now/jobs/all-stat-portable/ultrasound-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Wayne and Indianapolis, IN |  | Dec 9 |
 | Beacon Health System | [Cardiac Sonographer (MHO)](https://carejobs.now/jobs/beacon-health-system/cardiac-sonographer-mho?utm_source=github&utm_medium=imaging-lab-jobs-list) | South Bend, IN |  | Dec 9 |
 | Ventura MedStaff | [Travel Echo Tech - Mishawaka, IN](https://carejobs.now/jobs/ventura-medstaff/travel-echo-tech-mishawaka-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mishawaka, IN | $2367/wk | Dec 9 |
 | UChicago Medicine | [Ultrasound Technologist, Part-Time - Crown Point](https://carejobs.now/jobs/uchicago-medicine/ultrasound-technologist-part-time-crown-point?utm_source=github&utm_medium=imaging-lab-jobs-list) | Crown Point, IN | $43.4-$50.63/hr | Dec 8 |
@@ -153,12 +153,13 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (244), [MRI techn
 
 ## Medical laboratory scientists
 
-**82 open in Indiana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $30.00 and $34.45, with $34.45 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**83 open in Indiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $30.00 and $34.45, with $34.45 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Labcorp | [Medical Technologist I, Coagulation - Indianapolis, IN](https://carejobs.now/jobs/labcorp/medical-technologist-i-coagulation-indianapolis-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Indianapolis, IN |  | Dec 29 |
 | Labcorp | [Medical Technologist I, Coagulation/Radioligand Therapy - Indianapolis, IN](https://carejobs.now/jobs/labcorp/medical-technologist-i-coagulation-radioligand-therapy-indianapolis-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Indianapolis, IN |  | Dec 29 |
+| Alverno Laboratories | [MT/MLT/Laboratory Scientist: Per Rotation Needed (PRN)](https://carejobs.now/jobs/alverno-laboratories/mt-mlt-laboratory-scientist-per-rotation-needed-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hammond, IN |  | Dec 29 |
 | IU Health | [Team Lead-Medical Laboratory Scientist](https://carejobs.now/jobs/iu-health/team-lead-medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fishers and Indianapolis, IN |  | Dec 28 |
 | Quest Diagnostics | [Medical Laboratory Scientist I](https://carejobs.now/jobs/quest-diagnostics/medical-laboratory-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Carmel, Winchester and 3 more, IN |  | Dec 28 |
 | CHS (Community Health Systems) | [Medical Technologist (MT/MLT) - Chemistry](https://carejobs.now/jobs/chs-community-health-systems/medical-technologist-mt-mlt-chemistry?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Wayne, IN |  | Dec 26 |
@@ -181,7 +182,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (244), [MRI techn
 | Prime Healthcare | [CLS II](https://carejobs.now/jobs/prime-healthcare/cls-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bloomington, IN |  | Dec 12 |
 | Alverno Laboratories | [MT/MLT/Laboratory Scientist: 40 Hours Per Week (AM/PM)](https://carejobs.now/jobs/alverno-laboratories/mt-mlt-laboratory-scientist-40-hours-per-week-am-pm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Crawfordsville, IN |  | Dec 11 |
 | IU Health | [Medical Laboratory Scientist - Special Chemistry](https://carejobs.now/jobs/iu-health/medical-laboratory-scientist-special-chemistry?utm_source=github&utm_medium=imaging-lab-jobs-list) | Indianapolis, IN |  | Dec 9 |
-| Alverno Laboratories | [MLT/MT/Lab Scientist: 20 Hour Per Week (PM)](https://carejobs.now/jobs/alverno-laboratories/mlt-mt-lab-scientist-20-hour-per-week-pm?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Lafayette, IN |  | Dec 9 |
 | Baptist Health (Kentucky) | [Medical Laboratory Scientist PRN Days](https://carejobs.now/jobs/baptist-health-kentucky/medical-laboratory-scientist-prn-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Albany, IN |  | Dec 7 |
 | Trinity Health | [Medical Technologist $5,000 Signing Bonus](https://carejobs.now/jobs/trinity-health/medical-technologist-5-000-signing-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mishawaka, IN |  | Dec 4 |
 | Parkview Health | [Lab Scientist - Certified (MLS/CLS/MT/MLT) Core Lab](https://carejobs.now/jobs/parkview-health/lab-scientist-certified-mls-cls-mt-mlt-core-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Wayne, IN |  | Dec 2 |
@@ -200,11 +200,13 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (244), [MRI techn
 
 ## Medical laboratory technicians
 
-**22 open in Indiana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $25.79 and $30.58, with $26.32 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-laboratory-technician/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**24 open in Indiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $25.79 and $30.58, with $26.32 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CHS (Community Health Systems) | [Medical Lab Tech PRN](https://carejobs.now/jobs/chs-community-health-systems/medical-lab-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Peru, IN |  | Dec 17 |
+| IU Health | [Medical Laboratory Technician - Sendout Testing](https://carejobs.now/jobs/iu-health/medical-laboratory-technician-sendout-testing?utm_source=github&utm_medium=imaging-lab-jobs-list) | Indianapolis, IN |  | Dec 30 |
+| CHS (Community Health Systems) | [Medical Lab Tech PRN](https://carejobs.now/jobs/chs-community-health-systems/medical-lab-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Peru, IN |  | Dec 29 |
+| Beacon Health System | [Medical Laboratory Tech (MHO)](https://carejobs.now/jobs/beacon-health-system/medical-laboratory-tech-mho?utm_source=github&utm_medium=imaging-lab-jobs-list) | South Bend, IN |  | Dec 29 |
 | Deaconess Health System | [Medical Lab Technician Inpatient](https://carejobs.now/jobs/deaconess-health-system/medical-lab-technician-inpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Evansville, IN | $28.71-$40.99/hr | Dec 13 |
 | Prime Healthcare | [Medical Lab Tech II](https://carejobs.now/jobs/prime-healthcare/medical-lab-tech-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bloomington, IN |  | Dec 12 |
 | Beacon Health System | [Medical Lab Technician, LaPorte Lab, Full-time Evenings](https://carejobs.now/jobs/beacon-health-system/medical-lab-technician-laporte-lab-full-time-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | La Porte, IN |  | Dec 11 |
@@ -218,7 +220,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (244), [MRI techn
 | Harrison County Hospital | [Medical Lab Technician, FT Nights](https://carejobs.now/jobs/harrison-county-hospital/medical-lab-technician-ft-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corydon, IN |  | Oct 20 |
 | American Oncology Network | [Medical Laboratory Technician](https://carejobs.now/jobs/american-oncology-network/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Indianapolis, IN | $19.66 - $30.86/hour | Oct 8 |
 | Ascension | [Medical Lab Technician (MLT)](https://carejobs.now/jobs/ascension/medical-lab-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newburgh, IN | $21.98-$30.65/hr | Sep 28 |
-| IU Health | [Medical Laboratory Technician - PRN](https://carejobs.now/jobs/iu-health/medical-laboratory-technician-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Monticello, IN |  | Sep 25 |
 | St. Elizabeth Healthcare | [Medical Lab Tech](https://carejobs.now/jobs/st-elizabeth-healthcare/medical-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawrenceburg, IN |  | Sep 21 |
 | Trinity Health | [Medical Laboratory Technician $2,500 Signing Bonus](https://carejobs.now/jobs/trinity-health/medical-laboratory-technician-2-500-signing-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mishawaka, IN |  | Sep 10 |
 | Reid Health | [Medical Laboratory Technician](https://carejobs.now/jobs/reid-health/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, IN |  | Jul 31 |
@@ -229,17 +230,19 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (244), [MRI techn
 
 ## Phlebotomists
 
-**99 open in Indiana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $16.00 and $22.99, with $20.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**100 open in Indiana. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $16.00 and $22.99, with $20.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Indianapolis, IN |  | Dec 29 |
+| PathGroup | [Patient Services Technician/Phlebotomist](https://carejobs.now/jobs/pathgroup/patient-services-technician-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newburgh and Fort Wayne, IN |  | Dec 29 |
+| IU Health | [Phlebotomist Laboratory Assistant I](https://carejobs.now/jobs/iu-health/phlebotomist-laboratory-assistant-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Lafayette, IN |  | Dec 29 |
+| CHS (Community Health Systems) | [Phlebotomist - PRN - Evenings/Nights](https://carejobs.now/jobs/chs-community-health-systems/phlebotomist-prn-evenings-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Wayne, IN |  | Dec 29 |
 | American Health Associates | [Phlebotomist](https://carejobs.now/jobs/american-health-associates/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Indianapolis and Fort Wayne, IN |  | Dec 29 |
-| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Indianapolis, IN |  | Dec 28 |
-| PathGroup | [Patient Services Technician/Phlebotomist](https://carejobs.now/jobs/pathgroup/patient-services-technician-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newburgh and Fort Wayne, IN |  | Dec 28 |
-| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Wayne, IN |  | Dec 28 |
+| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Wayne, IN |  | Dec 29 |
+| CSL Plasma | [Phlebotomist - Michigan City, IN](https://carejobs.now/jobs/csl-plasma/phlebotomist-michigan-city-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Michigan City, IN |  | Dec 29 |
 | Greene County General Hospital | [Phlebotomist](https://carejobs.now/jobs/greene-county-general-hospital/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Linton, IN |  | Dec 28 |
 | Northwestern Medicine | [Client Office Phlebotomist-Full-time Days JA](https://carejobs.now/jobs/northwestern-medicine/client-office-phlebotomist-full-time-days-ja?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dyer, IN |  | Dec 28 |
-| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Zionsville, Syracuse and 2 more, IN |  | Dec 28 |
 | Reid Health | [Phlebotomy Technician](https://carejobs.now/jobs/reid-health/phlebotomy-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, IN |  | Dec 28 |
 | Sonic Healthcare USA | [Phlebotomist (Full Time - Float) Greenwood, IN](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-full-time-float-greenwood-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenwood, IN |  | Dec 28 |
 | Rush Memorial Hospital | [Phlebotomist I](https://carejobs.now/jobs/rush-memorial-hospital/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rushville, IN |  | Dec 27 |
@@ -256,21 +259,19 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (244), [MRI techn
 | Hendricks Regional Health | [CPT Phlebotomist Lab Attendant Full Time Day Shift](https://carejobs.now/jobs/hendricks-regional-health/cpt-phlebotomist-lab-attendant-full-time-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Danville, IN |  | Dec 23 |
 | Quest Diagnostics | [Phlebotomist Representative II - Hospital](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-representative-ii-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kokomo, IN | $17.20-$26.25/hr | Dec 23 |
 | Cross Country Healthcare | [Travel Phlebotomist - Phlebotomy - Crawfordsville, IN](https://carejobs.now/jobs/cross-country-healthcare/travel-phlebotomist-phlebotomy-crawfordsville-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Crawfordsville, IN | $1546/wk | Dec 22 |
-| CHS (Community Health Systems) | [Phlebotomist](https://carejobs.now/jobs/chs-community-health-systems/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | La Porte, IN |  | Dec 22 |
 | Octapharma Plasma | [Donor Center Technician 3](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-3?utm_source=github&utm_medium=imaging-lab-jobs-list) | Terre Haute, IN |  | Dec 22 |
 | Marion Health | [Phlebotomist](https://carejobs.now/jobs/marion-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marion, IN |  | Dec 22 |
-| IU Health | [Phlebotomist- Laboratory Assistant I- Day](https://carejobs.now/jobs/iu-health/phlebotomist-laboratory-assistant-i-day?utm_source=github&utm_medium=imaging-lab-jobs-list) | Carmel, IN |  | Dec 21 |
 | PathGroup | [Traveling Phlebotomist](https://carejobs.now/jobs/pathgroup/traveling-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Indianapolis, IN |  | Dec 21 |
 | Alverno Laboratories | [Phlebotomist: 36 Hours Per Week (AM)](https://carejobs.now/jobs/alverno-laboratories/phlebotomist-36-hours-per-week-am?utm_source=github&utm_medium=imaging-lab-jobs-list) | Crown Point, Dyer and 4 more, IN |  | Dec 21 |
 | Johnson Memorial Hospital | [Phlebotomist (Full-Time, Nights)](https://carejobs.now/jobs/johnson-memorial-hospital/phlebotomist-full-time-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Franklin, IN |  | Dec 17 |
 | Alverno Laboratories | [Phlebotomist: 40 Hours Per Week (PM)](https://carejobs.now/jobs/alverno-laboratories/phlebotomist-40-hours-per-week-pm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, Crawfordsville and 2 more, IN |  | Dec 17 |
-| Baptist Health (Kentucky) | [Phlebotomist FT Nights](https://carejobs.now/jobs/baptist-health-kentucky/phlebotomist-ft-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Albany, IN |  | Dec 17 |
 | Baptist Health (Kentucky) | [Phlebotomist PRN](https://carejobs.now/jobs/baptist-health-kentucky/phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Albany, IN |  | Dec 17 |
+| CHS (Community Health Systems) | [Phlebotomist](https://carejobs.now/jobs/chs-community-health-systems/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | La Porte, IN |  | Dec 15 |
 | The US Oncology Network | [Phlebotomist I](https://carejobs.now/jobs/the-us-oncology-network/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dyer, IN |  | Dec 14 |
 | CompuNet Clinical Laboratories | [Mobile Phlebotomist - Central Indiana/Indianapolis Region](https://carejobs.now/jobs/compunet-clinical-laboratories/mobile-phlebotomist-central-indiana-indianapolis-region?utm_source=github&utm_medium=imaging-lab-jobs-list) | Indianapolis, IN | $23 per hour | Dec 14 |
 | Life Line Screening | [Phlebotomist/Medical Assistant](https://carejobs.now/jobs/life-line-screening/phlebotomist-medical-assistant?utm_source=github&utm_medium=imaging-lab-jobs-list) | Indianapolis, IN |  | Dec 14 |
 | Powers Health | [Phlebotomist II](https://carejobs.now/jobs/powers-health/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Crown Point, IN | $18.25-$29.42/hr | Dec 14 |
-| CHS (Community Health Systems) | [Phlebotomist - PRN](https://carejobs.now/jobs/chs-community-health-systems/phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Peru, IN |  | Dec 11 |
 | Alverno Laboratories | [Phlebotomist: 40 Hours Per Week (AM)](https://carejobs.now/jobs/alverno-laboratories/phlebotomist-40-hours-per-week-am?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, Michigan City and 5 more, IN |  | Dec 11 |
 | The US Oncology Network | [Phlebotomist](https://carejobs.now/jobs/the-us-oncology-network/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Crown Point, IN |  | Dec 9 |
+| Parkview Health | [Lab Support Services Tech - Phlebotomy](https://carejobs.now/jobs/parkview-health/lab-support-services-tech-phlebotomy?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Wayne, IN |  | Dec 8 |
 

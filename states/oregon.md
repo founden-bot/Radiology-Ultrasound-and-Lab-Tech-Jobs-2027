@@ -1,35 +1,41 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Oregon (2027)"
-description: "290 open imaging and laboratory jobs in Oregon, at Cross Country Healthcare, Samaritan Health Services, Providence and others, with the pay each posting states. Updated every day."
+description: "290 open imaging and laboratory jobs in Oregon, at Adventist Health, Samaritan Health Services, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Oregon (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Portland](../cities/portland-or.md) (40), [Baker City](../cities/baker-city-or.md) (8), [Corvallis](../cities/corvallis-or.md) (8), [Bend](../cities/bend-or.md) (7), [Clackamas](../cities/clackamas-or.md) (5), [Coos Bay](../cities/coos-bay-or.md) (5), [Eugene](../cities/eugene-or.md) (5), [Gresham](../cities/gresham-or.md) (5), [Hermiston](../cities/hermiston-or.md) (5), [Medford](../cities/medford-or.md) (5), [Salem](../cities/salem-or.md) (5)
+By city: [Portland](../cities/portland-or.md) (42), [Corvallis](../cities/corvallis-or.md) (8), [Bend](../cities/bend-or.md) (7), [Baker City](../cities/baker-city-or.md) (6), [Clackamas](../cities/clackamas-or.md) (5), [Coos Bay](../cities/coos-bay-or.md) (5), [Eugene](../cities/eugene-or.md) (5), [Gresham](../cities/gresham-or.md) (5), [Hermiston](../cities/hermiston-or.md) (5), [Medford](../cities/medford-or.md) (5), [Salem](../cities/salem-or.md) (5)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (171), [MRI technologists](#mri-technologists) (21), [Sonographers](#sonographers) (42), [Medical laboratory scientists](#medical-laboratory-scientists) (22), [Medical laboratory technicians](#medical-laboratory-technicians) (6), [Phlebotomists](#phlebotomists) (28)
+Jump to: [Radiologic technologists](#radiologic-technologists) (169), [MRI technologists](#mri-technologists) (22), [Sonographers](#sonographers) (43), [Medical laboratory scientists](#medical-laboratory-scientists) (22), [Medical laboratory technicians](#medical-laboratory-technicians) (6), [Phlebotomists](#phlebotomists) (28)
 
 ## Radiologic technologists
 
-**171 open in Oregon. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $46.55 and $56.94, with $50.69 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**169 open in Oregon. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $46.70 and $56.91, with $51.08 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [CT Technologist](https://carejobs.now/jobs/providence/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, Medford and 4 more, OR | $40.65-$81.91/hr | Dec 30 |
+| Kaiser Permanente | [Technologist, Radiologic](https://carejobs.now/jobs/kaiser-permanente/technologist-radiologic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Clackamas, OR | $44.82-$60.24/hr | Dec 30 |
+| Providence | [Radiology Interventional Technologist - Cardiac Catheterization](https://carejobs.now/jobs/providence/radiology-interventional-technologist-cardiac-catheterization?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR | $40.65-$72.66/hr | Dec 29 |
 | RAYUS Radiology | [Radiologic Technologist](https://carejobs.now/jobs/rayus-radiology/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR |  | Dec 29 |
 | Providence | [Radiology Technologist](https://carejobs.now/jobs/providence/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milwaukie, Hood River and 3 more, OR | $29.78-$71.59/hr | Dec 29 |
-| Providence | [CT Technologist](https://carejobs.now/jobs/providence/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, Medford and 4 more, OR | $40.65-$81.91/hr | Dec 28 |
+| ProMedica | [Radiology Tech](https://carejobs.now/jobs/promedica/radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oregon |  | Dec 29 |
+| Samaritan Health Services | [CT Special Imaging Tech](https://carejobs.now/jobs/samaritan-health-services/ct-special-imaging-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lincoln City, Corvallis and 2 more, OR | $42.11-$65.94/hr | Dec 29 |
+| Samaritan Health Services | [Radiologic Tech](https://carejobs.now/jobs/samaritan-health-services/radiologic-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, Corvallis and 2 more, OR | $35.26-$56.08/hr | Dec 29 |
 | Advantis Medical | [Travel CT Tech - Medford, OR](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-medford-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | Medford, OR | $2324/wk | Dec 28 |
-| Cross Country Healthcare | [Travel CT Technologist - Medford, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-medford-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | Medford, OR | $2,332-$2,624/wk | Dec 28 |
+| Cross Country Healthcare | [Travel CT Technologist - Medford, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-medford-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | Medford, OR | $2332/wk | Dec 28 |
 | Cross Country Healthcare | [Travel CT Technologist - Mcminnville, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-mcminnville-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | McMinnville, OR | $2132/wk | Dec 28 |
 | Advantis Medical | [Travel CT Tech - Coquille, OR](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-coquille-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | Coquille, OR | $2742/wk | Dec 28 |
 | TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - McMinnville, OR](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-mcminnville-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | McMinnville, OR | $2,259-$2,422/wk | Dec 28 |
-| TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Coquille, OR](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-coquille-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | Coquille, OR | $3,149-$3,149/wk | Dec 28 |
+| TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Coquille, OR](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-coquille-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | Coquille, OR | $3148.56/wk | Dec 28 |
+| Kaiser Permanente | [CT Technologist](https://carejobs.now/jobs/kaiser-permanente/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Clackamas, OR | $43.43-$70.15/hr | Dec 28 |
 | Ventura MedStaff | [Travel CT Tech - Portland, OR](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-portland-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR | $2,480-$2,767/wk | Dec 28 |
 | Cross Country Healthcare | [Travel CT Technologist - Baker City, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-baker-city-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baker City, OR | $2,625-$2,736/wk | Dec 25 |
 | Advantis Medical | [Travel CT Tech - Baker City, OR](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-baker-city-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baker City, OR | $2,615-$2,713/wk | Dec 25 |
@@ -37,9 +43,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (171), [MRI techn
 | Ventura MedStaff | [Travel CT Tech - Baker City, OR](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-baker-city-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baker City, OR | $2,607-$2,707/wk | Dec 25 |
 | Ventura MedStaff | [Travel CT Tech - Newberg, OR](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-newberg-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newberg, OR | $2282/wk | Dec 24 |
 | Samaritan Health Services | [Clinic Rad Technologist (Rad Tech) - Lead](https://carejobs.now/jobs/samaritan-health-services/clinic-rad-technologist-rad-tech-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Albany, OR | $33.24-$48.81/hr | Dec 23 |
-| Samaritan Health Services | [Clinic Radiologic Technologist (Rad Tech) - Orthopedics](https://carejobs.now/jobs/samaritan-health-services/clinic-radiologic-technologist-rad-tech-orthopedics?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corvallis, OR | $31.33-$46.01/hr | Dec 22 |
 | Trinity Health | [Travel CT Tech](https://carejobs.now/jobs/trinity-health/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baker City, OR |  | Dec 22 |
-| Providence | [Associate Radiology Technologist](https://carejobs.now/jobs/providence/associate-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland and Oregon City, OR | $31.26-$47.81/hr | Dec 21 |
 | St. Charles Health System | [CT Technologist (Relief)](https://carejobs.now/jobs/st-charles-health-system/ct-technologist-relief?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bend, OR | $48.23 - $71.86 per hour | Dec 21 |
 | Kaiser Permanente | [Technologist, CT](https://carejobs.now/jobs/kaiser-permanente/technologist-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Clackamas, OR | $58.49-$68.03/hr | Dec 18 |
 | Legacy Health | [Radiologic Technologist (Rad Tech)](https://carejobs.now/jobs/legacy-health/radiologic-technologist-rad-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gresham, Silverton and 1 more, OR | $40.06-$57.28/hr | Dec 17 |
@@ -48,39 +52,36 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (171), [MRI techn
 | Salem Health | [Computed Tomography (CT) Technologist](https://carejobs.now/jobs/salem-health/computed-tomography-ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Stayton, OR |  | Dec 17 |
 | Salem Health | [Lead Mammography Technologist](https://carejobs.now/jobs/salem-health/lead-mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Stayton, OR |  | Dec 17 |
 | Salem Health | [Radiologic Technologist](https://carejobs.now/jobs/salem-health/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Stayton and Salem, OR |  | Dec 17 |
-| Samaritan Health Services | [Radiologic Tech](https://carejobs.now/jobs/samaritan-health-services/radiologic-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, Corvallis and 2 more, OR | $35.26-$56.08/hr | Dec 16 |
 | Good Shepherd Health Care System | [CT/XR Tech](https://carejobs.now/jobs/good-shepherd-health-care-system/ct-xr-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hermiston, OR | $42.91/Hr | Dec 15 |
 | Concentra | [Radiologic Technologist Up To 5k Bonus](https://carejobs.now/jobs/concentra/radiologic-technologist-up-to-5k-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lake Oswego, OR | $27.47-$45/hr | Dec 12 |
 | Adventist Health | [Cardiovascular Radiologic Technologist, Full-time, Day Shift](https://carejobs.now/jobs/adventist-health/cardiovascular-radiologic-technologist-full-time-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR | $44.86-$69.12/hr | Dec 11 |
-| Kaiser Permanente | [CT Technologist](https://carejobs.now/jobs/kaiser-permanente/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Clackamas, OR | $43.43-$70.15/hr | Dec 11 |
 | RAYUS Radiology | [PRN Radiologic Technologist](https://carejobs.now/jobs/rayus-radiology/prn-radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Beaverton, OR |  | Dec 10 |
 | RAYUS Radiology | [CT Technologist](https://carejobs.now/jobs/rayus-radiology/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Clackamas and Portland, OR |  | Dec 8 |
 | St. Charles Health System | [CT/Radiology Technologist Northern Campus (Relief)](https://carejobs.now/jobs/st-charles-health-system/ct-radiology-technologist-northern-campus-relief?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madras, OR |  | Dec 7 |
 | LifePoint Health | [Cat Scan Technologist](https://carejobs.now/jobs/lifepoint-health/cat-scan-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | McMinnville, OR |  | Dec 3 |
 | Legacy Health | [Mammography Technologist](https://carejobs.now/jobs/legacy-health/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gresham, OR | $44.17-$63.16/hr | Dec 3 |
 | GoHealth Urgent Care | [Radiologic Technologist](https://carejobs.now/jobs/gohealth-urgent-care/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, Beaverton and 4 more, OR |  | Nov 27 |
-| Kaiser Permanente | [Radiologic Technologist](https://carejobs.now/jobs/kaiser-permanente/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Clackamas and Hillsboro, OR | $40.37-$66.41/hr | Nov 25 |
-| Trinity Health | [PRN CT TECHNOLOGIST](https://carejobs.now/jobs/trinity-health/prn-ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baker City and Ontario, OR |  | Nov 24 |
 
 ## MRI technologists
 
-**21 open in Oregon. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $45.30 and $59.56, with $55.14 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/mri-technologist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**22 open in Oregon. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $45.30 and $59.56, with $55.14 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/mri-technologist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Salem Health | [MRI TECH](https://carejobs.now/jobs/salem-health/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Stayton and Salem, OR |  | Dec 28 |
+| Providence | [MRI Technologist](https://carejobs.now/jobs/providence/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR | $46.60-$86.54/hr | Dec 29 |
+| Salem Health | [MRI (Magnetic Resonance Imaging) Technologist](https://carejobs.now/jobs/salem-health/mri-magnetic-resonance-imaging-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Stayton, OR |  | Dec 28 |
 | Cross Country Healthcare | [Travel MRI Technologist - Florence, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-florence-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | Florence, OR | $2338/wk | Dec 23 |
 | Advantis Medical | [Travel MRI Tech - Coquille, OR](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-coquille-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | Coquille, OR | $2665/wk | Dec 22 |
 | Providence | [MRI Technologist and Senior MRI Technologist](https://carejobs.now/jobs/providence/mri-technologist-and-senior-mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oregon | $37.69 - $58.50/hour | Dec 19 |
 | RAYUS Radiology | [MRI Technologist](https://carejobs.now/jobs/rayus-radiology/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR |  | Dec 18 |
 | RadNet | [MRI Technologist](https://carejobs.now/jobs/radnet/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ontario, OR | $25-$60/hr | Dec 16 |
-| Providence | [MRI Technologist](https://carejobs.now/jobs/providence/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR | $46.60-$86.54/hr | Dec 16 |
 | Cross Country Healthcare | [Travel MRI Technologist - Medford, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-medford-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | Medford, OR | $2156/wk | Dec 16 |
 | CommonSpirit Health | [MRI Tech](https://carejobs.now/jobs/commonspirit-health/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Roseburg, OR | $33.11-$64.80/hr | Dec 11 |
 | OHSU | [MRI Technologist - Flex Outpatient Imaging Center](https://carejobs.now/jobs/ohsu/mri-technologist-flex-outpatient-imaging-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR | $51.18-$70.24/hr | Dec 2 |
 | UnitedHealth Group | [MRI Technologist - Eugene](https://carejobs.now/jobs/unitedhealth-group/mri-technologist-eugene?utm_source=github&utm_medium=imaging-lab-jobs-list) | Eugene, OR | $29 - $52 per hour | Dec 2 |
 | UnitedHealth Group | [MRI Technologist - Corvallis](https://carejobs.now/jobs/unitedhealth-group/mri-technologist-corvallis?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corvallis, OR | $28.27 to $50.48 per hour | Nov 23 |
 | Legacy Health | [MRI Technologist](https://carejobs.now/jobs/legacy-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR | $48.69-$69.65/hr | Nov 19 |
+| Salem Health | [MRI Tech](https://carejobs.now/jobs/salem-health/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Salem, OR |  | Oct 29 |
 | OHSU | [MRI Technologist - Flex](https://carejobs.now/jobs/ohsu/mri-technologist-flex?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR |  | Oct 15 |
 | OHSU | [MRI Technologist](https://carejobs.now/jobs/ohsu/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR |  | Oct 14 |
 | Ansible Government Solutions | [MRI Technologist (MRI Tech)](https://carejobs.now/jobs/ansible-government-solutions/mri-technologist-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR |  | Oct 12 |
@@ -92,10 +93,11 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (171), [MRI techn
 
 ## Sonographers
 
-**42 open in Oregon. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $52.58 and $61.39, with $57.98 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**43 open in Oregon. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $53.87 and $61.15, with $58.31 in the middle. The 38 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Adventist Health | [Echocardiographic Technician (Outpatient), FT and Day shift](https://carejobs.now/jobs/adventist-health/echocardiographic-technician-outpatient-ft-and-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR | $46.67-$69.94/hr | Dec 29 |
 | Providence | [Ultrasound Technologist - Ultrasound](https://carejobs.now/jobs/providence/ultrasound-technologist-ultrasound?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oregon City and Portland, OR | $43.64-$78.65/hr | Dec 24 |
 | RAYUS Radiology | [Sonographer - PRN](https://carejobs.now/jobs/rayus-radiology/sonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Beaverton, OR |  | Dec 23 |
 | Advantis Medical | [Travel Echo Tech - Corvallis, OR](https://carejobs.now/jobs/advantis-medical/travel-echo-tech-corvallis-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corvallis, OR | $2363/wk | Dec 23 |
@@ -136,14 +138,14 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (171), [MRI techn
 
 ## Medical laboratory scientists
 
-**22 open in Oregon. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $44.83 and $49.11, with $45.39 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**22 open in Oregon. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.83 and $48.02, with $45.08 in the middle. The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Adventist Health | [Medical Technologist, Per Diem and Variable shift](https://carejobs.now/jobs/adventist-health/medical-technologist-per-diem-and-variable-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR | $36.08-$54.07/hr | Dec 29 |
 | Adventist Health | [Lead Medical Technologist (Clinical Laboratory) Full time, Day Shift](https://carejobs.now/jobs/adventist-health/lead-medical-technologist-clinical-laboratory-full-time-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tillamook, OR | $44.98-$61.7/hr | Dec 24 |
 | Adventist Health | [Medical Technologist, Part-time, Day Shift](https://carejobs.now/jobs/adventist-health/medical-technologist-part-time-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR | $36.08-$54.07/hr | Dec 23 |
 | CommonSpirit Health | [Medical Laboratory Scientist](https://carejobs.now/jobs/commonspirit-health/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pendleton, OR | $26.70-$64.70/hr | Dec 16 |
-| Cross Country Healthcare | [Travel Medical Laboratory Technologist - Baker City, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-baker-city-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baker City, OR | $1843/wk | Dec 15 |
 | Salem Health | [Medical Lab Scientist or Technologist](https://carejobs.now/jobs/salem-health/medical-lab-scientist-or-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oregon |  | Dec 14 |
 | Labcorp | [Medical Lab Technologist - Portland, OR](https://carejobs.now/jobs/labcorp/medical-lab-technologist-portland-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR |  | Dec 13 |
 | OHSU | [Molecular Technologist](https://carejobs.now/jobs/ohsu/molecular-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR | $44.13-$60.61/hr | Dec 10 |
@@ -161,7 +163,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (171), [MRI techn
 
 ## Medical laboratory technicians
 
-**6 open in Oregon. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-laboratory-technician/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**6 open in Oregon. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-laboratory-technician/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -174,17 +176,17 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (171), [MRI techn
 
 ## Phlebotomists
 
-**28 open in Oregon. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $24.96 and $27.38, with $25.59 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**28 open in Oregon. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $24.96 and $27.38, with $25.59 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milwaukie, OR |  | Dec 28 |
-| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bend, Portland and 1 more, OR |  | Dec 28 |
-| Quest Diagnostics | [Phlebotomist I](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hood River, Woodburn and 5 more, OR |  | Dec 28 |
+| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milwaukie, OR |  | Dec 29 |
+| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bend, Portland and 1 more, OR |  | Dec 29 |
 | Quest Diagnostics | [Phlebotomist II Territory](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-territory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR |  | Dec 28 |
 | Samaritan Health Services | [Phlebotomist](https://carejobs.now/jobs/samaritan-health-services/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, OR | $20.71-$30.42/hr | Dec 23 |
 | Samaritan Health Services | [Phlebotomist-Registered](https://carejobs.now/jobs/samaritan-health-services/phlebotomist-registered?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newport and Lincoln City, OR | $22.94-$33.68/hr | Dec 23 |
 | St. Charles Health System | [Phlebotomist - Inpatient](https://carejobs.now/jobs/st-charles-health-system/phlebotomist-inpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bend, OR | $23.74 - $30.39/hour | Dec 22 |
+| Quest Diagnostics | [Phlebotomist I](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hood River, Woodburn and 5 more, OR |  | Dec 19 |
 | Labcorp | [Phlebotomist - Roseburg, OR](https://carejobs.now/jobs/labcorp/phlebotomist-roseburg-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | Roseburg, OR |  | Dec 16 |
 | Labcorp | [Phlebotomist - Portland, OR](https://carejobs.now/jobs/labcorp/phlebotomist-portland-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR |  | Dec 16 |
 | St. Charles Health System | [Phlebotomist - Outpatient](https://carejobs.now/jobs/st-charles-health-system/phlebotomist-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bend, OR | $22.61-$30.39/hr | Dec 16 |
@@ -192,10 +194,10 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (171), [MRI techn
 | The US Oncology Network | [Phlebotomist](https://carejobs.now/jobs/the-us-oncology-network/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Eugene, OR |  | Dec 9 |
 | UnitedHealth Group | [Senior Phlebotomist (Per Diem)](https://carejobs.now/jobs/unitedhealth-group/senior-phlebotomist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Eugene, OR | $18.00 to $32.00 per hour | Dec 4 |
 | Adventist Health | [Radiologic Technologist/Phlebotomist, Full Time, Day Shift](https://carejobs.now/jobs/adventist-health/radiologic-technologist-phlebotomist-full-time-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sandy, OR | $35.37-$53.01/hr | Dec 1 |
+| Premise Health | [Mobile Phlebotomist, PRN](https://carejobs.now/jobs/premise-health/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland and Clatskanie, OR |  | Dec 1 |
 | Spring Fertility | [Medical Assistant/Phlebotomist](https://carejobs.now/jobs/spring-fertility/medical-assistant-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR | $23-26/hr | Nov 18 |
 | Summit Health and CityMD | [Phlebotomist - Lab](https://carejobs.now/jobs/summit-health-citymd/phlebotomist-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bend, OR |  | Nov 10 |
 | Vancouver Clinic | [Phlebotomist - NW Portland](https://carejobs.now/jobs/vancouver-clinic/phlebotomist-nw-portland?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR | $22.25-$27.45 per hour | Nov 5 |
-| Premise Health | [Mobile Phlebotomist, PRN](https://carejobs.now/jobs/premise-health/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland and Clatskanie, OR |  | Oct 29 |
 | Adventist Health | [Radiologic Technologist/Phlebotomist (Outpatient) Part-Time, Day Shift](https://carejobs.now/jobs/adventist-health/radiologic-technologist-phlebotomist-outpatient-part-time-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tillamook, OR | $37.67-$51.67/hr | Oct 23 |
 | OHSU | [Phlebotomist](https://carejobs.now/jobs/ohsu/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR |  | Oct 14 |
 | Adventist Health | [Phlebotomist, Full Time, Evening Shift](https://carejobs.now/jobs/adventist-health/phlebotomist-full-time-evening-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR | $20.31-$30.45/hr | Sep 25 |

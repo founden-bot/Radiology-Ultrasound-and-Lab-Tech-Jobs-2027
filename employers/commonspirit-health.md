@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at CommonSpirit Health, with the 
 
 # CommonSpirit Health: imaging and laboratory jobs (2027)
 
-**44 open imaging and laboratory jobs at CommonSpirit Health on this list. Updated Dec 29, 2026.** [CommonSpirit Health on CareJobs.Now](https://carejobs.now/employers/commonspirit-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**43 open imaging and laboratory jobs at CommonSpirit Health on this list. Updated Dec 30, 2026.** [CommonSpirit Health on CareJobs.Now](https://carejobs.now/employers/commonspirit-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -15,7 +15,6 @@ description: "Open imaging and laboratory jobs at CommonSpirit Health, with the 
 |---|---|---|---|
 | [CT Technologist](https://carejobs.now/jobs/commonspirit-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Laveen, Gilbert and 4 more, AZ |  | Dec 16 |
 | [CT Technologist $30k sign-on bonus](https://carejobs.now/jobs/commonspirit-health/ct-technologist-30k-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix and Chandler, AZ | $40-$61.71/hr | Dec 16 |
-| [Certified Phlebotomist Outpatient](https://carejobs.now/jobs/commonspirit-health/certified-phlebotomist-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Maria, CA | $33.26-$39.76/hr | Dec 16 |
 | [Diagnostic Medical Sonographer](https://carejobs.now/jobs/commonspirit-health/diagnostic-medical-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Colorado Springs, Lakewood and 4 more, CO | $33.19-$66.27/hr | Dec 16 |
 | [Lab Technician Southwest Facility](https://carejobs.now/jobs/commonspirit-health/lab-technician-southwest-facility?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bakersfield, CA | $28.27-$33.8/hr | Dec 16 |
 | [Medical Laboratory Scientist](https://carejobs.now/jobs/commonspirit-health/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Prescott, Gilbert and 3 more, AZ | $26.70-$64.70/hr | Dec 16 |
@@ -25,7 +24,7 @@ description: "Open imaging and laboratory jobs at CommonSpirit Health, with the 
 | [Medical Laboratory Scientist Microbiology](https://carejobs.now/jobs/commonspirit-health/medical-laboratory-scientist-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $29.36-$64.70/hr | Dec 15 |
 | [Radiologic Technologist I](https://carejobs.now/jobs/commonspirit-health/radiologic-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Sterling, KY | $22.51-$41.80/hr | Dec 15 |
 | [MRI Technologist](https://carejobs.now/jobs/commonspirit-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Prescott, AZ | $31.53-$85.72/hr | Dec 14 |
-| [Radiology Tech](https://carejobs.now/jobs/commonspirit-health/radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Frisco, Lakewood and 6 more, CO | $24.94-$52.28/hr | Dec 14 |
+| [Radiology Tech](https://carejobs.now/jobs/commonspirit-health/radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Garden City and Ulysses, KS | $24.94-$52.28/hr | Dec 14 |
 | [Interventional Technologist I](https://carejobs.now/jobs/commonspirit-health/interventional-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $30.76-$48.05/hr | Dec 13 |
 | [CV Sonographer I](https://carejobs.now/jobs/commonspirit-health/cv-sonographer-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY | $34.69-$54.17/hr | Dec 11 |
 | [Imaging Technologist CT Scanner](https://carejobs.now/jobs/commonspirit-health/imaging-technologist-ct-scanner?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas and Henderson, NV | $62.09/hr | Dec 11 |

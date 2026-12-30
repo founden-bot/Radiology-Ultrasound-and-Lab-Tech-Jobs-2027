@@ -1,18 +1,19 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Little Rock, AR (2027)"
-description: "36 open imaging and laboratory jobs in Little Rock, Arkansas, with the pay each posting states. Updated every day."
+description: "37 open imaging and laboratory jobs in Little Rock, Arkansas, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Little Rock, AR (2027)
 
-**36 open imaging and laboratory jobs in Little Rock, AR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Arkansas: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/arkansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/arkansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/arkansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/arkansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/arkansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/arkansas?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**37 open imaging and laboratory jobs in Little Rock, AR, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Arkansas: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/arkansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/arkansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/arkansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/arkansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/arkansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/arkansas?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Arkansas](../states/arkansas.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Cross Country Healthcare | [Travel Ultrasonographer General - Little Rock, AR](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-little-rock-ar?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2573/wk | Dec 29 |
 | Baptist Health (Arkansas) | [Medical Lab Scientist I](https://carejobs.now/jobs/baptist-health-arkansas/medical-lab-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 23 |
 | OrthoArkansas | [Radiologic Technologist](https://carejobs.now/jobs/orthoarkansas/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 23 |
 | Sonic Healthcare USA | [Phlebotomist](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 23 |
@@ -36,11 +37,11 @@ description: "36 open imaging and laboratory jobs in Little Rock, Arkansas, with
 | University of Arkansas for Medical Sciences | [Ophthalmic Assistant / Certified Assistant/ Certified Technician / Certified Medical Technologist](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/ophthalmic-assistant-certified-assistant-certified-technician-certified-medical?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 16 |
 | Arkansas Children's | [Clinical Laboratory Scientist II (CLS II)](https://carejobs.now/jobs/arkansas-childrens/clinical-laboratory-scientist-ii-cls-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 15 |
 | Cross Country Healthcare | [Travel MRI Technologist - Little Rock, AR](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-little-rock-ar?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,133-$2,752/wk | Dec 14 |
-| University of Arkansas for Medical Sciences | [Mammography Technologist - Breast Center](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/mammography-technologist-breast-center?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 14 |
 | OrthoArkansas | [MRI Technologist - PRN](https://carejobs.now/jobs/orthoarkansas/mri-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 10 |
+| University of Arkansas for Medical Sciences | [Diagnostic Radiology Technologist - Rodney Parham Orthopedic Clinic](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/diagnostic-radiology-technologist-rodney-parham-orthopedic-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 9 |
 | University of Arkansas for Medical Sciences | [Diagnostic Radiology Technologist Part-Time - Rodney Parham Orthopedic Clinic](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/diagnostic-radiology-technologist-part-time-rodney-parham-orthopedic-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 9 |
 | Baptist Health (Arkansas) | [Echo Tech Transplant](https://carejobs.now/jobs/baptist-health-arkansas/echo-tech-transplant?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 1 |
-| Arkansas Children's | [Radiology Technologist I](https://carejobs.now/jobs/arkansas-childrens/radiology-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 24 |
+| Arkansas Children's | [Radiology Technologist I](https://carejobs.now/jobs/arkansas-childrens/radiology-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 25 |
 | Baptist Health (Arkansas) | [MRI Tech PRN](https://carejobs.now/jobs/baptist-health-arkansas/mri-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 23 |
 | Baptist Health (Arkansas) | [IHA Travel Medical Sonographer](https://carejobs.now/jobs/baptist-health-arkansas/iha-travel-medical-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 12 |
 | CommonSpirit Health | [Echo Technologist](https://carejobs.now/jobs/commonspirit-health/echo-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $31.53-$89.16/hr | Nov 10 |

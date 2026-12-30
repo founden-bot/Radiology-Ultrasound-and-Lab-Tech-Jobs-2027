@@ -7,17 +7,17 @@ description: "119 open imaging and laboratory jobs in Utah, at Intermountain Hea
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Salt Lake City](../cities/salt-lake-city-ut.md) (24), [Ogden](../cities/ogden-ut.md) (7), [West Jordan](../cities/west-jordan-ut.md) (7), [Layton](../cities/layton-ut.md) (5)
+By city: [Salt Lake City](../cities/salt-lake-city-ut.md) (25), [Ogden](../cities/ogden-ut.md) (7), [West Jordan](../cities/west-jordan-ut.md) (7), [Layton](../cities/layton-ut.md) (5)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (60), [MRI technologists](#mri-technologists) (15), [Sonographers](#sonographers) (25), [Medical laboratory scientists](#medical-laboratory-scientists) (8), [Phlebotomists](#phlebotomists) (11)
+Jump to: [Radiologic technologists](#radiologic-technologists) (60), [MRI technologists](#mri-technologists) (15), [Sonographers](#sonographers) (24), [Medical laboratory scientists](#medical-laboratory-scientists) (8), [Phlebotomists](#phlebotomists) (12)
 
 ## Radiologic technologists
 
-**60 open in Utah. Updated Dec 29, 2026.** The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/utah?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**60 open in Utah. Updated Dec 30, 2026.** The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/utah?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -48,7 +48,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (60), [MRI techno
 
 ## MRI technologists
 
-**15 open in Utah. Updated Dec 29, 2026.** The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/utah?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**15 open in Utah. Updated Dec 30, 2026.** The 9 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/utah?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -64,14 +64,13 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (60), [MRI techno
 
 ## Sonographers
 
-**25 open in Utah. Updated Dec 29, 2026.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/utah?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**24 open in Utah. Updated Dec 30, 2026.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/utah?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Cross Country Healthcare | [Travel Ultrasonographer Echo - West Jordan, UT](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-echo-west-jordan-ut?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Jordan, UT | $2732/wk | Dec 26 |
 | TRS Healthcare | [Travel Echo/Cardiac Sono Tech - Radiology - Sono/Echo - West Jordan, UT](https://carejobs.now/jobs/trs-healthcare/travel-echo-cardiac-sono-tech-radiology-sono-echo-west-jordan-ut?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Jordan, UT | $2625.06/wk | Dec 26 |
 | RAYUS Radiology | [Sonographer - PRN](https://carejobs.now/jobs/rayus-radiology/sonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pleasant Grove, UT |  | Dec 23 |
-| Intermountain Health | [Ultrasound/X-ray Technician](https://carejobs.now/jobs/intermountain-health/ultrasound-x-ray-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richfield, UT | $39.16 - $60.42/hour | Dec 23 |
 | Revere Health | [Cardiac Ultrasound Technician-FT-Cardiology](https://carejobs.now/jobs/revere-health/cardiac-ultrasound-technician-ft-cardiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. George, UT |  | Dec 23 |
 | Intermountain Health | [Ultrasound Tech PRN](https://carejobs.now/jobs/intermountain-health/ultrasound-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Saratoga Springs, UT | $39.16 - $60.42/hour | Dec 18 |
 | Cross Country Healthcare | [Travel Ultrasonographer Echo - Salt Lake City, UT](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-echo-salt-lake-city-ut?utm_source=github&utm_medium=imaging-lab-jobs-list) | Salt Lake City, UT | $2196/wk | Dec 17 |
@@ -80,13 +79,14 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (60), [MRI techno
 | CommonSpirit Health | [ECHO Tech Registered](https://carejobs.now/jobs/commonspirit-health/echo-tech-registered?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Jordan, UT | $35.53-$64.80/hr | Dec 10 |
 | University of Utah Health | [Cardiac Sonographer II](https://carejobs.now/jobs/university-of-utah-health/cardiac-sonographer-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Salt Lake City, UT |  | Dec 9 |
 | Intermountain Health | [Echo/Vascular Technologist / $3,500 Sign-on](https://carejobs.now/jobs/intermountain-health/echo-vascular-technologist-3-500-sign-on?utm_source=github&utm_medium=imaging-lab-jobs-list) | Riverton, Salt Lake City and 1 more, UT | $39.16 - $60.42/hour | Dec 4 |
+| Intermountain Health | [Ultrasound Technologist I or II $3,500 Sign On Bonus](https://carejobs.now/jobs/intermountain-health/ultrasound-technologist-i-or-ii-3-500-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Murray, UT | $43.09 - $66.47/hour | Dec 4 |
 | LifePoint Health | [Echocardiology Technician](https://carejobs.now/jobs/lifepoint-health/echocardiology-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vernal, UT |  | Nov 27 |
 | University of Utah Health | [Vascular Lab Technologist II- Vascular Surgery Vein Center](https://carejobs.now/jobs/university-of-utah-health/vascular-lab-technologist-ii-vascular-surgery-vein-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Salt Lake City, UT |  | Nov 18 |
 | CommonSpirit Health | [Ultrasound Tech](https://carejobs.now/jobs/commonspirit-health/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Valley City, UT | $30.10-$51.59/hr | Oct 22 |
 
 ## Medical laboratory scientists
 
-**8 open in Utah. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/utah?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**8 open in Utah. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/utah?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -101,19 +101,20 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (60), [MRI techno
 
 ## Phlebotomists
 
-**11 open in Utah. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/phlebotomist/utah?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**12 open in Utah. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.61 and $23.23, with $22.71 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/phlebotomist/utah?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Salt Lake City, UT |  | Dec 28 |
-| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Layton, UT |  | Dec 28 |
-| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. George, UT |  | Dec 28 |
-| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Salt Lake City, UT |  | Dec 24 |
+| Dominion Diagnostics | [Field Laboratory Representative/Phlebotomist](https://carejobs.now/jobs/dominion-diagnostics/field-laboratory-representative-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cedar Hills, UT |  | Dec 29 |
+| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Salt Lake City, UT |  | Dec 29 |
+| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Layton, UT |  | Dec 29 |
+| Intermountain Health | [Phlebotomist](https://carejobs.now/jobs/intermountain-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Salt Lake City and Bountiful, UT | $18.94-$26.48/hr | Dec 29 |
 | Labcorp | [Phlebotomist Float - Salt Lake City, UT](https://carejobs.now/jobs/labcorp/phlebotomist-float-salt-lake-city-ut?utm_source=github&utm_medium=imaging-lab-jobs-list) | Salt Lake City, UT |  | Dec 14 |
 | Getlabs | [Mobile Phlebotomist - PRN](https://carejobs.now/jobs/getlabs/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Salt Lake City, UT | $17.50-$30/hr | Dec 11 |
-| Everleap Fertility | [Phlebotomist/Medical Assistant](https://carejobs.now/jobs/everleap-fertility/phlebotomist-medical-assistant?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sandy, UT |  | Dec 11 |
 | Labcorp | [Phlebotomist - Provo, UT](https://carejobs.now/jobs/labcorp/phlebotomist-provo-ut?utm_source=github&utm_medium=imaging-lab-jobs-list) | Provo, UT |  | Dec 3 |
 | University of Utah Health | [Phlebotomist SJHC Walk-in Lab](https://carejobs.now/jobs/university-of-utah-health/phlebotomist-sjhc-walk-in-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | South Jordan, UT |  | Dec 2 |
 | Biodesix | [Mobile Phlebotomy (Contract)](https://carejobs.now/jobs/biodesix/mobile-phlebotomy-contract?utm_source=github&utm_medium=imaging-lab-jobs-list) | Salt Lake City and St. George, UT |  | Nov 19 |
+| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Salt Lake City, UT |  | Nov 6 |
 | Vamos Health | [Phlebotomist (Bilingual)](https://carejobs.now/jobs/vamos-health/phlebotomist-bilingual?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Valley City, UT | $17-$20/hr | Nov 5 |
+| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. George, UT |  | Oct 13 |
 

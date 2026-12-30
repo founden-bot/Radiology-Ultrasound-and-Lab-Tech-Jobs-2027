@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at Deaconess Health System, with 
 
 # Deaconess Health System: imaging and laboratory jobs (2027)
 
-**31 open imaging and laboratory jobs at Deaconess Health System on this list. Updated Dec 29, 2026.** [Deaconess Health System on CareJobs.Now](https://carejobs.now/employers/deaconess-health-system?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**31 open imaging and laboratory jobs at Deaconess Health System on this list. Updated Dec 30, 2026.** [Deaconess Health System on CareJobs.Now](https://carejobs.now/employers/deaconess-health-system?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -34,8 +34,8 @@ description: "Open imaging and laboratory jobs at Deaconess Health System, with 
 | [Sonographer-Outpatient- Supplemental / As Needed](https://carejobs.now/jobs/deaconess-health-system/sonographer-outpatient-supplemental-as-needed?utm_source=github&utm_medium=imaging-lab-jobs-list) | Evansville, IN |  | Dec 15 |
 | [Medical Lab Technician Inpatient](https://carejobs.now/jobs/deaconess-health-system/medical-lab-technician-inpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Evansville, IN | $28.71-$40.99/hr | Dec 13 |
 | [Radiology Patient Assistant - MRI](https://carejobs.now/jobs/deaconess-health-system/radiology-patient-assistant-mri?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newburgh, IN |  | Dec 13 |
-| [Sonographer Inpatient](https://carejobs.now/jobs/deaconess-health-system/sonographer-inpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newburgh, IN |  | Dec 13 |
 | [MRI Technologist Inpatient](https://carejobs.now/jobs/deaconess-health-system/mri-technologist-inpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newburgh and Jasper, IN |  | Dec 10 |
+| [Perinatal Sonographer I](https://carejobs.now/jobs/deaconess-health-system/perinatal-sonographer-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newburgh, IN |  | Dec 10 |
 | [Sonographer Inpatient II](https://carejobs.now/jobs/deaconess-health-system/sonographer-inpatient-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hopkinsville, KY |  | Dec 10 |
 | [Multi Modality Technologist (MRI/Diagnostic)](https://carejobs.now/jobs/deaconess-health-system/multi-modality-technologist-mri-diagnostic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jasper, IN |  | Dec 9 |
 | [Radiologic Technologist - JennieCare Urgent Care](https://carejobs.now/jobs/deaconess-health-system/radiologic-technologist-jenniecare-urgent-care?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hopkinsville, KY |  | Dec 9 |
@@ -43,4 +43,4 @@ description: "Open imaging and laboratory jobs at Deaconess Health System, with 
 | [IL Medical Lab Technician / Day Shift / Full-time](https://carejobs.now/jobs/deaconess-health-system/il-medical-lab-technician-day-shift-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Red Bud, IL | $23.88 - $35.82/hour | Dec 5 |
 | [OBGYN Sonographer - Outpatient](https://carejobs.now/jobs/deaconess-health-system/obgyn-sonographer-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Henderson and Hopkinsville, KY |  | Dec 2 |
 | [IL Medical Lab Technician - FT](https://carejobs.now/jobs/deaconess-health-system/il-medical-lab-technician-ft?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marion, IL | $23.88 - $35.82/hour | Nov 28 |
-| [IL Medical Lab Technician/MT- Night Shift](https://carejobs.now/jobs/deaconess-health-system/il-medical-lab-technician-mt-night-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Red Bud, IL | $23.88 - $35.82/hour | Oct 29 |
+| [IL Medical Lab Technician - MLT](https://carejobs.now/jobs/deaconess-health-system/il-medical-lab-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anna, IL | $23.88 - $35.82/hour | Oct 29 |

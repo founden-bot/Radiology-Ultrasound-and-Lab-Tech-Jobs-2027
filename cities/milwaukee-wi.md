@@ -1,24 +1,25 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Milwaukee, WI (2027)"
-description: "32 open imaging and laboratory jobs in Milwaukee, Wisconsin, with the pay each posting states. Updated every day."
+description: "33 open imaging and laboratory jobs in Milwaukee, Wisconsin, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Milwaukee, WI (2027)
 
-**32 open imaging and laboratory jobs in Milwaukee, WI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Wisconsin: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**33 open imaging and laboratory jobs in Milwaukee, WI, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Wisconsin: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Wisconsin](../states/wisconsin.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| All-Stat Portable | [Ultrasound Sonographer](https://carejobs.now/jobs/all-stat-portable/ultrasound-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
+| Ascension | [MRI Tech](https://carejobs.now/jobs/ascension/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $33.45-$56.45/hr | Dec 30 |
+| Ascension | [Interventional Radiology Tech](https://carejobs.now/jobs/ascension/interventional-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $30.62-$53.76/hr | Dec 29 |
 | Labcorp | [Clinical Lab Technologist PRN - Milwaukee, WI](https://carejobs.now/jobs/labcorp/clinical-lab-technologist-prn-milwaukee-wi?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | Labcorp | [Medical Technologist PRN - Milwaukee, WI](https://carejobs.now/jobs/labcorp/medical-technologist-prn-milwaukee-wi?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
+| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | Ascension | [CT Tech](https://carejobs.now/jobs/ascension/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $30.72-$52.27/hr | Dec 28 |
-| Ascension | [MRI Tech](https://carejobs.now/jobs/ascension/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $33.45-$53.76/hr | Dec 28 |
-| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
-| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 24 |
 | Ascension | [Echocardiography Technologist](https://carejobs.now/jobs/ascension/echocardiography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $37.49-$58.07/hr | Dec 23 |
 | Ascension | [MRI Technologist](https://carejobs.now/jobs/ascension/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $34.72-$56.45/hr | Dec 23 |
 | Ascension | [Sonography Technologist](https://carejobs.now/jobs/ascension/sonography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $37.49-$63.88/hr | Dec 23 |
@@ -34,7 +35,7 @@ description: "32 open imaging and laboratory jobs in Milwaukee, Wisconsin, with 
 | Life Line Screening | [Phlebotomist/Medical Assistant](https://carejobs.now/jobs/life-line-screening/phlebotomist-medical-assistant?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 14 |
 | Life Line Screening | [Sonographer (Ultrasound Technologist)](https://carejobs.now/jobs/life-line-screening/sonographer-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 14 |
 | Getlabs | [Mobile Phlebotomist - PRN](https://carejobs.now/jobs/getlabs/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | $17.50-$30/hr | Dec 11 |
-| All-Stat Portable | [Ultrasound Sonographer](https://carejobs.now/jobs/all-stat-portable/ultrasound-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 9 |
+| Cross Country Healthcare | [Travel Ultrasonographer General - Milwaukee, WI](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-milwaukee-wi?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2833/wk | Dec 8 |
 | Versiti | [Associate Technologist Laboratory - Hematology and Genetics](https://carejobs.now/jobs/versiti/associate-technologist-laboratory-hematology-and-genetics?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 8 |
 | Advantis Medical | [Travel Ultrasound Tech - Milwaukee, WI](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-milwaukee-wi?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2958/wk | Dec 7 |
 | Children's Wisconsin | [MLS/MLT - Core Lab, 3rd Shift, 7/70 Schedule](https://carejobs.now/jobs/childrens-wisconsin/mls-mlt-core-lab-3rd-shift-7-70-schedule?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 25 |

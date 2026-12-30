@@ -1,13 +1,13 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Missoula, MT (2027)"
-description: "34 open imaging and laboratory jobs in Missoula, Montana, with the pay each posting states. Updated every day."
+description: "32 open imaging and laboratory jobs in Missoula, Montana, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Missoula, MT (2027)
 
-**34 open imaging and laboratory jobs in Missoula, MT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Montana: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/montana?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/montana?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/montana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/montana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/montana?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/montana?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**32 open imaging and laboratory jobs in Missoula, MT, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Montana: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/montana?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/montana?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/montana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/montana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/montana?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/montana?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Montana](../states/montana.md) · [All imaging and laboratory jobs](../README.md)
 
@@ -31,7 +31,6 @@ description: "34 open imaging and laboratory jobs in Missoula, Montana, with the
 | TRS Healthcare | [Travel Sono/US Tech - Radiology - Missoula, MT](https://carejobs.now/jobs/trs-healthcare/travel-sono-us-tech-radiology-missoula-mt?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2371.26/wk | Dec 15 |
 | Ventura MedStaff | [Travel Ultrasound - Missoula, MT](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-missoula-mt?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2383/wk | Dec 15 |
 | Providence | [Echocardiograph Technologist and Senior Echocardiograph Technologist](https://carejobs.now/jobs/providence/echocardiograph-technologist-and-senior-echocardiograph-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $37.69 - $58.50/hour | Dec 11 |
-| Cross Country Healthcare | [Travel Ultrasonographer General - Missoula, MT](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-missoula-mt?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2405/wk | Dec 9 |
 | LifePoint Health | [Clinical Lab Scientist](https://carejobs.now/jobs/lifepoint-health/clinical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 4 |
 | LifePoint Health | [Clinical Lab Scientist, Lead](https://carejobs.now/jobs/lifepoint-health/clinical-lab-scientist-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 4 |
 | LifePoint Health | [Echocardiology Technician](https://carejobs.now/jobs/lifepoint-health/echocardiology-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 27 |
@@ -44,6 +43,5 @@ description: "34 open imaging and laboratory jobs in Missoula, Montana, with the
 | LifePoint Health | [Cat Scan Technician (CT), PRN](https://carejobs.now/jobs/lifepoint-health/cat-scan-technician-ct-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 17 |
 | Advantis Medical | [Travel IR Tech - Missoula, MT](https://carejobs.now/jobs/advantis-medical/travel-ir-tech-missoula-mt?utm_source=github&utm_medium=imaging-lab-jobs-list) | $3076/wk | Nov 5 |
 | TRS Healthcare | [Travel Interventional Rad Tech - Interventional Radiology - Missoula, MT](https://carejobs.now/jobs/trs-healthcare/travel-interventional-rad-tech-interventional-radiology-missoula-mt?utm_source=github&utm_medium=imaging-lab-jobs-list) | $3049.14/wk | Nov 2 |
-| Providence | [Echocardiograph Technologist](https://carejobs.now/jobs/providence/echocardiograph-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $37.69-$72.66/hr | Oct 30 |
 | LifePoint Health | [Cat Scan Technician](https://carejobs.now/jobs/lifepoint-health/cat-scan-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 12 |
 | LifePoint Health | [Ultrasound Technician, Maternal & Fetal Medicine](https://carejobs.now/jobs/lifepoint-health/ultrasound-technician-maternal-fetal-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | May 11 |

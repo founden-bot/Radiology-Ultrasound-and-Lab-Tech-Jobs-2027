@@ -1,39 +1,39 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Massachusetts (2027)"
-description: "1,075 open imaging and laboratory jobs in Massachusetts, at Beth Israel Lahey Health, Mass General Brigham, UMass Memorial Health and others, with the pay each posting states. Updated every day."
+description: "1,063 open imaging and laboratory jobs in Massachusetts, at Beth Israel Lahey Health, Mass General Brigham, UMass Memorial Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Massachusetts (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Boston](../cities/boston-ma.md) (48), [Worcester](../cities/worcester-ma.md) (13), [Cambridge](../cities/cambridge-ma.md) (11), [Concord](../cities/concord-ma.md) (9), [Marlborough](../cities/marlborough-ma.md) (9), [Brockton](../cities/brockton-ma.md) (8), [Springfield](../cities/springfield-ma.md) (8), [Attleboro](../cities/attleboro-ma.md) (7), [Burlington](../cities/burlington-ma.md) (7), [Groton](../cities/groton-ma.md) (7), [Methuen](../cities/methuen-ma.md) (7), [Milford](../cities/milford-ma.md) (7), [Pittsfield](../cities/pittsfield-ma.md) (7), [Weymouth](../cities/weymouth-ma.md) (7), [Barnstable](../cities/barnstable-ma.md) (6), [Fall River](../cities/fall-river-ma.md) (6), [Lawrence](../cities/lawrence-ma.md) (6), [Melrose](../cities/melrose-ma.md) (6), [Plymouth](../cities/plymouth-ma.md) (6), [Dedham](../cities/dedham-ma.md) (5), [Falmouth](../cities/falmouth-ma.md) (5)
+By city: [Boston](../cities/boston-ma.md) (45), [Worcester](../cities/worcester-ma.md) (13), [Cambridge](../cities/cambridge-ma.md) (10), [Marlborough](../cities/marlborough-ma.md) (10), [Concord](../cities/concord-ma.md) (9), [Barnstable](../cities/barnstable-ma.md) (8), [Brockton](../cities/brockton-ma.md) (8), [Burlington](../cities/burlington-ma.md) (8), [Methuen](../cities/methuen-ma.md) (8), [Springfield](../cities/springfield-ma.md) (8), [Weymouth](../cities/weymouth-ma.md) (8), [Attleboro](../cities/attleboro-ma.md) (7), [Groton](../cities/groton-ma.md) (7), [Pittsfield](../cities/pittsfield-ma.md) (7), [Fall River](../cities/fall-river-ma.md) (6), [Melrose](../cities/melrose-ma.md) (6), [Milford](../cities/milford-ma.md) (6), [Plymouth](../cities/plymouth-ma.md) (6), [Falmouth](../cities/falmouth-ma.md) (5)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (460), [MRI technologists](#mri-technologists) (81), [Sonographers](#sonographers) (203), [Medical laboratory scientists](#medical-laboratory-scientists) (130), [Medical laboratory technicians](#medical-laboratory-technicians) (34), [Phlebotomists](#phlebotomists) (167)
+Jump to: [Radiologic technologists](#radiologic-technologists) (455), [MRI technologists](#mri-technologists) (81), [Sonographers](#sonographers) (200), [Medical laboratory scientists](#medical-laboratory-scientists) (130), [Medical laboratory technicians](#medical-laboratory-technicians) (34), [Phlebotomists](#phlebotomists) (163)
 
 ## Radiologic technologists
 
-**460 open in Massachusetts. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.51 and $54.96, with $46.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**455 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $43.51 and $53.88, with $46.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Cross Country Healthcare | [Travel Xray Technologist - Hyannis, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-xray-technologist-hyannis-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Barnstable, MA | $2751/wk | Dec 29 |
+| Cross Country Healthcare | [Travel CT Technologist - Hyannis, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-hyannis-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Barnstable, MA | $2,839-$3,175/wk | Dec 29 |
+| TRS Healthcare | [Travel X-ray Tech - Radiology - General X-Ray - Hyannis, MA](https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-radiology-general-x-ray-hyannis-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Barnstable, MA | $2535.84/wk | Dec 29 |
+| TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Hyannis, MA](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-hyannis-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Barnstable, MA | $2,983-$3,095/wk | Dec 29 |
+| Advantis Medical | [Travel CT Tech - Cambridge, MA](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-cambridge-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cambridge, MA | $3242/wk | Dec 29 |
 | Ventura MedStaff | [Travel Interventional Radiology Tech - Worcester, MA](https://carejobs.now/jobs/ventura-medstaff/travel-interventional-radiology-tech-worcester-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Worcester, MA | $2820/wk | Dec 29 |
 | Cross Country Healthcare | [Travel Xray Technologist - Boston, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-xray-technologist-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $2,204-$2,978/wk | Dec 28 |
-| Cross Country Healthcare | [Travel CT Technologist - Cambridge, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-cambridge-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cambridge, MA | $3612/wk | Dec 28 |
 | ConvenientMD | [Radiologic Technologist (Rad Tech) - Urgent Care](https://carejobs.now/jobs/convenientmd/radiologic-technologist-rad-tech-urgent-care?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pittsfield, Pembroke and 21 more, MA |  | Dec 28 |
 | Advantis Medical | [Travel CT Tech - Boston, MA](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $2,539-$3,147/wk | Dec 28 |
-| Cross Country Healthcare | [Travel CT Technologist - Boston, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $1,567-$3,466/wk | Dec 28 |
 | TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Cambridge, MA](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-cambridge-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cambridge, MA | $3265.86/wk | Dec 28 |
-| TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Worcester, MA](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-worcester-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Worcester, MA | $2,697-$3,055/wk | Dec 28 |
 | Mass General Brigham | [Interventional Cardiovascular Technologist - Cath Lab](https://carejobs.now/jobs/mass-general-brigham/interventional-cardiovascular-technologist-cath-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $50-$60.29/hr | Dec 28 |
 | UMass Memorial Health | [Cardiovascular Radiographer - Milford Regional - Per Diem](https://carejobs.now/jobs/umass-memorial-health/cardiovascular-radiographer-milford-regional-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milford, MA | $32.06 - $57.70/hour | Dec 28 |
 | Advantis Medical | [Travel CT Tech - Milford, MA](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-milford-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milford, MA | $2,472-$3,052/wk | Dec 26 |
-| Advantis Medical | [Travel X-Ray Tech - Leominster, MA](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-leominster-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Leominster, MA | $2714/wk | Dec 26 |
-| TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Milford, MA](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-milford-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milford, MA | $2,893-$3,080/wk | Dec 26 |
 | American Family Care | [X-Ray Technologist](https://carejobs.now/jobs/american-family-care/x-ray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Arlington and Watertown, MA |  | Dec 25 |
 | Beth Israel Lahey Health | [Radiologic Technologist](https://carejobs.now/jobs/beth-israel-lahey-health/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Danvers, Gloucester and 2 more, MA | $36-$60.92/hr | Dec 24 |
 | Tufts Medicine | [Mammography Technologist - Per Diem](https://carejobs.now/jobs/tufts-medicine/mammography-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lowell and Boston, MA | $40.53-$61.96/hr | Dec 24 |
@@ -64,14 +64,14 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (460), [MRI techn
 
 ## MRI technologists
 
-**81 open in Massachusetts. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $51.61 and $59.67, with $56.89 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**81 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $51.61 and $59.67, with $56.89 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Advantis Medical | [Travel MRI Tech - Boston, MA](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $2,721-$2,962/wk | Dec 29 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Boston, MA](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $2711.52/wk | Dec 28 |
 | Beth Israel Lahey Health | [MRI Technologist](https://carejobs.now/jobs/beth-israel-lahey-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cambridge, Burlington and 1 more, MA | $48-$72.81/hr | Dec 28 |
 | Akumin | [MRI Technologist](https://carejobs.now/jobs/akumin/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicopee, Springfield and 1 more, MA |  | Dec 28 |
-| Advantis Medical | [Travel MRI Tech - Boston, MA](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $2,927-$2,962/wk | Dec 24 |
 | Cross Country Healthcare | [Travel MRI Technologist - Boston, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $2,899-$3,237/wk | Dec 24 |
 | Boston Children's Hospital | [MRI Clinical Imaging Specialist](https://carejobs.now/jobs/boston-childrens-hospital/mri-clinical-imaging-specialist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $50.53-$80.85/hr | Dec 22 |
 | Advantis Medical | [Travel MRI Tech - Attleboro, MA](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-attleboro-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Attleboro, MA | $2553/wk | Dec 22 |
@@ -111,15 +111,16 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (460), [MRI techn
 
 ## Sonographers
 
-**203 open in Massachusetts. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $47.20 and $57.18, with $52.80 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**200 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $47.12 and $57.18, with $52.80 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Per Diem Cardiac Sonographer](https://carejobs.now/jobs/unitedhealth-group/per-diem-cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Worcester, MA | $29.00 to $52.00 per hour | Nov 25 |
-| Cape Cod Healthcare | [Registered Diagnostic Medical Sonographer I](https://carejobs.now/jobs/cape-cod-healthcare/registered-diagnostic-medical-sonographer-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Barnstable, MA |  | Dec 29 |
+| Cape Cod Healthcare | [Registered Diagnostic Medical Sonographer I](https://carejobs.now/jobs/cape-cod-healthcare/registered-diagnostic-medical-sonographer-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Barnstable, MA |  | Dec 30 |
+| All-Stat Portable | [Ultrasound Sonographer](https://carejobs.now/jobs/all-stat-portable/ultrasound-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mansfield, MA |  | Dec 30 |
+| Advantis Medical | [Travel Ultrasound Tech - Boston, MA](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $2,167-$3,309/wk | Dec 29 |
+| South Shore Health | [Overnight Sonographer](https://carejobs.now/jobs/south-shore-health/overnight-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Weymouth, MA | $44.80 - $64.70/hour | Dec 29 |
 | Ventura MedStaff | [Travel Ultrasound - Worcester, MA](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-worcester-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Worcester, MA | $2420/wk | Dec 29 |
 | Advantis Medical | [Travel Ultrasound Tech - Worcester, MA](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-worcester-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Worcester, MA | $2,549-$3,008/wk | Dec 28 |
-| TRS Healthcare | [Travel Sono/US Tech - Radiology - Boston, MA](https://carejobs.now/jobs/trs-healthcare/travel-sono-us-tech-radiology-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $2556.3/wk | Dec 28 |
 | TRS Healthcare | [Travel Sono/US Tech - Radiology - Groton, MA](https://carejobs.now/jobs/trs-healthcare/travel-sono-us-tech-radiology-groton-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Groton, MA | $2631.24/wk | Dec 28 |
 | Beth Israel Lahey Health | [Vascular Technologist III](https://carejobs.now/jobs/beth-israel-lahey-health/vascular-technologist-iii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $51.45 - $76.45/hour | Dec 28 |
 | Beth Israel Lahey Health | [Vascular Technologist III - Per Diem](https://carejobs.now/jobs/beth-israel-lahey-health/vascular-technologist-iii-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $51.45 - $76.45/hour | Dec 28 |
@@ -136,7 +137,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (460), [MRI techn
 | UMass Memorial Health | [Technologist, Ultrasound Reg-SHARE](https://carejobs.now/jobs/umass-memorial-health/technologist-ultrasound-reg-share?utm_source=github&utm_medium=imaging-lab-jobs-list) | Worcester, MA | $42.83 - $60.88/hour | Dec 23 |
 | UMass Memorial Health | [Ultrasound Technologist, Nashoba Valley, 24 hours](https://carejobs.now/jobs/umass-memorial-health/ultrasound-technologist-nashoba-valley-24-hours?utm_source=github&utm_medium=imaging-lab-jobs-list) | Groton and Marlborough, MA | $35.94 - $58.96/hour | Dec 23 |
 | Tufts Medicine | [MFM Ultrasound Technologist II- Per Diem](https://carejobs.now/jobs/tufts-medicine/mfm-ultrasound-technologist-ii-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $44.17-$61.96/hr | Dec 22 |
-| Advantis Medical | [Travel Ultrasound Tech - Boston, MA](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $2,167-$3,309/wk | Dec 21 |
+| TRS Healthcare | [Travel Sono/US Tech - Radiology - Worcester, MA](https://carejobs.now/jobs/trs-healthcare/travel-sono-us-tech-radiology-worcester-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Worcester, MA | $2366.94/wk | Dec 21 |
 | Boston Children's Hospital | [Sonographer](https://carejobs.now/jobs/boston-childrens-hospital/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $42.42-$67.88/hr | Dec 18 |
 | Mass General Brigham | [Ultrasound Technologist I](https://carejobs.now/jobs/mass-general-brigham/ultrasound-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $47 - $60.29/Hourly | Dec 18 |
 | Tufts Medicine | [Ultrasound Tech II](https://carejobs.now/jobs/tufts-medicine/ultrasound-tech-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $44.17 - $56.32/hour | Dec 18 |
@@ -152,19 +153,19 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (460), [MRI techn
 | Ventura MedStaff | [Travel Ultrasound - Beverly, MA](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-beverly-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Beverly, MA | $2599/wk | Dec 2 |
 | MedElite Group | [Cardio/ Echo Technician](https://carejobs.now/jobs/medelite-group/cardio-echo-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Massachusetts |  | Nov 30 |
 | Boston Medical Center | [Ultrasound Technologist, Radiology 15K sign on bonus-new higher rates! Overnights Tuesday through Friday 9pm-7am, SEIU](https://carejobs.now/jobs/boston-medical-center/ultrasound-technologist-radiology-15k-sign-on-bonus-new-higher-rates-overnights-tuesday?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $49.63 - $62.96/hour | Nov 25 |
+| UnitedHealth Group | [Per Diem Cardiac Sonographer](https://carejobs.now/jobs/unitedhealth-group/per-diem-cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Worcester, MA | $29.00 to $52.00 per hour | Nov 25 |
 | UnitedHealth Group | [Per Diem Ultrasonographer - Kenmore - Atrius Health](https://carejobs.now/jobs/unitedhealth-group/per-diem-ultrasonographer-kenmore-atrius-health?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $29 - $52 per hour | Nov 24 |
-| UnitedHealth Group | [Ultrasound Technologist with Breast Experience - Atrius Health](https://carejobs.now/jobs/unitedhealth-group/ultrasound-technologist-with-breast-experience-atrius-health?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dedham, MA | $41.50 - $62.25 per hour | Nov 24 |
-| Cape Cod Healthcare | [Registered Diagnostic Cardiac Sonographer (RDCS/Echo Tech)](https://carejobs.now/jobs/cape-cod-healthcare/registered-diagnostic-cardiac-sonographer-rdcs-echo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Barnstable, MA |  | Nov 21 |
 
 ## Medical laboratory scientists
 
-**130 open in Massachusetts. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.00 and $45.18, with $39.31 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**130 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.00 and $45.18, with $39.31 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Baystate Health | [Medical Laboratory Scientist I](https://carejobs.now/jobs/baystate-health/medical-laboratory-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, Palmer and 1 more, MA | $19.29-$54.29/hr | Dec 29 |
 | Beth Israel Lahey Health | [Genomic Medical Laboratory Scientist II](https://carejobs.now/jobs/beth-israel-lahey-health/genomic-medical-laboratory-scientist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $39.59 - $53.28/hour | Dec 28 |
 | Beth Israel Lahey Health | [Medical Laboratory Scientist II/HematologyDays/32hrs](https://carejobs.now/jobs/beth-israel-lahey-health/medical-laboratory-scientist-ii-hematologydays-32hrs?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $39.59 - $53.28/hour | Dec 28 |
-| Quest Diagnostics | [Medical Laboratory Scientist I](https://carejobs.now/jobs/quest-diagnostics/medical-laboratory-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marlborough, Cambridge and 1 more, MA |  | Dec 28 |
+| Quest Diagnostics | [Medical Laboratory Scientist I](https://carejobs.now/jobs/quest-diagnostics/medical-laboratory-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cambridge, Marlborough and 1 more, MA |  | Dec 28 |
 | UMass Memorial Health | [Medical Technologist II, Lab, 24hr, Nights](https://carejobs.now/jobs/umass-memorial-health/medical-technologist-ii-lab-24hr-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Worcester, MA | $35.50 - $54.18/hour | Dec 25 |
 | Mass General Brigham | [Medical Laboratory Scientist I, Hematology - Evening, 24 hours](https://carejobs.now/jobs/mass-general-brigham/medical-laboratory-scientist-i-hematology-evening-24-hours?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $33/hour | Dec 24 |
 | UMass Memorial Health | [Medical Technologist, Marlborough Hospital, 40hr, Mixed Shift](https://carejobs.now/jobs/umass-memorial-health/medical-technologist-marlborough-hospital-40hr-mixed-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marlborough and Groton, MA | $31.41 - $51.51/hour | Dec 24 |
@@ -188,7 +189,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (460), [MRI techn
 | Dana-Farber Cancer Institute | [Medical Technologist, per diem](https://carejobs.now/jobs/dana-farber-cancer-institute/medical-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston and Methuen, MA | $65,354-$92,841/yr | Dec 8 |
 | Southcoast Health System | [Medical Technologist](https://carejobs.now/jobs/southcoast-health-system/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fall River, MA | $36.06-$47.22/hr | Dec 4 |
 | Baystate Health | [LAB TECHNOLOGIST](https://carejobs.now/jobs/baystate-health/lab-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, MA | $29.30 - $39.83/hour | Dec 4 |
-| Baystate Health | [Medical Lab Scientist II](https://carejobs.now/jobs/baystate-health/medical-lab-scientist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield and Greenfield, MA | $27.13-$50.36/hr | Dec 4 |
 | Cape Cod Healthcare | [Medical Technologist](https://carejobs.now/jobs/cape-cod-healthcare/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Falmouth, MA |  | Dec 3 |
 | Boston Children's Hospital | [Medical Lab Scientist II - evening shift](https://carejobs.now/jobs/boston-childrens-hospital/medical-lab-scientist-ii-evening-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $35.62-$57/hr | Dec 2 |
 | Labcorp | [Senior Clinical Laboratory Technologist - Melrose, MA](https://carejobs.now/jobs/labcorp/senior-clinical-laboratory-technologist-melrose-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Melrose, MA | $34.15 - $41.75 per hour | Dec 2 |
@@ -205,7 +205,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (460), [MRI techn
 
 ## Medical laboratory technicians
 
-**34 open in Massachusetts. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $34.78 and $38.98, with $36.63 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**34 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $34.78 and $38.98, with $36.63 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -242,19 +242,21 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (460), [MRI techn
 
 ## Phlebotomists
 
-**167 open in Massachusetts. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $23.41 and $25.81, with $24.69 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**163 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $23.50 and $25.81, with $24.66 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Beth Israel Lahey Health | [Phlebotomist, FT 40 Hours](https://carejobs.now/jobs/beth-israel-lahey-health/phlebotomist-ft-40-hours?utm_source=github&utm_medium=imaging-lab-jobs-list) | Burlington, MA | $21.00 - $28.26/hour | Dec 29 |
 | Labcorp | [Phlebotomist - Part Time - In-Patient - Weekend Only - 2nd Shift - Melrose, MA](https://carejobs.now/jobs/labcorp/phlebotomist-part-time-in-patient-weekend-only-2nd-shift-melrose-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Melrose, MA | $22.00 - $32.00 per hour | Dec 29 |
+| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Danvers, MA |  | Dec 29 |
+| Brown University Health | [Phlebotomist Outreach - North Dartmouth, MA](https://carejobs.now/jobs/brown-university-health/phlebotomist-outreach-north-dartmouth-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Dartmouth, MA |  | Dec 29 |
+| Mass General Brigham | [Phlebotomist](https://carejobs.now/jobs/mass-general-brigham/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newton, Haverhill and 4 more, MA |  | Dec 29 |
+| Quest Diagnostics | [Phlebotomist II Part-Time](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Quincy, MA | $20-$27.65/hr | Dec 29 |
+| Sonic Healthcare USA | [Phlebotomist - Float](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-float?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lancaster and Foxboro, MA |  | Dec 29 |
 | Everleap Fertility | [Medical Assistant / Phlebotomist](https://carejobs.now/jobs/everleap-fertility/medical-assistant-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Stoneham, MA |  | Dec 28 |
 | Beth Israel Lahey Health | [Phlebotomist Per Diem (M-F, Days) - Belmont](https://carejobs.now/jobs/beth-israel-lahey-health/phlebotomist-per-diem-m-f-days-belmont?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cambridge, MA | $22.00 - $29.61/hour | Dec 28 |
 | Beth Israel Lahey Health | [Phlebotomist Per Diem / M-F Days / Cambridge](https://carejobs.now/jobs/beth-israel-lahey-health/phlebotomist-per-diem-m-f-days-cambridge?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cambridge, MA | $22.00 - $29.61/hour | Dec 28 |
-| Beth Israel Lahey Health | [Phlebotomist Per Diem / M-F Days / Canton](https://carejobs.now/jobs/beth-israel-lahey-health/phlebotomist-per-diem-m-f-days-canton?utm_source=github&utm_medium=imaging-lab-jobs-list) | Canton, MA | $22.00 - $29.61/hour | Dec 28 |
-| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Danvers, MA |  | Dec 28 |
-| Quest Diagnostics | [Phlebotomist I](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, Cambridge and 3 more, MA |  | Dec 28 |
-| Quest Diagnostics | [Phlebotomist I Part-Time](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Allston/Brighton and Centerville, MA | $20-$25.70/hr | Dec 28 |
-| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Worcester, Lowell and 14 more, MA |  | Dec 28 |
+| Quest Diagnostics | [Phlebotomist II Territory](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-territory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Worcester, Yarmouth Port and 10 more, MA |  | Dec 28 |
 | South Shore Health | [Phlebotomist](https://carejobs.now/jobs/south-shore-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Weymouth, Norwell and 2 more, MA |  | Dec 28 |
 | UMass Memorial Health | [Phlebotomist/Lab Support Tech I - Milford Regional Inpatient - 24 hours, Evenings](https://carejobs.now/jobs/umass-memorial-health/phlebotomist-lab-support-tech-i-milford-regional-inpatient-24-hours-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milford, MA | $16.18 - $29.13/hour | Dec 28 |
 | UMass Memorial Health | [Phlebotomist/Lab Support Tech I - Outpatient Sites, Per Diem](https://carejobs.now/jobs/umass-memorial-health/phlebotomist-lab-support-tech-i-outpatient-sites-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milford, MA | $15.00 - $27.74/hour | Dec 28 |
@@ -262,16 +264,15 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (460), [MRI techn
 | Labcorp | [Phlebotomist - Float - Lowell, MA](https://carejobs.now/jobs/labcorp/phlebotomist-float-lowell-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lowell, MA | $20.00 - $27.00 per hour | Dec 25 |
 | Labcorp | [Phlebotomist - Boston, MA](https://carejobs.now/jobs/labcorp/phlebotomist-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $18-$30/hr | Dec 24 |
 | Mass General Brigham | [Phlebotomist II](https://carejobs.now/jobs/mass-general-brigham/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Westwood, Danvers and 1 more, MA |  | Dec 24 |
+| Quest Diagnostics | [Phlebotomist II - Temp](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-temp?utm_source=github&utm_medium=imaging-lab-jobs-list) | Methuen and Marlborough, MA | $23.20-$26.25/hr | Dec 24 |
 | South Shore Health | [Outreach Phlebotomist](https://carejobs.now/jobs/south-shore-health/outreach-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockland and Hingham, MA | $21.10 - $30.15/hour | Dec 24 |
 | South Shore Health | [Phlebotomy Specialist](https://carejobs.now/jobs/south-shore-health/phlebotomy-specialist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockland and Hingham, MA | $21.10 - $30.15/hour | Dec 24 |
 | Cross Country Healthcare | [Travel Phlebotomist - Phlebotomy - Winchester, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-phlebotomist-phlebotomy-winchester-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winchester, MA | $1425/wk | Dec 23 |
 | Cross Country Healthcare | [Travel Phlebotomist - Phlebotomy - Needham, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-phlebotomist-phlebotomy-needham-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Needham, MA | $1425/wk | Dec 23 |
 | Boston Medical Center | [Certified Phlebotomist Technician II](https://carejobs.now/jobs/boston-medical-center/certified-phlebotomist-technician-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Massachusetts | $20.43 - $28.61/hour | Dec 22 |
 | Boston Medical Center | [Phlebotomist I](https://carejobs.now/jobs/boston-medical-center/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $20.81 - $26.92/hour | Dec 22 |
-| Mass General Brigham | [Phlebotomist](https://carejobs.now/jobs/mass-general-brigham/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Haverhill, Lawrence and 4 more, MA |  | Dec 22 |
 | Mass General Brigham | [Phlebotomist I](https://carejobs.now/jobs/mass-general-brigham/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newton, Salem and 2 more, MA | $20.90-$26.58/hr | Dec 22 |
 | MerrimackHealth | [Phlebotomist](https://carejobs.now/jobs/merrimackhealth/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Methuen and Lawrence, MA | $18.07-$27.49/hr | Dec 18 |
-| MerrimackHealth | [Phlebotomist Per Diem](https://carejobs.now/jobs/merrimackhealth/phlebotomist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawrence, MA | $18.07-$26.64/hr | Dec 18 |
 | UnitedHealth Group | [Phlebotomist](https://carejobs.now/jobs/unitedhealth-group/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Burlington, Concord and 2 more, MA | $16-$29/hr | Dec 18 |
 | Hebrew SeniorLife | [Phlebotomy Service Rep I Roslindale Per Diem](https://carejobs.now/jobs/hebrew-seniorlife/phlebotomy-service-rep-i-roslindale-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Roslindale, MA | $19.79 - $28.26/hour | Dec 16 |
 | Boston Medical Center | [Phlebotomy Technician I](https://carejobs.now/jobs/boston-medical-center/phlebotomy-technician-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Massachusetts | $18.27 - $25.72/hour | Dec 15 |
@@ -285,5 +286,4 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (460), [MRI techn
 | UnitedHealth Group | [Phlebotomist Team Lead](https://carejobs.now/jobs/unitedhealth-group/phlebotomist-team-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dedham and Medford, MA | $18-$32/hr | Nov 25 |
 | Sturdy Health | [Phlebotomist - 40h Evenings (2)](https://carejobs.now/jobs/sturdy-health/phlebotomist-40h-evenings-2?utm_source=github&utm_medium=imaging-lab-jobs-list) | Attleboro, MA | $19.85 - $30.05/hour | Nov 24 |
 | UnitedHealth Group | [Per Diem Phlebotomist](https://carejobs.now/jobs/unitedhealth-group/per-diem-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Easton, Wellesley and 3 more, MA | $16-$29/hr | Nov 24 |
-| Cape Cod Healthcare | [Donor Care Specialist](https://carejobs.now/jobs/cape-cod-healthcare/donor-care-specialist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Barnstable, MA |  | Nov 13 |
 

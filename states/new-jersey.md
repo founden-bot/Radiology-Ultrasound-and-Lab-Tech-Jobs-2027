@@ -1,34 +1,36 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in New Jersey (2027)"
-description: "782 open imaging and laboratory jobs in New Jersey, at Atlantic Health, Virtua Health, RWJBarnabas Health and others, with the pay each posting states. Updated every day."
+description: "785 open imaging and laboratory jobs in New Jersey, at Atlantic Health, Virtua Health, RWJBarnabas Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in New Jersey (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Camden](../cities/camden-nj.md) (11), [Montclair Township](../cities/montclair-township-nj.md) (9), [Morristown](../cities/morristown-nj.md) (9), [Voorhees Township](../cities/voorhees-township-nj.md) (9), [Livingston Township](../cities/livingston-township-nj.md) (7), [Newark](../cities/newark-nj.md) (7), [Westwood](../cities/westwood-nj.md) (7), [East Brunswick Township](../cities/east-brunswick-township-nj.md) (6), [Paramus](../cities/paramus-nj.md) (6), [Pennington](../cities/pennington-nj.md) (6), [Freehold](../cities/freehold-nj.md) (5), [Gloucester County](../cities/gloucester-county-nj.md) (5), [Phillipsburg](../cities/phillipsburg-nj.md) (5), [RMC](../cities/rmc-nj.md) (5)
+By city: [Camden](../cities/camden-nj.md) (11), [Montclair Township](../cities/montclair-township-nj.md) (9), [Morristown](../cities/morristown-nj.md) (9), [Voorhees Township](../cities/voorhees-township-nj.md) (9), [Westwood](../cities/westwood-nj.md) (8), [Livingston Township](../cities/livingston-township-nj.md) (7), [East Brunswick Township](../cities/east-brunswick-township-nj.md) (6), [Gloucester County](../cities/gloucester-county-nj.md) (6), [Newark](../cities/newark-nj.md) (6), [Paramus](../cities/paramus-nj.md) (6), [Pennington](../cities/pennington-nj.md) (6), [Phillipsburg](../cities/phillipsburg-nj.md) (6), [Brick Township](../cities/brick-township-nj.md) (5), [Freehold](../cities/freehold-nj.md) (5), [RMC](../cities/rmc-nj.md) (5), [Summit](../cities/summit-nj.md) (5)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (392), [MRI technologists](#mri-technologists) (52), [Sonographers](#sonographers) (119), [Medical laboratory scientists](#medical-laboratory-scientists) (72), [Medical laboratory technicians](#medical-laboratory-technicians) (17), [Phlebotomists](#phlebotomists) (130)
+Jump to: [Radiologic technologists](#radiologic-technologists) (393), [MRI technologists](#mri-technologists) (51), [Sonographers](#sonographers) (123), [Medical laboratory scientists](#medical-laboratory-scientists) (73), [Medical laboratory technicians](#medical-laboratory-technicians) (17), [Phlebotomists](#phlebotomists) (128)
 
 ## Radiologic technologists
 
-**392 open in New Jersey. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $39.73 and $48.04, with $44.18 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**393 open in New Jersey. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $39.73 and $48.04, with $44.18 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| St. Luke's University Health Network | [Radiologic Technologist - PRN - Warren Campus](https://carejobs.now/jobs/st-lukes-university-health-network/radiologic-technologist-prn-warren-campus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phillipsburg, NJ |  | Dec 30 |
+| ARMStaffing | [Travel Radiology Interventional Radiology (IR Tech) - Westwood, NJ - $3002 Est. Wkly - Westwood, NJ](https://carejobs.now/jobs/armstaffing/travel-radiology-interventional-radiology-ir-tech-westwood-nj-3002-est-wkly-westwood-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Westwood, NJ | $3002/wk | Dec 30 |
+| TRS Healthcare | [Travel Interventional Rad Tech - Interventional Radiology - Westwood, NJ](https://carejobs.now/jobs/trs-healthcare/travel-interventional-rad-tech-interventional-radiology-westwood-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Westwood, NJ | $2756.82/wk | Dec 29 |
 | ARMStaffing | [Travel Radiology X-Ray - Morristown, NJ - $2362 Est. Wkly - Morristown, NJ](https://carejobs.now/jobs/armstaffing/travel-radiology-x-ray-morristown-nj-2362-est-wkly-morristown-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Morristown, NJ | $2362.8/wk | Dec 29 |
 | Cross Country Healthcare | [Travel Xray Technologist - Morristown, NJ](https://carejobs.now/jobs/cross-country-healthcare/travel-xray-technologist-morristown-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Morristown, NJ | $2300/wk | Dec 28 |
 | Solis Mammography | [Mammography Technologist PRN](https://carejobs.now/jobs/solis-mammography/mammography-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cinnaminson Township, NJ |  | Dec 28 |
 | Jefferson Health | [CT Technologist (Full Time, Nights) - Washington Township](https://carejobs.now/jobs/jefferson-health/ct-technologist-full-time-nights-washington-township?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gloucester County, NJ |  | Dec 28 |
 | Jefferson Health | [CT Technologist (Full Time) - Stratford](https://carejobs.now/jobs/jefferson-health/ct-technologist-full-time-stratford?utm_source=github&utm_medium=imaging-lab-jobs-list) | Camden County, NJ |  | Dec 28 |
 | Jefferson Health | [CT Technologist (Full Time) - Washington Township](https://carejobs.now/jobs/jefferson-health/ct-technologist-full-time-washington-township?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gloucester County, NJ |  | Dec 28 |
-| American Family Care | [X-Ray Technologist](https://carejobs.now/jobs/american-family-care/x-ray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elizabeth, Bloomfield Township and 11 more, NJ |  | Dec 25 |
-| ARMStaffing | [Travel Radiology CT Tech - Rahway, NJ - $2655 Est. Wkly - Rahway, NJ](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-rahway-nj-2655-est-wkly-rahway-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rahway, NJ | $2655.8/wk | Dec 24 |
+| American Family Care | [X-Ray Technologist](https://carejobs.now/jobs/american-family-care/x-ray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elizabeth, Old Bridge Township and 11 more, NJ |  | Dec 25 |
 | Montclair Breast Center | [X-Ray Technician](https://carejobs.now/jobs/montclair-breast-center/x-ray-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Montclair Township, NJ |  | Dec 24 |
 | Ansible Government Solutions | [CT Technologist](https://carejobs.now/jobs/ansible-government-solutions/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Toms River Township, NJ |  | Dec 24 |
 | TRS Healthcare | [Travel Interventional Rad Tech - Interventional Radiology - Freehold, NJ](https://carejobs.now/jobs/trs-healthcare/travel-interventional-rad-tech-interventional-radiology-freehold-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Freehold, NJ | $3256.5/wk | Dec 24 |
@@ -44,7 +46,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (392), [MRI techn
 | St. Luke's University Health Network | [Mammo/Dexa Technologist - Full Time Warren Campus](https://carejobs.now/jobs/st-lukes-university-health-network/mammo-dexa-technologist-full-time-warren-campus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phillipsburg, NJ | $32.85 - $52.56/hour | Dec 21 |
 | St. Luke's University Health Network | [Mammography/Dexa Technologist - Float North/East Tier](https://carejobs.now/jobs/st-lukes-university-health-network/mammography-dexa-technologist-float-north-east-tier?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phillipsburg, NJ |  | Dec 21 |
 | RWJBarnabas Health | [CT Technologist](https://carejobs.now/jobs/rwjbarnabas-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Brunswick, Long Branch and 6 more, NJ | $46.30-$59.30/hr | Dec 20 |
-| RWJBarnabas Health | [Radiologic Technologist](https://carejobs.now/jobs/rwjbarnabas-health/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jersey City, Belleville Township and 10 more, NJ | $41.15-$55.17/hr | Dec 19 |
+| RWJBarnabas Health | [Radiologic Technologist](https://carejobs.now/jobs/rwjbarnabas-health/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jersey City, Hamilton Township and 9 more, NJ | $41.15-$55.17/hr | Dec 19 |
 | Cross Country Healthcare | [Travel CT Technologist - Hackensack, NJ](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-hackensack-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hackensack, NJ | $3,139-$3,150/wk | Dec 18 |
 | Virtua Health | [Radiology Tech Per Diem / Voorhees](https://carejobs.now/jobs/virtua-health/radiology-tech-per-diem-voorhees?utm_source=github&utm_medium=imaging-lab-jobs-list) | Voorhees Township, NJ |  | Dec 18 |
 | Cross Country Healthcare | [Travel Interventional Radiology Technologist - Interventional Radiology CL - Summit, NJ](https://carejobs.now/jobs/cross-country-healthcare/travel-interventional-radiology-technologist-interventional-radiology-cl-summit-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Summit, NJ | $3297/wk | Dec 17 |
@@ -59,12 +61,10 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (392), [MRI techn
 | RadNet | [CT Technologist](https://carejobs.now/jobs/radnet/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Howell Township, Turnersville and 3 more, NJ | $31.70-$75/hr | Dec 16 |
 | Hackensack Meridian Health | [CT Technologist - Full Time](https://carejobs.now/jobs/hackensack-meridian-health/ct-technologist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edison Township, Holmdel Township and 6 more, NJ | $43.82-$46.64/hr | Dec 16 |
 | Hackensack Meridian Health | [Mammography Technologist - Part Time](https://carejobs.now/jobs/hackensack-meridian-health/mammography-technologist-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brick Township, Red Bank and 1 more, NJ | $43.63-$46.64/hr | Dec 16 |
-| Hackensack Meridian Health | [Special Procedures Technician (Per Diem) - Day](https://carejobs.now/jobs/hackensack-meridian-health/special-procedures-technician-per-diem-day?utm_source=github&utm_medium=imaging-lab-jobs-list) | Holmdel Township, NJ | $44.30 Hourly | Dec 16 |
-| Ventura MedStaff | [Travel CT Tech - Denville, NJ](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-denville-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Denville Township, NJ | $2,460-$2,756/wk | Dec 16 |
 
 ## MRI technologists
 
-**52 open in New Jersey. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $46.35 and $54.80, with $50.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**51 open in New Jersey. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $46.35 and $54.80, with $50.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -77,7 +77,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (392), [MRI techn
 | RWJBarnabas Health | [MRI Technologist](https://carejobs.now/jobs/rwjbarnabas-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hamilton Township, Belleville Township and 2 more, NJ | $52.79-$59.65/hr | Dec 18 |
 | Virtua Health | [MRI Technologist Per Diem / Mount Holly](https://carejobs.now/jobs/virtua-health/mri-technologist-per-diem-mount-holly?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Holly Township, NJ |  | Dec 18 |
 | Prime Healthcare | [MRI Tech](https://carejobs.now/jobs/prime-healthcare/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Denville Township, NJ |  | Dec 17 |
-| Virtua Health | [MRI Technologist Full-time 12-Hour Shifts / Mount Holly](https://carejobs.now/jobs/virtua-health/mri-technologist-full-time-12-hour-shifts-mount-holly?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Holly Township, NJ |  | Dec 17 |
 | RadNet | [MRI Technologist](https://carejobs.now/jobs/radnet/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hackensack, Jersey City and 3 more, NJ | $25-$60/hr | Dec 16 |
 | Hackensack Meridian Health | [MRI Technologist - Per Diem](https://carejobs.now/jobs/hackensack-meridian-health/mri-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Neptune Township, Old Bridge Township and 5 more, NJ | $43.82-$46.64/hr | Dec 16 |
 | Inspira Health | [FT MRI Technologist 25K SIGN ON BONUS, Dayshift, Mannington and Mullica HIll](https://carejobs.now/jobs/inspira-health/ft-mri-technologist-25k-sign-on-bonus-dayshift-mannington-and-mullica-hill?utm_source=github&utm_medium=imaging-lab-jobs-list) | Salem, NJ | $39.22-$54.92/hr | Dec 15 |
@@ -96,11 +95,12 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (392), [MRI techn
 | Virtua Health | [MRI Technologist Per Diem / Mount Holly & Willingboro](https://carejobs.now/jobs/virtua-health/mri-technologist-per-diem-mount-holly-willingboro?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Holly Township, NJ |  | Oct 31 |
 | Ansible Government Solutions | [MRI Technologist (MR)](https://carejobs.now/jobs/ansible-government-solutions/mri-technologist-mr?utm_source=github&utm_medium=imaging-lab-jobs-list) | Toms River Township, NJ |  | Oct 29 |
 | Hackensack Meridian Health | [MRI Technologist (Full-Time)](https://carejobs.now/jobs/hackensack-meridian-health/mri-technologist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hackensack and Paramus, NJ | $46.64 Hourly | Oct 29 |
+| Virtua Health | [MRI Technologist Per Diem / Voorhees](https://carejobs.now/jobs/virtua-health/mri-technologist-per-diem-voorhees?utm_source=github&utm_medium=imaging-lab-jobs-list) | Voorhees Township, NJ |  | Oct 28 |
 | St. Luke's University Health Network | [MRI Technologist - FT (Overnight) - Warren Campus](https://carejobs.now/jobs/st-lukes-university-health-network/mri-technologist-ft-overnight-warren-campus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phillipsburg, NJ | $35.35 - $56.56/hour | Oct 22 |
 | Cooper University Health Care | [MRI Technologist - 3rd Shift - 10k Sign On Bonus](https://carejobs.now/jobs/cooper-university-health-care/mri-technologist-3rd-shift-10k-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Camden, NJ | $34.00 - $56.00/hour | Oct 20 |
 | CentraState Healthcare System | [MRI Technologist](https://carejobs.now/jobs/centrastate-healthcare-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Freehold, NJ | $35.00 - $59.50 per hour | Oct 20 |
 | Cooper University Health Care | [MRI Technologist - FT 3rd Shift - 10k SIGN ON BONUS](https://carejobs.now/jobs/cooper-university-health-care/mri-technologist-ft-3rd-shift-10k-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Camden, NJ | $34.00 - $56.00/hour | Oct 19 |
-| Capital Health | [MRI Technologist - Part Time - Hopewell](https://carejobs.now/jobs/capital-health/mri-technologist-part-time-hopewell?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pennington and RMC, NJ | $40.19 - $52.51/hour | Oct 12 |
+| Capital Health | [MRI Technologist - Part Time - Hopewell](https://carejobs.now/jobs/capital-health/mri-technologist-part-time-hopewell?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pennington and RMC, NJ | $40.19 - $52.51/hour | Oct 19 |
 | Valley Health System (New Jersey) | [MRI Tech, MRI, Full Time, Night](https://carejobs.now/jobs/valley-health-system-nj/mri-tech-mri-full-time-night?utm_source=github&utm_medium=imaging-lab-jobs-list) | Paramus, NJ | $47.80 - $59.75/hour | Oct 7 |
 | St. Luke's University Health Network | [MRI Technologist - Per Diem (Evenings) - Warren Campus](https://carejobs.now/jobs/st-lukes-university-health-network/mri-technologist-per-diem-evenings-warren-campus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phillipsburg, NJ | $36.05 - $57.68/hour | Sep 23 |
 | RWJBarnabas Health | [MRI Technician, Per Diem](https://carejobs.now/jobs/rwjbarnabas-health/mri-technician-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Livingston Township, NJ | $59.65-$59.82/hr | Sep 22 |
@@ -111,13 +111,16 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (392), [MRI techn
 
 ## Sonographers
 
-**119 open in New Jersey. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $42.82 and $51.60, with $47.26 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**123 open in New Jersey. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $43.00 and $51.51, with $47.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Metro Vein Centers | [Registered Vascular Technologist](https://carejobs.now/jobs/metro-vein-centers/registered-vascular-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brick Township, Mount Laurel Township and 1 more, NJ |  | Dec 29 |
+| Jefferson Health | [Ultrasound Technologist (Full Time, Days) - Washington Township](https://carejobs.now/jobs/jefferson-health/ultrasound-technologist-full-time-days-washington-township?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gloucester County, NJ |  | Dec 29 |
+| UnitedHealth Group | [Echocardiographer](https://carejobs.now/jobs/unitedhealth-group/echocardiographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | East Rutherford, NJ |  | Dec 29 |
 | Inspira Health | [Echocardiographer - PT DAYSHIFT - Cardiology - Mullica Hill NEW Expansion](https://carejobs.now/jobs/inspira-health/echocardiographer-pt-dayshift-cardiology-mullica-hill-new-expansion?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mullica Hill, NJ | $37.79-$53.96/hr | Dec 28 |
 | ARMStaffing | [Travel Radiology Vascular Tech - Freehold, NJ - $3190 Est. Wkly - Freehold, NJ](https://carejobs.now/jobs/armstaffing/travel-radiology-vascular-tech-freehold-nj-3190-est-wkly-freehold-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Freehold, NJ | $3190/wk | Dec 25 |
-| Metro Vein Centers | [Registered Vascular Technologist](https://carejobs.now/jobs/metro-vein-centers/registered-vascular-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brick Township, Mount Laurel Township and 1 more, NJ |  | Dec 23 |
+| RWJBarnabas Health | [Vascular Technologist](https://carejobs.now/jobs/rwjbarnabas-health/vascular-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Livingston Township, NJ | $61.73/hr | Dec 23 |
 | Valley Health System (New Jersey) | [Sonographer, Gynecology Ridgewood, Full Time, Day](https://carejobs.now/jobs/valley-health-system-nj/sonographer-gynecology-ridgewood-full-time-day?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ridgewood, NJ | $47.80 - $59.75/hour | Dec 23 |
 | Virtua Health | [Ultrasound Tech Per Diem / Voorhees](https://carejobs.now/jobs/virtua-health/ultrasound-tech-per-diem-voorhees?utm_source=github&utm_medium=imaging-lab-jobs-list) | Voorhees Township, NJ |  | Dec 23 |
 | RWJBarnabas Health | [Ultrasound Tech, Per Diem](https://carejobs.now/jobs/rwjbarnabas-health/ultrasound-tech-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Orange Township, NJ | $61.73/hr | Dec 22 |
@@ -126,11 +129,11 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (392), [MRI techn
 | Montclair Breast Center | [Ultrasound Technician - Montclair](https://carejobs.now/jobs/montclair-breast-center/ultrasound-technician-montclair?utm_source=github&utm_medium=imaging-lab-jobs-list) | Montclair Township, NJ |  | Dec 19 |
 | Advantis Medical | [Travel Echo Tech - Voorhees Township, NJ](https://carejobs.now/jobs/advantis-medical/travel-echo-tech-voorhees-township-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Voorhees Township, NJ | $2476/wk | Dec 18 |
 | TRS Healthcare | [Travel Echo/Cardiac Sono Tech - Radiology - Sono/Echo - Voorhees, NJ](https://carejobs.now/jobs/trs-healthcare/travel-echo-cardiac-sono-tech-radiology-sono-echo-voorhees-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Voorhees Township, NJ | $2444.34/wk | Dec 18 |
-| RWJBarnabas Health | [Vascular Technologist](https://carejobs.now/jobs/rwjbarnabas-health/vascular-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Livingston Township, NJ | $61.73/hr | Dec 18 |
 | Ventura MedStaff | [Travel Echo Tech - Voorhees, NJ](https://carejobs.now/jobs/ventura-medstaff/travel-echo-tech-voorhees-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Voorhees Township, NJ | $2585/wk | Dec 18 |
 | Montclair Breast Center | [Ultrasound Technician - Glen Rock](https://carejobs.now/jobs/montclair-breast-center/ultrasound-technician-glen-rock?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glen Rock, NJ |  | Dec 17 |
 | RWJBarnabas Health | [Echocardiographer](https://carejobs.now/jobs/rwjbarnabas-health/echocardiographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Belleville Township, NJ | $61.73/hr | Dec 17 |
 | RadNet | [Ultrasound Technologist](https://carejobs.now/jobs/radnet/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | West New York and Englewood Cliffs, NJ | $24-$65/hr | Dec 16 |
+| Valley Health System (New Jersey) | [Cardiac Sonographer I Contingent Day](https://carejobs.now/jobs/valley-health-system-nj/cardiac-sonographer-i-contingent-day?utm_source=github&utm_medium=imaging-lab-jobs-list) | Paramus, NJ | $39.33 - $49.16/hour | Dec 16 |
 | Cooper University Health Care | [Reg Cardiac Sonographer-PRN](https://carejobs.now/jobs/cooper-university-health-care/reg-cardiac-sonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Camden, NJ | $34.00 - $56.00/hour | Dec 16 |
 | Hackensack Meridian Health | [Echocardiographer - Per Diem](https://carejobs.now/jobs/hackensack-meridian-health/echocardiographer-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edison Township, Red Bank and 1 more, NJ | $38.27 Hourly | Dec 16 |
 | Atlantic Health | [Cardiovascular Ultrasound Tech II, Per Diem Days, 7a - 7p, Atlantic Health, Chilton Medical Center](https://carejobs.now/jobs/atlantic-health/cardiovascular-ultrasound-tech-ii-per-diem-days-7a-7p-atlantic-health-chilton-medical?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pompton Plains, NJ | $43.27/hr | Dec 15 |
@@ -152,16 +155,14 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (392), [MRI techn
 | Ardent Health | [Lead Ultrasound Tech](https://carejobs.now/jobs/ardent-health/lead-ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Westwood, NJ | $35.68-$46.38/hr | Dec 1 |
 | Virtua Health | [Ultrasound Technologist Part-time, Benefits, Evenings / Marlton](https://carejobs.now/jobs/virtua-health/ultrasound-technologist-part-time-benefits-evenings-marlton?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marlton, NJ |  | Dec 1 |
 | RadNet | [Ultrasound Technologist PRN](https://carejobs.now/jobs/radnet/ultrasound-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Turnersville, NJ | $33-$45/hr | Nov 27 |
-| Prime Healthcare | [Ultrasound Technologist - Perinatology](https://carejobs.now/jobs/prime-healthcare/ultrasound-technologist-perinatology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Passaic, NJ |  | Nov 24 |
-| AtlantiCare | [Vascular Technologist - Ambulatory - Full Time](https://carejobs.now/jobs/atlanticare/vascular-technologist-ambulatory-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Jersey | $37.79-$56.72/hr | Nov 24 |
-| University Hospital (Newark) | [Ultrasound Technologist - IMAGING - ULTRA SOUND](https://carejobs.now/jobs/university-hospital-newark/ultrasound-technologist-imaging-ultra-sound?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newark, NJ | $49.76-$51.77/hr | Nov 21 |
 
 ## Medical laboratory scientists
 
-**72 open in New Jersey. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $39.12 and $45.19, with $41.36 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**73 open in New Jersey. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $37.03 and $45.05, with $41.36 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Summit Health and CityMD | [Clinical Lab Scientist - Core Lab](https://carejobs.now/jobs/summit-health-citymd/clinical-lab-scientist-core-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Woodland Park, NJ | $31.59 - $39.52 Hourly | Dec 29 |
 | Atlantic Health | [Lead Medical Laboratory Scientist, Full Time Days, Core Lab, Summit, NJ](https://carejobs.now/jobs/atlantic-health/lead-medical-laboratory-scientist-full-time-days-core-lab-summit-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Summit, NJ | $41.79-$73.56/hr | Dec 28 |
 | Quest Diagnostics | [Medical Laboratory Scientist I](https://carejobs.now/jobs/quest-diagnostics/medical-laboratory-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Clifton, NJ |  | Dec 28 |
 | Labcorp | [Clinical Laboratory Technologist - Hematology - Raritan, NJ](https://carejobs.now/jobs/labcorp/clinical-laboratory-technologist-hematology-raritan-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Raritan, NJ | $25.19 - $39.09 per hour | Dec 25 |
@@ -182,8 +183,8 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (392), [MRI techn
 | Atlantic Health | [Medical Laboratory Scientist, Per Diem Core Lab, Pompton Plains, NJ](https://carejobs.now/jobs/atlantic-health/medical-laboratory-scientist-per-diem-core-lab-pompton-plains-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pompton Plains, NJ | $41.21/hr | Dec 8 |
 | Ardent Health | [Medical Lab Scientist / MLS](https://carejobs.now/jobs/ardent-health/medical-lab-scientist-mls?utm_source=github&utm_medium=imaging-lab-jobs-list) | Westwood, NJ |  | Dec 8 |
 | Atlantic Health | [Medical Laboratory Scientist, Full Time Days, Generalist, Summit NJ](https://carejobs.now/jobs/atlantic-health/medical-laboratory-scientist-full-time-days-generalist-summit-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Summit, NJ | $34.82-$61.26/hr | Dec 7 |
+| Summit Health and CityMD | [Clinical Lab Scientist - Core Lab, Generalist (Per Diem)](https://carejobs.now/jobs/summit-health-citymd/clinical-lab-scientist-core-lab-generalist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Woodland Park, NJ | $31.59 - $39.52 Hourly | Dec 5 |
 | Ardent Health | [Medical Lab Scientist / MLS Micro](https://carejobs.now/jobs/ardent-health/medical-lab-scientist-mls-micro?utm_source=github&utm_medium=imaging-lab-jobs-list) | Montclair Township, NJ | $26.8-$34.84/hr | Dec 4 |
-| Summit Health and CityMD | [Clinical Lab Scientist - Core Lab, Generalist (Per Diem)](https://carejobs.now/jobs/summit-health-citymd/clinical-lab-scientist-core-lab-generalist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Woodland Park, NJ | $31.59 - $39.52 Hourly | Dec 4 |
 | RWJBarnabas Health | [Medical Technologist- Blood Bank](https://carejobs.now/jobs/rwjbarnabas-health/medical-technologist-blood-bank?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rahway and New Brunswick, NJ | $39.52-$52.03/hr | Dec 2 |
 | Capital Health | [Medical Technologist or Medical Lab Tech - Generalist Blood Bank - 3rd Shift (Overnights)](https://carejobs.now/jobs/capital-health/medical-technologist-or-medical-lab-tech-generalist-blood-bank-3rd-shift-overnights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hopewell and RMC, NJ | $31.07 - $40.60/hour | Nov 30 |
 | Prime Healthcare | [Clinical Laboratory Scientist](https://carejobs.now/jobs/prime-healthcare/clinical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dover, NJ |  | Nov 24 |
@@ -201,16 +202,15 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (392), [MRI techn
 | Inspira Health | [Lead, Laboratory Technologist Generalist - Elmer Day shift, 20K SGN ON BONUS](https://carejobs.now/jobs/inspira-health/lead-laboratory-technologist-generalist-elmer-day-shift-20k-sgn-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elmer, NJ | $35.12-$49.41/hr | Oct 13 |
 | Valley Health System (New Jersey) | [Blood Bank Registered Medical Technologist Contingent Night Weekends](https://carejobs.now/jobs/valley-health-system-nj/blood-bank-registered-medical-technologist-contingent-night-weekends?utm_source=github&utm_medium=imaging-lab-jobs-list) | Paramus, NJ | $39.33 - $49.16/hour | Oct 7 |
 | Capital Health | [Blood Bank Medical Technologist/MLT - Hopewell - Per Diem - Day](https://carejobs.now/jobs/capital-health/blood-bank-medical-technologist-mlt-hopewell-per-diem-day?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pennington, NJ | $32.00 - $32.00/hour | Aug 24 |
-| Valley Health System (New Jersey) | [Registered Medical Technologist, Per Diem, Weekend, Night](https://carejobs.now/jobs/valley-health-system-nj/registered-medical-technologist-per-diem-weekend-night?utm_source=github&utm_medium=imaging-lab-jobs-list) | Paramus, NJ | $39.33 - $49.16/hour | Aug 17 |
 
 ## Medical laboratory technicians
 
-**17 open in New Jersey. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $32.57 and $39.00, with $35.12 in the middle. The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**17 open in New Jersey. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $32.57 and $39.00, with $35.12 in the middle. The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Aculabs | [Overnight Laboratory Technician](https://carejobs.now/jobs/aculabs/overnight-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | East Brunswick Township, NJ | $38-$40/hr | Dec 18 |
-| Everleap Fertility | [Andrology Lab Technician](https://carejobs.now/jobs/everleap-fertility/andrology-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Basking Ridge, West Orange Township and 1 more, NJ | $21-$24/hr | Dec 18 |
+| Everleap Fertility | [Andrology Lab Technician](https://carejobs.now/jobs/everleap-fertility/andrology-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Basking Ridge and West Orange Township, NJ | $21-$24/hr | Dec 18 |
 | Cooper University Health Care | [Medical Lab Technician (Cape Regional)](https://carejobs.now/jobs/cooper-university-health-care/medical-lab-technician-cape-regional?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cape May Court House, NJ | $22.64-$42.50/hr | Dec 8 |
 | Virtua Health | [Medical Lab Technician MLT Per Diem, Swing Shift / Willingboro](https://carejobs.now/jobs/virtua-health/medical-lab-technician-mlt-per-diem-swing-shift-willingboro?utm_source=github&utm_medium=imaging-lab-jobs-list) | Willingboro Township, NJ |  | Dec 3 |
 | Atlantic Health | [Medical Laboratory Technician - Per Diem, Days / Evenings - Atlantic Advanced Urgent Care - Clark](https://carejobs.now/jobs/atlantic-health/medical-laboratory-technician-per-diem-days-evenings-atlantic-advanced-urgent-care-clark?utm_source=github&utm_medium=imaging-lab-jobs-list) | Morristown, NJ | $30.21-$49.87/hr | Dec 2 |
@@ -219,31 +219,29 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (392), [MRI techn
 | Centers Laboratory | [Lab Technician](https://carejobs.now/jobs/centers-laboratory/lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hanover Township, NJ |  | Oct 29 |
 | Jefferson Health | [Generalist Medical Lab Technician/Scientist (Per Diem, Evenings) - Washington Twp](https://carejobs.now/jobs/jefferson-health/generalist-medical-lab-technician-scientist-per-diem-evenings-washington-twp?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gloucester County, NJ | $28.96 to $41.27 Hourly | Oct 22 |
 | Capital Health | [Med Lab Technician - Lab Support - Hopewell - Full Time - Day Shift](https://carejobs.now/jobs/capital-health/med-lab-technician-lab-support-hopewell-full-time-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pennington and RMC, NJ | $28.70 - $37.32/hour | Oct 19 |
-| Shore Medical Center | [Technician, Medical Lab](https://carejobs.now/jobs/shore-medical-center/technician-medical-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somers Point, NJ |  | Oct 13 |
+| Shore Medical Center | [Technician, Medical Lab](https://carejobs.now/jobs/shore-medical-center/technician-medical-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somers Point, NJ |  | Oct 6 |
 | Hunterdon Health Care System | [Medical Lab Technician Per Diem](https://carejobs.now/jobs/hunterdon-health-care-system/medical-lab-technician-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Flemington, NJ | $37.00 Hourly | Sep 22 |
 | Virtua Health | [Medical Technician MLT Part-time, Benefits, Evenings / Willingboro](https://carejobs.now/jobs/virtua-health/medical-technician-mlt-part-time-benefits-evenings-willingboro?utm_source=github&utm_medium=imaging-lab-jobs-list) | Willingboro Township, NJ |  | Aug 3 |
 | Aculabs | [Laboratory Technician](https://carejobs.now/jobs/aculabs/laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | East Brunswick Township, NJ | $22-$25/hr | Jul 21 |
 
 ## Phlebotomists
 
-**130 open in New Jersey. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.88 and $23.50, with $21.38 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**128 open in New Jersey. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.88 and $23.50, with $21.38 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Aculabs | [Mobile Phlebotomist](https://carejobs.now/jobs/aculabs/mobile-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sparta Township, Hamilton Township and 5 more, NJ | $16.13-$24/hr | Dec 28 |
-| Quest Diagnostics | [Phlebotomist I](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hammonton, NJ |  | Dec 28 |
-| Quest Diagnostics | [Phlebotomist I Part-Time](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glassboro, Paterson and 1 more, NJ | $20-$25.70/hr | Dec 28 |
-| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Westwood, Wall Township and 13 more, NJ |  | Dec 28 |
+| Quest Diagnostics | [Phlebotomist II Part-Time](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | West New York, Hoboken and 9 more, NJ | $20-$27.65/hr | Dec 29 |
+| Aculabs | [Mobile Phlebotomist](https://carejobs.now/jobs/aculabs/mobile-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sparta Township, Hamilton Township and 3 more, NJ | $16.13-$24/hr | Dec 28 |
+| Quest Diagnostics | [Phlebotomist II Territory](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-territory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Englewood and Summit, NJ |  | Dec 28 |
 | RWJBarnabas Health | [Phlebotomist](https://carejobs.now/jobs/rwjbarnabas-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Livingston Township, Rahway and 2 more, NJ | $19.60-$24.55/hr | Dec 28 |
-| Virtua Health | [Phlebotomist Full-time Evenings / Voorhees](https://carejobs.now/jobs/virtua-health/phlebotomist-full-time-evenings-voorhees?utm_source=github&utm_medium=imaging-lab-jobs-list) | Voorhees Township, NJ |  | Dec 28 |
 | Labcorp | [Phlebotomist Float - Hackettstown, NJ](https://carejobs.now/jobs/labcorp/phlebotomist-float-hackettstown-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hackettstown, NJ |  | Dec 25 |
 | Labcorp | [Phlebotomist - Lakewood, NJ](https://carejobs.now/jobs/labcorp/phlebotomist-lakewood-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lakewood Township, NJ | $17.75 - $24.00 per hour | Dec 25 |
-| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pennsauken Township, NJ |  | Dec 24 |
 | Labcorp | [Phlebotomist - Livingston, NJ](https://carejobs.now/jobs/labcorp/phlebotomist-livingston-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Livingston Township, NJ | $17.75 - $25.00/hour | Dec 24 |
 | Princeton Medical Group | [Phlebotomist - Princeton, NJ](https://carejobs.now/jobs/princeton-medical-group/phlebotomist-princeton-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Princeton, NJ | $22-$25/hr | Dec 24 |
-| Summit Health and CityMD | [Phlebotomist](https://carejobs.now/jobs/summit-health-citymd/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Clifton and Berkeley Heights Township, NJ | $17.60-$24.42/hr | Dec 24 |
+| Summit Health and CityMD | [Phlebotomist](https://carejobs.now/jobs/summit-health-citymd/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Clifton and Berkeley Heights Township, NJ | $19.28-$24.42/hr | Dec 24 |
 | Virtua Health | [Phlebotomist Part-time, Benefits, Days / Willingboro](https://carejobs.now/jobs/virtua-health/phlebotomist-part-time-benefits-days-willingboro?utm_source=github&utm_medium=imaging-lab-jobs-list) | Willingboro Township, NJ |  | Dec 24 |
 | DocGo | [Mobile Phlebotomist](https://carejobs.now/jobs/docgo/mobile-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newark, Atlantic City and 6 more, NJ | $20-$32/hr | Dec 23 |
+| Quest Diagnostics | [Phlebotomist III Territory](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-iii-territory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brick Township, NJ | $21.80-$29.70/hr | Dec 23 |
 | Sonic Healthcare USA | [Phlebotomist](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nutley Township, NJ |  | Dec 23 |
 | Atlantic Health | [Phlebotomist, Per Diem Days, Pre-Admission Test/ Screening, Summit, NJ](https://carejobs.now/jobs/atlantic-health/phlebotomist-per-diem-days-pre-admission-test-screening-summit-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Summit, NJ | $24/hr | Dec 22 |
 | Hudson Regional Health | [Clerk Phlebotomist](https://carejobs.now/jobs/hudson-regional-health/clerk-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hoboken and Bayonne, NJ |  | Dec 22 |
@@ -261,6 +259,8 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (392), [MRI techn
 | Valley Health System (New Jersey) | [Tech Assistant III Phlebotomist, Hematology / Oncology, Full Time, Day](https://carejobs.now/jobs/valley-health-system-nj/tech-assistant-iii-phlebotomist-hematology-oncology-full-time-day?utm_source=github&utm_medium=imaging-lab-jobs-list) | Paramus, NJ | $21.90 - $27.37/hour | Dec 8 |
 | Everleap Fertility | [Full-time Float Phlebotomist](https://carejobs.now/jobs/everleap-fertility/full-time-float-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Eatontown, NJ | $23-$25/hr | Dec 7 |
 | Summit Health and CityMD | [Phlebotomist - Urology](https://carejobs.now/jobs/summit-health-citymd/phlebotomist-urology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Paramus and Rahway, NJ | $19.95 - $24.42 Hourly | Dec 3 |
+| Summit Health and CityMD | [Phlebotomist - Outpatient Lab](https://carejobs.now/jobs/summit-health-citymd/phlebotomist-outpatient-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Providence and Westfield, NJ | $17.60-$24.42/hr | Nov 25 |
+| Virtua Health | [Phlebotomist Full-time Days / Outreach Service Centers - Mount Holly](https://carejobs.now/jobs/virtua-health/phlebotomist-full-time-days-outreach-service-centers-mount-holly?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Holly Township, NJ |  | Nov 23 |
 | Aculabs | [Mobile Phlebotomist - STATS](https://carejobs.now/jobs/aculabs/mobile-phlebotomist-stats?utm_source=github&utm_medium=imaging-lab-jobs-list) | Trenton, Lakewood Township and 2 more, NJ | $18-$24/hr | Nov 20 |
 | Cooper University Health Care | [Phlebotomy Technician](https://carejobs.now/jobs/cooper-university-health-care/phlebotomy-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Camden, NJ | $18.00 - $29.00/hour | Nov 20 |
 | Getlabs | [Mobile Phlebotomist - Part Time](https://carejobs.now/jobs/getlabs/mobile-phlebotomist-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hammonton, NJ | $20-$26/hr | Nov 20 |
@@ -268,6 +268,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (392), [MRI techn
 | Atlantic Health | [Phlebotomist, Per Diem Days, Outreach, Northern NJ](https://carejobs.now/jobs/atlantic-health/phlebotomist-per-diem-days-outreach-northern-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Morristown, NJ | $24/hr | Nov 9 |
 | Atlantic Health | [Phlebotomist, Full Time Days, Float, Outreach, NJ](https://carejobs.now/jobs/atlantic-health/phlebotomist-full-time-days-float-outreach-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Morristown, NJ | $20.97-$34.64/hr | Nov 9 |
 | Centers Laboratory | [Phlebotomist- Galloway](https://carejobs.now/jobs/centers-laboratory/phlebotomist-galloway?utm_source=github&utm_medium=imaging-lab-jobs-list) | Absecon, NJ |  | Nov 7 |
+| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pennsauken Township, NJ |  | Nov 6 |
 | Everleap Fertility | [Weekend Phlebotomist](https://carejobs.now/jobs/everleap-fertility/weekend-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Basking Ridge, NJ | $20-$24/hr | Nov 5 |
-| BioReference Health | [Phlebotomist (Temporary)](https://carejobs.now/jobs/bioreference-health/phlebotomist-temporary?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maplewood Township and Closter, NJ |  | Nov 5 |
 

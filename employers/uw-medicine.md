@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at UW Medicine, with the pay each
 
 # UW Medicine: imaging and laboratory jobs (2027)
 
-**9 open imaging and laboratory jobs at UW Medicine on this list. Updated Dec 29, 2026.** [UW Medicine on CareJobs.Now](https://carejobs.now/employers/uw-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**9 open imaging and laboratory jobs at UW Medicine on this list. Updated Dec 30, 2026.** [UW Medicine on CareJobs.Now](https://carejobs.now/employers/uw-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -20,5 +20,5 @@ description: "Open imaging and laboratory jobs at UW Medicine, with the pay each
 | [Phlebotomist - Harborview Medical Center](https://carejobs.now/jobs/uw-medicine/phlebotomist-harborview-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $34.23 hourly | Dec 22 |
 | [Medical Laboratory Scientist Lead, UW Medical Center-Montlake Genetics and Solid Tumors Laboratory](https://carejobs.now/jobs/uw-medicine/medical-laboratory-scientist-lead-uw-medical-center-montlake-genetics-and-solid-tumors?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $65.23 hourly | Dec 17 |
 | [Diagnostic Medical Sonographer Specialist](https://carejobs.now/jobs/uw-medicine/diagnostic-medical-sonographer-specialist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $82.18 hourly | Dec 16 |
-| [Diagnostic Medical Sonographer Specialist (Per Diem)](https://carejobs.now/jobs/uw-medicine/diagnostic-medical-sonographer-specialist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $82.18 hourly | Dec 2 |
+| [Diagnostic Medical Sonographer Specialist (Per Diem)](https://carejobs.now/jobs/uw-medicine/diagnostic-medical-sonographer-specialist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $82.18 hourly | Dec 3 |
 | [Radiology Imaging Tech - MRI (90%, Weekend, Nights)](https://carejobs.now/jobs/uw-medicine/radiology-imaging-tech-mri-90-weekend-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $80.56 hourly | Dec 2 |

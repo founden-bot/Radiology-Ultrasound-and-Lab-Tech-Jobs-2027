@@ -1,19 +1,20 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Towson, MD (2027)"
-description: "7 open imaging and laboratory jobs in Towson, Maryland, with the pay each posting states. Updated every day."
+description: "8 open imaging and laboratory jobs in Towson, Maryland, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Towson, MD (2027)
 
-**7 open imaging and laboratory jobs in Towson, MD, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Maryland: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**8 open imaging and laboratory jobs in Towson, MD, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Maryland: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Maryland](../states/maryland.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
+| Advantis Medical | [Travel Ultrasound Tech - Towson, MD](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-towson-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1572/wk | Dec 30 |
+| Ventura MedStaff | [Travel Ultrasound - Towson, MD](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-towson-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2293/wk | Dec 30 |
 | BioLife Plasma Services | [Plasma Center Technician / Entry Level Phlebotomist](https://carejobs.now/jobs/biolife-plasma-services/plasma-center-technician-entry-level-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $16-$21/hr | Dec 23 |
 | Natera | [Sr Phlebotomist PRN - Towson, MD](https://carejobs.now/jobs/natera/sr-phlebotomist-prn-towson-md?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 22 |
 | RadNet | [Mammography Technologist](https://carejobs.now/jobs/radnet/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $26-$80/hr | Dec 16 |

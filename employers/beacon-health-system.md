@@ -5,14 +5,15 @@ description: "Open imaging and laboratory jobs at Beacon Health System, with the
 
 # Beacon Health System: imaging and laboratory jobs (2027)
 
-**11 open imaging and laboratory jobs at Beacon Health System on this list. Updated Dec 29, 2026.** [Beacon Health System on CareJobs.Now](https://carejobs.now/employers/beacon-health-system?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**12 open imaging and laboratory jobs at Beacon Health System on this list. Updated Dec 30, 2026.** [Beacon Health System on CareJobs.Now](https://carejobs.now/employers/beacon-health-system?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Medical Laboratory Tech (MHO)](https://carejobs.now/jobs/beacon-health-system/medical-laboratory-tech-mho?utm_source=github&utm_medium=imaging-lab-jobs-list) | South Bend, IN |  | Dec 29 |
 | [Ultrasound Technologist KAL](https://carejobs.now/jobs/beacon-health-system/ultrasound-technologist-kal?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kalamazoo, MI |  | Dec 17 |
 | [MRI Technologist KAL](https://carejobs.now/jobs/beacon-health-system/mri-technologist-kal?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kalamazoo, MI |  | Dec 16 |
 | [Medical Lab Technician, LaPorte Lab, Full-time Evenings](https://carejobs.now/jobs/beacon-health-system/medical-lab-technician-laporte-lab-full-time-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | La Porte, IN |  | Dec 11 |

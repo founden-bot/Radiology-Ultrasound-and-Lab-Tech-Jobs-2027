@@ -5,14 +5,16 @@ description: "Open imaging and laboratory jobs at OU Health, with the pay each p
 
 # OU Health: imaging and laboratory jobs (2027)
 
-**11 open imaging and laboratory jobs at OU Health on this list. Updated Dec 29, 2026.** [OU Health on CareJobs.Now](https://carejobs.now/employers/ou-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**13 open imaging and laboratory jobs at OU Health on this list. Updated Dec 30, 2026.** [OU Health on CareJobs.Now](https://carejobs.now/employers/ou-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Pediatric CT Technologist - PRN - Oklahoma Children's Hospital](https://carejobs.now/jobs/ou-health/pediatric-ct-technologist-prn-oklahoma-children-s-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 29 |
+| [Radiographer PRN - Oklahoma Children's Hospital](https://carejobs.now/jobs/ou-health/radiographer-prn-oklahoma-children-s-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 29 |
 | [MRI Technologist - PRN - University of Oklahoma Medical Center](https://carejobs.now/jobs/ou-health/mri-technologist-prn-university-of-oklahoma-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 23 |
 | [Ambulatory MRI Technologist - Full Time - Days](https://carejobs.now/jobs/ou-health/ambulatory-mri-technologist-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 21 |
 | [Clinical Laboratory Scientist - Core Pathology](https://carejobs.now/jobs/ou-health/clinical-laboratory-scientist-core-pathology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 17 |

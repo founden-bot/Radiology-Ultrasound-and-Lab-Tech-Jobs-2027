@@ -1,31 +1,28 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Louisville, KY (2027)"
-description: "52 open imaging and laboratory jobs in Louisville, Kentucky, with the pay each posting states. Updated every day."
+description: "51 open imaging and laboratory jobs in Louisville, Kentucky, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Louisville, KY (2027)
 
-**52 open imaging and laboratory jobs in Louisville, KY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Kentucky: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**51 open imaging and laboratory jobs in Louisville, KY, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Kentucky: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Kentucky](../states/kentucky.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | American Health Associates | [Phlebotomist](https://carejobs.now/jobs/american-health-associates/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
-| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
+| Baptist Health (Kentucky) | [Rad Tech/ Medical Assistant](https://carejobs.now/jobs/baptist-health-kentucky/rad-tech-medical-assistant?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | SimonMed Imaging | [Ultrasound Technologist](https://carejobs.now/jobs/simonmed-imaging/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | UofL Health | [CT Technologist, UofL Hospital, Part Time, 10a-6:30p - Louisville, KY](https://carejobs.now/jobs/uofl-health/ct-technologist-uofl-hospital-part-time-10a-6-30p-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | UofL Health | [Mammography Technologist, Medical Center East, 7:30a-4p - Louisville, KY](https://carejobs.now/jobs/uofl-health/mammography-technologist-medical-center-east-7-30a-4p-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
-| UofL Health | [Sonographer, Mary and Elizabeth Hospital, Weekend, 6:30p-7a - Louisville, KY](https://carejobs.now/jobs/uofl-health/sonographer-mary-and-elizabeth-hospital-weekend-6-30p-7a-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
-| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 24 |
 | UofL Health | [MRI Tech, Internal Agency, Days - Louisville, KY](https://carejobs.now/jobs/uofl-health/mri-tech-internal-agency-days-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 24 |
 | UofL Health | [MRI Tech, Internal Agency, Nights - Louisville, KY](https://carejobs.now/jobs/uofl-health/mri-tech-internal-agency-nights-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 24 |
 | All-Stat Portable | [Radiologic Technologist](https://carejobs.now/jobs/all-stat-portable/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 23 |
 | American Health Associates | [Medical Laboratory Technician (MLT)](https://carejobs.now/jobs/american-health-associates/medical-laboratory-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 23 |
 | Baptist Health (Kentucky) | [Maternal Fetal Clinic PRN Ultrasonographer](https://carejobs.now/jobs/baptist-health-kentucky/maternal-fetal-clinic-prn-ultrasonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 22 |
-| TRS Healthcare | [Travel Interventional Rad Tech - Radiology - Vascular Interventional - Louisville, KY](https://carejobs.now/jobs/trs-healthcare/travel-interventional-rad-tech-radiology-vascular-interventional-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | $3323.46/wk | Dec 22 |
 | UofL Health | [Phlebotomist, UofL Hospital, Lab, 11a-7:30p - Louisville, KY](https://carejobs.now/jobs/uofl-health/phlebotomist-uofl-hospital-lab-11a-7-30p-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 22 |
 | UofL Health | [Medical Lab Technician, Mary and Elizabeth Hospital, Part-time, 5a-130p - Louisville, KY](https://carejobs.now/jobs/uofl-health/medical-lab-technician-mary-and-elizabeth-hospital-part-time-5a-130p-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 21 |
 | UofL Health | [Medical Lab Technician, Medical Center Southwest, Part-time, Varied Hours - Louisville, KY](https://carejobs.now/jobs/uofl-health/medical-lab-technician-medical-center-southwest-part-time-varied-hours-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 21 |
@@ -49,6 +46,7 @@ description: "52 open imaging and laboratory jobs in Louisville, Kentucky, with 
 | ScionHealth | [CT/X-Ray Tech Days with Sign-on Bonus](https://carejobs.now/jobs/scionhealth/ct-x-ray-tech-days-with-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 8 |
 | Baptist Health (Kentucky) | [Medical Laboratory Scientist Full Time Days](https://carejobs.now/jobs/baptist-health-kentucky/medical-laboratory-scientist-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 7 |
 | Heartland Imaging | [PRN Sonographer (Outpatient)](https://carejobs.now/jobs/heartland-imaging/prn-sonographer-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 7 |
+| UofL Health | [Ultrasonographer, Surgery, 8a-4:30p - Louisville, KY](https://carejobs.now/jobs/uofl-health/ultrasonographer-surgery-8a-4-30p-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 7 |
 | Baptist Health (Kentucky) | [Glenmary Freestanding ED/UC - Medical Laboratory Technician PT Nights](https://carejobs.now/jobs/baptist-health-kentucky/glenmary-freestanding-ed-uc-medical-laboratory-technician-pt-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 4 |
 | Labcorp | [Phlebotomist - Louisville, KY](https://carejobs.now/jobs/labcorp/phlebotomist-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 4 |
 | Norton Healthcare | [Medical Laboratory Technician or Medical Laboratory Scientist, Microbiology, 8p-6:30a](https://carejobs.now/jobs/norton-healthcare/medical-laboratory-technician-or-medical-laboratory-scientist-microbiology-8p-6-30a?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 4 |
@@ -57,6 +55,7 @@ description: "52 open imaging and laboratory jobs in Louisville, Kentucky, with 
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Louisville, KY](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2561.04/wk | Nov 30 |
 | Biodesix | [Mobile Phlebotomy (Contract)](https://carejobs.now/jobs/biodesix/mobile-phlebotomy-contract?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 19 |
 | Visionworks | [Lab Technician](https://carejobs.now/jobs/visionworks/lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | $10.64 - 14.10/hr | Nov 11 |
+| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 6 |
 | Norton Healthcare | [Non-Invasive Vascular Technologist PRN, As Needed, 11p-7a](https://carejobs.now/jobs/norton-healthcare/non-invasive-vascular-technologist-prn-as-needed-11p-7a?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 4 |
 | Heartland Imaging | [MRI Technologist ($10,000 Sign-On Bonus)](https://carejobs.now/jobs/heartland-imaging/mri-technologist-10-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 2 |
 | Kentucky Blood Center | [Phlebotomist-Middletown Donor Center (Shelbyville Rd)](https://carejobs.now/jobs/kentucky-blood-center/phlebotomist-middletown-donor-center-shelbyville-rd?utm_source=github&utm_medium=imaging-lab-jobs-list) | $17.00 to $19.00 per hour | Nov 2 |

@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at GoHealth Urgent Care, with the
 
 # GoHealth Urgent Care: imaging and laboratory jobs (2027)
 
-**10 open imaging and laboratory jobs at GoHealth Urgent Care on this list. Updated Dec 29, 2026.** [GoHealth Urgent Care on CareJobs.Now](https://carejobs.now/employers/gohealth-urgent-care?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**10 open imaging and laboratory jobs at GoHealth Urgent Care on this list. Updated Dec 30, 2026.** [GoHealth Urgent Care on CareJobs.Now](https://carejobs.now/employers/gohealth-urgent-care?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -22,4 +22,4 @@ description: "Open imaging and laboratory jobs at GoHealth Urgent Care, with the
 | [Radiologic Technologist Sign on Bonus $7500](https://carejobs.now/jobs/gohealth-urgent-care/radiologic-technologist-sign-on-bonus-7500?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilmington, Greenville and 1 more, DE | $29.50-$44/hr | Dec 8 |
 | [Radiologic Technologist - $7500 Sign On Bonus](https://carejobs.now/jobs/gohealth-urgent-care/radiologic-technologist-7500-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Smyrna, DE | $29.50-$44/hr | Nov 30 |
 | [Radiologic Technologist](https://carejobs.now/jobs/gohealth-urgent-care/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newark, Dover and 6 more, DE |  | Nov 27 |
-| [Radiologic Technologist Per Diem](https://carejobs.now/jobs/gohealth-urgent-care/radiologic-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fayetteville, Clarksburg and 1 more, WV | $26-$42/hr | Nov 25 |
+| [Radiologic Technologist Part Time](https://carejobs.now/jobs/gohealth-urgent-care/radiologic-technologist-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston and Weirton, WV |  | Nov 25 |

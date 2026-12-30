@@ -5,15 +5,15 @@ description: "12 open imaging and laboratory jobs in Morrisville, Vermont, with 
 
 # Radiology, Ultrasound and Lab Tech Jobs in Morrisville, VT (2027)
 
-**12 open imaging and laboratory jobs in Morrisville, VT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Vermont: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/vermont?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/vermont?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/vermont?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/vermont?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/vermont?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**12 open imaging and laboratory jobs in Morrisville, VT, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Vermont: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/vermont?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/vermont?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/vermont?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/vermont?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/vermont?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Vermont](../states/vermont.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Quest Diagnostics | [Phlebotomist I](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
+| Quest Diagnostics | [Phlebotomist I](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 19 |
 | Copley Hospital | [MRI Technologist - Offering sign-on bonuses up to $10,000!](https://carejobs.now/jobs/copley-hospital/mri-technologist-offering-sign-on-bonuses-up-to-10-000?utm_source=github&utm_medium=imaging-lab-jobs-list) | $39-44/hour | Dec 12 |
 | ARMStaffing | [Travel Radiology Ultrasound - Sonographer - Morrisville, VT - $2323 Est. Wkly - Morrisville, VT](https://carejobs.now/jobs/armstaffing/travel-radiology-ultrasound-sonographer-morrisville-vt-2323-est-wkly-morrisville-vt?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2323.8/wk | Dec 10 |
 | TRS Healthcare | [Travel Sono/US Tech - Radiology - Morrisville, VT](https://carejobs.now/jobs/trs-healthcare/travel-sono-us-tech-radiology-morrisville-vt?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2433.96/wk | Dec 9 |

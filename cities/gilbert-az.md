@@ -1,21 +1,20 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Gilbert, AZ (2027)"
-description: "14 open imaging and laboratory jobs in Gilbert, Arizona, with the pay each posting states. Updated every day."
+description: "13 open imaging and laboratory jobs in Gilbert, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Gilbert, AZ (2027)
 
-**14 open imaging and laboratory jobs in Gilbert, AZ, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Arizona: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**13 open imaging and laboratory jobs in Gilbert, AZ, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Arizona: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Arizona](../states/arizona.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
+| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | Advantis Medical | [Travel CT Tech - Gilbert, AZ](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-gilbert-az?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2672/wk | Dec 25 |
-| Ventura MedStaff | [Travel CT Tech - Gilbert, AZ](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-gilbert-az?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2700/wk | Dec 25 |
 | Nutex Health | [Ultrasound Technician](https://carejobs.now/jobs/nutex-health/ultrasound-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 22 |
 | Nutex Health | [Ultrasound Technologist](https://carejobs.now/jobs/nutex-health/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 21 |
 | CommonSpirit Health | [CT Technologist](https://carejobs.now/jobs/commonspirit-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 16 |

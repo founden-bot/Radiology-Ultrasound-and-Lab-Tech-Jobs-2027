@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at Fairfax Radiology Centers (FRC
 
 # Fairfax Radiology Centers (FRC): imaging and laboratory jobs (2027)
 
-**5 open imaging and laboratory jobs at Fairfax Radiology Centers (FRC) on this list. Updated Dec 29, 2026.** [Fairfax Radiology Centers (FRC) on CareJobs.Now](https://carejobs.now/employers/fairfax-radiology-centers-frc?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**5 open imaging and laboratory jobs at Fairfax Radiology Centers (FRC) on this list. Updated Dec 30, 2026.** [Fairfax Radiology Centers (FRC) on CareJobs.Now](https://carejobs.now/employers/fairfax-radiology-centers-frc?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 

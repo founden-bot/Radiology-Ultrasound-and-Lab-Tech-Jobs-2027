@@ -1,19 +1,18 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Fayetteville, NC (2027)"
-description: "12 open imaging and laboratory jobs in Fayetteville, North Carolina, with the pay each posting states. Updated every day."
+description: "11 open imaging and laboratory jobs in Fayetteville, North Carolina, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Fayetteville, NC (2027)
 
-**12 open imaging and laboratory jobs in Fayetteville, NC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in North Carolina: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**11 open imaging and laboratory jobs in Fayetteville, NC, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in North Carolina: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in North Carolina](../states/north-carolina.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| CVS Health | [Medical Assistant/Phlebotomist](https://carejobs.now/jobs/cvs-health/medical-assistant-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $18.50-$38.82/hr | Dec 28 |
 | Cape Fear Valley Health | [Phlebotomist Certified](https://carejobs.now/jobs/cape-fear-valley-health/phlebotomist-certified?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 21 |
 | Cape Fear Valley Health | [X-Ray Technologist-Full-Time Weekends](https://carejobs.now/jobs/cape-fear-valley-health/x-ray-technologist-full-time-weekends?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 21 |
 | Cape Fear Valley Health | [X-Ray Technologist-Per Diem Variable](https://carejobs.now/jobs/cape-fear-valley-health/x-ray-technologist-per-diem-variable?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 21 |

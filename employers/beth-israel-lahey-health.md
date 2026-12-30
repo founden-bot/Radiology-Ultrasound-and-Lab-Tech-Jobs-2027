@@ -5,20 +5,20 @@ description: "Open imaging and laboratory jobs at Beth Israel Lahey Health, with
 
 # Beth Israel Lahey Health: imaging and laboratory jobs (2027)
 
-**29 open imaging and laboratory jobs at Beth Israel Lahey Health on this list. Updated Dec 29, 2026.** [Beth Israel Lahey Health on CareJobs.Now](https://carejobs.now/employers/beth-israel-lahey-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**29 open imaging and laboratory jobs at Beth Israel Lahey Health on this list. Updated Dec 30, 2026.** [Beth Israel Lahey Health on CareJobs.Now](https://carejobs.now/employers/beth-israel-lahey-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Phlebotomist, FT 40 Hours](https://carejobs.now/jobs/beth-israel-lahey-health/phlebotomist-ft-40-hours?utm_source=github&utm_medium=imaging-lab-jobs-list) | Burlington, MA | $21.00 - $28.26/hour | Dec 29 |
 | [Genomic Medical Laboratory Scientist II](https://carejobs.now/jobs/beth-israel-lahey-health/genomic-medical-laboratory-scientist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $39.59 - $53.28/hour | Dec 28 |
 | [MRI Technologist](https://carejobs.now/jobs/beth-israel-lahey-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cambridge, Burlington and 1 more, MA | $48-$72.81/hr | Dec 28 |
 | [Medical Laboratory Scientist II/HematologyDays/32hrs](https://carejobs.now/jobs/beth-israel-lahey-health/medical-laboratory-scientist-ii-hematologydays-32hrs?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $39.59 - $53.28/hour | Dec 28 |
 | [Phlebotomist Per Diem (M-F, Days) - Belmont](https://carejobs.now/jobs/beth-israel-lahey-health/phlebotomist-per-diem-m-f-days-belmont?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cambridge, MA | $22.00 - $29.61/hour | Dec 28 |
 | [Phlebotomist Per Diem / M-F Days / Cambridge](https://carejobs.now/jobs/beth-israel-lahey-health/phlebotomist-per-diem-m-f-days-cambridge?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cambridge, MA | $22.00 - $29.61/hour | Dec 28 |
-| [Phlebotomist Per Diem / M-F Days / Canton](https://carejobs.now/jobs/beth-israel-lahey-health/phlebotomist-per-diem-m-f-days-canton?utm_source=github&utm_medium=imaging-lab-jobs-list) | Canton, MA | $22.00 - $29.61/hour | Dec 28 |
 | [Vascular Technologist III](https://carejobs.now/jobs/beth-israel-lahey-health/vascular-technologist-iii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $51.45 - $76.45/hour | Dec 28 |
 | [Vascular Technologist III - Per Diem](https://carejobs.now/jobs/beth-israel-lahey-health/vascular-technologist-iii-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $51.45 - $76.45/hour | Dec 28 |
 | [Breast Sonographer](https://carejobs.now/jobs/beth-israel-lahey-health/breast-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plymouth, MA | $45.50 - $71.65/hour | Dec 24 |
@@ -40,5 +40,5 @@ description: "Open imaging and laboratory jobs at Beth Israel Lahey Health, with
 | [MT/MLT 32/E/D](https://carejobs.now/jobs/beth-israel-lahey-health/mt-mlt-32-e-d?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plymouth, MA | $32.35 - $50.07/hour | Nov 5 |
 | [Medical Laboratory Technologist (MT) / Full-Time, 40 Hours/Week / Evening Shift (2:00 PM - 10:30 PM)](https://carejobs.now/jobs/beth-israel-lahey-health/medical-laboratory-technologist-mt-full-time-40-hours-week-evening-shift-2-00-pm-10-30-pm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Exeter, NH | $38.52 - $51.84/hour | Oct 21 |
 | [Medical Laboratory Technologist, Microbiology – Part-Time Days (Potential Hematology/Chemistry Coverage)](https://carejobs.now/jobs/beth-israel-lahey-health/medical-laboratory-technologist-microbiology-part-time-days-potential-hematology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Exeter, NH | $38.52 - $51.84/hour | Oct 20 |
-| [CT Technologist - Exeter Hospital](https://carejobs.now/jobs/beth-israel-lahey-health/ct-technologist-exeter-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Exeter, NH | $47.00 - $69.84/hour | Oct 10 |
 | [Cardiac Sonographer-Per Diem](https://carejobs.now/jobs/beth-israel-lahey-health/cardiac-sonographer-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Exeter, NH | $45.00 - $66.87/hour | Sep 22 |
+| [Per Diem CT Technologist - Exeter Hospital](https://carejobs.now/jobs/beth-israel-lahey-health/per-diem-ct-technologist-exeter-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Exeter, NH | $47.00 - $69.84/hour | Sep 22 |

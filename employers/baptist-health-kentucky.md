@@ -5,24 +5,23 @@ description: "Open imaging and laboratory jobs at Baptist Health (Kentucky), wit
 
 # Baptist Health (Kentucky): imaging and laboratory jobs (2027)
 
-**21 open imaging and laboratory jobs at Baptist Health (Kentucky) on this list. Updated Dec 29, 2026.** [Baptist Health (Kentucky) on CareJobs.Now](https://carejobs.now/employers/baptist-health-kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**20 open imaging and laboratory jobs at Baptist Health (Kentucky) on this list. Updated Dec 30, 2026.** [Baptist Health (Kentucky) on CareJobs.Now](https://carejobs.now/employers/baptist-health-kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Phlebotomist](https://carejobs.now/jobs/baptist-health-kentucky/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corbin and Lexington, KY |  | Dec 29 |
+| [Rad Tech/ Medical Assistant](https://carejobs.now/jobs/baptist-health-kentucky/rad-tech-medical-assistant?utm_source=github&utm_medium=imaging-lab-jobs-list) | Floyds Knobs, IN |  | Dec 29 |
+| [Radiology Technologist](https://carejobs.now/jobs/baptist-health-kentucky/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY |  | Dec 29 |
 | [PRN CT Tech](https://carejobs.now/jobs/baptist-health-kentucky/prn-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elizabethtown and Brandenburg, KY |  | Dec 23 |
 | [Maternal Fetal Clinic PRN Ultrasonographer](https://carejobs.now/jobs/baptist-health-kentucky/maternal-fetal-clinic-prn-ultrasonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 22 |
 | [Medical Laboratory Technician - Full Time Nights - Glenmary Freestanding ED](https://carejobs.now/jobs/baptist-health-kentucky/medical-laboratory-technician-full-time-nights-glenmary-freestanding-ed?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 18 |
-| [Phlebotomist FT Nights](https://carejobs.now/jobs/baptist-health-kentucky/phlebotomist-ft-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Albany, IN |  | Dec 17 |
 | [Phlebotomist PRN](https://carejobs.now/jobs/baptist-health-kentucky/phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Albany, IN |  | Dec 17 |
-| [PRN Special Procedures Tech](https://carejobs.now/jobs/baptist-health-kentucky/prn-special-procedures-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elizabethtown, KY |  | Dec 16 |
-| [Rad Tech PRN](https://carejobs.now/jobs/baptist-health-kentucky/rad-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elizabethtown and Bardstown, KY |  | Dec 16 |
 | [Phlebotomist Clerk Full Time Days](https://carejobs.now/jobs/baptist-health-kentucky/phlebotomist-clerk-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 14 |
 | [MT/MLT](https://carejobs.now/jobs/baptist-health-kentucky/mt-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corbin, KY |  | Dec 11 |
-| [Phlebotomist](https://carejobs.now/jobs/baptist-health-kentucky/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corbin and Lexington, KY |  | Dec 11 |
 | [Medical Laboratory Scientist](https://carejobs.now/jobs/baptist-health-kentucky/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY |  | Dec 10 |
 | [Medical Laboratory Technologist, PRN](https://carejobs.now/jobs/baptist-health-kentucky/medical-laboratory-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY |  | Dec 10 |
 | [Medical Laboratory Scientist Full Time Days](https://carejobs.now/jobs/baptist-health-kentucky/medical-laboratory-scientist-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 7 |

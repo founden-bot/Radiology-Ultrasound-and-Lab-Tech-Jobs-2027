@@ -1,18 +1,19 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Evansville, IN (2027)"
-description: "12 open imaging and laboratory jobs in Evansville, Indiana, with the pay each posting states. Updated every day."
+description: "13 open imaging and laboratory jobs in Evansville, Indiana, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Evansville, IN (2027)
 
-**12 open imaging and laboratory jobs in Evansville, IN, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Indiana: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**13 open imaging and laboratory jobs in Evansville, IN, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Indiana: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Indiana](../states/indiana.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Ascension | [Radiology Technologist](https://carejobs.now/jobs/ascension/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $27.56-$42.69/hr | Dec 30 |
 | Ascension | [CT Tech](https://carejobs.now/jobs/ascension/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $30.72-$52.27/hr | Dec 28 |
 | Deaconess Health System | [Inpatient Phlebotomy Team Leader- Non-Technical Lab](https://carejobs.now/jobs/deaconess-health-system/inpatient-phlebotomy-team-leader-non-technical-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 24 |
 | Deaconess Health System | [Medical Technologist/MLS](https://carejobs.now/jobs/deaconess-health-system/medical-technologist-mls?utm_source=github&utm_medium=imaging-lab-jobs-list) | $28.71 - $40.19/hour | Dec 24 |

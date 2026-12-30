@@ -5,9 +5,9 @@ description: "5 open imaging and laboratory jobs in Norwich, Connecticut, with t
 
 # Radiology, Ultrasound and Lab Tech Jobs in Norwich, CT (2027)
 
-**5 open imaging and laboratory jobs in Norwich, CT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Connecticut: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**5 open imaging and laboratory jobs in Norwich, CT, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Connecticut: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Connecticut](../states/connecticut.md) · [All imaging and laboratory jobs](../README.md)
 

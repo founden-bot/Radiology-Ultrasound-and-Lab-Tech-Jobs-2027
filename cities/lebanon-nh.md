@@ -1,18 +1,19 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Lebanon, NH (2027)"
-description: "24 open imaging and laboratory jobs in Lebanon, New Hampshire, with the pay each posting states. Updated every day."
+description: "25 open imaging and laboratory jobs in Lebanon, New Hampshire, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Lebanon, NH (2027)
 
-**24 open imaging and laboratory jobs in Lebanon, NH, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in New Hampshire: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**25 open imaging and laboratory jobs in Lebanon, NH, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in New Hampshire: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in New Hampshire](../states/new-hampshire.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Alice Peck Day Memorial Hospital | [Medical Technologist - Laboratory, Nights](https://carejobs.now/jobs/alice-peck-day-memorial-hospital/medical-technologist-laboratory-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | $27.13 - $42.05/hour | Dec 29 |
 | Advantis Medical | [Travel Ultrasound Tech - Lebanon, NH](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-lebanon-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2916/wk | Dec 22 |
 | Cross Country Healthcare | [Travel Ultrasonographer General - Lebanon, NH](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-lebanon-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | $3031/wk | Dec 22 |
 | TRS Healthcare | [Travel Sono/US Tech - Radiology - Lebanon, NH](https://carejobs.now/jobs/trs-healthcare/travel-sono-us-tech-radiology-lebanon-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2924.22/wk | Dec 22 |

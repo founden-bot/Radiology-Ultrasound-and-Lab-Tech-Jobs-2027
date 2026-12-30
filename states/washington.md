@@ -1,38 +1,41 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Washington (2027)"
-description: "530 open imaging and laboratory jobs in Washington, at Cross Country Healthcare, MultiCare Health System, Providence and others, with the pay each posting states. Updated every day."
+description: "525 open imaging and laboratory jobs in Washington, at Cross Country Healthcare, MultiCare Health System, Providence and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Washington (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Seattle](../cities/seattle-wa.md) (35), [Olympia](../cities/olympia-wa.md) (23), [Tacoma](../cities/tacoma-wa.md) (19), [Vancouver](../cities/vancouver-wa.md) (13), [Spokane](../cities/spokane-wa.md) (11), [Bellevue](../cities/bellevue-wa.md) (9), [Everett](../cities/everett-wa.md) (9), [Centralia](../cities/centralia-wa.md) (6), [Coupeville](../cities/coupeville-wa.md) (5), [Kirkland](../cities/kirkland-wa.md) (5), [Walla Walla](../cities/walla-walla-wa.md) (5), [Wenatchee](../cities/wenatchee-wa.md) (5)
+By city: [Seattle](../cities/seattle-wa.md) (36), [Olympia](../cities/olympia-wa.md) (23), [Tacoma](../cities/tacoma-wa.md) (20), [Vancouver](../cities/vancouver-wa.md) (13), [Spokane](../cities/spokane-wa.md) (11), [Bellevue](../cities/bellevue-wa.md) (9), [Everett](../cities/everett-wa.md) (9), [Walla Walla](../cities/walla-walla-wa.md) (6), [Centralia](../cities/centralia-wa.md) (5), [Coupeville](../cities/coupeville-wa.md) (5), [Kirkland](../cities/kirkland-wa.md) (5), [Wenatchee](../cities/wenatchee-wa.md) (5)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (245), [MRI technologists](#mri-technologists) (59), [Sonographers](#sonographers) (103), [Medical laboratory scientists](#medical-laboratory-scientists) (32), [Medical laboratory technicians](#medical-laboratory-technicians) (20), [Phlebotomists](#phlebotomists) (71)
+Jump to: [Radiologic technologists](#radiologic-technologists) (244), [MRI technologists](#mri-technologists) (56), [Sonographers](#sonographers) (104), [Medical laboratory scientists](#medical-laboratory-scientists) (32), [Medical laboratory technicians](#medical-laboratory-technicians) (21), [Phlebotomists](#phlebotomists) (68)
 
 ## Radiologic technologists
 
-**245 open in Washington. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $50.00 and $63.17, with $54.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/washington?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**244 open in Washington. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $50.00 and $63.06, with $54.05 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/washington?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [CT Technologist](https://carejobs.now/jobs/providence/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Walla Walla, Seattle and 2 more, WA | $40.65-$81.91/hr | Dec 30 |
+| Providence | [Radiology Technologist - Radiology Diagnostic](https://carejobs.now/jobs/providence/radiology-technologist-radiology-diagnostic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Walla Walla, Renton and 1 more, WA | $28.22-$76.50/hr | Dec 30 |
+| Providence | [Radiology Interventional Technologist - Cardiac Catheterization](https://carejobs.now/jobs/providence/radiology-interventional-technologist-cardiac-catheterization?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richland, WA | $40.65-$72.66/hr | Dec 29 |
+| Cross Country Healthcare | [Travel CT Technologist - Covington, WA](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-covington-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Covington, WA | $2960/wk | Dec 29 |
+| Advantis Medical | [Travel X-Ray Tech - Seattle, WA](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-seattle-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $2,026-$2,161/wk | Dec 29 |
 | RAYUS Radiology | [Radiologic Technologist](https://carejobs.now/jobs/rayus-radiology/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kirkland, WA |  | Dec 29 |
 | RAYUS Radiology | [Radiological & Fluoroscopy Technologist](https://carejobs.now/jobs/rayus-radiology/radiological-fluoroscopy-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Federal Way, WA | $35.00 - $50.00/hour | Dec 29 |
-| Providence | [Radiology Technologist](https://carejobs.now/jobs/providence/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Walla Walla, Centralia and 1 more, WA | $29.78-$71.59/hr | Dec 29 |
-| Providence | [CT Technologist - Xray/CT Nights](https://carejobs.now/jobs/providence/ct-technologist-xray-ct-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Centralia, WA | $42.32-$70/hr | Dec 28 |
-| Providence | [CT Technologist](https://carejobs.now/jobs/providence/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, Edmonds and 2 more, WA | $40.65-$81.91/hr | Dec 28 |
+| MultiCare Health System | [CT Technologist - Per Diem](https://carejobs.now/jobs/multicare-health-system/ct-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Auburn, Tacoma and 1 more, WA | $43.25-$72.14/hr | Dec 29 |
+| MultiCare Health System | [Radiology Technologist Registered - Per Diem](https://carejobs.now/jobs/multicare-health-system/radiology-technologist-registered-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Auburn and Tacoma, WA | $37.29-$62.38/hr | Dec 29 |
 | TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Olympia, WA](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-olympia-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olympia, WA | $3050.64/wk | Dec 28 |
-| TRS Healthcare | [Travel Interventional Rad Tech - Radiology - Cardiac Cath Lab - Auburn, WA](https://carejobs.now/jobs/trs-healthcare/travel-interventional-rad-tech-radiology-cardiac-cath-lab-auburn-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Auburn, WA | $3273.72/wk | Dec 28 |
-| Cross Country Healthcare | [Travel CT Technologist - Vancouver, WA](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-vancouver-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vancouver, WA | $2,521-$2,820/wk | Dec 28 |
+| Cross Country Healthcare | [Travel CT Technologist - Vancouver, WA](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-vancouver-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vancouver, WA | $2,812-$2,820/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Interventional Radiology Technologist - Interventional Radiology CL - Auburn, WA](https://carejobs.now/jobs/cross-country-healthcare/travel-interventional-radiology-technologist-interventional-radiology-cl-auburn-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Auburn, WA | $3452/wk | Dec 28 |
 | TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Covington, WA](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-covington-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Covington, WA | $3051/wk | Dec 28 |
+| TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Vancouver, WA](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-vancouver-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vancouver, WA | $2756.4/wk | Dec 28 |
 | MultiCare Health System | [Interventional Cardiovascular Technologist](https://carejobs.now/jobs/multicare-health-system/interventional-cardiovascular-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Auburn, WA | $47.25 - $78.07/hour | Dec 28 |
-| Cross Country Healthcare | [Travel CT Technologist - Enumclaw, WA](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-enumclaw-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Enumclaw, WA | $2657/wk | Dec 27 |
 | Ventura MedStaff | [Travel CT Tech - Moses Lake, WA](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-moses-lake-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Moses Lake, WA | $2,401-$2,767/wk | Dec 25 |
 | Ventura MedStaff | [Travel Interventional Radiology Tech - Olympia, WA](https://carejobs.now/jobs/ventura-medstaff/travel-interventional-radiology-tech-olympia-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olympia, WA | $2943/wk | Dec 24 |
 | Ventura MedStaff | [Travel X-Ray - Olympia, WA](https://carejobs.now/jobs/ventura-medstaff/travel-x-ray-olympia-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olympia, WA | $2031/wk | Dec 24 |
@@ -42,17 +45,14 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (245), [MRI techn
 | Advantis Medical | [Travel X-Ray Tech - Olympia, WA](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-olympia-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olympia, WA | $2291/wk | Dec 23 |
 | LifePoint Health | [Radiology Technologist](https://carejobs.now/jobs/lifepoint-health/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kennewick and Pasco, WA |  | Dec 23 |
 | EvergreenHealth | [Radiology Technologist I](https://carejobs.now/jobs/evergreenhealth/radiology-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kirkland, WA | $42.49 - $70.17 per hour | Dec 22 |
-| MultiCare Health System | [FLOAT POOL Radiology/CT Technologist](https://carejobs.now/jobs/multicare-health-system/float-pool-radiology-ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Auburn, WA | $43.25 - $71.49/hour | Dec 22 |
-| MultiCare Health System | [Radiology/CT Technologist](https://carejobs.now/jobs/multicare-health-system/radiology-ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lacey, WA | $41.75 - $68.99/hour | Dec 22 |
 | Overlake Medical Center | [OCED - CT Technologist (Per Diem / Days)](https://carejobs.now/jobs/overlake-medical-center/oced-ct-technologist-per-diem-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lynnwood, WA | $52.87 - $79.31/hour | Dec 22 |
 | Shriners Children's | [Radiology Technologist - PRN](https://carejobs.now/jobs/shriners-childrens/radiology-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spokane, WA |  | Dec 22 |
-| UnitedHealth Group | [Radiology Technologist Part Time Weekends - Snohomish](https://carejobs.now/jobs/unitedhealth-group/radiology-technologist-part-time-weekends-snohomish?utm_source=github&utm_medium=imaging-lab-jobs-list) | Snohomish, WA | $27.00 - $47.00 per hour | Dec 22 |
+| UnitedHealth Group | [Radiology Technologist Weekends - Snohomish](https://carejobs.now/jobs/unitedhealth-group/radiology-technologist-weekends-snohomish?utm_source=github&utm_medium=imaging-lab-jobs-list) | Snohomish, WA | $27.00 - $47.00 per hour | Dec 22 |
 | Advantis Medical | [Travel CT Tech - Olympia, WA](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-olympia-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olympia, WA | $2826/wk | Dec 21 |
 | Vancouver Clinic | [Mammography Technologist](https://carejobs.now/jobs/vancouver-clinic/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vancouver, WA | $42.70-$53.50/hour | Dec 21 |
 | Legacy Health | [Radiologic Technologist (Rad Tech)](https://carejobs.now/jobs/legacy-health/radiologic-technologist-rad-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vancouver, WA | $40.06-$57.28/hr | Dec 17 |
 | ARMStaffing | [Travel Radiology CT Tech - Moses Lake, WA - $2339 Est. Wkly - Moses Lake, WA](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-moses-lake-wa-2339-est-wkly-moses-lake-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Moses Lake, WA | $2339.8/wk | Dec 17 |
 | Overlake Medical Center | [OMC Radiology Tech - Downtown Bellevue Urgent Care (0.5 FTE/Evenings)](https://carejobs.now/jobs/overlake-medical-center/omc-radiology-tech-downtown-bellevue-urgent-care-0-5-fte-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bellevue, WA | $41.97 - $62.96/hour | Dec 17 |
-| Advantis Medical | [Travel CT Tech - Moses Lake, WA](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-moses-lake-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Moses Lake, WA | $2553/wk | Dec 16 |
 | Cascade Medical | [Radiology/CT Technologist: Full Time](https://carejobs.now/jobs/cascade-medical/radiology-ct-technologist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Leavenworth, WA | $39.62-$61.94/hr | Dec 16 |
 | CommonSpirit Health | [CT Technologist](https://carejobs.now/jobs/commonspirit-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lakewood, Port Orchard and 6 more, WA |  | Dec 16 |
 | CommonSpirit Health | [Radiologic Technologist](https://carejobs.now/jobs/commonspirit-health/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tacoma, Federal Way and 3 more, WA | $24.27-$66.26/hr | Dec 16 |
@@ -64,10 +64,11 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (245), [MRI techn
 
 ## MRI technologists
 
-**59 open in Washington. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $56.10 and $65.33, with $61.42 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/washington?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**56 open in Washington. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $56.10 and $65.33, with $61.42 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/washington?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [MRI Technologist](https://carejobs.now/jobs/providence/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Centralia and Seattle, WA | $46.60-$86.54/hr | Dec 29 |
 | Cross Country Healthcare | [Travel MRI Technologist - Bellingham, WA](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-bellingham-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bellingham, WA | $2561/wk | Dec 28 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Bellingham, WA](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-bellingham-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bellingham, WA | $2670.84/wk | Dec 28 |
 | Ventura MedStaff | [Travel MRI Tech - Centralia, WA](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-centralia-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Centralia, WA | $2161/wk | Dec 25 |
@@ -80,7 +81,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (245), [MRI techn
 | Seattle Children's | [MRI Technologist](https://carejobs.now/jobs/seattle-childrens/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $55.28 - $89.47 per hour | Dec 23 |
 | Ventura MedStaff | [Travel MRI Tech - Everett, WA](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-everett-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Everett, WA | $2,144-$2,402/wk | Dec 23 |
 | Providence | [MRI Technologist - MRI](https://carejobs.now/jobs/providence/mri-technologist-mri?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richland and Walla Walla, WA | $43.64-$70.17/hr | Dec 22 |
-| Providence | [MRI Technologist and Senior MRI Technologist](https://carejobs.now/jobs/providence/mri-technologist-and-senior-mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Washington | $37.69 - $58.50/hour | Dec 19 |
 | ARMStaffing | [Travel Radiology MRI - Seattle, WA - $2600 Est. Wkly - Seattle, WA](https://carejobs.now/jobs/armstaffing/travel-radiology-mri-seattle-wa-2600-est-wkly-seattle-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $2600.8/wk | Dec 18 |
 | South Sound Radiology | [MRI Technologist (Weekdays/Day Shift)](https://carejobs.now/jobs/south-sound-radiology/mri-technologist-weekdays-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olympia, WA | $45.36-$75.37/hr | Dec 17 |
 | UnitedHealth Group | [MRI Technologist - Smokey Point](https://carejobs.now/jobs/unitedhealth-group/mri-technologist-smokey-point?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marysville, WA | $40.00 to $60.00 per hour | Dec 17 |
@@ -111,10 +111,11 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (245), [MRI techn
 
 ## Sonographers
 
-**103 open in Washington. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $59.83 and $70.20, with $63.57 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/washington?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**104 open in Washington. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $59.83 and $70.20, with $63.57 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/washington?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Cross Country Healthcare | [Travel Ultrasonographer Echo - Yakima, WA](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-echo-yakima-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Yakima, WA | $2812/wk | Dec 29 |
 | Inland Imaging | [Sonographer III](https://carejobs.now/jobs/inland-imaging/sonographer-iii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Washington | $46.15 - $69.22/hour | Dec 28 |
 | Providence | [Senior Ultrasound Technologist - Maternal Fetal Specialty Center](https://carejobs.now/jobs/providence/senior-ultrasound-technologist-maternal-fetal-specialty-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $57.99-$88.99/hr | Dec 25 |
 | Providence | [Ultrasound Technologist - Ultrasound](https://carejobs.now/jobs/providence/ultrasound-technologist-ultrasound?utm_source=github&utm_medium=imaging-lab-jobs-list) | Walla Walla and Olympia, WA | $43.64-$78.65/hr | Dec 24 |
@@ -125,9 +126,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (245), [MRI techn
 | Advantis Medical | [Travel Ultrasound Tech - Olympia, WA](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-olympia-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olympia, WA | $2291/wk | Dec 23 |
 | Cross Country Healthcare | [Travel Ultrasonographer General - Olympia, WA](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-olympia-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olympia, WA | $2,099-$2,786/wk | Dec 23 |
 | Providence | [Echocardiograph Technologist - Per Diem](https://carejobs.now/jobs/providence/echocardiograph-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edmonds and Everett, WA | $56.94-$92.47/hr | Dec 22 |
-| Seattle Children's | [Echo Sonographer](https://carejobs.now/jobs/seattle-childrens/echo-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tacoma and Vancouver, WA | $52.94-$91.12/hr | Dec 22 |
 | Cross Country Healthcare | [Travel Ultrasonographer Echo - Omak, WA](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-echo-omak-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omak, WA | $3180/wk | Dec 21 |
-| Cross Country Healthcare | [Travel Ultrasonographer General - Tacoma, WA](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-tacoma-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tacoma, WA | $2,553-$2,634/wk | Dec 19 |
 | TRS Healthcare | [Travel Sono/US Tech - Radiology - Tacoma, WA](https://carejobs.now/jobs/trs-healthcare/travel-sono-us-tech-radiology-tacoma-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tacoma, WA | $2730.84/wk | Dec 19 |
 | ARMStaffing | [Travel Radiology Ultrasound - Sonographer - Spokane, WA - $2836 Est. Wkly - Spokane, WA](https://carejobs.now/jobs/armstaffing/travel-radiology-ultrasound-sonographer-spokane-wa-2836-est-wkly-spokane-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spokane, WA | $2836/wk | Dec 18 |
 | South Sound Radiology | [Sonographer (Per-diem/On-Call)](https://carejobs.now/jobs/south-sound-radiology/sonographer-per-diem-on-call?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olympia, WA | $43.72-$68.31/hr | Dec 17 |
@@ -143,10 +142,11 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (245), [MRI techn
 | MultiCare Health System | [Ultrasound Technologist II (Weekend Shift) - Deaconess Hospital](https://carejobs.now/jobs/multicare-health-system/ultrasound-technologist-ii-weekend-shift-deaconess-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spokane, WA | $49.74 - $78.04/hour | Dec 11 |
 | Confluence Health | [Vascular Ultrasonographer](https://carejobs.now/jobs/confluence-health/vascular-ultrasonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wenatchee, WA | $48.22 - $77.66/hour | Dec 10 |
 | Jefferson Healthcare | [Ultrasound Tech](https://carejobs.now/jobs/jefferson-healthcare/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Port Townsend, WA | $49.38-$75.24/hr | Dec 10 |
+| Seattle Children's | [Echo Sonographer](https://carejobs.now/jobs/seattle-childrens/echo-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tacoma and Vancouver, WA | $52.94-$91.12/hr | Dec 10 |
 | LifePoint Health | [Ultrasound Technologist](https://carejobs.now/jobs/lifepoint-health/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pasco, WA |  | Dec 3 |
+| UW Medicine | [Diagnostic Medical Sonographer Specialist (Per Diem)](https://carejobs.now/jobs/uw-medicine/diagnostic-medical-sonographer-specialist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $82.18 hourly | Dec 3 |
 | MultiCare Health System | [Pediatric and Fetal Cardiac Sonographer - Per Diem](https://carejobs.now/jobs/multicare-health-system/pediatric-and-fetal-cardiac-sonographer-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Yakima, WA | $50.32 - $72.41/hour | Dec 3 |
 | UnitedHealth Group | [Ultrasound Technologist - Per Diem](https://carejobs.now/jobs/unitedhealth-group/ultrasound-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Everett, WA | $29-$60/hr | Dec 2 |
-| UW Medicine | [Diagnostic Medical Sonographer Specialist (Per Diem)](https://carejobs.now/jobs/uw-medicine/diagnostic-medical-sonographer-specialist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $82.18 hourly | Dec 2 |
 | CommonSpirit Health | [Cardiac Sonographer](https://carejobs.now/jobs/commonspirit-health/cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Federal Way and Seattle, WA | $51.69-$93.22/hr | Dec 1 |
 | UnitedHealth Group | [Ultrasound Technologist - Everett](https://carejobs.now/jobs/unitedhealth-group/ultrasound-technologist-everett?utm_source=github&utm_medium=imaging-lab-jobs-list) | Everett, WA | $40.00 - $60.00 per hour | Dec 1 |
 | Overlake Medical Center | [Cardiac Sonographer (0.875 FTE)](https://carejobs.now/jobs/overlake-medical-center/cardiac-sonographer-0-875-fte?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bellevue, WA | $52.87 - $79.31/hour | Nov 23 |
@@ -158,10 +158,11 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (245), [MRI techn
 
 ## Medical laboratory scientists
 
-**32 open in Washington. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.74 and $51.09, with $49.73 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/washington?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**32 open in Washington. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $43.74 and $50.85, with $49.73 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/washington?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| MultiCare Health System | [Medical Laboratory Scientist](https://carejobs.now/jobs/multicare-health-system/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spokane, WA | $35.87 - $51.61/hour | Dec 29 |
 | Cross Country Healthcare | [Travel Medical Laboratory Technologist - Colville, WA](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-colville-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Colville, WA | $1573/wk | Dec 28 |
 | Quest Diagnostics | [Medical Laboratory Scientist I](https://carejobs.now/jobs/quest-diagnostics/medical-laboratory-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA |  | Dec 28 |
 | MultiCare Health System | [Medical Technologist](https://carejobs.now/jobs/multicare-health-system/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spokane and Yakima, WA | $35.87-$51.61/hr | Dec 22 |
@@ -177,7 +178,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (245), [MRI techn
 | CommonSpirit Health | [Medical Laboratory Scientist Microbiology](https://carejobs.now/jobs/commonspirit-health/medical-laboratory-scientist-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tacoma, WA | $29.36-$64.70/hr | Dec 15 |
 | Providence | [Medical Laboratory Technician and Medical Laboratory Scientist - Clinical Laboratory](https://carejobs.now/jobs/providence/medical-laboratory-technician-and-medical-laboratory-scientist-clinical-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Colville, WA | $25.28 - $38.68/hour | Dec 10 |
 | CommonSpirit Health | [Medical Laboratory Scientist Blood Bank](https://carejobs.now/jobs/commonspirit-health/medical-laboratory-scientist-blood-bank?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tacoma, WA | $38.46-$64.7/hr | Dec 10 |
-| MultiCare Health System | [Medical Technologist/ Medical Laboratory Technician- On Call](https://carejobs.now/jobs/multicare-health-system/medical-technologist-medical-laboratory-technician-on-call?utm_source=github&utm_medium=imaging-lab-jobs-list) | Puyallup, WA | $37.63 - $59.68/hour | Dec 10 |
 | Seattle Children's | [Medical Laboratory Scientist](https://carejobs.now/jobs/seattle-childrens/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $39.78 - $59.67 per hour | Dec 9 |
 | Seattle Children's | [Medical Laboratory Scientist, Biochemical Genetics](https://carejobs.now/jobs/seattle-childrens/medical-laboratory-scientist-biochemical-genetics?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $39.78 - $59.67 per hour | Dec 9 |
 | Labcorp | [Medical Lab Technologist - Vancouver, WA](https://carejobs.now/jobs/labcorp/medical-lab-technologist-vancouver-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vancouver, WA | $37.00 - $46.21 per hour | Dec 4 |
@@ -189,7 +189,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (245), [MRI techn
 
 ## Medical laboratory technicians
 
-**20 open in Washington. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $38.11 and $39.83, with $38.46 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/washington?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**21 open in Washington. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $38.29 and $39.50, with $38.46 in the middle. The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/washington?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -206,12 +206,10 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (245), [MRI techn
 
 ## Phlebotomists
 
-**71 open in Washington. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $22.51 and $25.64, with $24.97 in the middle. The 39 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/washington?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**68 open in Washington. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $22.78 and $25.78, with $25.00 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/washington?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Quest Diagnostics | [Phlebotomist I](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | College Place, Bellingham and 4 more, WA |  | Dec 28 |
-| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle and Edmonds, WA |  | Dec 28 |
 | Vitalant | [Phlebotomist / No Experience Required](https://carejobs.now/jobs/vitalant/phlebotomist-no-experience-required?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spokane, WA | $18.08-$19.65/hour | Dec 28 |
 | Labcorp | [Phlebotomist Part Time - Bellingham, WA](https://carejobs.now/jobs/labcorp/phlebotomist-part-time-bellingham-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bellingham, WA | $18.00 to $27.69 per hour | Dec 24 |
 | Labcorp | [Phlebotomist - Bothell, WA](https://carejobs.now/jobs/labcorp/phlebotomist-bothell-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bothell, WA | $22.52 to $33.24 per hour | Dec 24 |
@@ -221,32 +219,31 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (245), [MRI techn
 | UW Medicine | [Phlebotomist - Harborview Medical Center](https://carejobs.now/jobs/uw-medicine/phlebotomist-harborview-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $34.23 hourly | Dec 22 |
 | Providence | [Phlebotomist - Per Diem](https://carejobs.now/jobs/providence/phlebotomist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olympia, WA | $21.3-$30.26/hr | Dec 21 |
 | Cross Country Healthcare | [Travel Phlebotomist - Phlebotomy - Silverdale, WA](https://carejobs.now/jobs/cross-country-healthcare/travel-phlebotomist-phlebotomy-silverdale-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Silverdale, WA | $1637/wk | Dec 21 |
+| Quest Diagnostics | [Phlebotomist I](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | College Place, Bellingham and 4 more, WA |  | Dec 19 |
 | Labcorp | [Part Time Phlebotomist - Maple Valley, WA](https://carejobs.now/jobs/labcorp/part-time-phlebotomist-maple-valley-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maple Valley, WA | $22.30 - $27.69 per hour | Dec 19 |
 | WhidbeyHealth | [Phlebotomy Tech](https://carejobs.now/jobs/whidbeyhealth/phlebotomy-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Coupeville, WA | $21.48-$39.51/hr | Dec 17 |
-| LifePoint Health | [Phlebotomist](https://carejobs.now/jobs/lifepoint-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kennewick, WA |  | Dec 16 |
 | BioLife Plasma Services | [Entry Level Phlebotomist](https://carejobs.now/jobs/biolife-plasma-services/entry-level-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lacey, WA | $16-$19/hr | Dec 16 |
 | Providence | [Phlebotomist - CLINICAL LAB](https://carejobs.now/jobs/providence/phlebotomist-clinical-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spokane and Spokane Valley, WA | $17.97-$26.92/hr | Dec 15 |
 | Kaiser Permanente | [Laboratory Specialist II, Phlebotomy - River Front Medical Clinic (32 hrs)](https://carejobs.now/jobs/kaiser-permanente/laboratory-specialist-ii-phlebotomy-river-front-medical-clinic-32-hrs?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spokane, WA | $21.77-$28.13/hr | Dec 15 |
 | Life Line Screening | [Phlebotomist/Medical Assistant](https://carejobs.now/jobs/life-line-screening/phlebotomist-medical-assistant?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vancouver and Bellevue, WA |  | Dec 14 |
-| Vancouver Clinic | [Medical Assistant-Phlebotomist](https://carejobs.now/jobs/vancouver-clinic/medical-assistant-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vancouver, WA | $22.25-$27.45 per hour | Dec 6 |
-| Quest Diagnostics | [Phlebotomist Hiring Event](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-hiring-event?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $18-$28.75/hr | Dec 4 |
+| Vancouver Clinic | [Medical Assistant-Phlebotomist](https://carejobs.now/jobs/vancouver-clinic/medical-assistant-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vancouver, WA | $22.25-$27.45 per hour | Dec 5 |
 | Providence | [Phlebotomist and Associate Phlebotomist](https://carejobs.now/jobs/providence/phlebotomist-and-associate-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spokane Valley, WA | $17.97 - $26.92/hour | Dec 2 |
+| Premise Health | [Mobile Phlebotomist, PRN](https://carejobs.now/jobs/premise-health/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spokane, Seattle and 1 more, WA |  | Dec 1 |
 | One Medical | [Phlebotomist (Ballard)](https://carejobs.now/jobs/one-medical/phlebotomist-ballard?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $25.00 to $27.00 per hour | Nov 30 |
 | UnitedHealth Group | [Senior Phlebotomist](https://carejobs.now/jobs/unitedhealth-group/senior-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bellevue, Shoreline and 1 more, WA | $18-$32/hr | Nov 30 |
 | Vancouver Clinic | [Phlebotomist - Float](https://carejobs.now/jobs/vancouver-clinic/phlebotomist-float?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vancouver, WA | $22.25-$27.45 per hour | Nov 20 |
 | Biodesix | [Mobile Phlebotomy (Contract)](https://carejobs.now/jobs/biodesix/mobile-phlebotomy-contract?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wenatchee, Pasco and 2 more, WA |  | Nov 19 |
-| Ideal Option | [Medical Assistant/Phlebotomist](https://carejobs.now/jobs/ideal-option/medical-assistant-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spokane and Mount Vernon, WA | $15.85-$23.60/hr | Nov 17 |
 | One Medical | [Phlebotomist (Capitol Hill)](https://carejobs.now/jobs/one-medical/phlebotomist-capitol-hill?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $25.00 to $27.00 per hour | Nov 16 |
 | Sea Mar Community Health Centers | [Phlebotomist/X-Ray Tech](https://carejobs.now/jobs/sea-mar-community-health-centers/phlebotomist-x-ray-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | LCN and Tacoma, WA | $21.30-$21.96/hr | Nov 9 |
-| CSL Plasma | [Phlebotomist - Vancouver, WA](https://carejobs.now/jobs/csl-plasma/phlebotomist-vancouver-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vancouver, WA | $21.34/hour | Nov 5 |
 | Ideal Option | [Regional Float Medical Assistant/Phlebotomist](https://carejobs.now/jobs/ideal-option/regional-float-medical-assistant-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Everett, WA | $24.7-$25.7/hr | Nov 4 |
 | One Medical | [Phlebotomist (Totem Lake)](https://carejobs.now/jobs/one-medical/phlebotomist-totem-lake?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kirkland, WA | $25.00 to $27.00 per hour | Nov 3 |
 | Overlake Medical Center | [Clinic-Based Phlebotomist/MA-P](https://carejobs.now/jobs/overlake-medical-center/clinic-based-phlebotomist-ma-p?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bellevue, WA | $22.67 - $34.01/hour | Nov 2 |
-| Premise Health | [Mobile Phlebotomist, PRN](https://carejobs.now/jobs/premise-health/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spokane, Seattle and 1 more, WA |  | Oct 29 |
 | Overlake Medical Center | [Phlebotomist](https://carejobs.now/jobs/overlake-medical-center/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bellevue, WA | $22.67 - $34.01/hour | Oct 27 |
 | Sea Mar Community Health Centers | [Phlebotomist - ONC](https://carejobs.now/jobs/sea-mar-community-health-centers/phlebotomist-onc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lynnwood, Elma and 2 more, WA | $21.30-$21.96/hr | Oct 26 |
+| LifePoint Health | [Phlebotomist](https://carejobs.now/jobs/lifepoint-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kennewick, WA |  | Oct 21 |
 | Planned Parenthood Great Northwest, Hawai'i, Alaska, Indiana, Kentucky | [Medical Assistant - Phlebotomy - Olympia Health Center](https://carejobs.now/jobs/planned-parenthood-great-northwest-hawaii-alaska-indiana/medical-assistant-phlebotomy-olympia-health-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olympia, WA | $21.65-$31.21 hourly | Oct 19 |
 | UnitedHealth Group | [Senior Phlebotomist Float 5](https://carejobs.now/jobs/unitedhealth-group/senior-phlebotomist-float-5?utm_source=github&utm_medium=imaging-lab-jobs-list) | Everett, WA | $18 to $32 per hour | Oct 15 |
+| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle and Edmonds, WA |  | Oct 13 |
 | DOCS Health | [Phlebotomist](https://carejobs.now/jobs/docs-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tacoma, Seattle and 1 more, WA |  | Apr 24 |
 | Planned Parenthood Great Northwest, Hawai'i, Alaska, Indiana, Kentucky | [Medical Assistant - Phlebotomy (WA)\_Health Center](https://carejobs.now/jobs/planned-parenthood-great-northwest-hawaii-alaska-indiana/medical-assistant-phlebotomy-wa-health-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Everett, WA | $21.30 - $29.14 hourly | Mar 18 |
 

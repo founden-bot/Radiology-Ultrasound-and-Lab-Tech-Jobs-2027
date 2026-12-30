@@ -1,18 +1,19 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Aberdeen, SD (2027)"
-description: "9 open imaging and laboratory jobs in Aberdeen, South Dakota, with the pay each posting states. Updated every day."
+description: "10 open imaging and laboratory jobs in Aberdeen, South Dakota, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Aberdeen, SD (2027)
 
-**9 open imaging and laboratory jobs in Aberdeen, SD, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in South Dakota: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/south-dakota?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/south-dakota?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/south-dakota?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/south-dakota?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/south-dakota?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**10 open imaging and laboratory jobs in Aberdeen, SD, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in South Dakota: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/south-dakota?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/south-dakota?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/south-dakota?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/south-dakota?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/south-dakota?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in South Dakota](../states/south-dakota.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Avera Health | [Job Posting Title Medical Laboratory Scientist (MLS) or Medical Laboratory Technician (MLT)](https://carejobs.now/jobs/avera-health/job-posting-title-medical-laboratory-scientist-mls-or-medical-laboratory-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | $24.25 - $44.50/hour | Dec 29 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Aberdeen, SD](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-aberdeen-sd?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2794.26/wk | Dec 28 |
 | Avera Health | [Cardiovascular Sonographer](https://carejobs.now/jobs/avera-health/cardiovascular-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 23 |
 | Cross Country Healthcare | [Travel MRI Technologist - Aberdeen, SD](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-aberdeen-sd?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2899/wk | Dec 23 |

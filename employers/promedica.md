@@ -5,14 +5,15 @@ description: "Open imaging and laboratory jobs at ProMedica, with the pay each p
 
 # ProMedica: imaging and laboratory jobs (2027)
 
-**13 open imaging and laboratory jobs at ProMedica on this list. Updated Dec 29, 2026.** [ProMedica on CareJobs.Now](https://carejobs.now/employers/promedica?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**14 open imaging and laboratory jobs at ProMedica on this list. Updated Dec 30, 2026.** [ProMedica on CareJobs.Now](https://carejobs.now/employers/promedica?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Radiology Tech](https://carejobs.now/jobs/promedica/radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oregon |  | Dec 29 |
 | [CT Technologist - Charles Virginia Hickman Hospital - CT Scan](https://carejobs.now/jobs/promedica/ct-technologist-charles-virginia-hickman-hospital-ct-scan?utm_source=github&utm_medium=imaging-lab-jobs-list) | Adrian, MI |  | Dec 17 |
 | [MRI Tech - Hickman Hospital](https://carejobs.now/jobs/promedica/mri-tech-hickman-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Adrian, MI |  | Dec 8 |
 | [Medical Laboratory Scientist II - Hickman Hospital](https://carejobs.now/jobs/promedica/medical-laboratory-scientist-ii-hickman-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Adrian, MI |  | Dec 3 |

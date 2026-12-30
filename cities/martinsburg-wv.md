@@ -1,20 +1,21 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Martinsburg, WV (2027)"
-description: "13 open imaging and laboratory jobs in Martinsburg, West Virginia, with the pay each posting states. Updated every day."
+description: "14 open imaging and laboratory jobs in Martinsburg, West Virginia, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Martinsburg, WV (2027)
 
-**13 open imaging and laboratory jobs in Martinsburg, WV, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in West Virginia: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/west-virginia?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/west-virginia?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/west-virginia?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/west-virginia?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/west-virginia?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/west-virginia?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**14 open imaging and laboratory jobs in Martinsburg, WV, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in West Virginia: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/west-virginia?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/west-virginia?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/west-virginia?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/west-virginia?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/west-virginia?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/west-virginia?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in West Virginia](../states/west-virginia.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| WVU Medicine | [MRI Technologist PRN](https://carejobs.now/jobs/wvu-medicine/mri-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
 | ARMStaffing | [Travel Radiology MRI - Martinsburg, WV - $2519 Est. Wkly - Martinsburg, WV](https://carejobs.now/jobs/armstaffing/travel-radiology-mri-martinsburg-wv-2519-est-wkly-martinsburg-wv?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2519.8/wk | Dec 19 |
-| Cross Country Healthcare | [Travel MRI Technologist - Martinsburg, WV](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-martinsburg-wv?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,862-$2,890/wk | Dec 18 |
+| Cross Country Healthcare | [Travel MRI Technologist - Martinsburg, WV](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-martinsburg-wv?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2862/wk | Dec 18 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Martinsburg, WV](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-martinsburg-wv?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2862.3/wk | Dec 18 |
 | ARMStaffing | [Travel Radiology Echo - Cardiac Sonographer - Martinsburg, WV - $2483 Est. Wkly - Martinsburg, WV](https://carejobs.now/jobs/armstaffing/travel-radiology-echo-cardiac-sonographer-martinsburg-wv-2483-est-wkly-martinsburg-wv?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2483.8/wk | Dec 16 |
 | TRS Healthcare | [Travel Echo/Cardiac Sono Tech - Rehab Inpatient - Martinsburg, WV](https://carejobs.now/jobs/trs-healthcare/travel-echo-cardiac-sono-tech-rehab-inpatient-martinsburg-wv?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2808.3/wk | Dec 15 |

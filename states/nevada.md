@@ -1,30 +1,31 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Nevada (2027)"
-description: "128 open imaging and laboratory jobs in Nevada, at Universal Health Services, Carson Tahoe Health, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "130 open imaging and laboratory jobs in Nevada, at Universal Health Services, Carson Tahoe Health, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Nevada (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Las Vegas](../cities/las-vegas-nv.md) (35), [Reno](../cities/reno-nv.md) (26), [Elko](../cities/elko-nv.md) (14), [Carson City](../cities/carson-city-nv.md) (10), [North Las Vegas](../cities/north-las-vegas-nv.md) (7)
+By city: [Las Vegas](../cities/las-vegas-nv.md) (34), [Reno](../cities/reno-nv.md) (28), [Elko](../cities/elko-nv.md) (14), [Carson City](../cities/carson-city-nv.md) (10), [North Las Vegas](../cities/north-las-vegas-nv.md) (7)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (54), [MRI technologists](#mri-technologists) (6), [Sonographers](#sonographers) (18), [Medical laboratory scientists](#medical-laboratory-scientists) (22), [Medical laboratory technicians](#medical-laboratory-technicians) (6), [Phlebotomists](#phlebotomists) (22)
+Jump to: [Radiologic technologists](#radiologic-technologists) (55), [MRI technologists](#mri-technologists) (6), [Sonographers](#sonographers) (19), [Medical laboratory scientists](#medical-laboratory-scientists) (22), [Medical laboratory technicians](#medical-laboratory-technicians) (6), [Phlebotomists](#phlebotomists) (22)
 
 ## Radiologic technologists
 
-**54 open in Nevada. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $44.15 and $48.90, with $46.96 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**55 open in Nevada. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.15 and $48.90, with $46.96 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| SimonMed Imaging | [X-Ray Technologist](https://carejobs.now/jobs/simonmed-imaging/x-ray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Las Vegas, NV |  | Dec 29 |
+| SimonMed Imaging | [Mammography Technologist, $5,000 sign-on Bonus](https://carejobs.now/jobs/simonmed-imaging/mammography-technologist-5-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reno, NV |  | Dec 29 |
+| SimonMed Imaging | [Mammography Technologist](https://carejobs.now/jobs/simonmed-imaging/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reno and Las Vegas, NV |  | Dec 29 |
 | Intermountain Health | [PRN Radiology Technician](https://carejobs.now/jobs/intermountain-health/prn-radiology-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pahrump, NV | $29.43 - $45.39/hour | Dec 28 |
 | Renown Health | [Radiology Technologist-OutPatient](https://carejobs.now/jobs/renown-health/radiology-technologist-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reno, NV | $31.19-$43.68/hr | Dec 28 |
-| SimonMed Imaging | [X-Ray Technologist](https://carejobs.now/jobs/simonmed-imaging/x-ray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Las Vegas, NV |  | Dec 23 |
-| SimonMed Imaging | [Mammography Technologist](https://carejobs.now/jobs/simonmed-imaging/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reno and Las Vegas, NV |  | Dec 22 |
 | Cleveland Clinic | [PRN Registered Radiology Technologist](https://carejobs.now/jobs/cleveland-clinic/prn-registered-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV |  | Dec 21 |
 | Advantis Medical | [Travel CT Tech - Las Vegas, NV](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-las-vegas-nv?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV | $2067/wk | Dec 17 |
 | Cross Country Healthcare | [Travel CT Technologist - Las Vegas, NV](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-las-vegas-nv?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV | $1918/wk | Dec 17 |
@@ -41,27 +42,26 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (54), [MRI techno
 | Universal Health Services | [Tech - Interventional Radiological](https://carejobs.now/jobs/universal-health-services/tech-interventional-radiological?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV | $41.02-$54.35/hr | Dec 11 |
 | CommonSpirit Health | [Imaging Technologist CT Scanner](https://carejobs.now/jobs/commonspirit-health/imaging-technologist-ct-scanner?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas and Henderson, NV | $62.09/hr | Dec 11 |
 | Renown Health | [Interventional Technologist I](https://carejobs.now/jobs/renown-health/interventional-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reno, NV | $39.81-$54.11/hr | Dec 11 |
-| SimonMed Imaging | [X-Ray/DEXA Technologist](https://carejobs.now/jobs/simonmed-imaging/x-ray-dexa-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV |  | Dec 10 |
 | Prime Healthcare | [Radiology Tech -PD](https://carejobs.now/jobs/prime-healthcare/radiology-tech-pd?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reno, NV |  | Dec 9 |
 | Emerus | [CT/X-Ray Tech / FT Nights (7p-7a)](https://carejobs.now/jobs/emerus/ct-x-ray-tech-ft-nights-7p-7a?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV |  | Dec 4 |
 | Emerus | [CT/X-Ray Tech / PRN Nights](https://carejobs.now/jobs/emerus/ct-x-ray-tech-prn-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV |  | Dec 2 |
-| Revere Health | [X-Ray Technologist or Limited Radiologic Practical Technician](https://carejobs.now/jobs/revere-health/x-ray-technologist-or-limited-radiologic-practical-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mesquite, NV |  | Nov 25 |
+| Revere Health | [X-Ray Technologist or Limited Radiologic Practical Technician](https://carejobs.now/jobs/revere-health/x-ray-technologist-or-limited-radiologic-practical-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mesquite, NV |  | Nov 26 |
 | Prime Healthcare | [Interventional Radiology Technologist (IR Tech)](https://carejobs.now/jobs/prime-healthcare/interventional-radiology-technologist-ir-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reno, NV |  | Nov 6 |
 | TRS Healthcare | [Travel Interventional Rad Tech - Interventional Radiology - Las Vegas, NV](https://carejobs.now/jobs/trs-healthcare/travel-interventional-rad-tech-interventional-radiology-las-vegas-nv?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV | $3198.18/wk | Oct 29 |
+| Ansible Government Solutions | [CT Technologist (CT Tech)](https://carejobs.now/jobs/ansible-government-solutions/ct-technologist-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Las Vegas, NV |  | Oct 29 |
 | Carson Tahoe Health | [CT TECHNOLOGIST](https://carejobs.now/jobs/carson-tahoe-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Carson City, NV |  | Oct 16 |
 | Vibra Healthcare | [CT Technologist Traveler](https://carejobs.now/jobs/vibra-healthcare/ct-technologist-traveler?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elko, NV |  | Oct 14 |
 | Pershing General Hospital | [Radiology Tech - PRN](https://carejobs.now/jobs/pershing-general-hospital/radiology-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nevada |  | Oct 9 |
 | Ansible Government Solutions | [Cardiac / Vascular Interventional Technologist (CI/VI)](https://carejobs.now/jobs/ansible-government-solutions/cardiac-vascular-interventional-technologist-ci-vi?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Las Vegas, NV |  | Oct 5 |
 | Ansible Government Solutions | [Diagnostic Radiologic Technologist (DRT)](https://carejobs.now/jobs/ansible-government-solutions/diagnostic-radiologic-technologist-drt?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Las Vegas, NV |  | Oct 1 |
 | Elko Community Health Center | [Radiology Tech](https://carejobs.now/jobs/elko-community-health-center/radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elko, NV |  | Sep 30 |
-| Ansible Government Solutions | [CT Technologist (CT Tech)](https://carejobs.now/jobs/ansible-government-solutions/ct-technologist-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Las Vegas, NV |  | Sep 29 |
 | Carson Tahoe Health | [Mammography Technologist](https://carejobs.now/jobs/carson-tahoe-health/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Carson City, NV |  | Aug 18 |
 | Carson Tahoe Health | [Mammography Tech per Diem](https://carejobs.now/jobs/carson-tahoe-health/mammography-tech-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Carson City, NV |  | Jul 8 |
 | American Family Care | [X-Ray Technologist Part-Timer / Per Diem](https://carejobs.now/jobs/american-family-care/x-ray-technologist-part-timer-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sparks, NV | $27-$45/hr | Jun 23 |
 
 ## MRI technologists
 
-**6 open in Nevada. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/mri-technologist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**6 open in Nevada. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/mri-technologist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -74,10 +74,11 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (54), [MRI techno
 
 ## Sonographers
 
-**18 open in Nevada. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $46.96 and $50.58, with $48.14 in the middle. The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**19 open in Nevada. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $46.96 and $50.58, with $48.14 in the middle. The 17 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Banner Health | [Acute Ultrasound Tech](https://carejobs.now/jobs/banner-health/acute-ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fallon, NV |  | Dec 29 |
 | SimonMed Imaging | [Ultrasound Technologist](https://carejobs.now/jobs/simonmed-imaging/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas and Reno, NV |  | Dec 28 |
 | SimonMed Imaging | [Ultrasound Technologist - Non ARDMS](https://carejobs.now/jobs/simonmed-imaging/ultrasound-technologist-non-ardms?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reno, NV |  | Dec 28 |
 | Renown Health | [Ultrasound Technologist-Inpatient](https://carejobs.now/jobs/renown-health/ultrasound-technologist-inpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reno, NV | $46.08-$62.64/hr | Dec 18 |
@@ -97,13 +98,13 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (54), [MRI techno
 
 ## Medical laboratory scientists
 
-**22 open in Nevada. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $40.88 and $46.58, with $45.46 in the middle. The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**22 open in Nevada. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $40.88 and $46.58, with $45.46 in the middle. The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Cross Country Healthcare | [Travel Medical Laboratory Technologist - Reno, NV](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-reno-nv?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reno, NV | $1,804-$2,478/wk | Dec 22 |
+| LifePoint Health | [Medical Technologist](https://carejobs.now/jobs/lifepoint-health/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elko, NV |  | Dec 29 |
+| Cross Country Healthcare | [Travel Medical Laboratory Technologist - Reno, NV](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-reno-nv?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reno, NV | $2478/wk | Dec 22 |
 | CommonSpirit Health | [Medical Laboratory Scientist](https://carejobs.now/jobs/commonspirit-health/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Henderson, NV | $26.70-$64.70/hr | Dec 16 |
-| LifePoint Health | [Medical Technologist](https://carejobs.now/jobs/lifepoint-health/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elko, NV |  | Dec 15 |
 | Prime Healthcare | [Clinical Laboratory Scientist (CLS II)](https://carejobs.now/jobs/prime-healthcare/clinical-laboratory-scientist-cls-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reno, NV |  | Dec 15 |
 | TRS Healthcare | [Travel Medical Technologist - Lab - General - Elko, NV](https://carejobs.now/jobs/trs-healthcare/travel-medical-technologist-lab-general-elko-nv?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elko, NV | $1834.32/wk | Dec 14 |
 | Cross Country Healthcare | [Travel Medical Technologist - Elko, NV](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-technologist-elko-nv?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elko, NV | $1837/wk | Dec 11 |
@@ -125,7 +126,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (54), [MRI techno
 
 ## Medical laboratory technicians
 
-**6 open in Nevada. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-laboratory-technician/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**6 open in Nevada. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-laboratory-technician/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -138,23 +139,23 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (54), [MRI techno
 
 ## Phlebotomists
 
-**22 open in Nevada. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $20.66 and $24.02, with $22.00 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**22 open in Nevada. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.66 and $24.02, with $22.00 in the middle. The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV |  | Dec 28 |
+| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV |  | Dec 29 |
 | Quest Diagnostics | [Phlebotomist Group Lead](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-group-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reno, NV | $24.85-$38/hr | Dec 28 |
-| Quest Diagnostics | [Phlebotomist I](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV |  | Dec 28 |
-| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV |  | Dec 28 |
-| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sparks and Las Vegas, NV |  | Dec 24 |
+| Quest Diagnostics | [Phlebotomist II Territory](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-territory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas and Reno, NV |  | Dec 28 |
 | Sonic Healthcare USA | [Phlebotomist](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV |  | Dec 23 |
+| Quest Diagnostics | [Phlebotomist I](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV |  | Dec 19 |
 | LifePoint Health | [Phlebotomist, PRN](https://carejobs.now/jobs/lifepoint-health/phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elko, NV |  | Dec 16 |
 | Universal Health Services | [Phlebotomist Full Time Nights](https://carejobs.now/jobs/universal-health-services/phlebotomist-full-time-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sparks, NV |  | Dec 14 |
 | Universal Health Services | [Phlebotomist - Valley Hospital (Per Diem)](https://carejobs.now/jobs/universal-health-services/phlebotomist-valley-hospital-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV | $18-$23.31/hr | Dec 11 |
 | Universal Health Services | [Phlebotomist - Summerlin Hospital (Full-Time)](https://carejobs.now/jobs/universal-health-services/phlebotomist-summerlin-hospital-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV | $18-$23.31/hr | Dec 11 |
-| AIDS Healthcare Foundation | [Client Care Specialist 2 - Phlebotomist](https://carejobs.now/jobs/aids-healthcare-foundation/client-care-specialist-2-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV |  | Dec 10 |
+| AIDS Healthcare Foundation | [Client Care Specialist 2 - Phlebotomist](https://carejobs.now/jobs/aids-healthcare-foundation/client-care-specialist-2-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV |  | Dec 11 |
 | Optima Medical | [Phlebotomist](https://carejobs.now/jobs/optima-medical/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boulder City, NV |  | Dec 7 |
 | NaphCare | [Certified Medical Assistant (CMA) / Phlebotomist](https://carejobs.now/jobs/naphcare/certified-medical-assistant-cma-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reno, NV | $19.95-$21/hr | Nov 17 |
+| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sparks and Las Vegas, NV |  | Nov 6 |
 | Ansible Government Solutions | [Certified Phlebotomy Technician (CPT)](https://carejobs.now/jobs/ansible-government-solutions/certified-phlebotomy-technician-cpt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reno, NV |  | Oct 26 |
 | Sonic Healthcare USA | [Phlebotomist - Pahrump](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-pahrump?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV |  | Oct 19 |
 | DOCS Health | [Phlebotomist](https://carejobs.now/jobs/docs-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Carson City, NV |  | Apr 24 |

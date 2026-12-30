@@ -5,15 +5,15 @@ description: "13 open imaging and laboratory jobs in Raleigh, North Carolina, wi
 
 # Radiology, Ultrasound and Lab Tech Jobs in Raleigh, NC (2027)
 
-**13 open imaging and laboratory jobs in Raleigh, NC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in North Carolina: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**13 open imaging and laboratory jobs in Raleigh, NC, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in North Carolina: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/north-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in North Carolina](../states/north-carolina.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
+| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | Quest Diagnostics | [Phlebotomist II Territory](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-territory?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | Duke Health | [Radiologic Technologist - Operating Room](https://carejobs.now/jobs/duke-health/radiologic-technologist-operating-room?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 23 |
 | Octapharma Plasma | [Phlebotomist 3](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-3?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 21 |

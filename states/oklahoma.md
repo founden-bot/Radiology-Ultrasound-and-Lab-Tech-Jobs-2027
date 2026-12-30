@@ -1,33 +1,39 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Oklahoma (2027)"
-description: "314 open imaging and laboratory jobs in Oklahoma, at Saint Francis Health System, OU Health, SSM Health and others, with the pay each posting states. Updated every day."
+description: "317 open imaging and laboratory jobs in Oklahoma, at OU Health, Saint Francis Health System, SSM Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Oklahoma (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Tulsa](../cities/tulsa-ok.md) (50), [Oklahoma City](../cities/oklahoma-city-ok.md) (49), [Edmond](../cities/edmond-ok.md) (11), [Lawton](../cities/lawton-ok.md) (9), [Enid](../cities/enid-ok.md) (8), [Muskogee](../cities/muskogee-ok.md) (7), [Norman](../cities/norman-ok.md) (6), [Ardmore](../cities/ardmore-ok.md) (5)
+By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (51), [Tulsa](../cities/tulsa-ok.md) (47), [Edmond](../cities/edmond-ok.md) (11), [Lawton](../cities/lawton-ok.md) (10), [Enid](../cities/enid-ok.md) (7), [Altus](../cities/altus-ok.md) (5), [Ardmore](../cities/ardmore-ok.md) (5), [Muskogee](../cities/muskogee-ok.md) (5), [Norman](../cities/norman-ok.md) (5)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (141), [MRI technologists](#mri-technologists) (19), [Sonographers](#sonographers) (47), [Medical laboratory scientists](#medical-laboratory-scientists) (49), [Medical laboratory technicians](#medical-laboratory-technicians) (12), [Phlebotomists](#phlebotomists) (46)
+Jump to: [Radiologic technologists](#radiologic-technologists) (144), [MRI technologists](#mri-technologists) (19), [Sonographers](#sonographers) (47), [Medical laboratory scientists](#medical-laboratory-scientists) (49), [Medical laboratory technicians](#medical-laboratory-technicians) (12), [Phlebotomists](#phlebotomists) (46)
 
 ## Radiologic technologists
 
-**141 open in Oklahoma. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.89 and $47.90, with $41.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**144 open in Oklahoma. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.89 and $47.90, with $41.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| CHS (Community Health Systems) | [CT Tech - Weekends](https://carejobs.now/jobs/chs-community-health-systems/ct-tech-weekends?utm_source=github&utm_medium=imaging-lab-jobs-list) | Durant, OK |  | Dec 29 |
+| Jackson County Memorial Hospital Authority | [Radiology Technician](https://carejobs.now/jobs/jackson-county-memorial-hospital-authority/radiology-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Altus, OK |  | Dec 29 |
+| INTEGRIS Health | [Mammography Tech](https://carejobs.now/jobs/integris-health/mammography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 29 |
+| Mercy | [Advanced CT Technologist - PRN (I35/ Edmond)](https://carejobs.now/jobs/mercy/advanced-ct-technologist-prn-i35-edmond?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 29 |
+| OU Health | [Pediatric CT Technologist - PRN - Oklahoma Children's Hospital](https://carejobs.now/jobs/ou-health/pediatric-ct-technologist-prn-oklahoma-children-s-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 29 |
+| OU Health | [Radiographer PRN - Oklahoma Children's Hospital](https://carejobs.now/jobs/ou-health/radiographer-prn-oklahoma-children-s-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 29 |
+| SSM Health | [Radiology Technologist](https://carejobs.now/jobs/ssm-health/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 29 |
 | Ventura MedStaff | [Travel CT Tech - Oklahoma City, OK](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK | $2577/wk | Dec 29 |
 | Ascension | [CT Tech](https://carejobs.now/jobs/ascension/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bartlesville and Tulsa, OK | $30.72-$52.27/hr | Dec 28 |
 | Advantis Medical | [Travel X-Ray Tech - Oklahoma City, OK](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK | $2,163-$2,443/wk | Dec 26 |
 | TRS Healthcare | [Travel X-ray Tech - Radiology - General X-Ray - Oklahoma City, OK](https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-radiology-general-x-ray-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK | $2,071-$2,297/wk | Dec 25 |
 | Ventura MedStaff | [Travel Interventional Radiology Tech - Oklahoma City, OK](https://carejobs.now/jobs/ventura-medstaff/travel-interventional-radiology-tech-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK | $1,688-$3,287/wk | Dec 24 |
 | INTEGRIS Health | [CT Tech Cross Trained](https://carejobs.now/jobs/integris-health/ct-tech-cross-trained?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City and Yukon, OK |  | Dec 23 |
-| TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Tulsa, OK](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-tulsa-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK | $2,031-$2,637/wk | Dec 23 |
 | Ascension | [Xray Tech Urgent Care](https://carejobs.now/jobs/ascension/xray-tech-urgent-care?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa and Jenks, OK | $29.09-$42.69/hr | Dec 23 |
 | TRS Healthcare | [Travel Interventional Rad Tech - Interventional Radiology - Oklahoma City, OK](https://carejobs.now/jobs/trs-healthcare/travel-interventional-rad-tech-interventional-radiology-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK | $3,118-$3,230/wk | Dec 23 |
 | Mercy | [Advanced CT Technologist - Full time / Overnight Weekdays Monday -Thursday 9pm-7am](https://carejobs.now/jobs/mercy/advanced-ct-technologist-full-time-overnight-weekdays-monday-thursday-9pm-7am?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ada, OK |  | Dec 23 |
@@ -37,17 +43,14 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (141), [MRI techn
 | SSM Health | [Computed Tomography CT Radiology Technologist](https://carejobs.now/jobs/ssm-health/computed-tomography-ct-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, Shawnee and 2 more, OK |  | Dec 22 |
 | Advantis Medical | [Travel CT Tech - Lawton, OK](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-lawton-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawton, OK | $2201/wk | Dec 21 |
 | Cross Country Healthcare | [Travel CT Technologist - Lawton, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-lawton-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawton, OK | $2195/wk | Dec 21 |
-| Cross Country Healthcare | [Travel CT Technologist - Tulsa, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-tulsa-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK | $1,931-$2,507/wk | Dec 19 |
-| SSM Health | [Radiology Technologist](https://carejobs.now/jobs/ssm-health/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 18 |
-| Mercy | [Advanced Radiologic Technologist - Full Time](https://carejobs.now/jobs/mercy/advanced-radiologic-technologist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 18 |
+| TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Lawton, OK](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-lawton-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawton, OK | $2302.92/wk | Dec 21 |
+| Cross Country Healthcare | [Travel CT Technologist - Tulsa, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-tulsa-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK | $1931/wk | Dec 19 |
 | Advantis Medical | [Travel CT Tech - Oklahoma City, OK](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK | $2545/wk | Dec 17 |
 | Concentra | [Radiologic Technologist](https://carejobs.now/jobs/concentra/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK |  | Dec 17 |
 | Concentra | [X Ray Technologist $5000 sign on bonus](https://carejobs.now/jobs/concentra/x-ray-technologist-5000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 17 |
 | Nutex Health | [CT Tech PRN](https://carejobs.now/jobs/nutex-health/ct-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edmond, OK |  | Dec 17 |
-| INTEGRIS Health | [Mammography Tech](https://carejobs.now/jobs/integris-health/mammography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 16 |
 | OU Health | [CT Technologist - PRN - Edmond Medical Center](https://carejobs.now/jobs/ou-health/ct-technologist-prn-edmond-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edmond, OK |  | Dec 16 |
 | Ventura MedStaff | [Travel CT Tech - Bartlesville, OK](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-bartlesville-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bartlesville, OK | $2407/wk | Dec 16 |
-| Cross Country Healthcare | [Travel Xray Technologist - Tulsa, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-xray-technologist-tulsa-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK | $2,092-$2,116/wk | Dec 15 |
 | Norman Regional Health System | [Radiologic Technologist I - Ortho Central - PRN](https://carejobs.now/jobs/norman-regional-health-system/radiologic-technologist-i-ortho-central-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Norman, OK |  | Dec 15 |
 | Jackson County Memorial Hospital Authority | [Radiology Technologist](https://carejobs.now/jobs/jackson-county-memorial-hospital-authority/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Altus, OK |  | Dec 14 |
 | Principle Health Systems | [Radiologic Technologist](https://carejobs.now/jobs/principle-health-systems/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 14 |
@@ -58,18 +61,15 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (141), [MRI techn
 | Ardent Health | [Mammography Technologist](https://carejobs.now/jobs/ardent-health/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK |  | Dec 11 |
 | Universal Health Services | [Radiographer - Radiology- FT- Day Shift](https://carejobs.now/jobs/universal-health-services/radiographer-radiology-ft-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Enid, OK |  | Dec 10 |
 | Nutex Health | [Radiology Tech Multi Modaility- Full-Time](https://carejobs.now/jobs/nutex-health/radiology-tech-multi-modaility-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK |  | Dec 10 |
-| Saint Francis Health System | [CT Technologist- Premium Weekend](https://carejobs.now/jobs/saint-francis-health-system/ct-technologist-premium-weekend?utm_source=github&utm_medium=imaging-lab-jobs-list) | Muskogee and Tulsa, OK |  | Dec 10 |
-| Universal Health Services | [CT Technologist (Cert/Non-Cert) - Radiology- FT - Varied Shift](https://carejobs.now/jobs/universal-health-services/ct-technologist-cert-non-cert-radiology-ft-varied-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Enid, OK |  | Dec 8 |
-| Norman Regional Health System | [Mammographer](https://carejobs.now/jobs/norman-regional-health-system/mammographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Norman, OK |  | Dec 8 |
 
 ## MRI technologists
 
-**19 open in Oklahoma. Updated Dec 29, 2026.** The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**19 open in Oklahoma. Updated Dec 30, 2026.** The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Ascension | [MRI Tech](https://carejobs.now/jobs/ascension/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK | $33.45-$56.45/hr | Dec 30 |
 | Ventura MedStaff | [Travel MRI Tech - Oklahoma City, OK](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK | $2595/wk | Dec 29 |
-| Ascension | [MRI Tech](https://carejobs.now/jobs/ascension/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK | $33.45-$53.76/hr | Dec 28 |
 | Saint Francis Health System | [MRI Technologist](https://carejobs.now/jobs/saint-francis-health-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa and Muskogee, OK |  | Dec 28 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Oklahoma City, OK](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK | $2,546-$2,735/wk | Dec 23 |
 | OU Health | [MRI Technologist - PRN - University of Oklahoma Medical Center](https://carejobs.now/jobs/ou-health/mri-technologist-prn-university-of-oklahoma-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 23 |
@@ -85,39 +85,40 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (141), [MRI techn
 
 ## Sonographers
 
-**47 open in Oklahoma. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $44.72 and $45.75, with $45.00 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**47 open in Oklahoma. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.43 and $46.19, with $45.00 in the middle. The 38 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| ARMStaffing | [Travel Radiology Ultrasound - Sonographer - Lawton, OK - $2379 Est. Wkly - Lawton, OK](https://carejobs.now/jobs/armstaffing/travel-radiology-ultrasound-sonographer-lawton-ok-2379-est-wkly-lawton-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawton, OK | $2379/wk | Dec 30 |
+| Ascension | [Sonography Tech](https://carejobs.now/jobs/ascension/sonography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bartlesville, OK | $39.58-$62.71/hr | Dec 29 |
+| Cross Country Healthcare | [Travel Ultrasonographer General - Lawton, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-lawton-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawton, OK | $2347/wk | Dec 29 |
+| SSM Health | [Echo Sonographer](https://carejobs.now/jobs/ssm-health/echo-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 29 |
+| Stillwater Medical | [Sonographer, Cardiology Clinic](https://carejobs.now/jobs/stillwater-medical/sonographer-cardiology-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Stillwater, OK |  | Dec 29 |
+| Ventura MedStaff | [Travel Ultrasound - Lawton, OK](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-lawton-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawton, OK | $1,971-$2,185/wk | Dec 29 |
 | INTEGRIS Health | [CV Sonographer](https://carejobs.now/jobs/integris-health/cv-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Enid, OK |  | Dec 23 |
 | Mercy | [Ultrasound Technologist I - PRN](https://carejobs.now/jobs/mercy/ultrasound-technologist-i-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ada, OK |  | Dec 23 |
 | Saint Francis Health System | [Registered Ultrasound Technologist I](https://carejobs.now/jobs/saint-francis-health-system/registered-ultrasound-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK |  | Dec 23 |
 | Mercy | [Advanced Sonographer - Full Time (I-35/Edmond)](https://carejobs.now/jobs/mercy/advanced-sonographer-full-time-i-35-edmond?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma |  | Dec 22 |
-| SSM Health | [Echo Sonographer](https://carejobs.now/jobs/ssm-health/echo-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 22 |
 | SSM Health | [Sonographer](https://carejobs.now/jobs/ssm-health/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shawnee, Oklahoma City and 1 more, OK |  | Dec 22 |
 | INTEGRIS Health | [Ultrasound Echo Tech PRN](https://carejobs.now/jobs/integris-health/ultrasound-echo-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 21 |
 | Advantis Medical | [Travel Echo Tech - Oklahoma City, OK](https://carejobs.now/jobs/advantis-medical/travel-echo-tech-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK | $2737/wk | Dec 17 |
 | Advantis Medical | [Travel Ultrasound Tech - Edmond, OK](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-edmond-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edmond, OK | $2663/wk | Dec 17 |
 | TRS Healthcare | [Travel Echo/Cardiac Sono Tech - Radiology - Sono/Echo - Oklahoma City, OK](https://carejobs.now/jobs/trs-healthcare/travel-echo-cardiac-sono-tech-radiology-sono-echo-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK | $2737.02/wk | Dec 17 |
 | TRS Healthcare | [Travel Sono/US Tech - Radiology - Edmond, OK](https://carejobs.now/jobs/trs-healthcare/travel-sono-us-tech-radiology-edmond-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edmond, OK | $2682.3/wk | Dec 17 |
-| Cross Country Healthcare | [Travel Ultrasonographer General - Lawton, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-lawton-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawton, OK | $2347/wk | Dec 17 |
-| Cross Country Healthcare | [Travel Ultrasonographer General - Oklahoma City, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK | $2,175-$2,428/wk | Dec 17 |
+| Cross Country Healthcare | [Travel Ultrasonographer General - Oklahoma City, OK](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK | $2428/wk | Dec 17 |
 | INTEGRIS Health | [Ultrasound Tech PRN](https://carejobs.now/jobs/integris-health/ultrasound-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edmond, Oklahoma City and 1 more, OK |  | Dec 16 |
 | OU Health | [Cardiac Vascular Sonographer - Full Time](https://carejobs.now/jobs/ou-health/cardiac-vascular-sonographer-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 16 |
 | OU Health | [MFM Sonographer - Prenatal Diagnostic Center](https://carejobs.now/jobs/ou-health/mfm-sonographer-prenatal-diagnostic-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 16 |
 | Ardent Health | [Ultrasound Tech](https://carejobs.now/jobs/ardent-health/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, Claremore and 1 more, OK |  | Dec 14 |
 | OU Health | [Sonographer - University of Oklahoma Medical Center - Full Time Nights](https://carejobs.now/jobs/ou-health/sonographer-university-of-oklahoma-medical-center-full-time-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 14 |
-| Ascension | [Vascular Tech](https://carejobs.now/jobs/ascension/vascular-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK | $36.65-$53.76/hr | Dec 11 |
+| Ascension | [Vascular Tech](https://carejobs.now/jobs/ascension/vascular-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK | $36.65-$51.07/hr | Dec 11 |
 | Ascension | [ECHO Tech Outpatient](https://carejobs.now/jobs/ascension/echo-tech-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK | $39.58-$55.17/hr | Dec 11 |
-| Saint Francis Health System | [Registered Ultrasound Technologist](https://carejobs.now/jobs/saint-francis-health-system/registered-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Muskogee and Tulsa, OK |  | Dec 11 |
-| ARMStaffing | [Travel Radiology Ultrasound - Sonographer - Lawton, OK - $2379 Est. Wkly - Lawton, OK](https://carejobs.now/jobs/armstaffing/travel-radiology-ultrasound-sonographer-lawton-ok-2379-est-wkly-lawton-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawton, OK | $2379/wk | Dec 10 |
-| Ascension | [Sonography Tech](https://carejobs.now/jobs/ascension/sonography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bartlesville, OK | $39.58-$62.71/hr | Dec 9 |
 | Advantis Medical | [Travel Ultrasound Tech - Lawton, OK](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-lawton-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawton, OK | $1,870-$2,363/wk | Dec 8 |
+| Saint Francis Health System | [Registered Ultrasound Technologist](https://carejobs.now/jobs/saint-francis-health-system/registered-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK |  | Dec 8 |
 | Universal Health Services | [Sonographer-General-Ultrasound-FT](https://carejobs.now/jobs/universal-health-services/sonographer-general-ultrasound-ft?utm_source=github&utm_medium=imaging-lab-jobs-list) | Enid, OK |  | Dec 4 |
 | Universal Health Services | [Sonographer - Ultrasound - PRN](https://carejobs.now/jobs/universal-health-services/sonographer-ultrasound-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Enid, OK |  | Dec 4 |
 | Better Health Group Services | [Ultrasound Technician](https://carejobs.now/jobs/better-health-group-services/ultrasound-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK | $20-$30/hr | Dec 3 |
 | TRS Healthcare | [Travel Sono/US Tech - Radiology - Lawton, OK](https://carejobs.now/jobs/trs-healthcare/travel-sono-us-tech-radiology-lawton-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawton, OK | $2384.94/wk | Dec 2 |
-| Ventura MedStaff | [Travel Ultrasound - Lawton, OK](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-lawton-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawton, OK | $2185/wk | Dec 2 |
 | Mercy | [Sonographer - PRN](https://carejobs.now/jobs/mercy/sonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma |  | Dec 1 |
 | Ventura MedStaff | [Travel Ultrasound - Oklahoma City, OK](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK | $2385/wk | Nov 28 |
 | Ardent Health | [Echo Tech](https://carejobs.now/jobs/ardent-health/echo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK |  | Nov 23 |
@@ -129,7 +130,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (141), [MRI techn
 
 ## Medical laboratory scientists
 
-**49 open in Oklahoma. Updated Dec 29, 2026.** The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**49 open in Oklahoma. Updated Dec 30, 2026.** The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -168,7 +169,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (141), [MRI techn
 
 ## Medical laboratory technicians
 
-**12 open in Oklahoma. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-laboratory-technician/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**12 open in Oklahoma. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-laboratory-technician/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -187,16 +188,15 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (141), [MRI techn
 
 ## Phlebotomists
 
-**46 open in Oklahoma. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $17.25 and $17.50, with $17.25 in the middle. The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**46 open in Oklahoma. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $17.25 and $17.50, with $17.25 in the middle. The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa and Oklahoma City, OK |  | Dec 29 |
 | Labcorp | [Hospital Phlebotomist - 2nd Shift - Tulsa, OK](https://carejobs.now/jobs/labcorp/hospital-phlebotomist-2nd-shift-tulsa-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK |  | Dec 29 |
 | Labcorp | [Phlebotomist - Tulsa, OK](https://carejobs.now/jobs/labcorp/phlebotomist-tulsa-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK |  | Dec 29 |
-| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa and Oklahoma City, OK |  | Dec 28 |
 | Quest Diagnostics | [DLO Phlebotomy Service Rep I](https://carejobs.now/jobs/quest-diagnostics/dlo-phlebotomy-service-rep-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, Grove and 3 more, OK |  | Dec 28 |
 | Primary Care Solutions | [MA/Phlebotomist - Certified (CPT) - - \#](https://carejobs.now/jobs/primary-care-solutions/ma-phlebotomist-certified-cpt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ponca City, OK |  | Dec 27 |
-| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK |  | Dec 24 |
 | Octapharma Plasma | [Phlebotomist 2](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-2?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 24 |
 | Labcorp | [Phlebotomist Full Time - Tulsa, OK](https://carejobs.now/jobs/labcorp/phlebotomist-full-time-tulsa-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK |  | Dec 24 |
 | Principle Health Systems | [Mobile Phlebotomist](https://carejobs.now/jobs/principle-health-systems/mobile-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK | $18-$23/hr | Dec 23 |
@@ -216,6 +216,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (141), [MRI techn
 | Saint Francis Health System | [Phlebotomist I](https://carejobs.now/jobs/saint-francis-health-system/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Muskogee, OK |  | Dec 1 |
 | Biodesix | [Mobile Phlebotomy (Contract)](https://carejobs.now/jobs/biodesix/mobile-phlebotomy-contract?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa and Oklahoma City, OK |  | Nov 19 |
 | OU Health | [Pediatric Lab Phlebotomist - PRN - Jimmy Everest Center (Weekdays)](https://carejobs.now/jobs/ou-health/pediatric-lab-phlebotomist-prn-jimmy-everest-center-weekdays?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Nov 13 |
+| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK |  | Nov 6 |
 | BioLife Plasma Services | [Biolife Phlebotomist - Tulsa, OK](https://carejobs.now/jobs/biolife-plasma-services/biolife-phlebotomist-tulsa-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK | $16.00/hour | Oct 28 |
 | Universal Health Services | [Phlebotomist-PRN-Varied Shifts](https://carejobs.now/jobs/universal-health-services/phlebotomist-prn-varied-shifts?utm_source=github&utm_medium=imaging-lab-jobs-list) | Enid, OK |  | Oct 21 |
 | Saint Francis Health System | [Phlebotomist - Outreach Laboratory](https://carejobs.now/jobs/saint-francis-health-system/phlebotomist-outreach-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK |  | Oct 6 |

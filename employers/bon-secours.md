@@ -5,15 +5,15 @@ description: "Open imaging and laboratory jobs at Bon Secours, with the pay each
 
 # Bon Secours: imaging and laboratory jobs (2027)
 
-**26 open imaging and laboratory jobs at Bon Secours on this list. Updated Dec 29, 2026.** [Bon Secours on CareJobs.Now](https://carejobs.now/employers/bon-secours?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**26 open imaging and laboratory jobs at Bon Secours on this list. Updated Dec 30, 2026.** [Bon Secours on CareJobs.Now](https://carejobs.now/employers/bon-secours?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Lab Phlebotomist - Memorial Regional Medical Center - PRN](https://carejobs.now/jobs/bon-secours/lab-phlebotomist-memorial-regional-medical-center-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mechanicsville, VA |  | Dec 28 |
+| [Lab Phlebotomist - Memorial Regional Medical Center - PRN](https://carejobs.now/jobs/bon-secours/lab-phlebotomist-memorial-regional-medical-center-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mechanicsville, VA | $17.25 - $25.87/hour | Dec 28 |
 | [Medical Lab Scientist (MLS) - Mary Immaculate Hospital - PRN](https://carejobs.now/jobs/bon-secours/medical-lab-scientist-mls-mary-immaculate-hospital-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newport News, VA | $30.99 - $48.04/hour | Dec 25 |
 | [Phlebotomist - Harbour View Medical Center](https://carejobs.now/jobs/bon-secours/phlebotomist-harbour-view-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Suffolk, VA | $17.25 - $25.87/hour | Dec 24 |
 | [Phlebotomist - St. Francis Eastside](https://carejobs.now/jobs/bon-secours/phlebotomist-st-francis-eastside?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenville, SC |  | Dec 23 |
@@ -37,5 +37,5 @@ description: "Open imaging and laboratory jobs at Bon Secours, with the pay each
 | [MRI Technologist - St. Francis Eastside](https://carejobs.now/jobs/bon-secours/mri-technologist-st-francis-eastside?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenville, SC |  | Nov 5 |
 | [MRI Technologist - St. Francis Eastside - PRN](https://carejobs.now/jobs/bon-secours/mri-technologist-st-francis-eastside-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenville, SC |  | Nov 5 |
 | [MRI Technologist - Bon Secours Short Pump Emergency Center](https://carejobs.now/jobs/bon-secours/mri-technologist-bon-secours-short-pump-emergency-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Henrico, VA | $35.82 - $55.52/hour | Nov 3 |
+| [MRI Technologist – Maryview Medical Center](https://carejobs.now/jobs/bon-secours/mri-technologist-maryview-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portsmouth, VA | $35.82 - $55.52/hour | Oct 20 |
 | [MRI Technologist - St. Francis Medical Center - PRN](https://carejobs.now/jobs/bon-secours/mri-technologist-st-francis-medical-center-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Midlothian, VA | $35.82 - $55.52/hour | Oct 19 |
-| [MRI Technologist – Maryview Medical Center](https://carejobs.now/jobs/bon-secours/mri-technologist-maryview-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portsmouth, VA | $35.82 - $55.52/hour | Oct 19 |

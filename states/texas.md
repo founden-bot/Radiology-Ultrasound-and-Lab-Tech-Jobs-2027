@@ -1,28 +1,41 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Texas (2027)"
-description: "1,596 open imaging and laboratory jobs in Texas, at CHRISTUS Health, Baylor Scott & White Health, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "1,585 open imaging and laboratory jobs in Texas, at TRS Healthcare, Baylor Scott & White Health, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Texas (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Houston](../cities/houston-tx.md) (32), [San Antonio](../cities/san-antonio-tx.md) (23), [Dallas](../cities/dallas-tx.md) (22), [Austin](../cities/austin-tx.md) (17), [Amarillo](../cities/amarillo-tx.md) (8), [Fort Worth](../cities/fort-worth-tx.md) (8), [Plano](../cities/plano-tx.md) (8), [Odessa](../cities/odessa-tx.md) (7), [Longview](../cities/longview-tx.md) (6), [Burleson](../cities/burleson-tx.md) (5), [Corpus Christi](../cities/corpus-christi-tx.md) (5), [Killeen](../cities/killeen-tx.md) (5)
+By city: [Houston](../cities/houston-tx.md) (29), [Austin](../cities/austin-tx.md) (23), [San Antonio](../cities/san-antonio-tx.md) (23), [Dallas](../cities/dallas-tx.md) (21), [Longview](../cities/longview-tx.md) (10), [Amarillo](../cities/amarillo-tx.md) (8), [Fort Worth](../cities/fort-worth-tx.md) (8), [Odessa](../cities/odessa-tx.md) (7), [Plano](../cities/plano-tx.md) (6), [Edinburg](../cities/edinburg-tx.md) (5), [Irving](../cities/irving-tx.md) (5)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (710), [MRI technologists](#mri-technologists) (131), [Sonographers](#sonographers) (253), [Medical laboratory scientists](#medical-laboratory-scientists) (222), [Medical laboratory technicians](#medical-laboratory-technicians) (91), [Phlebotomists](#phlebotomists) (189)
+Jump to: [Radiologic technologists](#radiologic-technologists) (699), [MRI technologists](#mri-technologists) (127), [Sonographers](#sonographers) (257), [Medical laboratory scientists](#medical-laboratory-scientists) (220), [Medical laboratory technicians](#medical-laboratory-technicians) (94), [Phlebotomists](#phlebotomists) (188)
 
 ## Radiologic technologists
 
-**710 open in Texas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $33.50 and $44.19, with $38.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/texas?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**699 open in Texas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $33.50 and $44.19, with $38.61 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/texas?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | The Rose | [Full-Time Mobile Mammographer Needed](https://carejobs.now/jobs/the-rose/full-time-mobile-mammographer-needed?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Apr 29, 2025 |
+| Advantis Medical | [Travel X-Ray Tech - Dallas, TX](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-dallas-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX | $1948/wk | Dec 30 |
+| Providence | [Radiology Technologist - Radiology Diagnostic](https://carejobs.now/jobs/providence/radiology-technologist-radiology-diagnostic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lubbock, TX | $28.22-$76.50/hr | Dec 30 |
+| Advantis Medical | [Travel IR Tech - Plano, TX](https://carejobs.now/jobs/advantis-medical/travel-ir-tech-plano-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plano, TX | $3439/wk | Dec 29 |
+| CHS (Community Health Systems) | [Radiologic Technologist](https://carejobs.now/jobs/chs-community-health-systems/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Laredo, TX |  | Dec 29 |
+| SimonMed Imaging | [Mammography Technologist](https://carejobs.now/jobs/simonmed-imaging/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pearland, The Woodlands and 1 more, TX |  | Dec 29 |
+| TRS Healthcare | [Travel X-ray Tech - Radiology - General X-Ray - Dallas, TX](https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-radiology-general-x-ray-dallas-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX | $1864.44/wk | Dec 29 |
+| Ascension | [Interventional Radiology Tech](https://carejobs.now/jobs/ascension/interventional-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, TX | $30.62-$53.76/hr | Dec 29 |
+| SimonMed Imaging | [CT Technologist](https://carejobs.now/jobs/simonmed-imaging/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 29 |
 | UT Southwestern Medical Center | [Radiologic/X-Ray Technologist, Outpatient, 10K Bonus](https://carejobs.now/jobs/ut-southwestern-medical-center/radiologic-x-ray-technologist-outpatient-10k-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX |  | Dec 29 |
+| AdventHealth | [Radiology Technologist](https://carejobs.now/jobs/adventhealth/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Killeen and Mansfield, TX | $19.42-$52.52/hr | Dec 29 |
+| Houston Methodist | [Rad Tech I - Houston, TX](https://carejobs.now/jobs/houston-methodist/rad-tech-i-houston-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 29 |
+| Houston Methodist | [Radiologic Technologist II (PRN) - Orthopedics Surgery (Sugar Land) - Houston, TX](https://carejobs.now/jobs/houston-methodist/radiologic-technologist-ii-prn-orthopedics-surgery-sugar-land-houston-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 29 |
+| Memorial Hermann Health System | [PRN Radiology Tech](https://carejobs.now/jobs/memorial-hermann/prn-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston and Sugar Land, TX |  | Dec 29 |
+| Memorial Hermann Health System | [Sr. Mammography Technologist Traveler - North Market](https://carejobs.now/jobs/memorial-hermann/sr-mammography-technologist-traveler-north-market?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cypress, TX |  | Dec 29 |
 | Ascension | [CT Tech](https://carejobs.now/jobs/ascension/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, Cedar Park and 2 more, TX | $30.72-$52.27/hr | Dec 28 |
 | CHRISTUS Health | [Radiology Technologist - Radiology Diagnostic - Beaumont, TX](https://carejobs.now/jobs/christus-health/radiology-technologist-radiology-diagnostic-beaumont-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Beaumont, TX |  | Dec 28 |
 | Solis Mammography | [PRN Mammography Technologist](https://carejobs.now/jobs/solis-mammography/prn-mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX |  | Dec 28 |
@@ -37,41 +50,28 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (710), [MRI techn
 | Prime Occupational Medicine | [X-Ray Technician - Port Arthur, TX](https://carejobs.now/jobs/prime-occupational-medicine/x-ray-technician-port-arthur-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Port Arthur, TX |  | Dec 28 |
 | ScionHealth | [Radiology Tech/X-Ray Tech (PD)](https://carejobs.now/jobs/scionhealth/radiology-tech-x-ray-tech-pd?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX |  | Dec 28 |
 | University Health System - San Antonio | [Special Procedures Cardiac Cath Technologist PRN](https://carejobs.now/jobs/university-health-system-san-antonio/special-procedures-cardiac-cath-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Selma, TX | $33-$55/hr | Dec 28 |
-| TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Weatherford, TX](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-weatherford-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Weatherford, TX | $2407.98/wk | Dec 27 |
 | Texas Children's | [Radiology Technologist - Specialist](https://carejobs.now/jobs/texas-childrens/radiology-technologist-specialist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 26 |
 | Texas Children's | [Radiology Technologist - Specialist - Part Time](https://carejobs.now/jobs/texas-childrens/radiology-technologist-specialist-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 26 |
 | Providence | [CT Technologist - CT Scan](https://carejobs.now/jobs/providence/ct-technologist-ct-scan?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lubbock, TX | $33.65-$75.02/hr | Dec 24 |
-| Urology San Antonio | [Radiologic Technician](https://carejobs.now/jobs/urology-san-antonio/radiologic-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX |  | Dec 24 |
+| TRS Healthcare | [Travel X-ray Tech - Radiology - General X-Ray - Fort Worth, TX](https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-radiology-general-x-ray-fort-worth-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Worth, TX | $1976.34/wk | Dec 24 |
 | ARMStaffing | [Travel Radiology CT Tech - Amarillo, TX - $2177 Est. Wkly - Amarillo, TX](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-amarillo-tx-2177-est-wkly-amarillo-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Amarillo, TX | $2177.8/wk | Dec 24 |
-| Houston Methodist | [Rad Tech I - Houston, TX](https://carejobs.now/jobs/houston-methodist/rad-tech-i-houston-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 24 |
 | Ventura MedStaff | [Travel Interventional Radiology Tech - Corpus Christi, TX](https://carejobs.now/jobs/ventura-medstaff/travel-interventional-radiology-tech-corpus-christi-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corpus Christi, TX | $2427/wk | Dec 24 |
 | Advantis Medical | [Travel CT Tech - Fort Worth, TX](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-fort-worth-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Worth, TX | $2362/wk | Dec 23 |
-| Advantis Medical | [Travel X-Ray Tech - San Angelo, TX](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-san-angelo-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Angelo, TX | $2214/wk | Dec 23 |
 | CHRISTUS Health | [Radiology Technologist - Ambulatory Surgery Center - Kerrville, TX](https://carejobs.now/jobs/christus-health/radiology-technologist-ambulatory-surgery-center-kerrville-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kerrville, TX |  | Dec 23 |
 | LifePoint Health | [Radiology Technologist](https://carejobs.now/jobs/lifepoint-health/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Paris, TX |  | Dec 23 |
-| TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Fort Worth, TX](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-fort-worth-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Worth, TX | $2296.08/wk | Dec 23 |
 | TRS Healthcare | [Travel X-ray Tech - Radiology - General X-Ray - San Angelo, TX](https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-radiology-general-x-ray-san-angelo-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Angelo, TX | $2161.02/wk | Dec 23 |
 | Baylor Scott & White Health | [IR Tech 15K Sign On Bonus](https://carejobs.now/jobs/baylor-scott-and-white-health/ir-tech-15k-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plano, TX |  | Dec 23 |
-| Baylor Scott & White Health | [Radiologic Tech Weekend](https://carejobs.now/jobs/baylor-scott-and-white-health/radiologic-tech-weekend?utm_source=github&utm_medium=imaging-lab-jobs-list) | College Station, TX |  | Dec 23 |
-| Advantis Medical | [Travel X-Ray Tech - College Station, TX](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-college-station-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | College Station, TX | $2029/wk | Dec 23 |
-| AdventHealth | [CT Technologist](https://carejobs.now/jobs/adventhealth/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Burleson and Killeen, TX | $28.68-$61.10/hr | Dec 23 |
-| AdventHealth | [Mammography Technologist](https://carejobs.now/jobs/adventhealth/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mansfield, Burleson and 2 more, TX | $27.18-$61.17/hr | Dec 23 |
-| All-Stat Portable | [Radiologic Technologist (Mobile Imaging)](https://carejobs.now/jobs/all-stat-portable/radiologic-technologist-mobile-imaging?utm_source=github&utm_medium=imaging-lab-jobs-list) | El Paso, Tyler and 2 more, TX |  | Dec 23 |
-| ARMStaffing | [Travel Radiology CT Tech - Longview, TX - $1805 Est. Wkly - Longview, TX](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-longview-tx-1805-est-wkly-longview-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Longview, TX | $1805.8/wk | Dec 23 |
-| Medical Center SE Texas Port Arthur | [Multi-Modality Tech (PRN) - Port Arthur, TX](https://carejobs.now/jobs/medical-center-se-texas-port-arthur/multi-modality-tech-prn-port-arthur-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Port Arthur, TX |  | Dec 23 |
-| Medical Center SE Texas Port Arthur | [MultiModality Tech II - Port Arthur, TX](https://carejobs.now/jobs/medical-center-se-texas-port-arthur/multimodality-tech-ii-port-arthur-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Port Arthur, TX |  | Dec 23 |
-| Memorial Hermann Health System | [PRN Radiology Technologist - TMC OPID](https://carejobs.now/jobs/memorial-hermann/prn-radiology-technologist-tmc-opid?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 23 |
 
 ## MRI technologists
 
-**131 open in Texas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $41.90 and $46.92, with $43.18 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/texas?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**127 open in Texas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $41.90 and $46.92, with $43.85 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/texas?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CHRISTUS Health | [Magnetic Resonance Imaging Technologist - MRI Technologist FT 230-11 pm shift Main Hospital - Tyler, TX](https://carejobs.now/jobs/christus-health/magnetic-resonance-imaging-technologist-mri-technologist-ft-230-11-pm-shift-main-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tyler, TX |  | Feb 3, 2026 |
-| ARMStaffing | [Travel Radiology MRI - Dallas, TX - $2141 Est. Wkly - Dallas, TX](https://carejobs.now/jobs/armstaffing/travel-radiology-mri-dallas-tx-2141-est-wkly-dallas-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX | $2141.8/wk | Dec 29 |
-| Ventura MedStaff | [Travel MRI Tech - Dallas, TX](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-dallas-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX | $2073/wk | Dec 29 |
-| Ascension | [MRI Tech](https://carejobs.now/jobs/ascension/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, Kyle and 2 more, TX | $33.45-$53.76/hr | Dec 28 |
+| Ascension | [MRI Tech](https://carejobs.now/jobs/ascension/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, Kyle and 2 more, TX | $33.45-$56.45/hr | Dec 30 |
+| Surgery Partners | [MRI Tech, (PRN)](https://carejobs.now/jobs/surgery-partners/mri-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Addison, TX |  | Dec 29 |
+| Baylor Scott & White Health | [MRI Tech](https://carejobs.now/jobs/baylor-scott-and-white-health/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | College Station and Austin, TX |  | Dec 29 |
+| Texas Health Resources | [MRI Tech, Full time, Days](https://carejobs.now/jobs/texas-health-resources/mri-tech-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockwall, TX |  | Dec 29 |
 | Akumin | [MRI Technologist](https://carejobs.now/jobs/akumin/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Amarillo, TX |  | Dec 28 |
 | Memorial Hermann Health System | [MRI Technologist Mobile Unit (Southwest and CyFair)](https://carejobs.now/jobs/memorial-hermann/mri-technologist-mobile-unit-southwest-and-cyfair?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 28 |
 | Ventura MedStaff | [Travel MRI Tech - San Antonio, TX](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-san-antonio-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX | $2089/wk | Dec 26 |
@@ -103,44 +103,51 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (710), [MRI techn
 | ARMStaffing | [Travel Radiology MRI - Amarillo, TX - $2321 Est. Wkly - Amarillo, TX](https://carejobs.now/jobs/armstaffing/travel-radiology-mri-amarillo-tx-2321-est-wkly-amarillo-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Amarillo, TX | $2321.8/wk | Dec 14 |
 | CommonSpirit Health | [MRI Technologist](https://carejobs.now/jobs/commonspirit-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston and The Woodlands, TX | $31.53-$85.72/hr | Dec 14 |
 | Cook Children's | [MRI Technologist - $10,000 Sign-On Bonus](https://carejobs.now/jobs/cook-childrens/mri-technologist-10-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Worth, TX |  | Dec 14 |
-| TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Dallas, TX](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-dallas-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX | $2132.28/wk | Dec 11 |
 | Universal Health Services | [MRI TECH - PRN](https://carejobs.now/jobs/universal-health-services/mri-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Denison, TX |  | Dec 10 |
 | Advantis Medical | [Travel MRI Tech - Amarillo, TX](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-amarillo-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Amarillo, TX | $2134/wk | Dec 10 |
 | UT Southwestern Medical Center | [MRI Technologist, Outpatient, 10K Bonus](https://carejobs.now/jobs/ut-southwestern-medical-center/mri-technologist-outpatient-10k-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX |  | Dec 10 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Amarillo, TX](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-amarillo-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Amarillo, TX | $2257.56/wk | Dec 9 |
+| CHS (Community Health Systems) | [MRI Tech Weekdays](https://carejobs.now/jobs/chs-community-health-systems/mri-tech-weekdays?utm_source=github&utm_medium=imaging-lab-jobs-list) | Longview, TX |  | Dec 9 |
 
 ## Sonographers
 
-**253 open in Texas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $40.50 and $45.56, with $42.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/texas?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**257 open in Texas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $40.50 and $45.71, with $42.75 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/texas?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CHRISTUS Health | [Ultrasound Technologist - Outpatient Radiology - Henderson, TX](https://carejobs.now/jobs/christus-health/ultrasound-technologist-outpatient-radiology-henderson-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Henderson, TX |  | Oct 27 |
-| CHRISTUS Health | [Ultrasound Technologist - Mammogram M-F Dayshift - Tyler, TX](https://carejobs.now/jobs/christus-health/ultrasound-technologist-mammogram-m-f-dayshift-tyler-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tyler, TX |  | Jul 31 |
-| CHRISTUS Health | [Ultrasound Technologist - Imaging Ultrasound - Texarkana, TX](https://carejobs.now/jobs/christus-health/ultrasound-technologist-imaging-ultrasound-texarkana-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Texarkana, TX |  | Apr 15 |
-| CHRISTUS Health | [Ultrasound Technologist - Imaging Ultrasound - Full Time - Texarkana, TX](https://carejobs.now/jobs/christus-health/ultrasound-technologist-imaging-ultrasound-full-time-texarkana-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Texarkana, TX |  | Feb 5, 2026 |
+| ARMStaffing | [Travel Radiology Echo - Cardiac Sonographer - Longview, TX - $2339 Est. Wkly - Longview, TX](https://carejobs.now/jobs/armstaffing/travel-radiology-echo-cardiac-sonographer-longview-tx-2339-est-wkly-longview-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Longview, TX | $2339/wk | Dec 30 |
+| ARMStaffing | [Travel Radiology Ultrasound - Sonographer - Austin, TX - $2295 Est. Wkly - Austin, TX](https://carejobs.now/jobs/armstaffing/travel-radiology-ultrasound-sonographer-austin-tx-2295-est-wkly-austin-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, TX | $2295/wk | Dec 30 |
+| Ascension | [Vascular Technologist](https://carejobs.now/jobs/ascension/vascular-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Waco, TX | $38.58-$53.76/hr | Dec 29 |
+| UT Health San Antonio | [Sonographer - Senior](https://carejobs.now/jobs/ut-health-san-antonio/sonographer-senior?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX |  | Dec 29 |
+| Providence | [Senior Echocardiograph Technologist - Ultrasound](https://carejobs.now/jobs/providence/senior-echocardiograph-technologist-ultrasound?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plainview, TX | $37.87-$58.79/hr | Dec 29 |
+| Advantis Medical | [Travel Echo Tech - Longview, TX](https://carejobs.now/jobs/advantis-medical/travel-echo-tech-longview-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Longview, TX | $2402/wk | Dec 29 |
+| Ascension | [Sonography Tech](https://carejobs.now/jobs/ascension/sonography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin and Waco, TX | $39.58-$62.71/hr | Dec 29 |
+| Cross Country Healthcare | [Travel Ultrasonographer - Maternal Fetal Medicine - Austin, TX](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-maternal-fetal-medicine-austin-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, TX | $2,035-$2,290/wk | Dec 29 |
+| Advantis Medical | [Travel Ultrasound Tech - Austin, TX](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-austin-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, TX | $2,226-$2,473/wk | Dec 29 |
+| Metro Vein Centers | [Registered Vascular Technologist](https://carejobs.now/jobs/metro-vein-centers/registered-vascular-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX |  | Dec 29 |
+| TRS Healthcare | [Travel Echo/Cardiac Sono Tech - Rehab Inpatient - Longview, TX](https://carejobs.now/jobs/trs-healthcare/travel-echo-cardiac-sono-tech-rehab-inpatient-longview-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Longview, TX | $2458.74/wk | Dec 29 |
+| Principle Health Systems | [Ultrasound Technologist](https://carejobs.now/jobs/principle-health-systems/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Beaumont and Dallas, TX |  | Dec 29 |
+| TRS Healthcare | [Travel Sono/US Tech - Radiology - Austin, TX](https://carejobs.now/jobs/trs-healthcare/travel-sono-us-tech-radiology-austin-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, TX | $2,132-$2,244/wk | Dec 29 |
+| AdventHealth | [Ultrasound Technologist](https://carejobs.now/jobs/adventhealth/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mansfield and Lampasas, TX | $28.97-$61.10/hr | Dec 29 |
 | ARMStaffing | [Travel Radiology Ultrasound - Sonographer - Odessa, TX - $2290 Est. Wkly - Odessa, TX](https://carejobs.now/jobs/armstaffing/travel-radiology-ultrasound-sonographer-odessa-tx-2290-est-wkly-odessa-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Odessa, TX | $2290.8/wk | Dec 29 |
+| Houston Methodist | [Ultrasound Vascular Technologist-PRN - Houston, TX](https://carejobs.now/jobs/houston-methodist/ultrasound-vascular-technologist-prn-houston-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 29 |
+| Ventura MedStaff | [Travel Echo Tech - Longview, TX](https://carejobs.now/jobs/ventura-medstaff/travel-echo-tech-longview-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Longview, TX | $2347/wk | Dec 29 |
 | Cross Country Healthcare | [Travel Ultrasonographer General - Longview, TX](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-longview-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Longview, TX | $1631/wk | Dec 28 |
 | SimonMed Imaging | [Ultrasound Technologist](https://carejobs.now/jobs/simonmed-imaging/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | The Woodlands, TX |  | Dec 28 |
 | Advantis Medical | [Travel Ultrasound Tech - Odessa, TX](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-odessa-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Odessa, TX | $2,013-$2,367/wk | Dec 28 |
-| AdventHealth | [Ultrasound Technologist](https://carejobs.now/jobs/adventhealth/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mansfield and Lampasas, TX | $28.97-$61.10/hr | Dec 27 |
 | Houston Methodist | [Ultrasound/Vascular Technologist I - Houston, TX](https://carejobs.now/jobs/houston-methodist/ultrasound-vascular-technologist-i-houston-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 24 |
 | University Health System - San Antonio | [Ultrasound Technologist](https://carejobs.now/jobs/university-health-system-san-antonio/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX | $28.50-$55/hr | Dec 24 |
 | Cross Country Healthcare | [Travel Ultrasonographer General - Odessa, TX](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-odessa-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Odessa, TX | $2311/wk | Dec 23 |
 | Baylor Scott & White Health | [Ultrasound Tech Clinic Maternal-Fetal Medicine](https://carejobs.now/jobs/baylor-scott-and-white-health/ultrasound-tech-clinic-maternal-fetal-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) | Waco, TX |  | Dec 23 |
-| All-Stat Portable | [Ultrasound Sonographer (Mobile Imaging)](https://carejobs.now/jobs/all-stat-portable/ultrasound-sonographer-mobile-imaging?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Worth, Wichita Falls and 1 more, TX |  | Dec 23 |
+| All-Stat Portable | [Registered Sonographer](https://carejobs.now/jobs/all-stat-portable/registered-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Worth and Wichita Falls, TX |  | Dec 23 |
 | DHR Health | [Vascular Tech - FT - Evenings/Weekends - DHR Rad](https://carejobs.now/jobs/dhr-health/vascular-tech-ft-evenings-weekends-dhr-rad?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edinburg, TX |  | Dec 23 |
 | UnitedHealth Group | [Part-Time Ultrasound Technologist I/II/III - Kelsey-Seybold Clinic: Northwest Campus](https://carejobs.now/jobs/unitedhealth-group/part-time-ultrasound-technologist-i-ii-iii-kelsey-seybold-clinic-northwest-campus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cypress, TX | $29 - $52 per hour | Dec 23 |
 | Baylor Scott & White Health | [Multispecialty Sonographer PRN](https://carejobs.now/jobs/baylor-scott-and-white-health/multispecialty-sonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Irving, TX |  | Dec 22 |
 | Moore County Hospital District | [Ultrasound Tech - PRN](https://carejobs.now/jobs/moore-county-hospital-district/ultrasound-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dumas, TX |  | Dec 22 |
 | DHR Health | [MFM Ultrasound Tech I - FT - Days - Maternal Fetal Medicine](https://carejobs.now/jobs/dhr-health/mfm-ultrasound-tech-i-ft-days-maternal-fetal-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edinburg, TX |  | Dec 22 |
 | Houston Methodist | [Ultrasound Technologist I - Cypress, TX](https://carejobs.now/jobs/houston-methodist/ultrasound-technologist-i-cypress-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cypress, TX |  | Dec 22 |
-| Houston Methodist | [Ultrasound Technologist I (PRN) - Cypress, TX](https://carejobs.now/jobs/houston-methodist/ultrasound-technologist-i-prn-cypress-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cypress, TX |  | Dec 22 |
 | Memorial Hermann Health System | [Cardiac Sonographer](https://carejobs.now/jobs/memorial-hermann/cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sugar Land, TX |  | Dec 22 |
 | Texas Health Resources | [Ultrasonographer II Full Time](https://carejobs.now/jobs/texas-health-resources/ultrasonographer-ii-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Denton, TX |  | Dec 22 |
-| Advantis Medical | [Travel Ultrasound Tech - Wichita Falls, TX](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-wichita-falls-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wichita Falls, TX | $1,962-$1,969/wk | Dec 21 |
-| Cross Country Healthcare | [Travel Ultrasonographer General - Edinburg, TX](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-edinburg-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edinburg, TX | $2238/wk | Dec 18 |
-| Advantis Medical | [Travel Ultrasound Tech - Austin, TX](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-austin-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, TX | $2473/wk | Dec 18 |
 | Texas Children's | [Pediatric ECHO/Cardiac Sonographer III](https://carejobs.now/jobs/texas-childrens/pediatric-echo-cardiac-sonographer-iii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 18 |
 | Texas Health Resources | [Registered Cardiac Sonographer Full Time](https://carejobs.now/jobs/texas-health-resources/registered-cardiac-sonographer-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Arlington, TX |  | Dec 18 |
 | University Health System - San Antonio | [Cardiac Sonographer](https://carejobs.now/jobs/university-health-system-san-antonio/cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX | $30.50-$55/hr | Dec 18 |
@@ -148,23 +155,17 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (710), [MRI techn
 | CHS (Community Health Systems) | [Ultrasound Technologist](https://carejobs.now/jobs/chs-community-health-systems/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Victoria, TX |  | Dec 17 |
 | Texas Children's | [Ultrasound Technologist RVT -Specialist - PRN](https://carejobs.now/jobs/texas-childrens/ultrasound-technologist-rvt-specialist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, TX |  | Dec 17 |
 | UT Southwestern Medical Center | [Registered Vascular Ultrasound Technologist](https://carejobs.now/jobs/ut-southwestern-medical-center/registered-vascular-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX |  | Dec 17 |
-| DHR Health | [Breast Ultrasound Tech I - FT - Days - Wom Imag](https://carejobs.now/jobs/dhr-health/breast-ultrasound-tech-i-ft-days-wom-imag?utm_source=github&utm_medium=imaging-lab-jobs-list) | McAllen, TX |  | Dec 17 |
-| RadNet | [Ultrasound Technologist](https://carejobs.now/jobs/radnet/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX | $24-$65/hr | Dec 16 |
-| Baylor Scott & White Health | [Cardiac Sonographer 2](https://carejobs.now/jobs/baylor-scott-and-white-health/cardiac-sonographer-2?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plano and Denton, TX |  | Dec 16 |
-| Solis Mammography | [Diagnostic Breast Sonographer PRN](https://carejobs.now/jobs/solis-mammography/diagnostic-breast-sonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston and Paris, TX |  | Dec 16 |
-| AdventHealth | [Ultrasound Technologist $20,000 Bonus](https://carejobs.now/jobs/adventhealth/ultrasound-technologist-20-000-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Killeen, TX | $29.90 - $55.60/hour | Dec 16 |
-| CommonSpirit Health | [Sonographer](https://carejobs.now/jobs/commonspirit-health/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, Bryan and 1 more, TX | $30.10-$90.35/hr | Dec 16 |
-| Memorial Hermann Health System | [PRN Cardiac Sonographer NE Hospital (Humble)](https://carejobs.now/jobs/memorial-hermann/prn-cardiac-sonographer-ne-hospital-humble?utm_source=github&utm_medium=imaging-lab-jobs-list) | Humble, TX |  | Dec 16 |
 
 ## Medical laboratory scientists
 
-**222 open in Texas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.50 and $36.03, with $31.05 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/texas?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**220 open in Texas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $29.50 and $36.03, with $31.05 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/texas?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Baylor Scott & White Health | [Medical Laboratory Scientist II](https://carejobs.now/jobs/baylor-scott-and-white-health/medical-laboratory-scientist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, Fort Worth and 1 more, TX |  | Dec 29 |
+| Texas Health Resources | [Medical Laboratory Scientist - MLS - Full-time](https://carejobs.now/jobs/texas-health-resources/medical-laboratory-scientist-mls-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Arlington, TX |  | Dec 29 |
 | Natera | [Molecular Technologist I](https://carejobs.now/jobs/natera/molecular-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, TX |  | Dec 28 |
 | Cross Country Healthcare | [Travel Medical Laboratory Technologist - San Antonio, TX](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-san-antonio-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX | $1400/wk | Dec 28 |
-| Baylor Scott & White Health | [Medical Laboratory Scientist II](https://carejobs.now/jobs/baylor-scott-and-white-health/medical-laboratory-scientist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, Fort Worth and 1 more, TX |  | Dec 28 |
 | AdventHealth | [Medical Laboratory Scientist](https://carejobs.now/jobs/adventhealth/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Burleson and Mansfield, TX | $28.97-$58.29/hr | Dec 28 |
 | Cook Children's | [Medical Laboratory Scientist](https://carejobs.now/jobs/cook-childrens/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Worth, TX |  | Dec 28 |
 | Quest Diagnostics | [Medical Laboratory Scientist I](https://carejobs.now/jobs/quest-diagnostics/medical-laboratory-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lewisville, TX |  | Dec 28 |
@@ -201,23 +202,25 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (710), [MRI techn
 | Labcorp | [Medical Technologist - Houston, TX](https://carejobs.now/jobs/labcorp/medical-technologist-houston-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 19 |
 | Labcorp | [Medical Technologist - Hematology - Houston, TX](https://carejobs.now/jobs/labcorp/medical-technologist-hematology-houston-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 19 |
 | Labcorp | [Clinical Laboratory Technologist - Blood Bank - Austin, TX](https://carejobs.now/jobs/labcorp/clinical-laboratory-technologist-blood-bank-austin-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, TX |  | Dec 19 |
-| University Health System - San Antonio | [Medical Lab Scientist](https://carejobs.now/jobs/university-health-system-san-antonio/medical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX | $22.50-$40/hr | Dec 18 |
 
 ## Medical laboratory technicians
 
-**91 open in Texas. Updated Dec 29, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/texas?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**94 open in Texas. Updated Dec 30, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/texas?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CHRISTUS Health | [Medical Laboratory Technician I - Lab AdminGeneral - Longview, TX](https://carejobs.now/jobs/christus-health/medical-laboratory-technician-i-lab-admingeneral-longview-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Longview, TX |  | Dec 15 |
-| CHRISTUS Health | [Medical Laboratory Technician I - Lab AdminGeneral - Kilgore, TX](https://carejobs.now/jobs/christus-health/medical-laboratory-technician-i-lab-admingeneral-kilgore-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kilgore, TX |  | Dec 9 |
-| CHRISTUS Health | [Medical Laboratory Technician I - Lab AdminGeneral - PRN - Atlanta, TX](https://carejobs.now/jobs/christus-health/medical-laboratory-technician-i-lab-admingeneral-prn-atlanta-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, TX |  | Nov 26, 2025 |
+| CHS (Community Health Systems) | [Medical Lab Tech PRN](https://carejobs.now/jobs/chs-community-health-systems/medical-lab-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lufkin, TX |  | Dec 29 |
+| White Rock Medical Center | [Medical Laboratory Technician (MLT) / Full Time /Days](https://carejobs.now/jobs/white-rock-medical-center/medical-laboratory-technician-mlt-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX |  | Dec 29 |
+| TRS Healthcare | [Travel Medical Lab Tech - General - Denton, TX](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-denton-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Denton, TX | $1462.68/wk | Dec 29 |
+| Baylor Scott & White Health | [Lab Tech 2](https://carejobs.now/jobs/baylor-scott-and-white-health/lab-tech-2?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Worth, Bee Cave and 3 more, TX |  | Dec 29 |
+| Baylor Scott & White Health | [Lab Tech 3](https://carejobs.now/jobs/baylor-scott-and-white-health/lab-tech-3?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grapevine, TX |  | Dec 29 |
 | ARMStaffing | [Travel Laboratory Medical Lab Technician - Austin, TX - $1585 Est. Wkly - Austin, TX](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-austin-tx-1585-est-wkly-austin-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, TX | $1585.5/wk | Dec 29 |
+| Sonic Healthcare USA | [Medical Laboratory Technician - Microbiology](https://carejobs.now/jobs/sonic-healthcare-usa/medical-laboratory-technician-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tyler, TX |  | Dec 29 |
+| UTMB Health | [Med Lab Technician, Lab Srvcs - ADC Lab (Casual = 19.99 hours, No Benefits; Variable shift)](https://carejobs.now/jobs/utmb-health/med-lab-technician-lab-srvcs-adc-lab-casual-19-99-hours-no-benefits-variable-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Galveston, TX |  | Dec 29 |
 | Ventura MedStaff | [Travel MT/MLT - Austin, TX](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-austin-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, TX | $1581/wk | Dec 29 |
 | CHS (Community Health Systems) | [Medical Lab Tech](https://carejobs.now/jobs/chs-community-health-systems/medical-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Longview, TX |  | Dec 28 |
 | ARMStaffing | [Travel Laboratory Medical Lab Technician - San Antonio, TX - $1417 Est. Wkly - San Antonio, TX](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-san-antonio-tx-1417-est-wkly-san-antonio-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX | $1417.3/wk | Dec 25 |
 | Ventura MedStaff | [Travel MT/MLT - San Antonio, TX](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-san-antonio-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX | $1408/wk | Dec 25 |
-| Ventura MedStaff | [Travel MT/MLT - Snyder, TX](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-snyder-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Snyder, TX | $1951/wk | Dec 24 |
 | Houston Methodist | [Medical Laboratory Technician - Houston, TX](https://carejobs.now/jobs/houston-methodist/medical-laboratory-technician-houston-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 23 |
 | Sonic Healthcare USA | [Lab Technician I](https://carejobs.now/jobs/sonic-healthcare-usa/lab-technician-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX |  | Dec 23 |
 | Sonic Healthcare USA | [Medical Laboratory Technician/Technologist](https://carejobs.now/jobs/sonic-healthcare-usa/medical-laboratory-technician-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX |  | Dec 23 |
@@ -227,21 +230,18 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (710), [MRI techn
 | Baylor Scott & White Health | [Lab Tech II](https://carejobs.now/jobs/baylor-scott-and-white-health/lab-tech-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Irving, Grapevine and 1 more, TX |  | Dec 18 |
 | National Vision | [LEAD Production Lab Tech - Optical Manufacturing (3-day schedule +differential!)](https://carejobs.now/jobs/national-vision/lead-production-lab-tech-optical-manufacturing-3-day-schedule-differential?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plano, TX |  | Dec 18 |
 | ScionHealth | [MLT Night PRN](https://carejobs.now/jobs/scionhealth/mlt-night-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Palestine, TX |  | Dec 18 |
-| National Vision | [Production Lab Tech- Optical Manufacturing (Days-early off)](https://carejobs.now/jobs/national-vision/production-lab-tech-optical-manufacturing-days-early-off?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plano, TX |  | Dec 17 |
-| CHS (Community Health Systems) | [Medical Lab Tech PRN](https://carejobs.now/jobs/chs-community-health-systems/medical-lab-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lufkin, TX |  | Dec 17 |
 | ScionHealth | [Laboratory Technician](https://carejobs.now/jobs/scionhealth/laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 17 |
 | SynergenX Health Holdings | [Medical Lab Technician - Hematology](https://carejobs.now/jobs/synergenx-health-holdings/medical-lab-technician-hematology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 17 |
-| Sonic Healthcare USA | [Laboratory Technician](https://carejobs.now/jobs/sonic-healthcare-usa/laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, TX |  | Dec 16 |
 | UMC Health System | [Clinic Radiology & Lab Technician (PRN) / UMC Urgent Care at KingsPark / UMC Physicians](https://carejobs.now/jobs/umc-health-system/clinic-radiology-lab-technician-prn-umc-urgent-care-at-kingspark-umc-physicians?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kingspark, TX |  | Dec 16 |
-| Baylor Scott & White Health | [Lab Tech 2](https://carejobs.now/jobs/baylor-scott-and-white-health/lab-tech-2?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bee Cave, Austin and 2 more, TX |  | Dec 15 |
+| CHRISTUS Health | [Medical Laboratory Technician I - Lab AdminGeneral - Longview, TX](https://carejobs.now/jobs/christus-health/medical-laboratory-technician-i-lab-admingeneral-longview-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Longview, TX |  | Dec 15 |
 | ARMStaffing | [Travel Laboratory Medical Lab Technician - Victoria, TX - $1483 Est. Wkly - Victoria, TX](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-victoria-tx-1483-est-wkly-victoria-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Victoria, TX | $1483.8/wk | Dec 15 |
 | The US Oncology Network | [Medical Laboratory Tech Sr (MLT)](https://carejobs.now/jobs/the-us-oncology-network/medical-laboratory-tech-sr-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockwall, TX |  | Dec 14 |
 | Scottish Rite for Children | [Medical Laboratory Technician/Technologist](https://carejobs.now/jobs/scottish-rite-for-children/medical-laboratory-technician-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX |  | Dec 14 |
+| Ventura MedStaff | [Travel MT/MLT - College Station, TX](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-college-station-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | College Station, TX | $2327/wk | Dec 14 |
 | Prime Healthcare | [Medical Lab Tech II](https://carejobs.now/jobs/prime-healthcare/medical-lab-tech-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Harlingen, TX |  | Dec 12 |
 | Prime Healthcare | [Medical Lab Tech](https://carejobs.now/jobs/prime-healthcare/medical-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Harlingen, TX |  | Dec 10 |
 | Methodist Health System (Dallas) | [Medical Laboratory Technician - PRN - Nights](https://carejobs.now/jobs/methodist-health-system-dallas/medical-laboratory-technician-prn-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mansfield, TX |  | Dec 10 |
-| National Vision | [Production Lab Tech - Manufacturing (3-DAY SHIFTS +differential pay!)](https://carejobs.now/jobs/national-vision/production-lab-tech-manufacturing-3-day-shifts-differential-pay?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plano, TX |  | Dec 9 |
-| Baylor Scott & White Health | [Laboratory Technician II](https://carejobs.now/jobs/baylor-scott-and-white-health/laboratory-technician-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | McKinney, TX |  | Dec 8 |
+| CHRISTUS Health | [Medical Laboratory Technician I - Lab AdminGeneral - Kilgore, TX](https://carejobs.now/jobs/christus-health/medical-laboratory-technician-i-lab-admingeneral-kilgore-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kilgore, TX |  | Dec 9 |
 | TRS Healthcare | [Travel Medical Lab Tech - General - Longview, TX](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-longview-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Longview, TX | $1190.16/wk | Dec 8 |
 | Fortrea | [Lab Technician I, Early Phase Clinical Research – Dallas, TX](https://carejobs.now/jobs/fortrea/lab-technician-i-early-phase-clinical-research-dallas-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX |  | Dec 7 |
 | Universal Health Services | [MLT / Tech / Northwest Georgia FED / Full Time / Nights / 7 on 7 off](https://carejobs.now/jobs/universal-health-services/mlt-tech-northwest-georgia-fed-full-time-nights-7-on-7-off?utm_source=github&utm_medium=imaging-lab-jobs-list) | Amarillo, TX |  | Dec 4 |
@@ -252,48 +252,48 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (710), [MRI techn
 
 ## Phlebotomists
 
-**189 open in Texas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $16.38 and $22.31, with $18.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/texas?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**188 open in Texas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $16.50 and $22.25, with $18.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/texas?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CHRISTUS Health | [Phlebotomist - Lab Reference - Tyler, TX](https://carejobs.now/jobs/christus-health/phlebotomist-lab-reference-tyler-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tyler, TX |  | Dec 28 |
-| CHRISTUS Health | [Phlebotomist - Lab AdminGeneral - Corpus Christi, TX](https://carejobs.now/jobs/christus-health/phlebotomist-lab-admingeneral-corpus-christi-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corpus Christi, TX |  | Dec 5 |
-| CHRISTUS Health | [Phlebotomist - Lab AdminGeneral - Texarkana, TX](https://carejobs.now/jobs/christus-health/phlebotomist-lab-admingeneral-texarkana-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Texarkana, TX |  | Nov 11 |
-| CHRISTUS Health | [Phlebotomist - General Lab - Texarkana, TX](https://carejobs.now/jobs/christus-health/phlebotomist-general-lab-texarkana-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Texarkana, TX |  | Sep 3 |
 | University Health System - San Antonio | [Phlebotomist PRN](https://carejobs.now/jobs/university-health-system-san-antonio/phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX | $18-$22/hr | Dec 21 |
 | University Health System - San Antonio | [Phlebotomist](https://carejobs.now/jobs/university-health-system-san-antonio/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX | $18-$20.25/hr | Dec 21 |
-| SynergenX Health Holdings | [Medical Assistant or Phlebotomist](https://carejobs.now/jobs/synergenx-health-holdings/medical-assistant-or-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, Houston and 3 more, TX |  | Dec 29 |
+| CHRISTUS Health | [Phlebotomist - Lab AdminGeneral - Texarkana, TX](https://carejobs.now/jobs/christus-health/phlebotomist-lab-admingeneral-texarkana-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Texarkana, TX |  | Nov 11 |
+| CHRISTUS Health | [Phlebotomist - General Lab - Texarkana, TX](https://carejobs.now/jobs/christus-health/phlebotomist-general-lab-texarkana-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Texarkana, TX |  | Sep 3 |
+| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plano, San Antonio and 4 more, TX |  | Dec 29 |
+| PathGroup | [Patient Services Technician/Phlebotomist](https://carejobs.now/jobs/pathgroup/patient-services-technician-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Katy, Richmond and 5 more, TX |  | Dec 29 |
+| Baylor Scott & White Health | [Phlebotomist 2](https://carejobs.now/jobs/baylor-scott-and-white-health/phlebotomist-2?utm_source=github&utm_medium=imaging-lab-jobs-list) | Irving, Waxahachie and 1 more, TX |  | Dec 29 |
 | Labcorp | [Phlebotomist - Heath, TX](https://carejobs.now/jobs/labcorp/phlebotomist-heath-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Heath, TX |  | Dec 29 |
 | Labcorp | [Phlebotomist - Irving, TX](https://carejobs.now/jobs/labcorp/phlebotomist-irving-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Irving, TX |  | Dec 29 |
 | Labcorp | [Phlebotomist - Granbury, TX](https://carejobs.now/jobs/labcorp/phlebotomist-granbury-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Granbury, TX |  | Dec 29 |
-| CHRISTUS Health | [Phlebotomist - Lab AdminGeneral - Longview, TX](https://carejobs.now/jobs/christus-health/phlebotomist-lab-admingeneral-longview-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Longview, TX |  | Dec 28 |
-| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plano, San Antonio and 4 more, TX |  | Dec 28 |
-| PathGroup | [Patient Services Technician/Phlebotomist](https://carejobs.now/jobs/pathgroup/patient-services-technician-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spring Branch, Bellaire and 2 more, TX |  | Dec 28 |
-| Baylor Scott & White Health | [Phlebotomist 2](https://carejobs.now/jobs/baylor-scott-and-white-health/phlebotomist-2?utm_source=github&utm_medium=imaging-lab-jobs-list) | Waxahachie and Dallas, TX |  | Dec 28 |
-| CVS Health | [Medical Assistant/Phlebotomist](https://carejobs.now/jobs/cvs-health/medical-assistant-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas and Houston, TX | $18.50-$38.82/hr | Dec 28 |
+| DHR Health | [Phlebotomist,-FT- BH Flex](https://carejobs.now/jobs/dhr-health/phlebotomist-ft-bh-flex?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edinburg, TX |  | Dec 29 |
+| DHR Health | [Phlebotomist,-FT- Lab](https://carejobs.now/jobs/dhr-health/phlebotomist-ft-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edinburg, TX |  | Dec 29 |
+| DHR Health | [Phlebotomist II, -FT- Outreach Lab](https://carejobs.now/jobs/dhr-health/phlebotomist-ii-ft-outreach-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edinburg, TX |  | Dec 29 |
+| Quest Diagnostics | [Mobile Phlebotomist (Part-Time/PRN)](https://carejobs.now/jobs/quest-diagnostics/mobile-phlebotomist-part-time-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plano and Austin, TX |  | Dec 29 |
+| Quest Diagnostics | [Phlebotomist II Part-Time](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corpus Christi and League City, TX | $20-$27.65/hr | Dec 29 |
+| Sonic Healthcare USA | [Phlebotomist - Float](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-float?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tyler and Austin, TX |  | Dec 29 |
+| University Medical Center of El Paso | [Phlebotomist II](https://carejobs.now/jobs/university-medical-center-of-el-paso/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | El Paso, TX |  | Dec 29 |
+| Hunt Regional Healthcare | [Phlebotomist](https://carejobs.now/jobs/hunt-regional-healthcare/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenville, TX |  | Dec 28 |
 | Quest Diagnostics | [Phlebotomist Group Lead](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-group-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, TX | $24.85-$38/hr | Dec 28 |
-| Quest Diagnostics | [Phlebotomist I](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Frisco, Corpus Christi and 1 more, TX |  | Dec 28 |
-| Quest Diagnostics | [Phlebotomist I Part-Time](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Castroville and Coppell, TX | $20-$25.70/hr | Dec 28 |
 | ScionHealth | [Phlebotomist PRN Nights](https://carejobs.now/jobs/scionhealth/phlebotomist-prn-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | El Paso, TX |  | Dec 28 |
 | Sonic Healthcare USA | [Phlebotomist II - Float](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-ii-float?utm_source=github&utm_medium=imaging-lab-jobs-list) | Odessa, TX |  | Dec 28 |
+| SynergenX Health Holdings | [Medical Assistant or Phlebotomist](https://carejobs.now/jobs/synergenx-health-holdings/medical-assistant-or-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, Houston and 3 more, TX | $18-$20/hr | Dec 28 |
 | Vitalant | [Phlebotomist](https://carejobs.now/jobs/vitalant/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Midland, TX | $17.09-$21.02/hr | Dec 28 |
 | Primary Care Solutions | [MA/Phlebotomist - Certified (CPT) - - \#](https://carejobs.now/jobs/primary-care-solutions/ma-phlebotomist-certified-cpt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Granbury, TX |  | Dec 27 |
-| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, Plano and 2 more, TX |  | Dec 24 |
 | Natera | [Phlebotomist Test Coordinator](https://carejobs.now/jobs/natera/phlebotomist-test-coordinator?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX |  | Dec 23 |
 | Principle Health Systems | [Mobile Phlebotomist](https://carejobs.now/jobs/principle-health-systems/mobile-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boerne and San Antonio, TX | $18-$23/hr | Dec 23 |
-| Memorial Hermann Health System | [Phlebotomist, FT Days, Monday - Friday, (8:00a - 5:00p)](https://carejobs.now/jobs/memorial-hermann/phlebotomist-ft-days-monday-friday-8-00a-5-00p?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 23 |
+| CHS (Community Health Systems) | [Phlebotomist PRN](https://carejobs.now/jobs/chs-community-health-systems/phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Longview, TX |  | Dec 23 |
 | BioLife Plasma Services | [Phlebotomist - Part Time](https://carejobs.now/jobs/biolife-plasma-services/phlebotomist-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spring, TX | $16.00/hour | Dec 23 |
 | Kamada | [Phlebotomist](https://carejobs.now/jobs/kamada/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston and San Antonio, TX |  | Dec 23 |
 | Kamada | [Phlebotomist- Part-time](https://carejobs.now/jobs/kamada/phlebotomist-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX |  | Dec 23 |
 | Medical Center Hospital | [Phlebotomist](https://carejobs.now/jobs/medical-center-hospital/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Odessa, TX | $12.5-$15.35/hr | Dec 23 |
 | Sonic Healthcare USA | [Phlebotomist](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Odessa, Lubbock and 3 more, TX |  | Dec 23 |
-| Sonic Healthcare USA | [Phlebotomist - Fort Worth, Texas](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-fort-worth-texas?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Worth, TX |  | Dec 23 |
 | Octapharma Plasma | [Donor Center Technician 3](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-3?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 22 |
 | BioLife Plasma Services | [Medical Screener/Phlebotomist](https://carejobs.now/jobs/biolife-plasma-services/medical-screener-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX | $16-$19/hr | Dec 22 |
 | CSL Plasma | [Phlebotomist - Laredo, TX](https://carejobs.now/jobs/csl-plasma/phlebotomist-laredo-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Laredo, TX |  | Dec 22 |
-| DHR Health | [Phlebotomist,-FT- Outreach Lab](https://carejobs.now/jobs/dhr-health/phlebotomist-ft-outreach-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edinburg, TX |  | Dec 22 |
 | PathGroup | [Traveling Phlebotomist](https://carejobs.now/jobs/pathgroup/traveling-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Abilene, TX |  | Dec 21 |
 | Graham Hospital District | [Certified Phlebotomist - YCFC](https://carejobs.now/jobs/graham-hospital-district/certified-phlebotomist-ycfc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Texas |  | Dec 21 |
 | Methodist Health System (Dallas) | [Phlebotomist - Laboratory Support Specialist - Part time](https://carejobs.now/jobs/methodist-health-system-dallas/phlebotomist-laboratory-support-specialist-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX |  | Dec 21 |
 | BioLife Plasma Services | [Plasma Center Technician](https://carejobs.now/jobs/biolife-plasma-services/plasma-center-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corpus Christi, North Richland Hills and 4 more, TX |  | Dec 18 |
+| Houston Methodist | [Phlebotomist II - Baytown, TX](https://carejobs.now/jobs/houston-methodist/phlebotomist-ii-baytown-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baytown, TX |  | Dec 18 |
 

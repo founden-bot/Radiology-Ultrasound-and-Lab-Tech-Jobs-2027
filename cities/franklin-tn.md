@@ -5,15 +5,15 @@ description: "12 open imaging and laboratory jobs in Franklin, Tennessee, with t
 
 # Radiology, Ultrasound and Lab Tech Jobs in Franklin, TN (2027)
 
-**12 open imaging and laboratory jobs in Franklin, TN, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Tennessee: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**12 open imaging and laboratory jobs in Franklin, TN, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Tennessee: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Tennessee](../states/tennessee.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Quest Diagnostics | [Phlebotomist I](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
+| Blood Assurance | [Phlebotomist - Franklin, TN](https://carejobs.now/jobs/blood-assurance/phlebotomist-franklin-tn?utm_source=github&utm_medium=imaging-lab-jobs-list) | $20/hour | Dec 29 |
 | Vanderbilt University Medical Center | [Phlebotomist - Cool Springs Rheumatology](https://carejobs.now/jobs/vanderbilt-university-medical-center/phlebotomist-cool-springs-rheumatology?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | Vanderbilt University Medical Center | [Mammographer](https://carejobs.now/jobs/vanderbilt-university-medical-center/mammographer?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 22 |
 | Tennessee Oncology | [Lab Phlebotomist](https://carejobs.now/jobs/tennessee-oncology/lab-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 21 |

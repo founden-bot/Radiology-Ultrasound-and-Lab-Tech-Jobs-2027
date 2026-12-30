@@ -1,38 +1,41 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Portland, OR (2027)"
-description: "40 open imaging and laboratory jobs in Portland, Oregon, with the pay each posting states. Updated every day."
+description: "42 open imaging and laboratory jobs in Portland, Oregon, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Portland, OR (2027)
 
-**40 open imaging and laboratory jobs in Portland, OR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Oregon: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**42 open imaging and laboratory jobs in Portland, OR, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Oregon: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Oregon](../states/oregon.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Providence | [CT Technologist](https://carejobs.now/jobs/providence/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $40.65-$81.91/hr | Dec 30 |
+| Adventist Health | [Echocardiographic Technician (Outpatient), FT and Day shift](https://carejobs.now/jobs/adventist-health/echocardiographic-technician-outpatient-ft-and-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | $46.67-$69.94/hr | Dec 29 |
+| Adventist Health | [Medical Technologist, Per Diem and Variable shift](https://carejobs.now/jobs/adventist-health/medical-technologist-per-diem-and-variable-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | $36.08-$54.07/hr | Dec 29 |
+| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
+| Providence | [MRI Technologist](https://carejobs.now/jobs/providence/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $46.60-$86.54/hr | Dec 29 |
+| Providence | [Radiology Interventional Technologist - Cardiac Catheterization](https://carejobs.now/jobs/providence/radiology-interventional-technologist-cardiac-catheterization?utm_source=github&utm_medium=imaging-lab-jobs-list) | $40.65-$72.66/hr | Dec 29 |
 | RAYUS Radiology | [Radiologic Technologist](https://carejobs.now/jobs/rayus-radiology/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
-| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
-| Providence | [CT Technologist](https://carejobs.now/jobs/providence/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $40.65-$81.91/hr | Dec 28 |
 | Quest Diagnostics | [Phlebotomist II Territory](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-territory?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | Ventura MedStaff | [Travel CT Tech - Portland, OR](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-portland-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,480-$2,767/wk | Dec 28 |
 | Providence | [Ultrasound Technologist - Ultrasound](https://carejobs.now/jobs/providence/ultrasound-technologist-ultrasound?utm_source=github&utm_medium=imaging-lab-jobs-list) | $43.64-$78.65/hr | Dec 24 |
 | Adventist Health | [Medical Technologist, Part-time, Day Shift](https://carejobs.now/jobs/adventist-health/medical-technologist-part-time-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | $36.08-$54.07/hr | Dec 23 |
-| Providence | [Associate Radiology Technologist](https://carejobs.now/jobs/providence/associate-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $31.26-$47.81/hr | Dec 21 |
 | Advantis Medical | [Travel Ultrasound Tech - Portland, OR](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-portland-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2184/wk | Dec 18 |
 | Cross Country Healthcare | [Travel Ultrasonographer General - Portland, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-portland-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2324/wk | Dec 18 |
 | RAYUS Radiology | [MRI Technologist](https://carejobs.now/jobs/rayus-radiology/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 18 |
 | Legacy Health | [Radiologic Technologist - Temporary License](https://carejobs.now/jobs/legacy-health/radiologic-technologist-temporary-license?utm_source=github&utm_medium=imaging-lab-jobs-list) | $36.33-$51.96/hr | Dec 17 |
 | Labcorp | [Phlebotomist - Portland, OR](https://carejobs.now/jobs/labcorp/phlebotomist-portland-or?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 16 |
-| Providence | [MRI Technologist](https://carejobs.now/jobs/providence/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $46.60-$86.54/hr | Dec 16 |
 | Labcorp | [Medical Lab Technologist - Portland, OR](https://carejobs.now/jobs/labcorp/medical-lab-technologist-portland-or?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 13 |
 | Adventist Health | [Cardiovascular Radiologic Technologist, Full-time, Day Shift](https://carejobs.now/jobs/adventist-health/cardiovascular-radiologic-technologist-full-time-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | $44.86-$69.12/hr | Dec 11 |
 | OHSU | [Molecular Technologist](https://carejobs.now/jobs/ohsu/molecular-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $44.13-$60.61/hr | Dec 10 |
 | RAYUS Radiology | [CT Technologist](https://carejobs.now/jobs/rayus-radiology/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 8 |
 | Labcorp | [Medical Lab Technician - Portland, OR](https://carejobs.now/jobs/labcorp/medical-lab-technician-portland-or?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 4 |
 | OHSU | [MRI Technologist - Flex Outpatient Imaging Center](https://carejobs.now/jobs/ohsu/mri-technologist-flex-outpatient-imaging-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | $51.18-$70.24/hr | Dec 2 |
+| Premise Health | [Mobile Phlebotomist, PRN](https://carejobs.now/jobs/premise-health/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 1 |
 | Adventist Health | [Ultrasound Technologist (Per Diem, Variable Shift)](https://carejobs.now/jobs/adventist-health/ultrasound-technologist-per-diem-variable-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | $43.98-$65.91/hr | Nov 27 |
 | GoHealth Urgent Care | [Radiologic Technologist](https://carejobs.now/jobs/gohealth-urgent-care/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 27 |
 | Legacy Health | [Perinatal Sonographer](https://carejobs.now/jobs/legacy-health/perinatal-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | $51.13-$73.12/hr | Nov 25 |
@@ -42,7 +45,6 @@ description: "40 open imaging and laboratory jobs in Portland, Oregon, with the 
 | Adventist Health | [Echocardiographic Technician, Per Diem, Variable Shift](https://carejobs.now/jobs/adventist-health/echocardiographic-technician-per-diem-variable-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | $43.11-$64.62/hr | Nov 13 |
 | Legacy Health | [Sonographer](https://carejobs.now/jobs/legacy-health/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | $48.69-$69.65/hr | Nov 12 |
 | Vancouver Clinic | [Phlebotomist - NW Portland](https://carejobs.now/jobs/vancouver-clinic/phlebotomist-nw-portland?utm_source=github&utm_medium=imaging-lab-jobs-list) | $22.25-$27.45 per hour | Nov 5 |
-| Premise Health | [Mobile Phlebotomist, PRN](https://carejobs.now/jobs/premise-health/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 29 |
 | OHSU | [Medical Laboratory Scientist](https://carejobs.now/jobs/ohsu/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 23 |
 | OHSU | [MRI Technologist - Flex](https://carejobs.now/jobs/ohsu/mri-technologist-flex?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 15 |
 | OHSU | [MRI Technologist](https://carejobs.now/jobs/ohsu/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 14 |

@@ -5,14 +5,15 @@ description: "Open imaging and laboratory jobs at Northeast Georgia Health Syste
 
 # Northeast Georgia Health System: imaging and laboratory jobs (2027)
 
-**15 open imaging and laboratory jobs at Northeast Georgia Health System on this list. Updated Dec 29, 2026.** [Northeast Georgia Health System on CareJobs.Now](https://carejobs.now/employers/northeast-georgia-health-system?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**15 open imaging and laboratory jobs at Northeast Georgia Health System on this list. Updated Dec 30, 2026.** [Northeast Georgia Health System on CareJobs.Now](https://carejobs.now/employers/northeast-georgia-health-system?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Clinic Lab Tech - The Longstreet Clinic - Laboratory Services](https://carejobs.now/jobs/northeast-georgia-health-system/clinic-lab-tech-the-longstreet-clinic-laboratory-services?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gainesville, GA |  | Dec 29 |
 | [MRI Tech - Every WE](https://carejobs.now/jobs/northeast-georgia-health-system/mri-tech-every-we?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gainesville, GA |  | Dec 23 |
 | [Rad Tech (IP) Mon - Wed / 11:30am - 12am](https://carejobs.now/jobs/northeast-georgia-health-system/rad-tech-ip-mon-wed-11-30am-12am?utm_source=github&utm_medium=imaging-lab-jobs-list) | Braselton, GA |  | Dec 23 |
 | [MRI Tech System PRN](https://carejobs.now/jobs/northeast-georgia-health-system/mri-tech-system-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gainesville, GA |  | Dec 21 |
@@ -27,4 +28,3 @@ description: "Open imaging and laboratory jobs at Northeast Georgia Health Syste
 | [Phlebotomist I - Various Shifts](https://carejobs.now/jobs/northeast-georgia-health-system/phlebotomist-i-various-shifts?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gainesville, GA |  | Nov 25 |
 | [Medical Lab Tech MLT - Northeast Georgia Physicians Group NGPG - Urgent Care - FT](https://carejobs.now/jobs/northeast-georgia-health-system/medical-lab-tech-mlt-northeast-georgia-physicians-group-ngpg-urgent-care-ft?utm_source=github&utm_medium=imaging-lab-jobs-list) | Georgia |  | Nov 18 |
 | [Echo Vascular Tech - Full Time Days - Hours Vary - Up to $5000 Sign on Bonus!](https://carejobs.now/jobs/northeast-georgia-health-system/echo-vascular-tech-full-time-days-hours-vary-up-to-5000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gainesville and Braselton, GA |  | Nov 9 |
-| [Medical Laboratory Technician MLT - Northeast Georgia Physician Group NGPG - Resource Pool - Multiple Locations - Fulltime](https://carejobs.now/jobs/northeast-georgia-health-system/medical-laboratory-technician-mlt-northeast-georgia-physician-group-ngpg-resource-pool?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oakwood, GA |  | Oct 21 |

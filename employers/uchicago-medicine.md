@@ -5,14 +5,15 @@ description: "Open imaging and laboratory jobs at UChicago Medicine, with the pa
 
 # UChicago Medicine: imaging and laboratory jobs (2027)
 
-**13 open imaging and laboratory jobs at UChicago Medicine on this list. Updated Dec 29, 2026.** [UChicago Medicine on CareJobs.Now](https://carejobs.now/employers/uchicago-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**14 open imaging and laboratory jobs at UChicago Medicine on this list. Updated Dec 30, 2026.** [UChicago Medicine on CareJobs.Now](https://carejobs.now/employers/uchicago-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Perinatal Sonographer II](https://carejobs.now/jobs/uchicago-medicine/perinatal-sonographer-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $25.4-$29.63/hr | Dec 29 |
 | [Medical Technologist, Chemistry Lab - Full-Time, Evening Shift](https://carejobs.now/jobs/uchicago-medicine/medical-technologist-chemistry-lab-full-time-evening-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $38.94-$45.43/hr | Dec 28 |
 | [Radiology Technologist, Full-Time 2nd Shift](https://carejobs.now/jobs/uchicago-medicine/radiology-technologist-full-time-2nd-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $36.78-$55.58/hr | Dec 28 |
 | [CT/Xray Technologist, Full-Time Nights (12 hour shifts)](https://carejobs.now/jobs/uchicago-medicine/ct-xray-technologist-full-time-nights-12-hour-shifts?utm_source=github&utm_medium=imaging-lab-jobs-list) | Harvey, Flossmoor and 2 more, IL | $47.12-$54.97/hr | Dec 23 |

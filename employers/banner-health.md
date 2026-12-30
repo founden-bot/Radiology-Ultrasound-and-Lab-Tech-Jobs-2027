@@ -5,18 +5,19 @@ description: "Open imaging and laboratory jobs at Banner Health, with the pay ea
 
 # Banner Health: imaging and laboratory jobs (2027)
 
-**14 open imaging and laboratory jobs at Banner Health on this list. Updated Dec 29, 2026.** [Banner Health on CareJobs.Now](https://carejobs.now/employers/banner-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**15 open imaging and laboratory jobs at Banner Health on this list. Updated Dec 30, 2026.** [Banner Health on CareJobs.Now](https://carejobs.now/employers/banner-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Advanced Cardiovascular Special Procedures Tech Electrophysiology](https://carejobs.now/jobs/banner-health/advanced-cardiovascular-special-procedures-tech-electrophysiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mesa, AZ |  | Dec 28 |
-| [Cardiovascular Special Procedures Tech Cath Lab](https://carejobs.now/jobs/banner-health/cardiovascular-special-procedures-tech-cath-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mesa and Phoenix, AZ |  | Dec 28 |
+| [Acute Multi-Modality Technologist I Banner Ocotillo Medical Center Days](https://carejobs.now/jobs/banner-health/acute-multi-modality-technologist-i-banner-ocotillo-medical-center-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mesa, AZ |  | Dec 29 |
+| [Acute Multi-Modality Technologist I Banner Ocotillo Medical Center Nights](https://carejobs.now/jobs/banner-health/acute-multi-modality-technologist-i-banner-ocotillo-medical-center-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mesa, AZ |  | Dec 29 |
+| [Acute Practical Radiology Technician Banner Estrella Medical Center](https://carejobs.now/jobs/banner-health/acute-practical-radiology-technician-banner-estrella-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mesa, AZ |  | Dec 29 |
+| [Acute Ultrasound Tech](https://carejobs.now/jobs/banner-health/acute-ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fallon, NV |  | Dec 29 |
 | [Acute Ultrasound Lead](https://carejobs.now/jobs/banner-health/acute-ultrasound-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mesa, AZ |  | Dec 23 |
-| [Advanced Cardiovascular Special Procedures Technologist Electrophysiology EP](https://carejobs.now/jobs/banner-health/advanced-cardiovascular-special-procedures-technologist-electrophysiology-ep?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ |  | Dec 17 |
 | [Acute Radiology Technologist East Campus](https://carejobs.now/jobs/banner-health/acute-radiology-technologist-east-campus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Casper, WY |  | Dec 15 |
 | [Acute Radiology Technologist FT](https://carejobs.now/jobs/banner-health/acute-radiology-technologist-ft?utm_source=github&utm_medium=imaging-lab-jobs-list) | Casper, WY |  | Dec 15 |
 | [Acute Radiology Technologist PRN](https://carejobs.now/jobs/banner-health/acute-radiology-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Casper, WY |  | Dec 15 |

@@ -5,14 +5,15 @@ description: "10 open imaging and laboratory jobs in Bethlehem, Pennsylvania, wi
 
 # Radiology, Ultrasound and Lab Tech Jobs in Bethlehem, PA (2027)
 
-**10 open imaging and laboratory jobs in Bethlehem, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Pennsylvania: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**10 open imaging and laboratory jobs in Bethlehem, PA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Pennsylvania: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Pennsylvania](../states/pennsylvania.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| St. Luke's University Health Network | [Breast Ultrasound Technologist](https://carejobs.now/jobs/st-lukes-university-health-network/breast-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
 | Jefferson Health | [CT Technologist - Per Diem](https://carejobs.now/jobs/jefferson-health/ct-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | Jefferson Health | [MRI Technologist](https://carejobs.now/jobs/jefferson-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | Jefferson Health | [MRI Technologist II - Weekend](https://carejobs.now/jobs/jefferson-health/mri-technologist-ii-weekend?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
@@ -22,4 +23,3 @@ description: "10 open imaging and laboratory jobs in Bethlehem, Pennsylvania, wi
 | Lehigh Valley Health Network | [MRI Technologist](https://carejobs.now/jobs/lehigh-valley-health-network/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 18 |
 | Lehigh Valley Health Network | [MRI Technologist II - Weekend](https://carejobs.now/jobs/lehigh-valley-health-network/mri-technologist-ii-weekend?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 10 |
 | St. Luke's University Health Network | [MRI Technologist Per Diem](https://carejobs.now/jobs/st-lukes-university-health-network/mri-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 8 |
-| St. Luke's University Health Network | [Diagnostic Medical Sonographer-Perinatology (Per Diem)](https://carejobs.now/jobs/st-lukes-university-health-network/diagnostic-medical-sonographer-perinatology-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 20 |

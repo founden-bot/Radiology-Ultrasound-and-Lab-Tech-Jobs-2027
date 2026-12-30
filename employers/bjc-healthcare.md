@@ -5,16 +5,14 @@ description: "Open imaging and laboratory jobs at BJC HealthCare, with the pay e
 
 # BJC HealthCare: imaging and laboratory jobs (2027)
 
-**17 open imaging and laboratory jobs at BJC HealthCare on this list. Updated Dec 29, 2026.** [BJC HealthCare on CareJobs.Now](https://carejobs.now/employers/bjc-healthcare?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**15 open imaging and laboratory jobs at BJC HealthCare on this list. Updated Dec 30, 2026.** [BJC HealthCare on CareJobs.Now](https://carejobs.now/employers/bjc-healthcare?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [CT Technologist (Weekend Option Premium Pay) - Part-Time](https://carejobs.now/jobs/bjc-healthcare/ct-technologist-weekend-option-premium-pay-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Belleville, IL | $33-$49.5/hr | Dec 17 |
-| [CT Technologist - PRN (Memorial Belleville, IL)](https://carejobs.now/jobs/bjc-healthcare/ct-technologist-prn-memorial-belleville-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Belleville, IL | $33-$49.5/hr | Dec 17 |
 | [CT/Radiology Technologist - PRN](https://carejobs.now/jobs/bjc-healthcare/ct-radiology-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Farmington, MO | $33.73-$50.6/hr | Dec 16 |
 | [Medical Laboratory Scientist-Night Shift](https://carejobs.now/jobs/bjc-healthcare/medical-laboratory-scientist-night-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Peters, MO | $28.3-$47.03/hr | Dec 16 |
 | [Radiology Technologist](https://carejobs.now/jobs/bjc-healthcare/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Farmington and St. Louis, MO | $27.53-$41.3/hr | Dec 16 |

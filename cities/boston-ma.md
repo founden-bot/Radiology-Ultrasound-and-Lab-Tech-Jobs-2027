@@ -1,30 +1,28 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Boston, MA (2027)"
-description: "48 open imaging and laboratory jobs in Boston, Massachusetts, with the pay each posting states. Updated every day."
+description: "45 open imaging and laboratory jobs in Boston, Massachusetts, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Boston, MA (2027)
 
-**48 open imaging and laboratory jobs in Boston, MA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Massachusetts: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**45 open imaging and laboratory jobs in Boston, MA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Massachusetts: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Massachusetts](../states/massachusetts.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Advantis Medical | [Travel MRI Tech - Boston, MA](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,721-$2,962/wk | Dec 29 |
+| Advantis Medical | [Travel Ultrasound Tech - Boston, MA](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,167-$3,309/wk | Dec 29 |
 | Advantis Medical | [Travel CT Tech - Boston, MA](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,539-$3,147/wk | Dec 28 |
 | Beth Israel Lahey Health | [Genomic Medical Laboratory Scientist II](https://carejobs.now/jobs/beth-israel-lahey-health/genomic-medical-laboratory-scientist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | $39.59 - $53.28/hour | Dec 28 |
 | Beth Israel Lahey Health | [Medical Laboratory Scientist II/HematologyDays/32hrs](https://carejobs.now/jobs/beth-israel-lahey-health/medical-laboratory-scientist-ii-hematologydays-32hrs?utm_source=github&utm_medium=imaging-lab-jobs-list) | $39.59 - $53.28/hour | Dec 28 |
 | Beth Israel Lahey Health | [Vascular Technologist III](https://carejobs.now/jobs/beth-israel-lahey-health/vascular-technologist-iii?utm_source=github&utm_medium=imaging-lab-jobs-list) | $51.45 - $76.45/hour | Dec 28 |
 | Beth Israel Lahey Health | [Vascular Technologist III - Per Diem](https://carejobs.now/jobs/beth-israel-lahey-health/vascular-technologist-iii-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | $51.45 - $76.45/hour | Dec 28 |
-| Cross Country Healthcare | [Travel CT Technologist - Boston, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,567-$3,466/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Xray Technologist - Boston, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-xray-technologist-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,204-$2,978/wk | Dec 28 |
 | Mass General Brigham | [Interventional Cardiovascular Technologist - Cath Lab](https://carejobs.now/jobs/mass-general-brigham/interventional-cardiovascular-technologist-cath-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | $50-$60.29/hr | Dec 28 |
-| Quest Diagnostics | [Phlebotomist I](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Boston, MA](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2711.52/wk | Dec 28 |
-| TRS Healthcare | [Travel Sono/US Tech - Radiology - Boston, MA](https://carejobs.now/jobs/trs-healthcare/travel-sono-us-tech-radiology-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2556.3/wk | Dec 28 |
-| Advantis Medical | [Travel MRI Tech - Boston, MA](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,927-$2,962/wk | Dec 24 |
 | Cross Country Healthcare | [Travel MRI Technologist - Boston, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,899-$3,237/wk | Dec 24 |
 | Cross Country Healthcare | [Travel Ultrasonographer General - Boston, MA](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,878-$2,978/wk | Dec 24 |
 | Labcorp | [Phlebotomist - Boston, MA](https://carejobs.now/jobs/labcorp/phlebotomist-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | $18-$30/hr | Dec 24 |
@@ -38,7 +36,6 @@ description: "48 open imaging and laboratory jobs in Boston, Massachusetts, with
 | Mass General Brigham | [CT Technologist](https://carejobs.now/jobs/mass-general-brigham/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 22 |
 | Mass General Brigham | [Reserach Lab Tech - Kozberg Lab](https://carejobs.now/jobs/mass-general-brigham/reserach-lab-tech-kozberg-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | $20.16 - $29.01/Hourly | Dec 22 |
 | Tufts Medicine | [MFM Ultrasound Technologist II- Per Diem](https://carejobs.now/jobs/tufts-medicine/mfm-ultrasound-technologist-ii-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | $44.17-$61.96/hr | Dec 22 |
-| Advantis Medical | [Travel Ultrasound Tech - Boston, MA](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,167-$3,309/wk | Dec 21 |
 | Boston Medical Center | [Medical Technologist](https://carejobs.now/jobs/boston-medical-center/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $22.12 - $31.01/hour | Dec 21 |
 | Dana-Farber Cancer Institute | [CT Technologist Per Diem](https://carejobs.now/jobs/dana-farber-cancer-institute/ct-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | $109,096.00 - $129,594.40/year | Dec 21 |
 | Mass General Brigham | [Radiologic Technologist](https://carejobs.now/jobs/mass-general-brigham/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $33.93-$60.29/hr | Dec 21 |

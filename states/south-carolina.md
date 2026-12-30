@@ -1,27 +1,32 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in South Carolina (2027)"
-description: "686 open imaging and laboratory jobs in South Carolina, at MUSC Health, Spartanburg Regional Healthcare System, Roper St. Francis Healthcare and others, with the pay each posting states. Updated every day."
+description: "682 open imaging and laboratory jobs in South Carolina, at MUSC Health, Spartanburg Regional Healthcare System, Roper St. Francis Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in South Carolina (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Charleston](../cities/charleston-sc.md) (39), [Columbia](../cities/columbia-sc.md) (24), [Greenville](../cities/greenville-sc.md) (20), [Spartanburg](../cities/spartanburg-sc.md) (13), [Myrtle Beach](../cities/myrtle-beach-sc.md) (12), [Summerville](../cities/summerville-sc.md) (12), [Florence](../cities/florence-sc.md) (11), [Conway](../cities/conway-sc.md) (9), [Mount Pleasant](../cities/mount-pleasant-sc.md) (8), [Murrells Inlet](../cities/murrells-inlet-sc.md) (8), [Orangeburg](../cities/orangeburg-sc.md) (8), [Hilton Head Island](../cities/hilton-head-island-sc.md) (5), [Johns Island](../cities/johns-island-sc.md) (5)
+By city: [Charleston](../cities/charleston-sc.md) (37), [Columbia](../cities/columbia-sc.md) (25), [Greenville](../cities/greenville-sc.md) (20), [Spartanburg](../cities/spartanburg-sc.md) (15), [Myrtle Beach](../cities/myrtle-beach-sc.md) (12), [Summerville](../cities/summerville-sc.md) (11), [Florence](../cities/florence-sc.md) (10), [Conway](../cities/conway-sc.md) (9), [Mount Pleasant](../cities/mount-pleasant-sc.md) (9), [Murrells Inlet](../cities/murrells-inlet-sc.md) (8), [Orangeburg](../cities/orangeburg-sc.md) (8), [Johns Island](../cities/johns-island-sc.md) (6), [Hilton Head Island](../cities/hilton-head-island-sc.md) (5)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (355), [MRI technologists](#mri-technologists) (64), [Sonographers](#sonographers) (81), [Medical laboratory scientists](#medical-laboratory-scientists) (73), [Medical laboratory technicians](#medical-laboratory-technicians) (43), [Phlebotomists](#phlebotomists) (70)
+Jump to: [Radiologic technologists](#radiologic-technologists) (352), [MRI technologists](#mri-technologists) (63), [Sonographers](#sonographers) (79), [Medical laboratory scientists](#medical-laboratory-scientists) (72), [Medical laboratory technicians](#medical-laboratory-technicians) (45), [Phlebotomists](#phlebotomists) (71)
 
 ## Radiologic technologists
 
-**355 open in South Carolina. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $27.50 and $36.00, with $34.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/south-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**352 open in South Carolina. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.00 and $34.25, with $34.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/south-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Prisma Health | [CT Tech-Eligible, PRN, Variable Shifts](https://carejobs.now/jobs/prisma-health/ct-tech-eligible-prn-variable-shifts?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seneca, SC |  | Aug 11 |
+| McLeod Health | [Certified Clinical Medical Assistant - FT - Florence Neurosurgery Interventional Pain Management](https://carejobs.now/jobs/mcleod-health/certified-clinical-medical-assistant-ft-florence-neurosurgery-interventional-pain?utm_source=github&utm_medium=imaging-lab-jobs-list) | Florence, SC |  | Dec 29 |
+| McLeod Health | [Radiology Technologist II - FT - Florence Neurosurgery - Relocation Assistance Up To 7,500](https://carejobs.now/jobs/mcleod-health/radiology-technologist-ii-ft-florence-neurosurgery-relocation-assistance-up-to-7-500?utm_source=github&utm_medium=imaging-lab-jobs-list) | Florence, SC |  | Dec 29 |
+| Spartanburg Regional Healthcare System | [Radiology Tech](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spartanburg, SC |  | Dec 29 |
+| Spartanburg Regional Healthcare System | [PRN-Radiology Tech Assist](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/prn-radiology-tech-assist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spartanburg, SC |  | Dec 29 |
+| Roper St. Francis Healthcare | [CT Technologist - Radiology - Mt. Pleasant Hospital](https://carejobs.now/jobs/roper-st-francis-healthcare/ct-technologist-radiology-mt-pleasant-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Pleasant, SC |  | Dec 29 |
 | McLeod Health | [Radiology Technologist II - FT - McLeod Pediatric Orthopedics - Relocation Assistance Up To 7,500](https://carejobs.now/jobs/mcleod-health/radiology-technologist-ii-ft-mcleod-pediatric-orthopedics-relocation-assistance-up-to-7?utm_source=github&utm_medium=imaging-lab-jobs-list) | Florence, SC |  | Dec 28 |
 | Conway Medical Center | [Contract Staff - CT Tech](https://carejobs.now/jobs/conway-medical-center/contract-staff-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Conway, SC |  | Dec 28 |
 | MUSC Health | [Outpatient Radiologic Technologist](https://carejobs.now/jobs/musc-health/outpatient-radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC |  | Dec 28 |
@@ -29,8 +34,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (355), [MRI techn
 | Ventura MedStaff | [Travel CT Tech - Myrtle Beach, SC](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-myrtle-beach-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Myrtle Beach, SC | $2,047-$2,110/wk | Dec 27 |
 | Ventura MedStaff | [Travel Interventional Radiology Tech - Charleston, SC](https://carejobs.now/jobs/ventura-medstaff/travel-interventional-radiology-tech-charleston-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC | $2,467-$2,896/wk | Dec 26 |
 | Advantis Medical | [Travel CT Tech - Myrtle Beach, SC](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-myrtle-beach-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Myrtle Beach, SC | $2158/wk | Dec 25 |
-| McLeod Health | [Limited Radiologic Technologist - PRN - Orthopedics - Clarendon](https://carejobs.now/jobs/mcleod-health/limited-radiologic-technologist-prn-orthopedics-clarendon?utm_source=github&utm_medium=imaging-lab-jobs-list) | Manning, SC |  | Dec 24 |
-| McLeod Health | [Radiologic Technologist - Full Time 3 - Day Workweek ($7,500 Sign On Available!)](https://carejobs.now/jobs/mcleod-health/radiologic-technologist-full-time-3-day-workweek-7-500-sign-on-available?utm_source=github&utm_medium=imaging-lab-jobs-list) | Florence, SC |  | Dec 23 |
 | TRS Healthcare | [Travel Interventional Rad Tech - Interventional Radiology - Charleston, SC](https://carejobs.now/jobs/trs-healthcare/travel-interventional-rad-tech-interventional-radiology-charleston-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC | $2784.54/wk | Dec 23 |
 | ARMStaffing | [Travel Radiology CT Tech - Charleston, SC - $2438 Est. Wkly - Charleston, SC](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-charleston-sc-2438-est-wkly-charleston-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC | $2438.6/wk | Dec 23 |
 | ARMStaffing | [Travel Radiology CT Tech - Columbia, SC - $2197 Est. Wkly - Columbia, SC](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-columbia-sc-2197-est-wkly-columbia-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, SC | $2197.8/wk | Dec 23 |
@@ -58,30 +61,26 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (355), [MRI techn
 | American Health Imaging | [Part-time CT Technologist](https://carejobs.now/jobs/american-health-imaging/part-time-ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC |  | Dec 11 |
 | Tidelands Health | [Radiologic Technologist II](https://carejobs.now/jobs/tidelands-health/radiologic-technologist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Murrells Inlet, SC |  | Dec 11 |
 | Grace Federal Solutions | [CT TECH](https://carejobs.now/jobs/grace-federal-solutions/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenville, SC |  | Dec 10 |
-| American Health Imaging | [PRN CT Technologists](https://carejobs.now/jobs/american-health-imaging/prn-ct-technologists?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, SC |  | Dec 9 |
-| Spartanburg Regional Healthcare System | [CT Scan Tech (Nights: Fri-Sun)](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/ct-scan-tech-nights-fri-sun?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spartanburg, SC |  | Dec 8 |
-| Spartanburg Regional Healthcare System | [Mammography Mobile Tech](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/mammography-mobile-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spartanburg, SC |  | Dec 8 |
 
 ## MRI technologists
 
-**64 open in South Carolina. Updated Dec 29, 2026.** The 38 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/south-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**63 open in South Carolina. Updated Dec 30, 2026.** The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/south-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| McLeod Health | [MRI Technologist Weekends (FT) - Carolina Forest](https://carejobs.now/jobs/mcleod-health/mri-technologist-weekends-ft-carolina-forest?utm_source=github&utm_medium=imaging-lab-jobs-list) | Myrtle Beach, SC |  | Dec 29 |
 | MUSC Health | [Outpatient MRI Technologist](https://carejobs.now/jobs/musc-health/outpatient-mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC |  | Dec 28 |
 | Spartanburg Regional Healthcare System | [MRI Tech](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spartanburg, SC |  | Dec 23 |
 | MUSC Health | [MRI Tech I - FullTime- Northeast](https://carejobs.now/jobs/musc-health/mri-tech-i-fulltime-northeast?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, SC |  | Dec 21 |
-| Advantis Medical | [Travel MRI Tech - Summerville, SC](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-summerville-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Summerville, SC | $2,363-$2,444/wk | Dec 17 |
+| Advantis Medical | [Travel MRI Tech - Summerville, SC](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-summerville-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Summerville, SC | $2363/wk | Dec 17 |
 | Advantis Medical | [Travel MRI Tech - Mt Pleasant, SC](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-mt-pleasant-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Pleasant, SC | $2409/wk | Dec 17 |
 | Cross Country Healthcare | [Travel MRI Technologist - Summerville, SC](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-summerville-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Summerville, SC | $2,161-$2,357/wk | Dec 17 |
 | Cross Country Healthcare | [Travel MRI Technologist - Mount Pleasant, SC](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-mount-pleasant-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Pleasant, SC | $2357/wk | Dec 17 |
-| American Health Imaging | [Full-time MRI Technologist - Sign-On Bonus](https://carejobs.now/jobs/american-health-imaging/full-time-mri-technologist-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Myrtle Beach, SC |  | Dec 16 |
 | ARMStaffing | [Travel Radiology MRI - Myrtle Beach, SC - $1998 Est. Wkly - Myrtle Beach, SC](https://carejobs.now/jobs/armstaffing/travel-radiology-mri-myrtle-beach-sc-1998-est-wkly-myrtle-beach-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Myrtle Beach, SC | $1998.87/wk | Dec 15 |
 | Ventura MedStaff | [Travel MRI Tech - Myrtle Beach, SC](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-myrtle-beach-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Myrtle Beach, SC | $2015/wk | Dec 15 |
 | Conway Medical Center | [MRI Technologist](https://carejobs.now/jobs/conway-medical-center/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Conway, SC |  | Dec 14 |
 | Spartanburg Regional Healthcare System | [MRI Tech Nights](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/mri-tech-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spartanburg, SC |  | Dec 8 |
 | Novant Health | [MRI Technologist](https://carejobs.now/jobs/novant-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hilton Head Island and Mount Pleasant, SC |  | Dec 8 |
-| Advocate Health | [MRI Technologist (Mobile) - Carolina Neurosurgery & Spine Associates Charlotte](https://carejobs.now/jobs/advocate-health/mri-technologist-mobile-carolina-neurosurgery-spine-associates-charlotte?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rock Hill, SC | $35.5-$53.25/hr | Dec 8 |
 | Roper St. Francis Healthcare | [MRI Technologist - Radiology - Roper Hospital - Weekend Only](https://carejobs.now/jobs/roper-st-francis-healthcare/mri-technologist-radiology-roper-hospital-weekend-only?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC |  | Dec 8 |
 | Roper St. Francis Healthcare | [Lead MRI Technologist - Radiology - Berkeley Hospital](https://carejobs.now/jobs/roper-st-francis-healthcare/lead-mri-technologist-radiology-berkeley-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Summerville, SC |  | Dec 3 |
 | Newberry County Memorial Hospital | [Magnetic Resonance Imaging (MRI) Technologist - FT, Days](https://carejobs.now/jobs/newberry-county-memorial-hospital/magnetic-resonance-imaging-mri-technologist-ft-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newberry, SC |  | Nov 30 |
@@ -109,16 +108,16 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (355), [MRI techn
 
 ## Sonographers
 
-**81 open in South Carolina. Updated Dec 29, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/south-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**79 open in South Carolina. Updated Dec 30, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/south-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| ARMStaffing | [Travel Radiology Ultrasound - Sonographer - Columbia, SC - $2035 Est. Wkly - Columbia, SC](https://carejobs.now/jobs/armstaffing/travel-radiology-ultrasound-sonographer-columbia-sc-2035-est-wkly-columbia-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, SC | $2035.8/wk | Dec 30 |
+| Advantis Medical | [Travel Ultrasound Tech - Columbia, SC](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-columbia-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, SC | $2047/wk | Dec 29 |
 | McLeod Health | [Perinatal Sonographer I - (PRN) -Maternal-Fetal Medicine](https://carejobs.now/jobs/mcleod-health/perinatal-sonographer-i-prn-maternal-fetal-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) | Florence, SC |  | Dec 24 |
-| Ventura MedStaff | [Travel Ultrasound - Florence, SC](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-florence-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Florence, SC | $2787/wk | Dec 24 |
 | Advantis Medical | [Travel Ultrasound Tech - Loris, SC](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-loris-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Loris, SC | $2671/wk | Dec 24 |
 | ARMStaffing | [Travel Radiology Vascular Tech - Charleston, SC - $2846 Est. Wkly - Charleston, SC](https://carejobs.now/jobs/armstaffing/travel-radiology-vascular-tech-charleston-sc-2846-est-wkly-charleston-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC | $2846.02/wk | Dec 24 |
 | Advantis Medical | [Travel Ultrasound Tech - Charleston, SC](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-charleston-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC | $1955/wk | Dec 23 |
-| TRS Healthcare | [Travel Sono/US Tech - Radiology - Florence, SC](https://carejobs.now/jobs/trs-healthcare/travel-sono-us-tech-radiology-florence-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Florence, SC | $2666.46/wk | Dec 23 |
 | MUSC Health | [Outpatient Ultrasound Technologist](https://carejobs.now/jobs/musc-health/outpatient-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | South Carolina |  | Dec 22 |
 | MUSC Health | [Ultrasound Technologist](https://carejobs.now/jobs/musc-health/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | South Carolina |  | Dec 22 |
 | MUSC Health | [Ultrasound Technologist I](https://carejobs.now/jobs/musc-health/ultrasound-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia and Orangeburg, SC |  | Dec 22 |
@@ -133,7 +132,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (355), [MRI techn
 | Novant Health | [Echocardiographer](https://carejobs.now/jobs/novant-health/echocardiographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Okatie and Mount Pleasant, SC |  | Dec 15 |
 | Life Line Screening | [Sonographer (Ultrasound Technologist)](https://carejobs.now/jobs/life-line-screening/sonographer-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, SC |  | Dec 14 |
 | Spartanburg Regional Healthcare System | [PT Ultrasonographer-Rural Health](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/pt-ultrasonographer-rural-health?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gaffney, SC |  | Dec 10 |
-| ARMStaffing | [Travel Radiology Echo - Cardiac Sonographer - Summerville, SC - Est. Wkly - Summerville, SC](https://carejobs.now/jobs/armstaffing/travel-radiology-echo-cardiac-sonographer-summerville-sc-est-wkly-summerville-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Summerville, SC |  | Dec 10 |
 | Cross Country Healthcare | [Travel Ultrasonographer Echo - Summerville, SC](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-echo-summerville-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Summerville, SC | $2176/wk | Dec 9 |
 | Novant Health | [Sonographer](https://carejobs.now/jobs/novant-health/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hilton Head Island, SC |  | Dec 9 |
 | TRS Healthcare | [Travel Echo/Cardiac Sono Tech - Radiology - Sono/Echo - Charleston, SC](https://carejobs.now/jobs/trs-healthcare/travel-echo-cardiac-sono-tech-radiology-sono-echo-charleston-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC | $2053.38/wk | Dec 9 |
@@ -143,7 +141,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (355), [MRI techn
 | Roper St. Francis Healthcare | [Cardiac Sonographer Registered - Cardiopulmonary Services - Multiple Locations](https://carejobs.now/jobs/roper-st-francis-healthcare/cardiac-sonographer-registered-cardiopulmonary-services-multiple-locations?utm_source=github&utm_medium=imaging-lab-jobs-list) | Summerville, Charleston and 1 more, SC |  | Nov 27 |
 | Tidelands Health | [Echocardiographer Technician](https://carejobs.now/jobs/tidelands-health/echocardiographer-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Murrells Inlet and Georgetown, SC |  | Nov 25 |
 | Conway Medical Center | [Ultrasound Technologist](https://carejobs.now/jobs/conway-medical-center/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Conway, SC |  | Nov 12 |
-| Advantis Medical | [Travel Echo Tech - Charleston, SC](https://carejobs.now/jobs/advantis-medical/travel-echo-tech-charleston-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC | $1955/wk | Nov 11 |
 | Parkside Medical Group | [Parkside OB-GYN - PRN Sonographer](https://carejobs.now/jobs/parkside-medical-group/parkside-ob-gyn-prn-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenville, SC |  | Nov 5 |
 | Newberry County Memorial Hospital | [Registered Diagnostic Medical Sonographer - Full-Time](https://carejobs.now/jobs/newberry-county-memorial-hospital/registered-diagnostic-medical-sonographer-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newberry, SC |  | Oct 30 |
 | Prisma Health | [Vascular Sonographer, Full-Time, Days](https://carejobs.now/jobs/prisma-health/vascular-sonographer-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenville, SC |  | Oct 28 |
@@ -153,14 +150,15 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (355), [MRI techn
 | StrideCare | [Ultrasound Technologist](https://carejobs.now/jobs/stridecare/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, SC |  | Oct 20 |
 | Novant Health | [Sonographer - Maternal & Fetal Medicine](https://carejobs.now/jobs/novant-health/sonographer-maternal-fetal-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Pleasant, SC |  | Aug 31 |
 | Savannah Vascular Institute | [Part-Time Ultrasonographer/RVT-Bluffton - Okatie, SC](https://carejobs.now/jobs/savannah-vascular-institute/part-time-ultrasonographer-rvt-bluffton-okatie-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Okatie, SC |  | May 21 |
+| Carolina Nephrology PA | [Registered Vascular Ultrasound Technologist - Full-Time / Part-Time / PRN](https://carejobs.now/jobs/carolina-nephrology-pa/registered-vascular-ultrasound-technologist-full-time-part-time-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenville, SC | $35-$50/hr | Apr 17 |
+| AnMed | [Cardiac Sonographer](https://carejobs.now/jobs/anmed/cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anderson, SC |  | Apr 2 |
 
 ## Medical laboratory scientists
 
-**73 open in South Carolina. Updated Dec 29, 2026.** The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/south-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**72 open in South Carolina. Updated Dec 30, 2026.** The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/south-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| MUSC Health | [Medical Technologist I](https://carejobs.now/jobs/musc-health/medical-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC |  | Dec 28 |
 | Roper St. Francis Healthcare | [Medical Laboratory Scientist - Medical Technologist II - Core Laboratory - Mt. Pleasant Hospital - PRN](https://carejobs.now/jobs/roper-st-francis-healthcare/medical-laboratory-scientist-medical-technologist-ii-core-laboratory-mt-pleasant-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Pleasant, SC |  | Dec 28 |
 | Spartanburg Regional Healthcare System | [MLT/MLS Tech II](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/mlt-mls-tech-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spartanburg, SC |  | Dec 23 |
 | Roper St. Francis Healthcare | [Medical Laboratory Scientist (MLS) - Medical Lab Technician (MLT) - Roper Hospital](https://carejobs.now/jobs/roper-st-francis-healthcare/medical-laboratory-scientist-mls-medical-lab-technician-mlt-roper-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC |  | Dec 23 |
@@ -175,9 +173,10 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (355), [MRI techn
 | Novant Health | [Medical Lab Scientist IV](https://carejobs.now/jobs/novant-health/medical-lab-scientist-iv?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hilton Head Island, SC |  | Dec 9 |
 | TRS Healthcare | [Travel Medical Technologist - Lab - General - Charleston, SC](https://carejobs.now/jobs/trs-healthcare/travel-medical-technologist-lab-general-charleston-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC | $1619.94/wk | Dec 9 |
 | Conway Medical Center | [MEDICAL LAB TECHNOLOGIST - $5,000.00 Bonus Available](https://carejobs.now/jobs/conway-medical-center/medical-lab-technologist-5-000-00-bonus-available?utm_source=github&utm_medium=imaging-lab-jobs-list) | Conway, SC |  | Dec 9 |
+| MUSC Health | [Medical Technologist I](https://carejobs.now/jobs/musc-health/medical-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC |  | Dec 9 |
 | MUSC Health | [Medical Technologist I- Full-Time- Northeast](https://carejobs.now/jobs/musc-health/medical-technologist-i-full-time-northeast?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, SC |  | Dec 9 |
-| Conway Medical Center | [Medical Lab Technologist](https://carejobs.now/jobs/conway-medical-center/medical-lab-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Conway, SC |  | Dec 7 |
 | Conway Medical Center | [MEDICAL TECHNOLOGIST - $5,000.00 Bonus Available](https://carejobs.now/jobs/conway-medical-center/medical-technologist-5-000-00-bonus-available?utm_source=github&utm_medium=imaging-lab-jobs-list) | Conway, SC |  | Dec 4 |
+| Conway Medical Center | [MEDICAL TECHNOLOGIST-MICROBIOLOGY :$5,000.00 Bonus Available](https://carejobs.now/jobs/conway-medical-center/medical-technologist-microbiology-5-000-00-bonus-available?utm_source=github&utm_medium=imaging-lab-jobs-list) | Conway, SC |  | Dec 4 |
 | McLeod Health | [Medical Laboratory Technologist (FT) - Cheraw](https://carejobs.now/jobs/mcleod-health/medical-laboratory-technologist-ft-cheraw?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cheraw, SC |  | Nov 16 |
 | Tidelands Health | [Medical Laboratory Scientist](https://carejobs.now/jobs/tidelands-health/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Murrells Inlet, SC |  | Oct 28 |
 | Tenet Healthcare | [Medical Lab Scientist - Nights 10-hour shifts](https://carejobs.now/jobs/tenet-healthcare/medical-lab-scientist-nights-10-hour-shifts?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rock Hill, SC |  | Oct 26 |
@@ -195,21 +194,21 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (355), [MRI techn
 
 ## Medical laboratory technicians
 
-**43 open in South Carolina. Updated Dec 29, 2026.** The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/south-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**45 open in South Carolina. Updated Dec 30, 2026.** The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/south-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| ARMStaffing | [Travel Laboratory Medical Lab Technician - Johns Island, SC - $1626 Est. Wkly - Johns Island, SC](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-johns-island-sc-1626-est-wkly-johns-island-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Johns Island, SC | $1626.1/wk | Dec 30 |
+| Spartanburg Regional Healthcare System | [MLT Lab Tech II](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/mlt-lab-tech-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spartanburg, SC |  | Dec 29 |
+| TRS Healthcare | [Travel Medical Lab Tech - General - Johns Island, SC](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-johns-island-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Johns Island, SC | $1,508-$1,616/wk | Dec 29 |
 | TRS Healthcare | [Travel Medical Lab Tech - General - Conway, SC](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-conway-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Conway, SC | $1656/wk | Dec 28 |
 | MUSC Health | [Medical Laboratory Technician I](https://carejobs.now/jobs/musc-health/medical-laboratory-technician-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston and Orangeburg, SC |  | Dec 28 |
 | ARMStaffing | [Travel Laboratory Medical Lab Technician - Charleston, SC - $1466 Est. Wkly - Charleston, SC](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-charleston-sc-1466-est-wkly-charleston-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC | $1466.1/wk | Dec 23 |
+| ARMStaffing | [Travel Laboratory Medical Lab Technician - Johns Island, SC - $1525 Est. Wkly - Johns Island, SC](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-johns-island-sc-1525-est-wkly-johns-island-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Johns Island, SC | $1525.1/wk | Dec 23 |
 | Spartanburg Regional Healthcare System | [MLT II PRN- Pelham Medical Center](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/mlt-ii-prn-pelham-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greer, SC |  | Dec 22 |
 | TRS Healthcare | [Travel Medical Lab Tech - General - Charleston, SC](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-charleston-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC | $1619.94/wk | Dec 22 |
-| TRS Healthcare | [Travel Medical Lab Tech - General - Johns Island, SC](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-johns-island-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Johns Island, SC | $1508.04/wk | Dec 22 |
-| ARMStaffing | [Travel Laboratory Medical Lab Technician - Johns Island, SC - $1525 Est. Wkly - Johns Island, SC](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-johns-island-sc-1525-est-wkly-johns-island-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Johns Island, SC | $1525.1/wk | Dec 19 |
-| ARMStaffing | [Travel Laboratory Medical Lab Technician - Charleston, SC - $1464 Est. Wkly - Charleston, SC](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-charleston-sc-1464-est-wkly-charleston-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC | $1464.54/wk | Dec 19 |
 | Ventura MedStaff | [Travel MT/MLT - Charleston, SC](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-charleston-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC | $1,390-$1,624/wk | Dec 18 |
 | Spartanburg Regional Healthcare System | [Tech-Lab MLT II](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/tech-lab-mlt-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spartanburg, SC |  | Dec 16 |
-| Spartanburg Regional Healthcare System | [Tech-Lab MLT II ICC - MGC - Urgent Care Pelham](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/tech-lab-mlt-ii-icc-mgc-urgent-care-pelham?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenville, SC |  | Dec 15 |
 | AnMed | [MLT/ MT](https://carejobs.now/jobs/anmed/mlt-mt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anderson and Piedmont, SC |  | Dec 15 |
 | Roper St. Francis Healthcare | [Medical Lab Technician (MLT) - Sawmill Centre - Weekend Only Work](https://carejobs.now/jobs/roper-st-francis-healthcare/medical-lab-technician-mlt-sawmill-centre-weekend-only-work?utm_source=github&utm_medium=imaging-lab-jobs-list) | Summerville, SC |  | Dec 15 |
 | SPCP/Southeast Medical Group | [Medical Laboratory Technician (MLT) - Charleston - Mon.-Fri.](https://carejobs.now/jobs/spcp-southeast-medical-group/medical-laboratory-technician-mlt-charleston-mon-fri?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC |  | Dec 11 |
@@ -231,24 +230,24 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (355), [MRI techn
 
 ## Phlebotomists
 
-**70 open in South Carolina. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $17.43 and $19.88, with $18.18 in the middle. The 33 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/south-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**71 open in South Carolina. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $17.43 and $19.88, with $18.18 in the middle. The 33 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/south-carolina?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Charleston, Orangeburg and 1 more, SC |  | Dec 29 |
+| PathGroup | [Patient Services Technician/Phlebotomist](https://carejobs.now/jobs/pathgroup/patient-services-technician-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Pleasant, SC |  | Dec 29 |
 | American Health Associates | [Phlebotomist](https://carejobs.now/jobs/american-health-associates/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, SC |  | Dec 29 |
+| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Charleston, SC |  | Dec 29 |
+| MUSC Health | [Phlebotomist/MUSC Florence, SC PRN](https://carejobs.now/jobs/musc-health/phlebotomist-musc-florence-sc-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Florence, SC |  | Dec 29 |
 | Spartanburg Regional Healthcare System | [Phlebotomist](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boiling Springs, Spartanburg and 1 more, SC |  | Dec 28 |
-| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Charleston, Orangeburg and 1 more, SC |  | Dec 28 |
-| PathGroup | [Patient Services Technician/Phlebotomist](https://carejobs.now/jobs/pathgroup/patient-services-technician-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Pleasant, SC |  | Dec 28 |
-| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Charleston, SC |  | Dec 28 |
-| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Batesburg-Leesville, Columbia and 2 more, SC |  | Dec 28 |
 | Quest Diagnostics | [Phlebotomist II Territory](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-territory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bluffton, SC |  | Dec 28 |
 | Labcorp | [Phlebotomist - Florence, SC](https://carejobs.now/jobs/labcorp/phlebotomist-florence-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Florence, SC |  | Dec 25 |
-| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Florence, SC |  | Dec 24 |
 | Octapharma Plasma | [Phlebotomist 2](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-2?utm_source=github&utm_medium=imaging-lab-jobs-list) | Orangeburg, SC |  | Dec 24 |
 | Labcorp | [Phlebotomist - Charleston, SC](https://carejobs.now/jobs/labcorp/phlebotomist-charleston-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC |  | Dec 23 |
 | Labcorp | [Phlebotomist Float - Florence, SC](https://carejobs.now/jobs/labcorp/phlebotomist-float-florence-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Florence, SC |  | Dec 23 |
 | Bon Secours | [Phlebotomist - St. Francis Eastside](https://carejobs.now/jobs/bon-secours/phlebotomist-st-francis-eastside?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenville, SC |  | Dec 23 |
 | Quest Diagnostics | [Phlebotomist III Territory](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-iii-territory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC | $21.80-$29.70/hr | Dec 23 |
+| Octapharma Plasma | [Donor Center Technician 2](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-2?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spartanburg, SC |  | Dec 22 |
 | Bon Secours | [Phlebotomist - St. Francis Downtown](https://carejobs.now/jobs/bon-secours/phlebotomist-st-francis-downtown?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenville, SC |  | Dec 22 |
 | MUSC Health | [Phlebotomist II](https://carejobs.now/jobs/musc-health/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Orangeburg and Columbia, SC |  | Dec 22 |
 | MUSC Health | [Phlebotomist I- Full-Time- Downtown](https://carejobs.now/jobs/musc-health/phlebotomist-i-full-time-downtown?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, SC |  | Dec 21 |
@@ -257,7 +256,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (355), [MRI techn
 | UnitedHealth Group | [Phlebotomist](https://carejobs.now/jobs/unitedhealth-group/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, SC | $16-$29/hr | Dec 18 |
 | OneBlood | [Phlebotomist - $19.50](https://carejobs.now/jobs/oneblood/phlebotomist-19-50?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenville, SC |  | Dec 16 |
 | BioLife Plasma Services | [Entry Level Phlebotomist](https://carejobs.now/jobs/biolife-plasma-services/entry-level-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spartanburg, SC | $16-$19/hr | Dec 16 |
-| MUSC Health | [Phlebotomist - Richburg Primary Care](https://carejobs.now/jobs/musc-health/phlebotomist-richburg-primary-care?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richburg, SC |  | Dec 15 |
 | Roper St. Francis Healthcare | [Lab Phlebotomist - Core Laboratory - Sawmill Centre - PRN](https://carejobs.now/jobs/roper-st-francis-healthcare/lab-phlebotomist-core-laboratory-sawmill-centre-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Summerville, SC |  | Dec 15 |
 | Roper St. Francis Healthcare | [Lab Phlebotomist - Roper Hospital](https://carejobs.now/jobs/roper-st-francis-healthcare/lab-phlebotomist-roper-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC |  | Dec 15 |
 | Roper St. Francis Healthcare | [Lab Phlebotomist - Roper Hospital Diagnostics & ER - Northwoods - PRN](https://carejobs.now/jobs/roper-st-francis-healthcare/lab-phlebotomist-roper-hospital-diagnostics-er-northwoods-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Charleston, SC |  | Dec 15 |
@@ -268,4 +266,5 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (355), [MRI techn
 | The Blood Connection | [Phlebotomist (Seneca)](https://carejobs.now/jobs/the-blood-connection/phlebotomist-seneca?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seneca, SC |  | Nov 18 |
 | The Blood Connection | [Phlebotomist (Simpsonville)](https://carejobs.now/jobs/the-blood-connection/phlebotomist-simpsonville?utm_source=github&utm_medium=imaging-lab-jobs-list) | Simpsonville, SC |  | Nov 18 |
 | McLeod Health | [Phlebotomist (PRN) - Seacoast](https://carejobs.now/jobs/mcleod-health/phlebotomist-prn-seacoast?utm_source=github&utm_medium=imaging-lab-jobs-list) | Little River, SC |  | Oct 19 |
+| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Batesburg-Leesville, Columbia and 2 more, SC |  | Oct 13 |
 

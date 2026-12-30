@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at Universal Health Services, wit
 
 # Universal Health Services: imaging and laboratory jobs (2027)
 
-**35 open imaging and laboratory jobs at Universal Health Services on this list. Updated Dec 29, 2026.** [Universal Health Services on CareJobs.Now](https://carejobs.now/employers/universal-health-services?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**34 open imaging and laboratory jobs at Universal Health Services on this list. Updated Dec 30, 2026.** [Universal Health Services on CareJobs.Now](https://carejobs.now/employers/universal-health-services?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -31,7 +31,6 @@ description: "Open imaging and laboratory jobs at Universal Health Services, wit
 | [Radiographer - Radiology- FT- Day Shift](https://carejobs.now/jobs/universal-health-services/radiographer-radiology-ft-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Enid, OK |  | Dec 10 |
 | [Technologist - MRI - PRN](https://carejobs.now/jobs/universal-health-services/technologist-mri-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corona, CA | $44.74-$64.88/hr | Dec 10 |
 | [Tech - Ultrasound (Weekend/Night)](https://carejobs.now/jobs/universal-health-services/tech-ultrasound-weekend-night?utm_source=github&utm_medium=imaging-lab-jobs-list) | Washington, DC | $39.96-$59.94/hr | Dec 9 |
-| [CT Technologist (Cert/Non-Cert) - Radiology- FT - Varied Shift](https://carejobs.now/jobs/universal-health-services/ct-technologist-cert-non-cert-radiology-ft-varied-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Enid, OK |  | Dec 8 |
 | [MLT / Tech / Northwest Georgia FED / Full Time / Nights / 7 on 7 off](https://carejobs.now/jobs/universal-health-services/mlt-tech-northwest-georgia-fed-full-time-nights-7-on-7-off?utm_source=github&utm_medium=imaging-lab-jobs-list) | Amarillo, TX |  | Dec 4 |
 | [Sonographer - Ultrasound - PRN](https://carejobs.now/jobs/universal-health-services/sonographer-ultrasound-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Enid, OK |  | Dec 4 |
 | [Sonographer-General-Ultrasound-FT](https://carejobs.now/jobs/universal-health-services/sonographer-general-ultrasound-ft?utm_source=github&utm_medium=imaging-lab-jobs-list) | Enid, OK |  | Dec 4 |

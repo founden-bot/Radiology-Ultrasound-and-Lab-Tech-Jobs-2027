@@ -5,9 +5,9 @@ description: "7 open imaging and laboratory jobs in Gillette, Wyoming, with the 
 
 # Radiology, Ultrasound and Lab Tech Jobs in Gillette, WY (2027)
 
-**7 open imaging and laboratory jobs in Gillette, WY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Wyoming: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/wyoming?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/wyoming?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/wyoming?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/wyoming?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**7 open imaging and laboratory jobs in Gillette, WY, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Wyoming: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/wyoming?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/wyoming?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/wyoming?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/wyoming?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Wyoming](../states/wyoming.md) · [All imaging and laboratory jobs](../README.md)
 

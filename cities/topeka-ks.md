@@ -1,23 +1,24 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Topeka, KS (2027)"
-description: "20 open imaging and laboratory jobs in Topeka, Kansas, with the pay each posting states. Updated every day."
+description: "21 open imaging and laboratory jobs in Topeka, Kansas, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Topeka, KS (2027)
 
-**20 open imaging and laboratory jobs in Topeka, KS, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Kansas: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**21 open imaging and laboratory jobs in Topeka, KS, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Kansas: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Kansas](../states/kansas.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| The University of Kansas Health System | [Medical Lab Scientist - Microbiology](https://carejobs.now/jobs/the-university-of-kansas-health-system/medical-lab-scientist-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
+| The University of Kansas Health System | [Medical Lab Scientist - SF](https://carejobs.now/jobs/the-university-of-kansas-health-system/medical-lab-scientist-sf?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
 | The University of Kansas Health System | [Phlebotomist - SF](https://carejobs.now/jobs/the-university-of-kansas-health-system/phlebotomist-sf?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | Nutex Health | [MRI Tech](https://carejobs.now/jobs/nutex-health/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | Ventura MedStaff | [Travel MT/MLT - Topeka, KS](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-topeka-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2207/wk | Dec 24 |
 | Ventura MedStaff | [Travel Ultrasound - Topeka, KS](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-topeka-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2407/wk | Dec 24 |
-| The University of Kansas Health System | [Medical Lab Scientist - Microbiology](https://carejobs.now/jobs/the-university-of-kansas-health-system/medical-lab-scientist-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 22 |
 | Global Diagnostic Services | [Part-Time Mobile Ultrasound Technologist](https://carejobs.now/jobs/global-diagnostic-services/part-time-mobile-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 18 |
 | The University of Kansas Health System | [Phlebotomist II](https://carejobs.now/jobs/the-university-of-kansas-health-system/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 4 |
 | The University of Kansas Health System | [Echo Tech](https://carejobs.now/jobs/the-university-of-kansas-health-system/echo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 1 |

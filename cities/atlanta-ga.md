@@ -1,28 +1,29 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Atlanta, GA (2027)"
-description: "56 open imaging and laboratory jobs in Atlanta, Georgia, with the pay each posting states. Updated every day."
+description: "57 open imaging and laboratory jobs in Atlanta, Georgia, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Atlanta, GA (2027)
 
-**56 open imaging and laboratory jobs in Atlanta, GA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Georgia: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**57 open imaging and laboratory jobs in Atlanta, GA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Georgia: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Georgia](../states/georgia.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | ARMStaffing | [Travel Laboratory Medical Lab Technician - Atlanta, GA - $1770 Est. Wkly - Atlanta, GA](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-atlanta-ga-1770-est-wkly-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1770.07/wk | Dec 29 |
+| Grady Health System | [Phlebotomist - Outpatient - Day shift](https://carejobs.now/jobs/grady-health-system/phlebotomist-outpatient-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
+| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
+| Sonic Healthcare USA | [Phlebotomist - Float](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-float?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | Cross Country Healthcare | [Travel Medical Laboratory Technologist - Atlanta, GA](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1780/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Xray Technologist - Atlanta, GA](https://carejobs.now/jobs/cross-country-healthcare/travel-xray-technologist-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,170-$2,612/wk | Dec 28 |
 | Grady Health System | [MRI Technologist -PRN](https://carejobs.now/jobs/grady-health-system/mri-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
-| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
-| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | TRS Healthcare | [Travel Medical Technologist - Lab - General - Atlanta, GA](https://carejobs.now/jobs/trs-healthcare/travel-medical-technologist-lab-general-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1715.34/wk | Dec 28 |
 | Advantis Medical | [Travel MRI Tech - Atlanta, GA](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,059-$2,741/wk | Dec 27 |
-| TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Atlanta, GA](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,382-$2,927/wk | Dec 27 |
-| TRS Healthcare | [Travel Medical Lab Tech - General - Atlanta, GA](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,787-$1,899/wk | Dec 24 |
+| TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Atlanta, GA](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,382-$2,816/wk | Dec 27 |
+| Kaiser Permanente | [Technologist, Mammography](https://carejobs.now/jobs/kaiser-permanente/technologist-mammography?utm_source=github&utm_medium=imaging-lab-jobs-list) | $40.76-$53.07/hr | Dec 24 |
 | ARMStaffing | [Travel Radiology X-Ray - Atlanta, GA - $2248 Est. Wkly - Atlanta, GA](https://carejobs.now/jobs/armstaffing/travel-radiology-x-ray-atlanta-ga-2248-est-wkly-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2248.19/wk | Dec 23 |
 | Sonic Healthcare USA | [Phlebotomist-Decatur/Lithonia, GA](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-decatur-lithonia-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 23 |
 | Children's Healthcare of Atlanta | [Phlebotomist Technician (Mon-Fri 3p-9:30p) - Scottish Rite](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/phlebotomist-technician-mon-fri-3p-9-30p-scottish-rite?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 22 |
@@ -31,6 +32,7 @@ description: "56 open imaging and laboratory jobs in Atlanta, Georgia, with the 
 | Grady Health System | [Phlebotomist ECC - Days shift - Tuesday - Saturday](https://carejobs.now/jobs/grady-health-system/phlebotomist-ecc-days-shift-tuesday-saturday?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 22 |
 | Ventura MedStaff | [Travel CT Tech - Atlanta, GA](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2288/wk | Dec 22 |
 | Grady Health System | [Radiology Tech/Order Organizer - HUB - FT Days](https://carejobs.now/jobs/grady-health-system/radiology-tech-order-organizer-hub-ft-days?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 21 |
+| TRS Healthcare | [Travel Medical Lab Tech - General - Atlanta, GA](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,787-$1,899/wk | Dec 21 |
 | Grady Health System | [Phlebotomist - Inpatient - Night shift](https://carejobs.now/jobs/grady-health-system/phlebotomist-inpatient-night-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 17 |
 | Northside Hospital | [Cardiac Sonographer (Resource/PRN)](https://carejobs.now/jobs/northside-hospital/cardiac-sonographer-resource-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 17 |
 | Northside Hospital | [Vascular Tech - Inpatient - PRN](https://carejobs.now/jobs/northside-hospital/vascular-tech-inpatient-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 17 |
@@ -66,6 +68,5 @@ description: "56 open imaging and laboratory jobs in Atlanta, Georgia, with the 
 | Emory Healthcare | [Medical Lab Scientist / Flow Cytometry](https://carejobs.now/jobs/emory-healthcare/medical-lab-scientist-flow-cytometry?utm_source=github&utm_medium=imaging-lab-jobs-list) | $35.66/Hr | Nov 13 |
 | Grady Health System | [Medical Lab Technician - Bacteriology - Day shift](https://carejobs.now/jobs/grady-health-system/medical-lab-technician-bacteriology-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 6 |
 | Wellstar Health System | [MRI Technologist](https://carejobs.now/jobs/wellstar-health-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 6 |
-| MedElite Group | [Cardiac Diagnostic Technician (EKG & Echo)](https://carejobs.now/jobs/medelite-group/cardiac-diagnostic-technician-ekg-echo?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 4 |
 | Grady Health System | [MRI Technologist-FT Tuesday-Friday 9a-7:30p](https://carejobs.now/jobs/grady-health-system/mri-technologist-ft-tuesday-friday-9a-7-30p?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 19 |
 | Children's Healthcare of Atlanta | [MRI Technologist (Mon, Tues, Fri 7am-7:30pm)](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/mri-technologist-mon-tues-fri-7am-7-30pm?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 15 |

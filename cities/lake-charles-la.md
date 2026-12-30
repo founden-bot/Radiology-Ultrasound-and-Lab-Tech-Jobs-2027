@@ -5,15 +5,15 @@ description: "12 open imaging and laboratory jobs in Lake Charles, Louisiana, wi
 
 # Radiology, Ultrasound and Lab Tech Jobs in Lake Charles, LA (2027)
 
-**12 open imaging and laboratory jobs in Lake Charles, LA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs. All of them in Louisiana: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**12 open imaging and laboratory jobs in Lake Charles, LA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Louisiana: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Louisiana](../states/louisiana.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| CHRISTUS Health | [Phlebotomist - Lab AdminGeneral - Lake Charles, LA](https://carejobs.now/jobs/christus-health/phlebotomist-lab-admingeneral-lake-charles-la?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
+| Lake Charles Memorial Health System | [Phlebotomist / Part Time - Nights](https://carejobs.now/jobs/lake-charles-memorial-health-system/phlebotomist-part-time-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
 | CHRISTUS Health | [Radiology Technologist - Radiology Diagnostic - Lake Charles, LA](https://carejobs.now/jobs/christus-health/radiology-technologist-radiology-diagnostic-lake-charles-la?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 23 |
 | Fast Pace Health | [X-Ray Technologist](https://carejobs.now/jobs/fast-pace-health/x-ray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 8 |
 | CHRISTUS Health | [Mammography Technologist - Radiology OP - Lake Charles, LA](https://carejobs.now/jobs/christus-health/mammography-technologist-radiology-op-lake-charles-la?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 2 |

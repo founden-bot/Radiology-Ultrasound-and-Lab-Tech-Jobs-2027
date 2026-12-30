@@ -1,26 +1,28 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Iowa (2027)"
-description: "338 open imaging and laboratory jobs in Iowa, at UnityPoint Health, University of Iowa Health Care, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "340 open imaging and laboratory jobs in Iowa, at UnityPoint Health, University of Iowa Health Care, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Iowa (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Iowa City](../cities/iowa-city-ia.md) (22), [Des Moines](../cities/des-moines-ia.md) (18), [Dubuque](../cities/dubuque-ia.md) (10), [Waterloo](../cities/waterloo-ia.md) (10), [Mason City](../cities/mason-city-ia.md) (9), [Ottumwa](../cities/ottumwa-ia.md) (8), [Sioux City](../cities/sioux-city-ia.md) (8), [Council Bluffs](../cities/council-bluffs-ia.md) (7), [Ames](../cities/ames-ia.md) (6)
+By city: [Iowa City](../cities/iowa-city-ia.md) (22), [Des Moines](../cities/des-moines-ia.md) (18), [Council Bluffs](../cities/council-bluffs-ia.md) (10), [Dubuque](../cities/dubuque-ia.md) (10), [Waterloo](../cities/waterloo-ia.md) (10), [Mason City](../cities/mason-city-ia.md) (8), [Ottumwa](../cities/ottumwa-ia.md) (8), [Sioux City](../cities/sioux-city-ia.md) (8), [Ames](../cities/ames-ia.md) (7)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI technologists](#mri-technologists) (22), [Sonographers](#sonographers) (73), [Medical laboratory scientists](#medical-laboratory-scientists) (26), [Medical laboratory technicians](#medical-laboratory-technicians) (23), [Phlebotomists](#phlebotomists) (32)
+Jump to: [Radiologic technologists](#radiologic-technologists) (161), [MRI technologists](#mri-technologists) (22), [Sonographers](#sonographers) (73), [Medical laboratory scientists](#medical-laboratory-scientists) (29), [Medical laboratory technicians](#medical-laboratory-technicians) (24), [Phlebotomists](#phlebotomists) (31)
 
 ## Radiologic technologists
 
-**162 open in Iowa. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $31.08 and $42.50, with $37.14 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**161 open in Iowa. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $31.08 and $42.50, with $37.14 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifePoint Health | [Radiology Technician](https://carejobs.now/jobs/lifepoint-health/radiology-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ottumwa, IA |  | Dec 29 |
+| Advantis Medical | [Travel CT Tech - Ames, IA](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-ames-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ames, IA | $2,247-$2,712/wk | Dec 29 |
 | Trinity Health | [Radiologic Technologist Days](https://carejobs.now/jobs/trinity-health/radiologic-technologist-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Des Moines, IA |  | Dec 28 |
 | Ventura MedStaff | [Travel Interventional Radiology Tech - Des Moines, IA](https://carejobs.now/jobs/ventura-medstaff/travel-interventional-radiology-tech-des-moines-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Des Moines, IA | $3414/wk | Dec 24 |
 | Ventura MedStaff | [Travel CT Tech - Ames, IA](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-ames-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ames, IA | $3087/wk | Dec 24 |
@@ -29,7 +31,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI techn
 | Trinity Health | [Radiographer Assistant](https://carejobs.now/jobs/trinity-health/radiographer-assistant?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dubuque, IA |  | Dec 23 |
 | University of Iowa Health Care | [Limited Radiology Technologist - Urgent Care](https://carejobs.now/jobs/university-of-iowa-health-care/limited-radiology-technologist-urgent-care?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 23 |
 | Cross Country Healthcare | [Travel Interventional Radiology Technologist - Interventional Radiology CL - Iowa City, IA](https://carejobs.now/jobs/cross-country-healthcare/travel-interventional-radiology-technologist-interventional-radiology-cl-iowa-city-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA | $3547/wk | Dec 22 |
-| LifePoint Health | [Radiology Technician](https://carejobs.now/jobs/lifepoint-health/radiology-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ottumwa, IA |  | Dec 22 |
 | Trinity Health | [Diagnostic Radiologic Technologist](https://carejobs.now/jobs/trinity-health/diagnostic-radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Waterloo, IA |  | Dec 22 |
 | Advantis Medical | [Travel IR Tech - Des Moines, IA](https://carejobs.now/jobs/advantis-medical/travel-ir-tech-des-moines-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Des Moines, IA | $2,804-$3,121/wk | Dec 21 |
 | Franklin General Hospital | [Radiologic Tech Call Package Position](https://carejobs.now/jobs/franklin-general-hospital/radiologic-tech-call-package-position?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hampton, IA |  | Dec 21 |
@@ -40,7 +41,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI techn
 | TRS Healthcare | [Travel X-ray Tech - Radiology - General X-Ray - Waterloo, IA](https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-radiology-general-x-ray-waterloo-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Waterloo, IA | $2194.86/wk | Dec 18 |
 | Advantis Medical | [Travel X-Ray Tech - Clive, IA](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-clive-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Clive, IA | $2243/wk | Dec 18 |
 | Ventura MedStaff | [Travel Interventional Radiology Tech - Cedar Rapids, IA](https://carejobs.now/jobs/ventura-medstaff/travel-interventional-radiology-tech-cedar-rapids-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cedar Rapids, IA | $3,049-$3,527/wk | Dec 18 |
-| Advantis Medical | [Travel CT Tech - Muscatine, IA](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-muscatine-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Muscatine, IA | $2822/wk | Dec 17 |
 | Avera Health | [Radiology Technologist](https://carejobs.now/jobs/avera-health/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spencer and Rock Valley, IA |  | Dec 16 |
 | CommonSpirit Health | [CT Technologist](https://carejobs.now/jobs/commonspirit-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Missouri Valley, IA |  | Dec 16 |
 | CommonSpirit Health | [Radiologic Technologist](https://carejobs.now/jobs/commonspirit-health/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Missouri Valley, IA | $24.27-$66.26/hr | Dec 16 |
@@ -64,7 +64,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI techn
 
 ## MRI technologists
 
-**22 open in Iowa. Updated Dec 29, 2026.** The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**22 open in Iowa. Updated Dec 30, 2026.** The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -91,10 +91,11 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI techn
 
 ## Sonographers
 
-**73 open in Iowa. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $36.84 and $44.23, with $42.07 in the middle. The 39 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**73 open in Iowa. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $36.84 and $44.23, with $42.07 in the middle. The 39 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifePoint Health | [Ultrasound Technician](https://carejobs.now/jobs/lifepoint-health/ultrasound-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ottumwa, IA |  | Dec 29 |
 | Avera Health | [Cardiovascular Sonographer](https://carejobs.now/jobs/avera-health/cardiovascular-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cresco, IA |  | Dec 23 |
 | University of Iowa Health Care | [PRN/Hourly Senior Sonographer - UI Health Care Cedar Falls Clinic](https://carejobs.now/jobs/university-of-iowa-health-care/prn-hourly-senior-sonographer-ui-health-care-cedar-falls-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 23 |
 | Cross Country Healthcare | [Travel Ultrasonographer Echo - Iowa City, IA](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-echo-iowa-city-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA | $2937/wk | Dec 22 |
@@ -116,10 +117,10 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI techn
 | Ventura MedStaff | [Travel Echo Tech - Sioux City, IA](https://carejobs.now/jobs/ventura-medstaff/travel-echo-tech-sioux-city-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sioux City, IA | $2567/wk | Dec 7 |
 | Advantis Medical | [Travel Ultrasound Tech - Ames, IA](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-ames-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ames, IA | $2460/wk | Dec 4 |
 | Trinity Health | [Sonographer](https://carejobs.now/jobs/trinity-health/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mason City and Dubuque, IA |  | Dec 2 |
-| LifePoint Health | [Ultrasound Technician](https://carejobs.now/jobs/lifepoint-health/ultrasound-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ottumwa, IA |  | Nov 18 |
 | UnityPoint Health | [Cardiac Sonographer-Grundy](https://carejobs.now/jobs/unitypoint-health/cardiac-sonographer-grundy?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grundy Center, IA |  | Nov 18 |
 | UnityPoint Health | [Cardiac Sonographer](https://carejobs.now/jobs/unitypoint-health/cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grundy Center, IA |  | Nov 18 |
 | Great River Health | [Ultrasound Technologist / 36 hours per week / Diagnostic Imaging](https://carejobs.now/jobs/great-river-health/ultrasound-technologist-36-hours-per-week-diagnostic-imaging?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Madison and West Burlington, IA | $35.79 per hour | Nov 16 |
+| Great River Health | [Echocardiographer - Right Choice/Internal Resource Pool (PRN)](https://carejobs.now/jobs/great-river-health/echocardiographer-right-choice-internal-resource-pool-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Burlington, IA | $40/hour | Oct 19 |
 | Great River Health | [Ultrasound Technologist / 36 hour per week / Diagnostic Imaging](https://carejobs.now/jobs/great-river-health/ultrasound-technologist-36-hour-per-week-diagnostic-imaging?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Madison, IA | $35.79 per hour | Oct 19 |
 | Mercy Medical Center - Cedar Rapids | [Cardiac Echo Technician-Multi Modality - Cardiac Imaging - Full-Time](https://carejobs.now/jobs/mercy-medical-center-cedar-rapids/cardiac-echo-technician-multi-modality-cardiac-imaging-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa |  | Oct 15 |
 | Mercy Medical Center - Cedar Rapids | [Sonographer - Women's Center - PRN](https://carejobs.now/jobs/mercy-medical-center-cedar-rapids/sonographer-women-s-center-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa |  | Oct 15 |
@@ -129,7 +130,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI techn
 | Mary Greeley Medical Center | [Echocardiography Technician P](https://carejobs.now/jobs/mary-greeley-medical-center/echocardiography-technician-p?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ames, IA |  | Jul 23 |
 | Medical Associates Clinic | [Cardiac Sonographer - $10, 000 bonus opportunity!](https://carejobs.now/jobs/medical-associates-clinic/cardiac-sonographer-10-000-bonus-opportunity?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dubuque, IA |  | Jul 1 |
 | Medical Associates Clinic | [General Sonographer - $10, 000 bonus opportunity!](https://carejobs.now/jobs/medical-associates-clinic/general-sonographer-10-000-bonus-opportunity?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dubuque, IA |  | May 13 |
-| Great River Health | [Echocardiographer - Right Choice/Internal Resource Pool (PRN)](https://carejobs.now/jobs/great-river-health/echocardiographer-right-choice-internal-resource-pool-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Burlington, IA | $40/hour | Jan 23, 2026 |
 | Broadlawns Medical Center | [Sonographer - PRN-As Needed](https://carejobs.now/jobs/broadlawns-medical-center/sonographer-prn-as-needed?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa |  | Dec 3, 2025 |
 | Medical Associates Clinic | [General, OB/GYN or Echo Sonographer - Part time/PRN](https://carejobs.now/jobs/medical-associates-clinic/general-ob-gyn-or-echo-sonographer-part-time-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dubuque, IA |  | Nov 11, 2025 |
 | Nebraska Methodist Health System | [Sonographer/Echo & Vascular - Cardiovascular Diagnostics - Casual](https://carejobs.now/jobs/nebraska-methodist-health-system/sonographer-echo-vascular-cardiovascular-diagnostics-casual?utm_source=github&utm_medium=imaging-lab-jobs-list) | Council Bluffs, IA |  | Oct 27, 2025 |
@@ -137,18 +137,18 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI techn
 
 ## Medical laboratory scientists
 
-**26 open in Iowa. Updated Dec 29, 2026.** The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**29 open in Iowa. Updated Dec 30, 2026.** The 19 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| University of Iowa Health Care | [Medical Lab Scientist or Medical Lab Technician - Core Laboratory/Bone Marrow](https://carejobs.now/jobs/university-of-iowa-health-care/medical-lab-scientist-or-medical-lab-technician-core-laboratory-bone-marrow?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 29 |
+| Cross Country Healthcare | [Travel Medical Laboratory Technologist - Council Bluffs, IA](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-council-bluffs-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Council Bluffs, IA | $2029/wk | Dec 28 |
 | Avera Health | [Medical Laboratory Scientist (ASCP)](https://carejobs.now/jobs/avera-health/medical-laboratory-scientist-ascp?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spirit Lake, IA |  | Dec 24 |
 | Cross Country Healthcare | [Travel Medical Laboratory Technologist - Fort Dogde, IA](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-fort-dogde-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Dogde, IA | $1513/wk | Dec 23 |
 | Cross Country Healthcare | [Travel Medical Laboratory Technologist - Mason City, IA](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-mason-city-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mason City, IA | $1848/wk | Dec 18 |
-| Cross Country Healthcare | [Travel Medical Laboratory Technologist - Marshalltown, IA](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-marshalltown-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marshalltown, IA | $1715/wk | Dec 17 |
+| University of Iowa Health Care | [Medical Lab Scientist - Core Laboratory, 2nd shift](https://carejobs.now/jobs/university-of-iowa-health-care/medical-lab-scientist-core-laboratory-2nd-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 18 |
+| University of Iowa Health Care | [Medical Lab Scientist or Medical Lab Technician - Blood Bank - 2nd Shift](https://carejobs.now/jobs/university-of-iowa-health-care/medical-lab-scientist-or-medical-lab-technician-blood-bank-2nd-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 18 |
 | Trinity Health | [Med Technologist MLS](https://carejobs.now/jobs/trinity-health/med-technologist-mls?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mason City, IA |  | Dec 17 |
-| University of Iowa Health Care | [Medical Lab Scientist or Medical Lab Technician - DeGowin Blood Bank - 3rd Shift](https://carejobs.now/jobs/university-of-iowa-health-care/medical-lab-scientist-or-medical-lab-technician-degowin-blood-bank-3rd-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 17 |
-| University of Iowa Health Care | [Medical Lab Scientist WEO - North Liberty Hospital](https://carejobs.now/jobs/university-of-iowa-health-care/medical-lab-scientist-weo-north-liberty-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 17 |
-| University of Iowa Health Care | [Medical Laboratory Scientist - IRL](https://carejobs.now/jobs/university-of-iowa-health-care/medical-laboratory-scientist-irl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 17 |
 | UnityPoint Health | [Medical Technologist-MT or MLS](https://carejobs.now/jobs/unitypoint-health/medical-technologist-mt-or-mls?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sioux City, IA |  | Dec 10 |
 | UnityPoint Health | [Medical Laboratory Scientist/Technican](https://carejobs.now/jobs/unitypoint-health/medical-laboratory-scientist-technican?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marshalltown, IA |  | Dec 4 |
 | UnityPoint Health | [Medical Laboratory Scientist/Technician](https://carejobs.now/jobs/unitypoint-health/medical-laboratory-scientist-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marshalltown, IA |  | Dec 2 |
@@ -163,14 +163,15 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI techn
 
 ## Medical laboratory technicians
 
-**23 open in Iowa. Updated Dec 29, 2026.** The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**24 open in Iowa. Updated Dec 30, 2026.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Ventura MedStaff | [Travel MT/MLT - Council Bluffs, IA](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-council-bluffs-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Council Bluffs, IA | $2005/wk | Dec 29 |
 | TRS Healthcare | [Travel Medical Lab Tech - General - Fort Dodge, IA](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-fort-dodge-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Dodge, IA | $1654.2/wk | Dec 28 |
+| TRS Healthcare | [Travel Medical Lab Tech - General - Council Bluffs, IA](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-council-bluffs-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Council Bluffs, IA | $2109.24/wk | Dec 24 |
 | LifePoint Health | [Medical Lab Technician](https://carejobs.now/jobs/lifepoint-health/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ottumwa, IA |  | Dec 23 |
 | University of Iowa Health Care | [Medical Laboratory Technician - Cedar Rapids Laboratory & Urgent Care Clinic 100%](https://carejobs.now/jobs/university-of-iowa-health-care/medical-laboratory-technician-cedar-rapids-laboratory-urgent-care-clinic-100?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA | $47,711 - $87,753/year | Dec 19 |
-| TRS Healthcare | [Travel Medical Lab Tech - General - Mason City, IA](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-mason-city-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mason City, IA | $1913.76/wk | Dec 18 |
 | University of Iowa Health Care | [Laboratory Technician II - Core Laboratory 2nd Shift](https://carejobs.now/jobs/university-of-iowa-health-care/laboratory-technician-ii-core-laboratory-2nd-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 18 |
 | Trinity Health | [Medical Lab Technician MLT](https://carejobs.now/jobs/trinity-health/medical-lab-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cedar Falls, IA |  | Dec 17 |
 | University of Iowa Health Care | [Laboratory Technician II - Tissue Bank](https://carejobs.now/jobs/university-of-iowa-health-care/laboratory-technician-ii-tissue-bank?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 17 |
@@ -181,18 +182,15 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI techn
 | Broadlawns Medical Center | [Med Tech/MLT PRN](https://carejobs.now/jobs/broadlawns-medical-center/med-tech-mlt-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa |  | Dec 1 |
 | UnityPoint Health | [Medical Laboratory Technician](https://carejobs.now/jobs/unitypoint-health/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sioux City, IA |  | Nov 5 |
 | UnityPoint Health | [Medical Laboratory Technician-Chemistry-Meth](https://carejobs.now/jobs/unitypoint-health/medical-laboratory-technician-chemistry-meth?utm_source=github&utm_medium=imaging-lab-jobs-list) | Des Moines, IA |  | Oct 21 |
-| Great River Health | [Medical Lab Tech - Right Choice / Internal Resource Pool (PRN)](https://carejobs.now/jobs/great-river-health/medical-lab-tech-right-choice-internal-resource-pool-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Burlington and Fort Madison, IA | $34 / hour | Jan 23, 2026 |
+| Great River Health | [Medical Lab Tech - Right Choice / Internal Resource Pool (PRN)](https://carejobs.now/jobs/great-river-health/medical-lab-tech-right-choice-internal-resource-pool-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Burlington and Fort Madison, IA | $34 / hour | Oct 19 |
 
 ## Phlebotomists
 
-**32 open in Iowa. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $18.63 and $22.00, with $18.75 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**31 open in Iowa. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.63 and $22.00, with $18.75 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Des Moines, Sioux City and 1 more, IA |  | Dec 28 |
-| CVS Health | [Medical Assistant/Phlebotomist](https://carejobs.now/jobs/cvs-health/medical-assistant-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Des Moines, IA | $18.50-$38.82/hr | Dec 28 |
-| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Urbandale, IA |  | Dec 28 |
-| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Des Moines and Council Bluffs, IA |  | Dec 24 |
+| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Des Moines, Sioux City and 1 more, IA |  | Dec 29 |
 | Octapharma Plasma | [Donor Center Technician 2](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-2?utm_source=github&utm_medium=imaging-lab-jobs-list) | Des Moines, IA |  | Dec 22 |
 | University of Iowa Health Care | [PRN Phlebotomist](https://carejobs.now/jobs/university-of-iowa-health-care/prn-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 22 |
 | ImpactLife | [Phlebotomist](https://carejobs.now/jobs/impactlife/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA | $18.50-$18.75/hr | Dec 21 |
@@ -209,9 +207,12 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI techn
 | UnityPoint Health | [Phlebotomist](https://carejobs.now/jobs/unitypoint-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marshalltown, IA |  | Dec 5 |
 | ImpactLife | [Phlebotomist, CDL](https://carejobs.now/jobs/impactlife/phlebotomist-cdl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cedar Rapids, IA | $23.5/hr | Dec 4 |
 | Agentis Longevity | [Certified Phlebotomist](https://carejobs.now/jobs/agentis-longevity/certified-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Des Moines, IA | $20-$23/hr | Dec 4 |
-| Premise Health | [Mobile Phlebotomist, PRN](https://carejobs.now/jobs/premise-health/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | DeWitt, Cedar Rapids and 1 more, IA |  | Oct 29 |
+| CVS Health | [Medical Assistant/Phlebotomist](https://carejobs.now/jobs/cvs-health/medical-assistant-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Des Moines, IA | $18.50-$38.82/hr | Dec 3 |
+| Premise Health | [Mobile Phlebotomist, PRN](https://carejobs.now/jobs/premise-health/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | DeWitt, Cedar Rapids and 1 more, IA |  | Dec 1 |
+| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Des Moines and Council Bluffs, IA |  | Nov 6 |
 | Great River Health | [Phlebotomist - Right Choice/Internal Resource Pool (PRN)](https://carejobs.now/jobs/great-river-health/phlebotomist-right-choice-internal-resource-pool-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Burlington, Mount Pleasant and 1 more, IA | $22/hour | Oct 19 |
 | Medical Associates Clinic | [Phlebotomist - Part-Time Days (On-the-Job Training!)](https://carejobs.now/jobs/medical-associates-clinic/phlebotomist-part-time-days-on-the-job-training?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dubuque, IA |  | Oct 14 |
+| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Urbandale, IA |  | Oct 13 |
 | Nebraska Methodist Health System | [Phlebotomist - Casual - Evenings](https://carejobs.now/jobs/nebraska-methodist-health-system/phlebotomist-casual-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Council Bluffs, IA |  | Oct 1 |
 | Northwestern Medicine | [Client Office Phlebotomist-Full-time Days SW](https://carejobs.now/jobs/northwestern-medicine/client-office-phlebotomist-full-time-days-sw?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dubuque, IA |  | Jul 24 |
 | Northwestern Medicine | [Client Office Phlebotomist-Casual Days SW](https://carejobs.now/jobs/northwestern-medicine/client-office-phlebotomist-casual-days-sw?utm_source=github&utm_medium=imaging-lab-jobs-list) | Manchester, IA |  | Jun 12 |

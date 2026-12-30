@@ -1,26 +1,27 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Georgia (2027)"
-description: "985 open imaging and laboratory jobs in Georgia, at Piedmont Healthcare, Wellstar Health System, Northeast Georgia Health System and others, with the pay each posting states. Updated every day."
+description: "983 open imaging and laboratory jobs in Georgia, at Piedmont Healthcare, Wellstar Health System, Northeast Georgia Health System and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Georgia (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Atlanta](../cities/atlanta-ga.md) (56), [Marietta](../cities/marietta-ga.md) (15), [Gainesville](../cities/gainesville-ga.md) (11), [Lawrenceville](../cities/lawrenceville-ga.md) (10), [Augusta](../cities/augusta-ga.md) (9), [Columbus](../cities/columbus-ga.md) (9), [Cumming](../cities/cumming-ga.md) (7), [Athens](../cities/athens-ga.md) (6), [Tifton](../cities/tifton-ga.md) (5)
+By city: [Atlanta](../cities/atlanta-ga.md) (57), [Marietta](../cities/marietta-ga.md) (15), [Lawrenceville](../cities/lawrenceville-ga.md) (12), [Gainesville](../cities/gainesville-ga.md) (11), [Augusta](../cities/augusta-ga.md) (9), [Columbus](../cities/columbus-ga.md) (8), [Macon](../cities/macon-ga.md) (7), [Tifton](../cities/tifton-ga.md) (6), [Athens](../cities/athens-ga.md) (5)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (494), [MRI technologists](#mri-technologists) (111), [Sonographers](#sonographers) (139), [Medical laboratory scientists](#medical-laboratory-scientists) (113), [Medical laboratory technicians](#medical-laboratory-technicians) (34), [Phlebotomists](#phlebotomists) (94)
+Jump to: [Radiologic technologists](#radiologic-technologists) (493), [MRI technologists](#mri-technologists) (110), [Sonographers](#sonographers) (139), [Medical laboratory scientists](#medical-laboratory-scientists) (113), [Medical laboratory technicians](#medical-laboratory-technicians) (35), [Phlebotomists](#phlebotomists) (93)
 
 ## Radiologic technologists
 
-**494 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $34.75 and $40.11, with $38.55 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**493 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $34.75 and $40.11, with $38.55 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Phoebe Putney Health System | [PRN Specialized Tech CT - Albany, GA](https://carejobs.now/jobs/phoebe-putney-health-system/prn-specialized-tech-ct-albany-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Albany, GA |  | Dec 29 |
 | Cross Country Healthcare | [Travel Interventional Radiology Technologist - Interventional Radiology CL - Marietta, GA](https://carejobs.now/jobs/cross-country-healthcare/travel-interventional-radiology-technologist-interventional-radiology-cl-marietta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marietta, GA | $2781/wk | Dec 28 |
 | Cross Country Healthcare | [Travel CT Technologist - Marietta, GA](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-marietta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marietta, GA | $2218/wk | Dec 28 |
 | Advantis Medical | [Travel IR Tech - Marietta, GA](https://carejobs.now/jobs/advantis-medical/travel-ir-tech-marietta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marietta, GA | $2,017-$3,455/wk | Dec 28 |
@@ -33,6 +34,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (494), [MRI techn
 | Advantis Medical | [Travel CT Tech - Dahlonega, GA](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-dahlonega-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dahlonega, GA | $2193/wk | Dec 27 |
 | Ventura MedStaff | [Travel CT Tech - Augusta, GA](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-augusta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Augusta, GA | $2035/wk | Dec 27 |
 | Advantis Medical | [Travel CT Tech - Gainesville, GA](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-gainesville-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gainesville, GA | $2193/wk | Dec 24 |
+| Kaiser Permanente | [Technologist, Mammography](https://carejobs.now/jobs/kaiser-permanente/technologist-mammography?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta and Duluth, GA | $40.76-$53.07/hr | Dec 24 |
 | ARMStaffing | [Travel Radiology CT Tech - Lawrenceville, GA - $2177 Est. Wkly - Lawrenceville, GA](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-lawrenceville-ga-2177-est-wkly-lawrenceville-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawrenceville, GA | $2177.8/wk | Dec 23 |
 | ARMStaffing | [Travel Radiology CT Tech - Vidalia, GA - $1861 Est. Wkly - Vidalia, GA](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-vidalia-ga-1861-est-wkly-vidalia-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vidalia, GA | $1861.8/wk | Dec 23 |
 | ARMStaffing | [Travel Radiology X-Ray - Atlanta, GA - $2248 Est. Wkly - Atlanta, GA](https://carejobs.now/jobs/armstaffing/travel-radiology-x-ray-atlanta-ga-2248-est-wkly-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA | $2248.19/wk | Dec 23 |
@@ -59,21 +61,20 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (494), [MRI techn
 | Piedmont Healthcare | [Mammo Tech II](https://carejobs.now/jobs/piedmont-healthcare/mammo-tech-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fayetteville, GA |  | Dec 17 |
 | St. Josephs Candler | [Rad Technologist](https://carejobs.now/jobs/st-josephs-candler/rad-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Savannah, GA | $27.4-$42.67/hr | Dec 17 |
 | Northside Hospital | [Radiology Tech - Oupatient](https://carejobs.now/jobs/northside-hospital/radiology-tech-oupatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA |  | Dec 16 |
-| City of Hope | [X-ray Tech, PRN](https://carejobs.now/jobs/city-of-hope/x-ray-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newnan, GA |  | Dec 16 |
-| CommonSpirit Health | [CT Technologist](https://carejobs.now/jobs/commonspirit-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ringgold, GA |  | Dec 16 |
 
 ## MRI technologists
 
-**111 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $38.52 and $42.97, with $38.52 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**110 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $38.52 and $42.97, with $38.52 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Advantis Medical | [Travel MRI Tech - Johns Creek, GA](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-johns-creek-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Johns Creek, GA | $2,485-$2,871/wk | Dec 29 |
 | Cross Country Healthcare | [Travel MRI Technologist - Brookhaven, GA](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-brookhaven-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brookhaven, GA | $2032/wk | Dec 28 |
 | Archbold Medical Center | [MRI TECHNOLOGIST](https://carejobs.now/jobs/archbold-medical-center/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Thomasville, GA |  | Dec 28 |
 | Grady Health System | [MRI Technologist -PRN](https://carejobs.now/jobs/grady-health-system/mri-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA |  | Dec 28 |
 | Upson Regional Medical Center | [MRI Technologist](https://carejobs.now/jobs/upson-regional-medical-center/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Thomaston, GA |  | Dec 28 |
 | Advantis Medical | [Travel MRI Tech - Atlanta, GA](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA | $2,059-$2,741/wk | Dec 27 |
-| TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Atlanta, GA](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA | $2,382-$2,927/wk | Dec 27 |
+| TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Atlanta, GA](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA | $2,382-$2,816/wk | Dec 27 |
 | Cross Country Healthcare | [Travel MRI Technologist - Smyrna, GA](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-smyrna-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Smyrna, GA | $1890/wk | Dec 23 |
 | Advantis Medical | [Travel MRI Tech - Smyrna, GA](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-smyrna-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Smyrna, GA | $2017/wk | Dec 23 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Smyrna, GA](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-smyrna-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Smyrna, GA | $1905.12/wk | Dec 23 |
@@ -93,8 +94,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (494), [MRI techn
 | CHS (Community Health Systems) | [MRI Tech - PRN](https://carejobs.now/jobs/chs-community-health-systems/mri-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Statesboro, GA |  | Dec 8 |
 | Northside Hospital | [Lead MRI Tech - Mon-Thurs - Evenings](https://carejobs.now/jobs/northside-hospital/lead-mri-tech-mon-thurs-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA |  | Dec 8 |
 | Northside Hospital | [MRI Tech - Inpatient - Tues-Thurs](https://carejobs.now/jobs/northside-hospital/mri-tech-inpatient-tues-thurs?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA |  | Dec 8 |
-| American Health Imaging | [Full-time MRI Technologist](https://carejobs.now/jobs/american-health-imaging/full-time-mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brunswick, GA |  | Dec 8 |
-| Advantis Medical | [Travel MRI Tech - Gainesville, GA](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-gainesville-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gainesville, GA | $2193/wk | Dec 6 |
 | Wellstar Health System | [Outpatient MRI Technologist (PRN)](https://carejobs.now/jobs/wellstar-health-system/outpatient-mri-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Augusta, GA |  | Dec 4 |
 | Surgery Partners | [MRI Technologist - Georgia Bone and Joint](https://carejobs.now/jobs/surgery-partners/mri-technologist-georgia-bone-and-joint?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fayetteville and Newnan, GA |  | Dec 3 |
 | Piedmont Healthcare | [MRI Tech, WEO, Days](https://carejobs.now/jobs/piedmont-healthcare/mri-tech-weo-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Stockbridge, GA |  | Dec 3 |
@@ -108,13 +107,17 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (494), [MRI techn
 | AdventHealth | [MRI Technologist PRN](https://carejobs.now/jobs/adventhealth/mri-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Calhoun, GA | $30.45-$67.21/hr | Nov 5 |
 | Grady Health System | [MRI Technologist-FT Tuesday-Friday 9a-7:30p](https://carejobs.now/jobs/grady-health-system/mri-technologist-ft-tuesday-friday-9a-7-30p?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA |  | Oct 19 |
 | Children's Healthcare of Atlanta | [MRI Technologist (Mon, Tues, Fri 7am-7:30pm)](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/mri-technologist-mon-tues-fri-7am-7-30pm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA |  | Oct 15 |
+| Tift Regional Health System | [MRI Technologist](https://carejobs.now/jobs/tift-regional-health-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tifton, GA |  | Oct 12 |
 
 ## Sonographers
 
-**139 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $40.81 and $44.38, with $43.55 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**139 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $40.81 and $44.38, with $43.55 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Advantis Medical | [Travel Echo Tech - Macon, GA](https://carejobs.now/jobs/advantis-medical/travel-echo-tech-macon-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Macon, GA | $2,196-$2,324/wk | Dec 29 |
+| TRS Healthcare | [Travel Echo/Cardiac Sono Tech - Rehab Inpatient - Macon, GA](https://carejobs.now/jobs/trs-healthcare/travel-echo-cardiac-sono-tech-rehab-inpatient-macon-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Macon, GA | $2214.66/wk | Dec 29 |
+| Ventura MedStaff | [Travel Echo Tech - Macon, GA](https://carejobs.now/jobs/ventura-medstaff/travel-echo-tech-macon-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Macon, GA | $2187/wk | Dec 29 |
 | Cross Country Healthcare | [Travel Ultrasonographer - Vascular Sonographer - Roswell, GA](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-vascular-sonographer-roswell-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Roswell, GA | $2826/wk | Dec 28 |
 | Archbold Medical Center | [Cardiovascular Sonographer](https://carejobs.now/jobs/archbold-medical-center/cardiovascular-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Quitman and Thomasville, GA |  | Dec 28 |
 | Cross Country Healthcare | [Travel Ultrasonographer General - Brunswick, GA](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-brunswick-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brunswick, GA | $1,868-$2,217/wk | Dec 22 |
@@ -137,8 +140,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (494), [MRI techn
 | Global Diagnostic Services | [Mobile Ultrasound Technologist](https://carejobs.now/jobs/global-diagnostic-services/mobile-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Warner Robbins, Tifton and 4 more, GA |  | Dec 10 |
 | Wellstar Health System | [Sonographer (PRN)](https://carejobs.now/jobs/wellstar-health-system/sonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Griffin and Acworth, GA |  | Dec 10 |
 | Wellstar Health System | [Sonographer (Weekend)](https://carejobs.now/jobs/wellstar-health-system/sonographer-weekend?utm_source=github&utm_medium=imaging-lab-jobs-list) | Griffin, GA |  | Dec 10 |
-| Advantis Medical | [Travel Echo Tech - Cumming, GA](https://carejobs.now/jobs/advantis-medical/travel-echo-tech-cumming-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cumming, GA | $2115/wk | Dec 9 |
-| TRS Healthcare | [Travel Echo/Cardiac Sono Tech - Radiology - Sono/Echo - Cumming, GA](https://carejobs.now/jobs/trs-healthcare/travel-echo-cardiac-sono-tech-radiology-sono-echo-cumming-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cumming, GA | $2004.06/wk | Dec 9 |
 | ScionHealth | [Ultrasound Tech, (Center for Breast Health)](https://carejobs.now/jobs/scionhealth/ultrasound-tech-center-for-breast-health?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbus, GA |  | Dec 9 |
 | Northeast Georgia Health System | [Echo Vascular Tech - Full Time - Shift Varies - Dawsonville](https://carejobs.now/jobs/northeast-georgia-health-system/echo-vascular-tech-full-time-shift-varies-dawsonville?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gainesville, GA |  | Dec 8 |
 | United Vein & Vascular Centers | [Vascular Technologist/ Sonographer](https://carejobs.now/jobs/united-vein-and-vascular-centers/vascular-technologist-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Buckhead, GA |  | Dec 7 |
@@ -154,25 +155,27 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (494), [MRI techn
 | Primary Vascular Care | [Ultrasound Technician](https://carejobs.now/jobs/primary-vascular-care/ultrasound-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sandy Springs, GA |  | Nov 13 |
 | Global Diagnostic Services | [Mobile Full-Time Ultrasound Technologist](https://carejobs.now/jobs/global-diagnostic-services/mobile-full-time-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pavo, Helena and 2 more, GA |  | Nov 9 |
 | Northeast Georgia Health System | [Echo Vascular Tech - Full Time Days - Hours Vary - Up to $5000 Sign on Bonus!](https://carejobs.now/jobs/northeast-georgia-health-system/echo-vascular-tech-full-time-days-hours-vary-up-to-5000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gainesville and Braselton, GA |  | Nov 9 |
-| MedElite Group | [Cardiac Diagnostic Technician (EKG & Echo)](https://carejobs.now/jobs/medelite-group/cardiac-diagnostic-technician-ekg-echo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA |  | Nov 4 |
 
 ## Medical laboratory scientists
 
-**113 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $31.63 and $38.38, with $35.66 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**113 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $31.63 and $40.44, with $35.66 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| ARMStaffing | [Travel Medical Technologist Medical Technologist - Lawrenceville, GA - $848 Est. Wkly - Lawrenceville, GA](https://carejobs.now/jobs/armstaffing/travel-medical-technologist-medical-technologist-lawrenceville-ga-848-est-wkly?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawrenceville, GA | $848.3/wk | Dec 30 |
+| AdventHealth | [Medical Lab Scientist](https://carejobs.now/jobs/adventhealth/medical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rome, GA | $27.68-$58.29/hr | Dec 29 |
+| AdventHealth | [Medical Laboratory Scientist II](https://carejobs.now/jobs/adventhealth/medical-laboratory-scientist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rome, GA | $20.80-$58.29/hr | Dec 29 |
 | Cross Country Healthcare | [Travel Medical Laboratory Technologist - Atlanta, GA](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA | $1780/wk | Dec 28 |
 | TRS Healthcare | [Travel Medical Technologist - Lab - General - Atlanta, GA](https://carejobs.now/jobs/trs-healthcare/travel-medical-technologist-lab-general-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA | $1715.34/wk | Dec 28 |
 | Wellstar Health System | [Medical Laboratory Scientist- Days](https://carejobs.now/jobs/wellstar-health-system/medical-laboratory-scientist-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marietta, GA |  | Dec 27 |
 | Wellstar Health System | [Medical Laboratory Scientist PRN Days](https://carejobs.now/jobs/wellstar-health-system/medical-laboratory-scientist-prn-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marietta, GA |  | Dec 27 |
-| Wellstar Health System | [FT Night Medical Lab Scientist](https://carejobs.now/jobs/wellstar-health-system/ft-night-medical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hiram, GA |  | Dec 23 |
 | Morgan Medical Center | [Medical Technologist 7 on 7 off Full Time](https://carejobs.now/jobs/morgan-medical-center/medical-technologist-7-on-7-off-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madison, GA |  | Dec 22 |
 | Grady Health System | [Medical Lab Scientist - Grady South - PRN - Day shift](https://carejobs.now/jobs/grady-health-system/medical-lab-scientist-grady-south-prn-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA |  | Dec 22 |
 | Quest Diagnostics | [Medical Laboratory Scientist I - Spec Chem](https://carejobs.now/jobs/quest-diagnostics/medical-laboratory-scientist-i-spec-chem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tucker, GA | $30.00+ per hour | Dec 21 |
 | Morgan Medical Center | [Medical Technologist PRN Nights](https://carejobs.now/jobs/morgan-medical-center/medical-technologist-prn-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madison, GA |  | Dec 18 |
 | Northeast Georgia Health System | [Medical Technologist - 10a - 6:30p - Full Time](https://carejobs.now/jobs/northeast-georgia-health-system/medical-technologist-10a-6-30p-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winder, GA |  | Dec 18 |
 | Cross Country Healthcare | [Travel Medical Laboratory Technologist - Lagrange, GA](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-lagrange-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | LaGrange, GA | $1690/wk | Dec 17 |
+| Wellstar Health System | [Medical Lab Scientist (MLS/MLT) -Weekend Fri/Sat/Sun](https://carejobs.now/jobs/wellstar-health-system/medical-lab-scientist-mls-mlt-weekend-fri-sat-sun?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austell, GA |  | Dec 17 |
 | Piedmont Healthcare | [Medical Lab Scientist, Days](https://carejobs.now/jobs/piedmont-healthcare/medical-lab-scientist-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Covington, Macon and 1 more, GA |  | Dec 16 |
 | CommonSpirit Health | [Medical Laboratory Scientist](https://carejobs.now/jobs/commonspirit-health/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ringgold, GA | $26.70-$64.70/hr | Dec 16 |
 | Quest Diagnostics | [Medical Laboratory Scientist I - Molecular](https://carejobs.now/jobs/quest-diagnostics/medical-laboratory-scientist-i-molecular?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tucker, GA | $30.00+ per hour | Dec 16 |
@@ -194,26 +197,25 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (494), [MRI techn
 | Advocate Health | [Medical Laboratory Technologist Generalist PRN](https://carejobs.now/jobs/advocate-health/medical-laboratory-technologist-generalist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milledgeville, GA | $25.3-$37.95/hr | Dec 2 |
 | Advocate Health | [Medical Technologist PRN](https://carejobs.now/jobs/advocate-health/medical-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Macon, GA | $30.7-$46.05/hr | Dec 2 |
 | Grady Health System | [Medical Lab Scientist - Hematology - Full time - Day Shift](https://carejobs.now/jobs/grady-health-system/medical-lab-scientist-hematology-full-time-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA |  | Nov 30 |
-| Cross Country Healthcare | [Travel Medical Technologist - Cumming, GA](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-technologist-cumming-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cumming, GA | $1795/wk | Nov 18 |
 | Emory Healthcare | [Medical Lab Scientist / Blood Bank / Weekends](https://carejobs.now/jobs/emory-healthcare/medical-lab-scientist-blood-bank-weekends?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA | $35.66/Hr | Nov 13 |
 | Emory Healthcare | [Medical Lab Scientist / Flow Cytometry](https://carejobs.now/jobs/emory-healthcare/medical-lab-scientist-flow-cytometry?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA | $35.66/Hr | Nov 13 |
 | Middle Flint Health & Wellness | [CLS Provider - SST-1 - Fort Valley, GA](https://carejobs.now/jobs/middle-flint-health-and-wellness/cls-provider-sst-1-fort-valley-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Valley, GA |  | Nov 10 |
 | St. Josephs Candler | [Medical Technologist III](https://carejobs.now/jobs/st-josephs-candler/medical-technologist-iii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Savannah, GA | $32.75-$50.53/hr | Oct 29 |
 | Effingham Hospital | [Medical Technologist (PRN)](https://carejobs.now/jobs/effingham-hospital/medical-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, GA |  | Oct 19 |
-| Kaiser Permanente | [Technician I, Medical Central Laboratory Scientist](https://carejobs.now/jobs/kaiser-permanente/technician-i-medical-central-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tucker, GA | $36.45-$46.75/hr | Oct 10 |
-| ScionHealth | [Medical Technologist, 2nd shift](https://carejobs.now/jobs/scionhealth/medical-technologist-2nd-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbus, GA |  | Sep 24 |
 
 ## Medical laboratory technicians
 
-**34 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $28.16 and $29.86, with $29.71 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**35 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $28.16 and $29.86, with $29.71 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Appling Healthcare | [PRN Lab MLT/MT](https://carejobs.now/jobs/appling-healthcare/prn-lab-mlt-mt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baxley, GA |  | Dec 29 |
 | ARMStaffing | [Travel Laboratory Medical Lab Technician - Atlanta, GA - $1770 Est. Wkly - Atlanta, GA](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-atlanta-ga-1770-est-wkly-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA | $1770.07/wk | Dec 29 |
+| Northeast Georgia Health System | [Clinic Lab Tech - The Longstreet Clinic - Laboratory Services](https://carejobs.now/jobs/northeast-georgia-health-system/clinic-lab-tech-the-longstreet-clinic-laboratory-services?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gainesville, GA |  | Dec 29 |
 | Wellstar Health System | [Medical Lab Tech FT-Days](https://carejobs.now/jobs/wellstar-health-system/medical-lab-tech-ft-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marietta, GA |  | Dec 27 |
 | Wellstar Health System | [Medical Lab Tech FT Nights](https://carejobs.now/jobs/wellstar-health-system/medical-lab-tech-ft-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marietta, GA |  | Dec 27 |
 | Wellstar Health System | [Medical Lab Tech PT-Days](https://carejobs.now/jobs/wellstar-health-system/medical-lab-tech-pt-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marietta, GA |  | Dec 27 |
-| TRS Healthcare | [Travel Medical Lab Tech - General - Atlanta, GA](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA | $1,787-$1,899/wk | Dec 24 |
+| TRS Healthcare | [Travel Medical Lab Tech - General - Atlanta, GA](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA | $1,787-$1,899/wk | Dec 21 |
 | Piedmont Healthcare | [Medical Lab Tech, Nights, PRN](https://carejobs.now/jobs/piedmont-healthcare/medical-lab-tech-nights-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbus, GA |  | Dec 16 |
 | Northside Hospital | [Lead Laboratory Technician - NHDC](https://carejobs.now/jobs/northside-hospital/lead-laboratory-technician-nhdc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Buford, GA |  | Dec 12 |
 | Piedmont Healthcare | [Medical Lab Tech, Days](https://carejobs.now/jobs/piedmont-healthcare/medical-lab-tech-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Macon and Stockbridge, GA |  | Dec 10 |
@@ -228,10 +230,8 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (494), [MRI techn
 | Northeast Georgia Health System | [Medical Lab Tech MLT - Northeast Georgia Physicians Group NGPG - Urgent Care - FT](https://carejobs.now/jobs/northeast-georgia-health-system/medical-lab-tech-mlt-northeast-georgia-physicians-group-ngpg-urgent-care-ft?utm_source=github&utm_medium=imaging-lab-jobs-list) | Georgia |  | Nov 18 |
 | Northside Hospital | [Blood Bank Med Tech\\MLT](https://carejobs.now/jobs/northside-hospital/blood-bank-med-tech-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawrenceville, GA |  | Nov 14 |
 | Archbold Medical Center | [MLT](https://carejobs.now/jobs/archbold-medical-center/mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Camilla, GA |  | Nov 12 |
-| TRS Healthcare | [Travel Medical Lab Tech - General - Lagrange, GA](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-lagrange-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | LaGrange, GA | $1703.52/wk | Nov 11 |
 | Grady Health System | [Medical Lab Technician - Bacteriology - Day shift](https://carejobs.now/jobs/grady-health-system/medical-lab-technician-bacteriology-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA |  | Nov 6 |
 | Children's Healthcare of Atlanta | [Medical Laboratory Technician (full-time)](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/medical-laboratory-technician-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Georgia |  | Oct 28 |
-| Northeast Georgia Health System | [Medical Laboratory Technician MLT - Northeast Georgia Physician Group NGPG - Resource Pool - Multiple Locations - Fulltime](https://carejobs.now/jobs/northeast-georgia-health-system/medical-laboratory-technician-mlt-northeast-georgia-physician-group-ngpg-resource-pool?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oakwood, GA |  | Oct 21 |
 | St. Josephs Candler | [Medical Lab Technician](https://carejobs.now/jobs/st-josephs-candler/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Savannah, GA | $23.09-$36.33/hr | Oct 2 |
 | ScionHealth | [Medical Laboratory Tech, PRN](https://carejobs.now/jobs/scionhealth/medical-laboratory-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbus, GA |  | May 22 |
 | Wayne Memorial Hospital | [MLT (PRN, AS NEEDED)](https://carejobs.now/jobs/wayne-memorial-hospital/mlt-prn-as-needed?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jesup, GA |  | Mar 27 |
@@ -240,23 +240,25 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (494), [MRI techn
 
 ## Phlebotomists
 
-**94 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $17.17 and $21.25, with $18.56 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**93 open in Georgia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $17.17 and $21.25, with $18.56 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/georgia?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Athens, Atlanta and 1 more, GA |  | Dec 28 |
-| PathGroup | [Patient Services Technician/Phlebotomist](https://carejobs.now/jobs/pathgroup/patient-services-technician-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cumming, Perry and 10 more, GA |  | Dec 28 |
+| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Athens, Atlanta and 1 more, GA |  | Dec 29 |
+| PathGroup | [Patient Services Technician/Phlebotomist](https://carejobs.now/jobs/pathgroup/patient-services-technician-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cumming, Perry and 10 more, GA |  | Dec 29 |
+| Grady Health System | [Phlebotomist - Outpatient - Day shift](https://carejobs.now/jobs/grady-health-system/phlebotomist-outpatient-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA |  | Dec 29 |
+| Sonic Healthcare USA | [Phlebotomist - Float](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-float?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA |  | Dec 29 |
 | Quest Diagnostics | [Phlebotomist Group Lead](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-group-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alpharetta, GA | $24.85-$38/hr | Dec 28 |
-| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, Fayetteville and 18 more, GA |  | Dec 28 |
 | Quest Diagnostics | [Phlebotomist II Territory](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-territory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Stockbridge, Snellville and 6 more, GA |  | Dec 28 |
-| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Decatur and Athens, GA |  | Dec 24 |
 | Lifesouth Community Blood Centers | [Phlebotomist](https://carejobs.now/jobs/lifesouth-community-blood-centers/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alpharetta, Gainesville and 1 more, GA | $15-$21.45/hr | Dec 23 |
 | Labcorp | [Phlebotomist - Augusta, GA](https://carejobs.now/jobs/labcorp/phlebotomist-augusta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Augusta, GA |  | Dec 23 |
+| Quest Diagnostics | [Phlebotomist III Territory](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-iii-territory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Valdosta, Lawrenceville and 1 more, GA | $21.80-$29.70/hr | Dec 23 |
 | Sonic Healthcare USA | [Phlebotomist-Decatur/Lithonia, GA](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-decatur-lithonia-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA |  | Dec 23 |
 | Sonic Healthcare USA | [Phlebotomist - Marietta, Georgia](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-marietta-georgia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marietta, GA |  | Dec 23 |
 | Octapharma Plasma | [Donor Center Technician 2](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-2?utm_source=github&utm_medium=imaging-lab-jobs-list) | Decatur, GA |  | Dec 22 |
 | Children's Healthcare of Atlanta | [Phlebotomist Technician (Mon-Fri 3p-9:30p) - Scottish Rite](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/phlebotomist-technician-mon-fri-3p-9-30p-scottish-rite?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA |  | Dec 22 |
 | Grady Health System | [Phlebotomist ECC - Days shift - Tuesday - Saturday](https://carejobs.now/jobs/grady-health-system/phlebotomist-ecc-days-shift-tuesday-saturday?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA |  | Dec 22 |
+| Octapharma Plasma | [Phlebotomist 3](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-3?utm_source=github&utm_medium=imaging-lab-jobs-list) | Decatur, GA |  | Dec 21 |
 | PathGroup | [Traveling Phlebotomist](https://carejobs.now/jobs/pathgroup/traveling-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tifton and Marietta, GA |  | Dec 21 |
 | Morgan Medical Center | [Phlebotomist PRN weekend 3pm-11pm](https://carejobs.now/jobs/morgan-medical-center/phlebotomist-prn-weekend-3pm-11pm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madison, GA |  | Dec 18 |
 | CSL Plasma | [Phlebotomist - Columbus, GA](https://carejobs.now/jobs/csl-plasma/phlebotomist-columbus-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbus, GA |  | Dec 18 |
@@ -274,7 +276,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (494), [MRI techn
 | Children's Healthcare of Atlanta | [Phlebotomist Technician (Mon-Fri 2p-6p)](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/phlebotomist-technician-mon-fri-2p-6p?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA |  | Dec 15 |
 | Children's Healthcare of Atlanta | [Phlebotomist Technician (PRN)](https://carejobs.now/jobs/childrens-healthcare-of-atlanta/phlebotomist-technician-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alpharetta, Atlanta and 1 more, GA |  | Dec 3 |
 | SPCP/Southeast Medical Group | [Regional float Phlebotomist](https://carejobs.now/jobs/spcp-southeast-medical-group/regional-float-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cumming, GA |  | Dec 2 |
-| Appling Healthcare | [Phlebotomist PRN](https://carejobs.now/jobs/appling-healthcare/phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baxley, GA |  | Dec 1 |
 | Northeast Georgia Health System | [Phlebotomist I - Various Shifts](https://carejobs.now/jobs/northeast-georgia-health-system/phlebotomist-i-various-shifts?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gainesville, GA |  | Nov 25 |
 | Tanner Health | [Phlebotomist - Laboratory (Nights)](https://carejobs.now/jobs/tanner-health/phlebotomist-laboratory-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Carrollton, GA |  | Nov 23 |
 | Tanner Health | [Phlebotomist - Laboratory (Nights)(Part-time)](https://carejobs.now/jobs/tanner-health/phlebotomist-laboratory-nights-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Carrollton, GA |  | Nov 23 |
@@ -283,5 +284,4 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (494), [MRI techn
 | Piedmont Healthcare | [Phlebotomist](https://carejobs.now/jobs/piedmont-healthcare/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbus, GA |  | Nov 20 |
 | Biodesix | [Mobile Phlebotomy (Contract)](https://carejobs.now/jobs/biodesix/mobile-phlebotomy-contract?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA |  | Nov 19 |
 | Blood Assurance | [Phlebotomist-Dalton Facility](https://carejobs.now/jobs/blood-assurance/phlebotomist-dalton-facility?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dalton, GA |  | Nov 17 |
-| Effingham Hospital | [Phlebotomist - Full Time](https://carejobs.now/jobs/effingham-hospital/phlebotomist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, GA |  | Nov 13 |
 

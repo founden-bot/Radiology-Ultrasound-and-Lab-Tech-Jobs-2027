@@ -5,15 +5,15 @@ description: "Open imaging and laboratory jobs at Bayhealth, with the pay each p
 
 # Bayhealth: imaging and laboratory jobs (2027)
 
-**10 open imaging and laboratory jobs at Bayhealth on this list. Updated Dec 29, 2026.** [Bayhealth on CareJobs.Now](https://carejobs.now/employers/bayhealth?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**10 open imaging and laboratory jobs at Bayhealth on this list. Updated Dec 30, 2026.** [Bayhealth on CareJobs.Now](https://carejobs.now/employers/bayhealth?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Reg Radiologic Technologist](https://carejobs.now/jobs/bayhealth/reg-radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dover and Milford, DE |  | Dec 4 |
+| [Reg Radiologic Technologist](https://carejobs.now/jobs/bayhealth/reg-radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dover and Milford, DE |  | Dec 29 |
 | [Echocardiographer - $15K Sign-on Bonus](https://carejobs.now/jobs/bayhealth/echocardiographer-15k-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milton, Milford and 1 more, DE |  | Nov 25 |
 | [Clinical Lab Scientist](https://carejobs.now/jobs/bayhealth/clinical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dover, DE |  | Nov 24 |
 | [Lead Medical Lab Scientist - Microbiology $12,000 Sign On Bonus](https://carejobs.now/jobs/bayhealth/lead-medical-lab-scientist-microbiology-12-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dover, DE |  | Oct 29 |

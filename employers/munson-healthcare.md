@@ -5,14 +5,15 @@ description: "Open imaging and laboratory jobs at Munson Healthcare, with the pa
 
 # Munson Healthcare: imaging and laboratory jobs (2027)
 
-**10 open imaging and laboratory jobs at Munson Healthcare on this list. Updated Dec 29, 2026.** [Munson Healthcare on CareJobs.Now](https://carejobs.now/employers/munson-healthcare?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**11 open imaging and laboratory jobs at Munson Healthcare on this list. Updated Dec 30, 2026.** [Munson Healthcare on CareJobs.Now](https://carejobs.now/employers/munson-healthcare?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Phlebotomy Technician I](https://carejobs.now/jobs/munson-healthcare/phlebotomy-technician-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charlevoix, MI |  | Dec 30 |
 | [Radiologic Technologist - Urgent Care](https://carejobs.now/jobs/munson-healthcare/radiologic-technologist-urgent-care?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cadillac, MI |  | Dec 24 |
 | [Medical Lab Scientist](https://carejobs.now/jobs/munson-healthcare/medical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Traverse City, MI |  | Dec 22 |
 | [Radiologic Technologist - FFCHC Urgent Care Clinic](https://carejobs.now/jobs/munson-healthcare/radiologic-technologist-ffchc-urgent-care-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Traverse City, MI |  | Dec 18 |

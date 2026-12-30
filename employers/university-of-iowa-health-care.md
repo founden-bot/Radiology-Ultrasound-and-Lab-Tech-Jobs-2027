@@ -5,14 +5,15 @@ description: "Open imaging and laboratory jobs at University of Iowa Health Care
 
 # University of Iowa Health Care: imaging and laboratory jobs (2027)
 
-**18 open imaging and laboratory jobs at University of Iowa Health Care on this list. Updated Dec 29, 2026.** [University of Iowa Health Care on CareJobs.Now](https://carejobs.now/employers/university-of-iowa-health-care?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**18 open imaging and laboratory jobs at University of Iowa Health Care on this list. Updated Dec 30, 2026.** [University of Iowa Health Care on CareJobs.Now](https://carejobs.now/employers/university-of-iowa-health-care?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Medical Lab Scientist or Medical Lab Technician - Core Laboratory/Bone Marrow](https://carejobs.now/jobs/university-of-iowa-health-care/medical-lab-scientist-or-medical-lab-technician-core-laboratory-bone-marrow?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 29 |
 | [Limited Radiology Technologist - Urgent Care](https://carejobs.now/jobs/university-of-iowa-health-care/limited-radiology-technologist-urgent-care?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 23 |
 | [PRN/Hourly Senior Sonographer - UI Health Care Cedar Falls Clinic](https://carejobs.now/jobs/university-of-iowa-health-care/prn-hourly-senior-sonographer-ui-health-care-cedar-falls-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 23 |
 | [PRN Phlebotomist](https://carejobs.now/jobs/university-of-iowa-health-care/prn-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 22 |
@@ -25,9 +26,8 @@ description: "Open imaging and laboratory jobs at University of Iowa Health Care
 | [Imaging Technologist 60% WEO (MRI) - Downtown Campus](https://carejobs.now/jobs/university-of-iowa-health-care/imaging-technologist-60-weo-mri-downtown-campus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 18 |
 | [Imaging Technologist- 0930-1800- MRI- Downtown Campus](https://carejobs.now/jobs/university-of-iowa-health-care/imaging-technologist-0930-1800-mri-downtown-campus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 18 |
 | [Laboratory Technician II - Core Laboratory 2nd Shift](https://carejobs.now/jobs/university-of-iowa-health-care/laboratory-technician-ii-core-laboratory-2nd-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 18 |
+| [Medical Lab Scientist - Core Laboratory, 2nd shift](https://carejobs.now/jobs/university-of-iowa-health-care/medical-lab-scientist-core-laboratory-2nd-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 18 |
+| [Medical Lab Scientist or Medical Lab Technician - Blood Bank - 2nd Shift](https://carejobs.now/jobs/university-of-iowa-health-care/medical-lab-scientist-or-medical-lab-technician-blood-bank-2nd-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 18 |
 | [Senior Sonographer- (1500-2330) US- Radiology-Downtown Campus](https://carejobs.now/jobs/university-of-iowa-health-care/senior-sonographer-1500-2330-us-radiology-downtown-campus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 18 |
 | [Laboratory Technician II - Tissue Bank](https://carejobs.now/jobs/university-of-iowa-health-care/laboratory-technician-ii-tissue-bank?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 17 |
-| [Medical Lab Scientist WEO - North Liberty Hospital](https://carejobs.now/jobs/university-of-iowa-health-care/medical-lab-scientist-weo-north-liberty-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 17 |
-| [Medical Lab Scientist or Medical Lab Technician - DeGowin Blood Bank - 3rd Shift](https://carejobs.now/jobs/university-of-iowa-health-care/medical-lab-scientist-or-medical-lab-technician-degowin-blood-bank-3rd-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 17 |
-| [Medical Laboratory Scientist - IRL](https://carejobs.now/jobs/university-of-iowa-health-care/medical-laboratory-scientist-irl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 17 |
 | [Imaging Technologist/Senior Imaging Technologist - MRI (Multiple Openings)](https://carejobs.now/jobs/university-of-iowa-health-care/imaging-technologist-senior-imaging-technologist-mri-multiple-openings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 16 |

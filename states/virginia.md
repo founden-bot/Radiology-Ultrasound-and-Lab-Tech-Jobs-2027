@@ -1,27 +1,35 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Virginia (2027)"
-description: "744 open imaging and laboratory jobs in Virginia, at Sentara Health, Bon Secours, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "737 open imaging and laboratory jobs in Virginia, at Sentara Health, Bon Secours, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Virginia (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Richmond](../cities/richmond-va.md) (30), [Norfolk](../cities/norfolk-va.md) (22), [Fredericksburg](../cities/fredericksburg-va.md) (14), [Fairfax](../cities/fairfax-va.md) (12), [Falls Church](../cities/falls-church-va.md) (12), [Newport News](../cities/newport-news-va.md) (12), [Arlington](../cities/arlington-va.md) (10), [Virginia Beach](../cities/virginia-beach-va.md) (10), [Roanoke](../cities/roanoke-va.md) (8), [Leesburg](../cities/leesburg-va.md) (7), [Suffolk](../cities/suffolk-va.md) (7), [Front Royal](../cities/front-royal-va.md) (5), [Williamsburg](../cities/williamsburg-va.md) (5)
+By city: [Richmond](../cities/richmond-va.md) (30), [Norfolk](../cities/norfolk-va.md) (21), [Fredericksburg](../cities/fredericksburg-va.md) (14), [Falls Church](../cities/falls-church-va.md) (12), [Fairfax](../cities/fairfax-va.md) (11), [Newport News](../cities/newport-news-va.md) (11), [Virginia Beach](../cities/virginia-beach-va.md) (10), [Arlington](../cities/arlington-va.md) (9), [Roanoke](../cities/roanoke-va.md) (8), [Suffolk](../cities/suffolk-va.md) (7), [Charlottesville](../cities/charlottesville-va.md) (5), [Chesapeake](../cities/chesapeake-va.md) (5), [Front Royal](../cities/front-royal-va.md) (5), [Leesburg](../cities/leesburg-va.md) (5), [Williamsburg](../cities/williamsburg-va.md) (5)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (367), [MRI technologists](#mri-technologists) (64), [Sonographers](#sonographers) (138), [Medical laboratory scientists](#medical-laboratory-scientists) (61), [Medical laboratory technicians](#medical-laboratory-technicians) (24), [Phlebotomists](#phlebotomists) (90)
+Jump to: [Radiologic technologists](#radiologic-technologists) (366), [MRI technologists](#mri-technologists) (66), [Sonographers](#sonographers) (133), [Medical laboratory scientists](#medical-laboratory-scientists) (62), [Medical laboratory technicians](#medical-laboratory-technicians) (22), [Phlebotomists](#phlebotomists) (88)
 
 ## Radiologic technologists
 
-**367 open in Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $37.43 and $47.00, with $42.24 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**366 open in Virginia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $37.43 and $47.25, with $42.24 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Solis Mammography | [Travel Mammography Technologist](https://carejobs.now/jobs/solis-mammography/travel-mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairfax, VA |  | Sep 2 |
+| ARMStaffing | [Travel Radiology CT Tech - Hopewell, VA - $2357 Est. Wkly - Hopewell, VA](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-hopewell-va-2357-est-wkly-hopewell-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hopewell, VA | $2357.8/wk | Dec 30 |
+| Ventura MedStaff | [Travel CT Tech - Hopewell, VA](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-hopewell-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hopewell, VA | $2311/wk | Dec 30 |
+| LifePoint Health | [Radiology Technician](https://carejobs.now/jobs/lifepoint-health/radiology-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Danville and Martinsville, VA |  | Dec 29 |
+| TRS Healthcare | [Travel X-ray Tech - Radiology - General X-Ray - Roanoke, VA](https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-radiology-general-x-ray-roanoke-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Roanoke, VA | $2222.22/wk | Dec 29 |
+| Carilion Clinic | [TWO SKILLS TECH (CT/XRay)- Giles- day/evening (Thurs, Sat/Sun)](https://carejobs.now/jobs/carilion-clinic/two-skills-tech-ct-xray-giles-day-evening-thurs-sat-sun?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pearisburg, VA | $30.47 - $45.71/hour | Dec 29 |
+| Mary Washington Healthcare | [Mammography Technologist (Outpatient)-Full Time Days](https://carejobs.now/jobs/mary-washington-healthcare/mammography-technologist-outpatient-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | King George, VA | $39.44 - $59.15/hour | Dec 29 |
+| Valley Health (Virginia) | [Medical Assistant, Interventional Pain Specialists](https://carejobs.now/jobs/valley-health-virginia/medical-assistant-interventional-pain-specialists?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winchester, VA |  | Dec 29 |
+| Ventura MedStaff | [Travel Interventional Radiology Tech - Charlottesville, VA](https://carejobs.now/jobs/ventura-medstaff/travel-interventional-radiology-tech-charlottesville-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charlottesville, VA | $3094/wk | Dec 29 |
 | Cross Country Healthcare | [Travel Xray Technologist - Fredericksburg, VA](https://carejobs.now/jobs/cross-country-healthcare/travel-xray-technologist-fredericksburg-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fredericksburg, VA | $1935/wk | Dec 28 |
 | Advantis Medical | [Travel X-Ray Tech - Fredericksburg, VA](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-fredericksburg-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fredericksburg, VA | $2039/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Xray Technologist - Ashland, VA](https://carejobs.now/jobs/cross-country-healthcare/travel-xray-technologist-ashland-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ashland, VA | $1312/wk | Dec 28 |
@@ -29,23 +37,19 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (367), [MRI techn
 | Cross Country Healthcare | [Travel CT Technologist - Norfolk, VA](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-norfolk-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Norfolk, VA | $2,730-$2,901/wk | Dec 28 |
 | Inova | [Radiologic Technologist Weekend Premium (Rad Tech)](https://carejobs.now/jobs/inova/radiologic-technologist-weekend-premium-rad-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairfax and Falls Church, VA | $30.49-$52.65/hr | Dec 28 |
 | TRS Healthcare | [Travel X-ray Tech - Radiology - General X-Ray - Ashland, VA](https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-radiology-general-x-ray-ashland-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ashland, VA | $1462.68/wk | Dec 28 |
+| Kaiser Permanente | [CT Technologist](https://carejobs.now/jobs/kaiser-permanente/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | McLean, VA | $43.43-$70.15/hr | Dec 28 |
 | Mary Washington Healthcare | [CT Technologist (Inpatient)-Full Time Weekends](https://carejobs.now/jobs/mary-washington-healthcare/ct-technologist-inpatient-full-time-weekends?utm_source=github&utm_medium=imaging-lab-jobs-list) | Stafford and Fredericksburg, VA | $39.44 - $59.15/hour | Dec 28 |
 | Sentara Health | [CT Technologist](https://carejobs.now/jobs/sentara-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Woodridge, Virginia Beach and 7 more, VA | $38.74-$58.21/hr | Dec 28 |
 | Valley Health (Virginia) | [CT Technologist - Full Time](https://carejobs.now/jobs/valley-health-virginia/ct-technologist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Front Royal, VA | $31.59-$50.46/hr | Dec 28 |
 | Ventura MedStaff | [Travel CT Tech - Richmond, VA](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-richmond-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, VA | $2353/wk | Dec 26 |
-| Ventura MedStaff | [Travel Interventional Radiology Tech - Richmond, VA](https://carejobs.now/jobs/ventura-medstaff/travel-interventional-radiology-tech-richmond-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, VA | $2,667-$3,073/wk | Dec 26 |
 | American Family Care | [X-Ray Technologist](https://carejobs.now/jobs/american-family-care/x-ray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chesapeake, Norfolk and 1 more, VA |  | Dec 25 |
 | ARMStaffing | [Travel Radiology CT Tech - Richmond, VA - $2399 Est. Wkly - Richmond, VA](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-richmond-va-2399-est-wkly-richmond-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, VA | $2399.8/wk | Dec 25 |
-| Ventura MedStaff | [Travel Mammography Tech - Winchester, VA](https://carejobs.now/jobs/ventura-medstaff/travel-mammography-tech-winchester-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winchester, VA | $2267/wk | Dec 25 |
 | Advantis Medical | [Travel CT Tech - Fredericksburg, VA](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-fredericksburg-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fredericksburg, VA | $2258/wk | Dec 24 |
-| Inova | [Radiology Technologist (Rad Tech)](https://carejobs.now/jobs/inova/radiology-technologist-rad-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Leesburg, VA | $32.3-$52.65/hr | Dec 24 |
-| TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Alexandria, VA](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-alexandria-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alexandria, VA | $2825.28/wk | Dec 23 |
+| Inova | [Radiologic Technologist (Rad Tech)](https://carejobs.now/jobs/inova/radiologic-technologist-rad-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Leesburg, Fairfax and 3 more, VA |  | Dec 24 |
 | Carilion Clinic | [CT Technologist (CNRVMC)- days](https://carejobs.now/jobs/carilion-clinic/ct-technologist-cnrvmc-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Christiansburg, VA | $33.52 - $50.28/hour | Dec 23 |
 | Carilion Clinic | [RAD TECHNOLOGIST OUTPATIENT (Brambleton)- days](https://carejobs.now/jobs/carilion-clinic/rad-technologist-outpatient-brambleton-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Roanoke, VA | $23.97 - $35.96/hour | Dec 23 |
-| Carilion Clinic | [Radiologic Technologist (CRMH)- weekend- day/evening](https://carejobs.now/jobs/carilion-clinic/radiologic-technologist-crmh-weekend-day-evening?utm_source=github&utm_medium=imaging-lab-jobs-list) | Roanoke, VA | $27.70 - $41.55/hour | Dec 23 |
 | Fairfax Radiology Centers (FRC) | [CT Tech - Float Pool](https://carejobs.now/jobs/fairfax-radiology-centers-frc/ct-tech-float-pool?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairfax, VA | $39.95 - $54.05 per hour | Dec 23 |
 | GoHealth Urgent Care | [Radiologic Technologist- Flex](https://carejobs.now/jobs/gohealth-urgent-care/radiologic-technologist-flex?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alexandria, VA | $26-$52/hr | Dec 23 |
-| LifePoint Health | [Radiology Technician](https://carejobs.now/jobs/lifepoint-health/radiology-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Martinsville, VA |  | Dec 22 |
 | Bon Secours | [CT Technologist - Memorial Regional Medical Center](https://carejobs.now/jobs/bon-secours/ct-technologist-memorial-regional-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mechanicsville, VA | $33.31 - $51.63/hour | Dec 22 |
 | Bon Secours | [CT Technologist - Memorial Regional Medical Center - PRN](https://carejobs.now/jobs/bon-secours/ct-technologist-memorial-regional-medical-center-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mechanicsville, VA | $33.31 - $51.63/hour | Dec 22 |
 | Bon Secours | [Multi-Modality Technologist 2 - Richmond Community Hospital - PRN](https://carejobs.now/jobs/bon-secours/multi-modality-technologist-2-richmond-community-hospital-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, VA | $35.82 - $55.52/hour | Dec 22 |
@@ -53,21 +57,19 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (367), [MRI techn
 | Sentara Health | [Rad OR Technologist](https://carejobs.now/jobs/sentara-health/rad-or-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Norfolk, VA | $33.25-$49.11/hr | Dec 22 |
 | Advantis Medical | [Travel CT Tech - Norfolk, VA](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-norfolk-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Norfolk, VA | $2,572-$2,713/wk | Dec 21 |
 | ARMStaffing | [Travel Radiology CT Tech - Richmond, VA - $2417 Est. Wkly - Richmond, VA](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-richmond-va-2417-est-wkly-richmond-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, VA | $2417.8/wk | Dec 21 |
-| ARMStaffing | [Travel Radiology Interventional Radiology (IR Tech) - Richmond, VA - $2995 Est. Wkly - Richmond, VA](https://carejobs.now/jobs/armstaffing/travel-radiology-interventional-radiology-ir-tech-richmond-va-2995-est-wkly-richmond-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, VA | $2995.96/wk | Dec 21 |
 | VCU Health | [CT Technologist - Radiology CT - Days](https://carejobs.now/jobs/vcu-health/ct-technologist-radiology-ct-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, VA | $34.00 - $48.70/hour | Dec 21 |
-| Inova | [Radiologic Technologist (Rad Tech)](https://carejobs.now/jobs/inova/radiologic-technologist-rad-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairfax, Arlington and 2 more, VA |  | Dec 18 |
-| Ballad Health | [CT Technologist](https://carejobs.now/jobs/ballad-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Abingdon, VA |  | Dec 18 |
 | Global Diagnostic Services | [Part-Time Mobile X-Ray Technologist](https://carejobs.now/jobs/global-diagnostic-services/part-time-mobile-x-ray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Virginia Beach, VA |  | Dec 18 |
 | Fairfax Radiology Centers (FRC) | [CT Technologist](https://carejobs.now/jobs/fairfax-radiology-centers-frc/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, VA | $39.95 - $54.05 per hour | Dec 17 |
 | KidMed | [Pediatric Radiologic Technologist - Stafford, VA](https://carejobs.now/jobs/kidmed/pediatric-radiologic-technologist-stafford-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Stafford, VA | $39-$46.5/hr | Dec 17 |
-| Centra Health | [Radiology Technologist I - PRN/Days](https://carejobs.now/jobs/centra-health/radiology-technologist-i-prn-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lynchburg, VA | $30.17 - $45.26/Hourly | Dec 16 |
 
 ## MRI technologists
 
-**64 open in Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.75 and $49.30, with $46.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**66 open in Virginia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $43.75 and $49.30, with $46.00 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Cross Country Healthcare | [Travel MRI Technologist - Lynchburg, VA](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-lynchburg-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lynchburg, VA | $2,140-$2,176/wk | Dec 29 |
+| TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Lynchburg, VA](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-lynchburg-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lynchburg, VA | $2261.16/wk | Dec 29 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Arlington, VA](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-arlington-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Arlington, VA | $2639.1/wk | Dec 24 |
 | Ventura MedStaff | [Travel MRI Tech - Arlington, VA](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-arlington-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Arlington, VA | $2756/wk | Dec 24 |
 | Outpatient Imaging Culpeper | [Lead MRI Technologist, Full-Time, Outpatient $5K Sign-On Bonus](https://carejobs.now/jobs/outpatient-imaging-culpeper/lead-mri-technologist-full-time-outpatient-5k-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Culpeper, VA | $37-$55/hr | Dec 21 |
@@ -76,11 +78,9 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (367), [MRI techn
 | Cross Country Healthcare | [Travel MRI Technologist - Richmond, VA](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-richmond-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, VA | $2,073-$2,318/wk | Dec 17 |
 | Cross Country Healthcare | [Travel MRI Technologist - Leesburg, VA](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-leesburg-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Leesburg, VA | $2769/wk | Dec 17 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Richmond, VA](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-richmond-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, VA | $2,132-$2,244/wk | Dec 17 |
-| TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Leesburg, VA](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-leesburg-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Leesburg, VA | $2662.14/wk | Dec 17 |
 | Ventura MedStaff | [Travel MRI Tech - Leesburg, VA](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-leesburg-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Leesburg, VA | $2847/wk | Dec 17 |
 | Ventura MedStaff | [Travel MRI Tech - Richmond, VA](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-richmond-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, VA | $2,087-$2,327/wk | Dec 17 |
 | Advantis Medical | [Travel MRI Tech - Norfolk, VA](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-norfolk-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Norfolk, VA | $2,269-$2,497/wk | Dec 11 |
-| Cross Country Healthcare | [Travel MRI Technologist - Norfolk, VA](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-norfolk-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Norfolk, VA | $2,365-$2,641/wk | Dec 11 |
 | Sentara Health | [MRI Technologist/CNMT/ARDMS/ARRT/ARMRIT- Norfolk, VA!](https://carejobs.now/jobs/sentara-health/mri-technologist-cnmt-ardms-arrt-armrit-norfolk-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Norfolk, VA | $41.24-$61.82/hr | Dec 11 |
 | VCU Health | [MRI Technologist - Radiology MRI - 12 Week Internal Contract - Days](https://carejobs.now/jobs/vcu-health/mri-technologist-radiology-mri-12-week-internal-contract-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, VA |  | Dec 11 |
 | ARMStaffing | [Travel Radiology MRI - Richmond, VA - $2379 Est. Wkly - Richmond, VA](https://carejobs.now/jobs/armstaffing/travel-radiology-mri-richmond-va-2379-est-wkly-richmond-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, VA | $2379/wk | Dec 10 |
@@ -104,14 +104,14 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (367), [MRI techn
 | UVA Health | [MRI Tech](https://carejobs.now/jobs/uva-health/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Haymarket, Gainesville and 1 more, VA | $38.83-$50.48/hr | Oct 26 |
 | VHC Health | [MRI Technologist](https://carejobs.now/jobs/vhc-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Arlington, VA |  | Oct 20 |
 | VHC Health | [MRI Technologist (PRN)](https://carejobs.now/jobs/vhc-health/mri-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Arlington, VA |  | Oct 20 |
+| Bon Secours | [MRI Technologist – Maryview Medical Center](https://carejobs.now/jobs/bon-secours/mri-technologist-maryview-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portsmouth, VA | $35.82 - $55.52/hour | Oct 20 |
 | Mary Washington Healthcare | [MRI Technologist-Inpatient and Outpatient-Full Time, Part Time & PRN-Up to $20K Sign On Bonus Potential](https://carejobs.now/jobs/mary-washington-healthcare/mri-technologist-inpatient-and-outpatient-full-time-part-time-prn-up-to-20k-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fredericksburg, VA | $39.44 - $59.15/hour | Oct 19 |
-| Bon Secours | [MRI Technologist – Maryview Medical Center](https://carejobs.now/jobs/bon-secours/mri-technologist-maryview-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portsmouth, VA | $35.82 - $55.52/hour | Oct 19 |
 | Bon Secours | [MRI Technologist - St. Francis Medical Center - PRN](https://carejobs.now/jobs/bon-secours/mri-technologist-st-francis-medical-center-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Midlothian, VA | $35.82 - $55.52/hour | Oct 19 |
 | Riverside Health | [MRI Tech - as needed](https://carejobs.now/jobs/riverside-health/mri-tech-as-needed?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newport News, VA | $36.50 - $50.23/Hourly | Oct 9 |
 
 ## Sonographers
 
-**138 open in Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.46 and $51.76, with $45.84 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**133 open in Virginia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $43.36 and $51.76, with $45.84 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -158,15 +158,16 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (367), [MRI techn
 
 ## Medical laboratory scientists
 
-**61 open in Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $39.52 and $45.58, with $41.92 in the middle. The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**62 open in Virginia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $39.52 and $45.58, with $41.92 in the middle. The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| LifePoint Health | [Medical Technologist](https://carejobs.now/jobs/lifepoint-health/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Danville, VA |  | Dec 29 |
+| VCU Health | [Laboratory Scientist/MLS/CLS/MT – Chemistry – Nights](https://carejobs.now/jobs/vcu-health/laboratory-scientist-mls-cls-mt-chemistry-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, VA |  | Dec 29 |
 | Inova | [Medical Laboratory Scientist 2 Core Lab](https://carejobs.now/jobs/inova/medical-laboratory-scientist-2-core-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Falls Church, VA | $32.3-$52.65/hr | Dec 28 |
 | Quest Diagnostics | [Medical Laboratory Scientist I](https://carejobs.now/jobs/quest-diagnostics/medical-laboratory-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Roanoke, Christiansburg and 1 more, VA |  | Dec 28 |
 | Bon Secours | [Medical Lab Scientist (MLS) - Mary Immaculate Hospital - PRN](https://carejobs.now/jobs/bon-secours/medical-lab-scientist-mls-mary-immaculate-hospital-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newport News, VA | $30.99 - $48.04/hour | Dec 25 |
 | Patient First | [Medical Technologist/Medical Laboratory Technician](https://carejobs.now/jobs/patient-first/medical-technologist-medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Virginia Beach, Fairfax and 7 more, VA |  | Dec 24 |
-| ARMStaffing | [Travel Medical Technologist Medical Technologist - Richlands, VA - $1581 Est. Wkly - Richlands, VA](https://carejobs.now/jobs/armstaffing/travel-medical-technologist-medical-technologist-richlands-va-1581-est-wkly-richlands-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richlands, VA | $1581/wk | Dec 22 |
 | Cross Country Healthcare | [Travel Medical Laboratory Technologist - Richlands, VA](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-richlands-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richlands, VA | $1534/wk | Dec 21 |
 | Quest Diagnostics | [Cytogenetic Technologist I](https://carejobs.now/jobs/quest-diagnostics/cytogenetic-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chantilly, VA | $35.78-$48.06/hr | Dec 18 |
 | Quest Diagnostics | [Medical Laboratory Scientist II](https://carejobs.now/jobs/quest-diagnostics/medical-laboratory-scientist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, VA |  | Dec 18 |
@@ -186,12 +187,11 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (367), [MRI techn
 | VCU Health | [Laboratory Scientist/MLS/CLS/MT – Chemistry – Days](https://carejobs.now/jobs/vcu-health/laboratory-scientist-mls-cls-mt-chemistry-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, VA |  | Dec 7 |
 | Cross Country Healthcare | [Travel Medical Technologist - Falls Church, VA](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-technologist-falls-church-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Falls Church, VA | $2293/wk | Dec 4 |
 | Bon Secours | [Medical Lab Scientist - Mary Immaculate Hospital](https://carejobs.now/jobs/bon-secours/medical-lab-scientist-mary-immaculate-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newport News, VA | $30.99 - $48.04/hour | Dec 3 |
-| VCU Health | [Laboratory Scientist/MLS/CLS/MT – Tappahannock – Days](https://carejobs.now/jobs/vcu-health/laboratory-scientist-mls-cls-mt-tappahannock-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tappahannock, VA |  | Nov 29 |
 | Children's Hospital of The King's Daughters | [Clinical Lab Scientist](https://carejobs.now/jobs/childrens-hospital-of-the-kings-daughters/clinical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Norfolk, VA | $32.07-$48.11/hr | Nov 25 |
 | TRS Healthcare | [Travel Medical Technologist - Lab - General - Falls Church, VA](https://carejobs.now/jobs/trs-healthcare/travel-medical-technologist-lab-general-falls-church-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Falls Church, VA | $2210.7/wk | Nov 24 |
-| Inova | [Medical Laboratory Scientist 2 Part Time Evenings](https://carejobs.now/jobs/inova/medical-laboratory-scientist-2-part-time-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alexandria, VA | $32.3-$52.65/hr | Nov 16 |
-| Inova | [Medical Laboratory Scientist 2 Blood Bank Evenings](https://carejobs.now/jobs/inova/medical-laboratory-scientist-2-blood-bank-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Falls Church, VA | $32.3-$52.65/hr | Nov 7 |
-| Riverside Health | [Medical Technologist](https://carejobs.now/jobs/riverside-health/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newport News and Williamsburg, VA | $30.60 - $42.08/Hourly | Oct 30 |
+| Inova | [Medical Laboratory Scientist 2 Part Time Evenings](https://carejobs.now/jobs/inova/medical-laboratory-scientist-2-part-time-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alexandria, VA | $34.2-$55.75/hr | Nov 16 |
+| Inova | [Medical Laboratory Scientist 2 Blood Bank Evenings](https://carejobs.now/jobs/inova/medical-laboratory-scientist-2-blood-bank-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Falls Church, VA | $34.2-$55.75/hr | Nov 7 |
+| Riverside Health | [Medical Technologist](https://carejobs.now/jobs/riverside-health/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Williamsburg and Newport News, VA | $30.60 - $42.08/Hourly | Oct 15 |
 | Children's Hospital of The King's Daughters | [Clinical Lab Scientist - Urgent Care](https://carejobs.now/jobs/childrens-hospital-of-the-kings-daughters/clinical-lab-scientist-urgent-care?utm_source=github&utm_medium=imaging-lab-jobs-list) | Virginia Beach, VA | $32.07-$48.11/hr | Sep 25 |
 | UVA Health | [Senior Medical Lab Scientist](https://carejobs.now/jobs/uva-health/senior-medical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Manassas, VA | $32.85- $50.50hourly | Sep 22 |
 | Riverside Health | [Medical Technologist/MLT Blood Bank: As Needed](https://carejobs.now/jobs/riverside-health/medical-technologist-mlt-blood-bank-as-needed?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newport News, VA | $30.60 - $42.08/Hourly | Sep 4 |
@@ -200,11 +200,10 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (367), [MRI techn
 
 ## Medical laboratory technicians
 
-**24 open in Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $28.50 and $35.94, with $34.00 in the middle. The 22 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**22 open in Virginia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $28.62 and $35.94, with $34.25 in the middle. The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| TRS Healthcare | [Travel Medical Lab Tech - General - Richlands, VA](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-richlands-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richlands, VA | $1564.5/wk | Dec 21 |
 | LifePoint Health | [Medical Lab Technician (MLT)](https://carejobs.now/jobs/lifepoint-health/medical-lab-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Galax, VA |  | Dec 16 |
 | LifePoint Health | [Medical Lab Technician (MLT) PRN](https://carejobs.now/jobs/lifepoint-health/medical-lab-technician-mlt-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wytheville, VA |  | Dec 16 |
 | The US Oncology Network | [MLT/MT - Medical Laboratory Technician](https://carejobs.now/jobs/the-us-oncology-network/mlt-mt-medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newport News, VA | $27.75/hr - $35.49/hr | Dec 16 |
@@ -220,7 +219,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (367), [MRI techn
 | Diamond Medical Laboratories | [Medical Laboratory Technician](https://carejobs.now/jobs/diamond-medical-laboratories/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fredericksburg, VA | $33-$36/hr | Oct 29 |
 | Valley Health (Virginia) | [Medical Laboratory Technician](https://carejobs.now/jobs/valley-health-virginia/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winchester, VA | $22.71 - $34.06/hour | Oct 21 |
 | Quest Diagnostics | [Medical Laboratory Technician II](https://carejobs.now/jobs/quest-diagnostics/medical-laboratory-technician-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Christiansburg, VA | $21.84-$26.50/hr | Oct 12 |
-| Children's Hospital of The King's Daughters | [Medical Lab Technician - Urgent Care](https://carejobs.now/jobs/childrens-hospital-of-the-kings-daughters/medical-lab-technician-urgent-care?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newport News, VA | $22.79-$34.2/hr | Oct 8 |
 | Children's Hospital of The King's Daughters | [Medical Lab Technician - Urgent Care PRN](https://carejobs.now/jobs/childrens-hospital-of-the-kings-daughters/medical-lab-technician-urgent-care-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chesapeake, VA | $22.79-$34.2/hr | Sep 28 |
 | Kaiser Permanente | [Medical Lab Technician-Full Time, Nights](https://carejobs.now/jobs/kaiser-permanente/medical-lab-technician-full-time-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Woodbridge, VA | $31.8-$46.77/hr | Sep 18 |
 | Centra Health | [Medical Lab Tech-Gretna-PRN -Nights](https://carejobs.now/jobs/centra-health/medical-lab-tech-gretna-prn-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lynchburg, VA |  | Sep 10 |
@@ -229,23 +227,24 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (367), [MRI techn
 
 ## Phlebotomists
 
-**90 open in Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $21.88 and $23.63, with $22.72 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**88 open in Virginia. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.88 and $23.66, with $22.72 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Norfolk, Lynchburg and 2 more, VA |  | Dec 29 |
+| PathGroup | [Patient Services Technician/Phlebotomist](https://carejobs.now/jobs/pathgroup/patient-services-technician-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, VA |  | Dec 29 |
 | American Health Associates | [Phlebotomist](https://carejobs.now/jobs/american-health-associates/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, VA |  | Dec 29 |
-| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Norfolk, Lynchburg and 2 more, VA |  | Dec 28 |
-| PathGroup | [Patient Services Technician/Phlebotomist](https://carejobs.now/jobs/pathgroup/patient-services-technician-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, VA |  | Dec 28 |
+| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, VA |  | Dec 29 |
+| Diamond Medical Laboratories | [4am Mobile Phlebotomist](https://carejobs.now/jobs/diamond-medical-laboratories/4am-mobile-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Woodbridge, Warrenton and 3 more, VA | $18-$20/hr | Dec 29 |
+| Quest Diagnostics | [Phlebotomist II Part-Time](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairfax, Arlington and 1 more, VA | $20-$27.65/hr | Dec 29 |
 | Centra Health | [Phlebotomist -CMG Locations-Limbo/PRN-Hours vary](https://carejobs.now/jobs/centra-health/phlebotomist-cmg-locations-limbo-prn-hours-vary?utm_source=github&utm_medium=imaging-lab-jobs-list) | Amherst, VA |  | Dec 28 |
-| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, VA |  | Dec 28 |
-| Bon Secours | [Lab Phlebotomist - Memorial Regional Medical Center - PRN](https://carejobs.now/jobs/bon-secours/lab-phlebotomist-memorial-regional-medical-center-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mechanicsville, VA |  | Dec 28 |
-| Quest Diagnostics | [Phlebotomist I Part-Time](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winchester, VA | $20-$25.70/hr | Dec 28 |
-| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairfax, Leesburg and 12 more, VA |  | Dec 28 |
-| Quest Diagnostics | [Phlebotomist II Part-Time](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairfax, Arlington and 1 more, VA | $20-$27.65/hr | Dec 28 |
+| Bon Secours | [Lab Phlebotomist - Memorial Regional Medical Center - PRN](https://carejobs.now/jobs/bon-secours/lab-phlebotomist-memorial-regional-medical-center-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mechanicsville, VA | $17.25 - $25.87/hour | Dec 28 |
+| Quest Diagnostics | [Phlebotomist II Territory](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-territory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chesapeake and Hampton, VA |  | Dec 28 |
 | Labcorp | [Phlebotomist - Dumfries, VA](https://carejobs.now/jobs/labcorp/phlebotomist-dumfries-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dumfries, VA | $17.75 - $26.00 per hour | Dec 24 |
 | Labcorp | [Phlebotomist - Fairfax, VA](https://carejobs.now/jobs/labcorp/phlebotomist-fairfax-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairfax, VA | $17.75 - $26.00 per hour | Dec 24 |
 | Labcorp | [Phlebotomist - Springfield, VA](https://carejobs.now/jobs/labcorp/phlebotomist-springfield-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, VA | $17.75 - $26.00 per hour | Dec 24 |
 | Bon Secours | [Phlebotomist - Harbour View Medical Center](https://carejobs.now/jobs/bon-secours/phlebotomist-harbour-view-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Suffolk, VA | $17.25 - $25.87/hour | Dec 24 |
+| Quest Diagnostics | [Phlebotomist III](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-iii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, VA | $21.50-$25.75/hr | Dec 23 |
 | Octapharma Plasma | [Donor Center Technician 2](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-2?utm_source=github&utm_medium=imaging-lab-jobs-list) | Virginia Beach, VA |  | Dec 22 |
 | Patient First | [Medical Assistant (Phlebotomist)](https://carejobs.now/jobs/patient-first/medical-assistant-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, Virginia Beach and 10 more, VA | $18.75-$23/hr | Dec 22 |
 | Pediatric Specialists of Virginia | [Phlebotomist](https://carejobs.now/jobs/pediatric-specialists-of-virginia/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Falls Church, VA | $24.00 -$27.00 per hour | Dec 21 |
@@ -262,7 +261,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (367), [MRI techn
 | Getlabs | [Mobile Phlebotomist - PRN](https://carejobs.now/jobs/getlabs/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Norfolk, VA | $17.50-$30/hr | Dec 11 |
 | The US Oncology Network | [Phlebotomist (Lab Assistant)](https://carejobs.now/jobs/the-us-oncology-network/phlebotomist-lab-assistant?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newport News, VA | $20.85/hr - $25.25/hr | Dec 9 |
 | Sonic Healthcare USA | [Phlebotomist - Chase, MD and Alexandria, VA](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-chase-md-and-alexandria-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alexandria, VA |  | Dec 8 |
-| Diamond Medical Laboratories | [4am Mobile Phlebotomist](https://carejobs.now/jobs/diamond-medical-laboratories/4am-mobile-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Woodbridge, Warrenton and 3 more, VA | $18 - $20/hour | Dec 4 |
+| Premise Health | [Mobile Phlebotomist, PRN](https://carejobs.now/jobs/premise-health/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, VA |  | Dec 1 |
 | VHC Health | [Phlebotomist Clerk](https://carejobs.now/jobs/vhc-health/phlebotomist-clerk?utm_source=github&utm_medium=imaging-lab-jobs-list) | Arlington, VA |  | Nov 24 |
 | Biodesix | [Mobile Phlebotomy (Contract)](https://carejobs.now/jobs/biodesix/mobile-phlebotomy-contract?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newport News and Williamsburg, VA |  | Nov 19 |
 | Children's National Hospital | [Phlebotomist (Clinical Lab Support Rep) - Fairfax, VA](https://carejobs.now/jobs/childrens-national-hospital/phlebotomist-clinical-lab-support-rep-fairfax-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Northern Virginia, VA | $20.91 - $40.82/hour | Nov 13 |
@@ -272,5 +271,4 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (367), [MRI techn
 | The Blood Connection | [Phlebotomist (Danville)](https://carejobs.now/jobs/the-blood-connection/phlebotomist-danville?utm_source=github&utm_medium=imaging-lab-jobs-list) | Danville, VA |  | Nov 5 |
 | The Blood Connection | [Phlebotomist (Norfolk)](https://carejobs.now/jobs/the-blood-connection/phlebotomist-norfolk?utm_source=github&utm_medium=imaging-lab-jobs-list) | Suffolk and Norfolk, VA |  | Nov 5 |
 | Centers Laboratory | [phlebotomist](https://carejobs.now/jobs/centers-laboratory/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairfax, VA |  | Oct 29 |
-| Premise Health | [Mobile Phlebotomist, PRN](https://carejobs.now/jobs/premise-health/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, VA |  | Oct 29 |
 

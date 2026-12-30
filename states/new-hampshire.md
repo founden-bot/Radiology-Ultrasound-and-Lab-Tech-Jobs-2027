@@ -1,26 +1,29 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in New Hampshire (2027)"
-description: "291 open imaging and laboratory jobs in New Hampshire, at Concord Hospital, Dartmouth Health, Beth Israel Lahey Health and others, with the pay each posting states. Updated every day."
+description: "286 open imaging and laboratory jobs in New Hampshire, at Concord Hospital, Dartmouth Health, Beth Israel Lahey Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in New Hampshire (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Lebanon](../cities/lebanon-nh.md) (24), [Manchester](../cities/manchester-nh.md) (24), [Nashua](../cities/nashua-nh.md) (17), [Concord](../cities/concord-nh.md) (15), [Keene](../cities/keene-nh.md) (13), [Dover](../cities/dover-nh.md) (9), [Exeter](../cities/exeter-nh.md) (9), [Portsmouth](../cities/portsmouth-nh.md) (9), [Littleton](../cities/littleton-nh.md) (7), [Laconia](../cities/laconia-nh.md) (5), [Rochester](../cities/rochester-nh.md) (5)
+By city: [Lebanon](../cities/lebanon-nh.md) (25), [Manchester](../cities/manchester-nh.md) (24), [Concord](../cities/concord-nh.md) (15), [Nashua](../cities/nashua-nh.md) (15), [Keene](../cities/keene-nh.md) (14), [Dover](../cities/dover-nh.md) (10), [Exeter](../cities/exeter-nh.md) (9), [Portsmouth](../cities/portsmouth-nh.md) (9), [Littleton](../cities/littleton-nh.md) (7), [Laconia](../cities/laconia-nh.md) (5), [Rochester](../cities/rochester-nh.md) (5)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (129), [MRI technologists](#mri-technologists) (39), [Sonographers](#sonographers) (65), [Medical laboratory scientists](#medical-laboratory-scientists) (21), [Medical laboratory technicians](#medical-laboratory-technicians) (5), [Phlebotomists](#phlebotomists) (32)
+Jump to: [Radiologic technologists](#radiologic-technologists) (126), [MRI technologists](#mri-technologists) (38), [Sonographers](#sonographers) (62), [Medical laboratory scientists](#medical-laboratory-scientists) (23), [Medical laboratory technicians](#medical-laboratory-technicians) (5), [Phlebotomists](#phlebotomists) (32)
 
 ## Radiologic technologists
 
-**129 open in New Hampshire. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $40.71 and $44.60, with $44.12 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**126 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $39.28 and $44.28, with $43.25 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| North Country Healthcare | [Multi-Modality Radiology Tech (Full Time- Onsite)](https://carejobs.now/jobs/north-country-healthcare/multi-modality-radiology-tech-full-time-onsite?utm_source=github&utm_medium=imaging-lab-jobs-list) | Berlin and Colebrook, NH | $32.41-$49.02/hr | Dec 29 |
+| Concord Hospital | [Radiology Technologist / Full Time 36hrs / Days](https://carejobs.now/jobs/concord-hospital/radiology-technologist-full-time-36hrs-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Laconia and Concord, NH |  | Dec 29 |
+| Mass General Brigham | [Interventional Rad Tech II](https://carejobs.now/jobs/mass-general-brigham/interventional-rad-tech-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dover, NH |  | Dec 29 |
 | ConvenientMD | [Radiologic Technologist (Rad Tech) - Urgent Care](https://carejobs.now/jobs/convenientmd/radiologic-technologist-rad-tech-urgent-care?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nashua, Londonderry and 8 more, NH |  | Dec 28 |
 | Covenant Health (New England) | [Radiologic Technologist- Full Time Day Shift](https://carejobs.now/jobs/covenant-health-new-england/radiologic-technologist-full-time-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nashua, NH |  | Dec 28 |
 | Ventura MedStaff | [Travel Mammography Tech - North Conway, NH](https://carejobs.now/jobs/ventura-medstaff/travel-mammography-tech-north-conway-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Conway, NH | $2737/wk | Dec 27 |
@@ -36,7 +39,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (129), [MRI techn
 | ARMStaffing | [Travel Radiology CT Tech - Rochester, NH - $2605 Est. Wkly - Rochester, NH](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-rochester-nh-2605-est-wkly-rochester-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NH | $2605.8/wk | Dec 19 |
 | Ventura MedStaff | [Travel CT Tech - Rochester, NH](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-rochester-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NH | $2667/wk | Dec 19 |
 | TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Rochester, NH](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-rochester-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NH | $2838.6/wk | Dec 18 |
-| Covenant Health (New England) | [Radiologic Technologist- Milford Facility](https://carejobs.now/jobs/covenant-health-new-england/radiologic-technologist-milford-facility?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nashua, NH |  | Dec 18 |
 | Advantis Medical | [Travel CT Tech - Londonderry, NH](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-londonderry-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Londonderry, NH | $2766/wk | Dec 18 |
 | SolutionHealth | [Mammo Interventional Technologist- Mammography Rivers Edge- Full time](https://carejobs.now/jobs/solutionhealth/mammo-interventional-technologist-mammography-rivers-edge-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Manchester, NH |  | Dec 18 |
 | Cross Country Healthcare | [Travel Xray Technologist - Concord, NH](https://carejobs.now/jobs/cross-country-healthcare/travel-xray-technologist-concord-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Concord, NH | $2800/wk | Dec 17 |
@@ -47,7 +49,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (129), [MRI techn
 | DMC Primary Care | [Derry Imaging - Mammographer](https://carejobs.now/jobs/dmc-primary-care/derry-imaging-mammographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Raymond and Bedford, NH |  | Dec 15 |
 | TRS Healthcare | [Travel Interventional Rad Tech - Interventional Radiology - Manchester, NH](https://carejobs.now/jobs/trs-healthcare/travel-interventional-rad-tech-interventional-radiology-manchester-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Manchester, NH | $3047.7/wk | Dec 11 |
 | Beth Israel Lahey Health | [Radiologic Tech-Per Diem](https://carejobs.now/jobs/beth-israel-lahey-health/radiologic-tech-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Exeter, NH | $37.00 - $52.85/hour | Dec 10 |
-| Concord Hospital | [Radiology Technologist / Part Time 32hr / Evenings](https://carejobs.now/jobs/concord-hospital/radiology-technologist-part-time-32hr-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Laconia, NH |  | Dec 7 |
 | North Country Healthcare | [Multi-Modality Radiology Tech (Per Diem- Onsite)](https://carejobs.now/jobs/north-country-healthcare/multi-modality-radiology-tech-per-diem-onsite?utm_source=github&utm_medium=imaging-lab-jobs-list) | Colebrook and Lancaster, NH | $39.22/hr - $49.02/hr | Dec 2 |
 | Littleton Regional Healthcare | [Multi-Modality Technologist - Full Time](https://carejobs.now/jobs/littleton-regional-healthcare/multi-modality-technologist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Littleton, NH | $34.33-$52.16/hr | Dec 2 |
 | Mass General Brigham | [Per diem Interventional Cardiovascular Tech - Cath Lab](https://carejobs.now/jobs/mass-general-brigham/per-diem-interventional-cardiovascular-tech-cath-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dover, NH |  | Nov 24 |
@@ -59,12 +60,11 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (129), [MRI techn
 | Alice Peck Day Memorial Hospital | [Diagnostic Imaging Technologist - Varied Shifts, Per Diem](https://carejobs.now/jobs/alice-peck-day-memorial-hospital/diagnostic-imaging-technologist-varied-shifts-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, NH | $30.70 - $47.58/hour | Oct 19 |
 | Alice Peck Day Memorial Hospital | [Mammographer, Per Diem](https://carejobs.now/jobs/alice-peck-day-memorial-hospital/mammographer-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, NH | $35.60 - $55.18/hour | Oct 19 |
 | Covenant Health (New England) | [CT Technologist- $20,000 Bonus! Rates Starting at $50/hr and up!](https://carejobs.now/jobs/covenant-health-new-england/ct-technologist-20-000-bonus-rates-starting-at-50-hr-and-up?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nashua, NH |  | Oct 12 |
-| Beth Israel Lahey Health | [CT Technologist - Exeter Hospital](https://carejobs.now/jobs/beth-israel-lahey-health/ct-technologist-exeter-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Exeter, NH | $47.00 - $69.84/hour | Oct 10 |
-| Cheshire Medical Center | [Radiologic Technologist (RT) - Radiology, Weekends](https://carejobs.now/jobs/cheshire-medical-center/radiologic-technologist-rt-radiology-weekends?utm_source=github&utm_medium=imaging-lab-jobs-list) | Keene, NH | $30.70 - $47.58/hour | Jul 29 |
+| Beth Israel Lahey Health | [Per Diem CT Technologist - Exeter Hospital](https://carejobs.now/jobs/beth-israel-lahey-health/per-diem-ct-technologist-exeter-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Exeter, NH | $47.00 - $69.84/hour | Sep 22 |
 
 ## MRI technologists
 
-**39 open in New Hampshire. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $48.62 and $48.62, with $48.62 in the middle. The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**38 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $48.62 and $48.62, with $48.62 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -89,7 +89,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (129), [MRI techn
 | Advantis Medical | [Travel MRI Tech - Lebanon, NH](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-lebanon-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, NH | $3036/wk | Nov 18 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Lebanon, NH](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-lebanon-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, NH | $3060.3/wk | Nov 11 |
 | Mass General Brigham | [MRI Technologist, Eves](https://carejobs.now/jobs/mass-general-brigham/mri-technologist-eves?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dover, NH | $47.00 - $52.63/Hourly | Nov 5 |
-| Concord Hospital | [MRI Technologist / Full Time 36hrs / Days](https://carejobs.now/jobs/concord-hospital/mri-technologist-full-time-36hrs-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Concord, NH |  | Nov 4 |
 | Dartmouth Health | [MRI Technologist - Opportunities in Lebanon, NH](https://carejobs.now/jobs/dartmouth-health/mri-technologist-opportunities-in-lebanon-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, NH |  | Oct 19 |
 | Covenant Health (New England) | [MRI Technologist- Per Diem](https://carejobs.now/jobs/covenant-health-new-england/mri-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nashua, NH |  | Oct 19 |
 | Concord Hospital | [MRI Technologist / Full Time / Nights](https://carejobs.now/jobs/concord-hospital/mri-technologist-full-time-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Concord, NH |  | Jul 30 |
@@ -100,7 +99,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (129), [MRI techn
 
 ## Sonographers
 
-**65 open in New Hampshire. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $44.00 and $48.62, with $48.32 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**62 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.00 and $48.62, with $48.32 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -114,7 +113,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (129), [MRI techn
 | Cross Country Healthcare | [Travel Ultrasonographer General - Manchester, NH](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-manchester-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Manchester, NH | $2,344-$3,301/wk | Dec 21 |
 | ARMStaffing | [Travel Radiology Ultrasound - Sonographer - Manchester, NH - $2290 Est. Wkly - Manchester, NH](https://carejobs.now/jobs/armstaffing/travel-radiology-ultrasound-sonographer-manchester-nh-2290-est-wkly-manchester-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Manchester, NH | $2290.8/wk | Dec 20 |
 | Covenant Health (New England) | [Cardiac Sonographer (Echo Tech)- Rates Starting at $50/hr! $20,000 SIGN ON BONUS!](https://carejobs.now/jobs/covenant-health-new-england/cardiac-sonographer-echo-tech-rates-starting-at-50-hr-20-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nashua, NH |  | Dec 18 |
-| Ventura MedStaff | [Travel Ultrasound - Nashua, NH](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-nashua-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nashua, NH | $2770/wk | Dec 18 |
 | Advantis Medical | [Travel Ultrasound Tech - Manchester, NH](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-manchester-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Manchester, NH | $2,415-$3,189/wk | Dec 17 |
 | TRS Healthcare | [Travel Sono/US Tech - Radiology - Manchester, NH](https://carejobs.now/jobs/trs-healthcare/travel-sono-us-tech-radiology-manchester-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Manchester, NH | $2,400-$3,196/wk | Dec 17 |
 | Dartmouth Health | [Ultrasonographer](https://carejobs.now/jobs/dartmouth-health/ultrasonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Manchester, Lebanon and 1 more, NH |  | Dec 17 |
@@ -128,6 +126,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (129), [MRI techn
 | Life Line Screening | [Sonographer (Ultrasound Technologist)](https://carejobs.now/jobs/life-line-screening/sonographer-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Manchester, NH |  | Dec 14 |
 | Covenant Health (New England) | [Vascular Technologist/ Vascular Sonographer- Per Diem](https://carejobs.now/jobs/covenant-health-new-england/vascular-technologist-vascular-sonographer-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nashua, NH |  | Dec 8 |
 | SolutionHealth | [Sonographer - Ultrasound - Full Time - Weekends](https://carejobs.now/jobs/solutionhealth/sonographer-ultrasound-full-time-weekends?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nashua, NH |  | Dec 8 |
+| Ventura MedStaff | [Travel Echo Tech - Keene, NH](https://carejobs.now/jobs/ventura-medstaff/travel-echo-tech-keene-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Keene, NH | $2,607-$2,827/wk | Dec 4 |
 | Beth Israel Lahey Health | [Sonographer - Per Diem](https://carejobs.now/jobs/beth-israel-lahey-health/sonographer-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Exeter, NH | $46-$69.84/hr | Nov 24 |
 | Dartmouth Health | [Echo Cardiology Technologist](https://carejobs.now/jobs/dartmouth-health/echo-cardiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, NH |  | Oct 19 |
 | Alice Peck Day Memorial Hospital | [Echo Cardiology Technologist, Per Diem](https://carejobs.now/jobs/alice-peck-day-memorial-hospital/echo-cardiology-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, NH | $30.28 - $50.49/hour | Oct 19 |
@@ -147,10 +146,12 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (129), [MRI techn
 
 ## Medical laboratory scientists
 
-**21 open in New Hampshire. Updated Dec 29, 2026.** The 13 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**23 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $36.53 and $45.18, with $38.00 in the middle. The 15 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Alice Peck Day Memorial Hospital | [Medical Technologist - Laboratory, Nights](https://carejobs.now/jobs/alice-peck-day-memorial-hospital/medical-technologist-laboratory-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, NH | $27.13 - $42.05/hour | Dec 29 |
+| Cheshire Medical Center | [Clinal Lab Scientist III Per Diem - Laboratory](https://carejobs.now/jobs/cheshire-medical-center/clinal-lab-scientist-iii-per-diem-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Keene, NH | $28.06 - $42.08/hour | Dec 29 |
 | Cross Country Healthcare | [Travel Medical Technologist - Littleton, NH](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-technologist-littleton-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Littleton, NH | $2176/wk | Dec 17 |
 | TRS Healthcare | [Travel Medical Technologist - Lab - General - Littleton, NH](https://carejobs.now/jobs/trs-healthcare/travel-medical-technologist-lab-general-littleton-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Littleton, NH | $1991.46/wk | Dec 16 |
 | Concord Hospital | [Medical Technologist / Microbiology / Per Diem](https://carejobs.now/jobs/concord-hospital/medical-technologist-microbiology-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Concord, NH |  | Dec 15 |
@@ -167,7 +168,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (129), [MRI techn
 
 ## Medical laboratory technicians
 
-**5 open in New Hampshire. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-laboratory-technician/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**5 open in New Hampshire. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-laboratory-technician/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -179,18 +180,16 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (129), [MRI techn
 
 ## Phlebotomists
 
-**32 open in New Hampshire. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $22.76 and $25.31, with $23.89 in the middle. The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**32 open in New Hampshire. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $22.76 and $25.67, with $23.89 in the middle. The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/new-hampshire?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Covenant Health (New England) | [Phlebotomist- Per Diem](https://carejobs.now/jobs/covenant-health-new-england/phlebotomist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nashua, NH |  | Dec 28 |
-| Quest Diagnostics | [Phlebotomist I](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Manchester and North Conway, NH |  | Dec 28 |
-| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dover, NH |  | Dec 28 |
 | Labcorp | [Phlebotomist - 2nd Shift - Windham, NH](https://carejobs.now/jobs/labcorp/phlebotomist-2nd-shift-windham-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Windham, NH | $19.00 - $24.00 per hour | Dec 23 |
 | BioReference Health | [Phlebotomist Floater ($1000.00 SIGN ON BONUS)](https://carejobs.now/jobs/bioreference-health/phlebotomist-floater-1000-00-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Concord, NH |  | Dec 22 |
+| Quest Diagnostics | [Phlebotomist I](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Manchester and North Conway, NH |  | Dec 19 |
 | Cross Country Healthcare | [Travel Phlebotomist - Phlebotomy - Keene, NH](https://carejobs.now/jobs/cross-country-healthcare/travel-phlebotomist-phlebotomy-keene-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Keene, NH | $1561/wk | Dec 17 |
 | Cheshire Medical Center | [Phlebotomist - Lab, Nights](https://carejobs.now/jobs/cheshire-medical-center/phlebotomist-lab-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Keene, NH | $18.73 - $29.04/hour | Dec 17 |
-| Mass General Brigham | [Phlebotomist-Per Diem](https://carejobs.now/jobs/mass-general-brigham/phlebotomist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dover, NH | $19.52-$31.09/hr | Dec 16 |
 | Concord Hospital | [Phlebotomist / Part Time 8hrs / Days](https://carejobs.now/jobs/concord-hospital/phlebotomist-part-time-8hrs-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Franklin, NH |  | Dec 15 |
 | Covenant Health (New England) | [Phlebotomist- Full Time](https://carejobs.now/jobs/covenant-health-new-england/phlebotomist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nashua, NH |  | Dec 14 |
 | Mass General Brigham | [Full Time OP Phlebotomist](https://carejobs.now/jobs/mass-general-brigham/full-time-op-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dover, NH | $24.40/Hourly | Dec 14 |
@@ -202,10 +201,12 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (129), [MRI techn
 | Beth Israel Lahey Health | [Lab Support Staff Phlebotomist - Per Diem](https://carejobs.now/jobs/beth-israel-lahey-health/lab-support-staff-phlebotomist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Exeter, NH | $19.50 - $27.30/hour | Dec 3 |
 | Concord Hospital | [Phlebotomist / Full Time 36hrs / Days](https://carejobs.now/jobs/concord-hospital/phlebotomist-full-time-36hrs-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Concord, NH |  | Nov 18 |
 | Concord Hospital | [Phlebotomist / Full Time / Days](https://carejobs.now/jobs/concord-hospital/phlebotomist-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Concord, NH |  | Nov 18 |
+| Mass General Brigham | [Phlebotomist - Per Diem](https://carejobs.now/jobs/mass-general-brigham/phlebotomist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dover, NH | $20.25 - $31.09 per hour | Nov 9 |
 | Mass General Brigham | [Phlebotomist PT (20 hrs/wk) Early Mornings](https://carejobs.now/jobs/mass-general-brigham/phlebotomist-pt-20-hrs-wk-early-mornings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dover, NH | $24.40/Hourly | Nov 9 |
-| Quest Diagnostics | [Phlebotomist II Site Lead](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-site-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bedford, NH | $21.70-$23.20/hr | Oct 25 |
 | Dartmouth Health | [Phlebotomist - Lab-Phlebotomy in Lebanon, NH](https://carejobs.now/jobs/dartmouth-health/phlebotomist-lab-phlebotomy-in-lebanon-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, NH |  | Oct 19 |
 | Dartmouth Health | [Phlebotomist - Lab-South: DHMC Southern Region Clinics](https://carejobs.now/jobs/dartmouth-health/phlebotomist-lab-south-dhmc-southern-region-clinics?utm_source=github&utm_medium=imaging-lab-jobs-list) | Manchester, NH |  | Oct 19 |
+| Quest Diagnostics | [Phlebotomist II Site Lead](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-site-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bedford, NH | $21.70-$23.20/hr | Oct 14 |
+| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dover, NH |  | Oct 13 |
 | Valley Regional Hospital | [Phlebotomist](https://carejobs.now/jobs/valley-regional-hospital/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Claremont, NH | $17.40 - $26.96/hour | Aug 25 |
 | One Medical | [Phlebotomist/Adminstrative Assistant (Entry level)](https://carejobs.now/jobs/one-medical/phlebotomist-adminstrative-assistant-entry-level?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hanover, NH | $19 per hour | Aug 17 |
 | Valley Regional Hospital | [Phlebotomist, Rotating, Per Diem](https://carejobs.now/jobs/valley-regional-hospital/phlebotomist-rotating-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Claremont, NH | $18.10 - $27.41/hour | May 21 |

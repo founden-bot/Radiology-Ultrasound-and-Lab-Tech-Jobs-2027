@@ -5,14 +5,15 @@ description: "Open imaging and laboratory jobs at Roper St. Francis Healthcare, 
 
 # Roper St. Francis Healthcare: imaging and laboratory jobs (2027)
 
-**16 open imaging and laboratory jobs at Roper St. Francis Healthcare on this list. Updated Dec 29, 2026.** [Roper St. Francis Healthcare on CareJobs.Now](https://carejobs.now/employers/roper-st-francis-healthcare?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**17 open imaging and laboratory jobs at Roper St. Francis Healthcare on this list. Updated Dec 30, 2026.** [Roper St. Francis Healthcare on CareJobs.Now](https://carejobs.now/employers/roper-st-francis-healthcare?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [CT Technologist - Radiology - Mt. Pleasant Hospital](https://carejobs.now/jobs/roper-st-francis-healthcare/ct-technologist-radiology-mt-pleasant-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Pleasant, SC |  | Dec 29 |
 | [Medical Laboratory Scientist - Medical Technologist II - Core Laboratory - Mt. Pleasant Hospital - PRN](https://carejobs.now/jobs/roper-st-francis-healthcare/medical-laboratory-scientist-medical-technologist-ii-core-laboratory-mt-pleasant-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Pleasant, SC |  | Dec 28 |
 | [Medical Laboratory Scientist (MLS) - Medical Lab Technician (MLT) - Roper Hospital](https://carejobs.now/jobs/roper-st-francis-healthcare/medical-laboratory-scientist-mls-medical-lab-technician-mlt-roper-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC |  | Dec 23 |
 | [Lead Ultrasound Technologist - Partners OBGYN - Medical Office Building](https://carejobs.now/jobs/roper-st-francis-healthcare/lead-ultrasound-technologist-partners-obgyn-medical-office-building?utm_source=github&utm_medium=imaging-lab-jobs-list) | Suffolk, VA |  | Dec 17 |

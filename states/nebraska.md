@@ -1,39 +1,38 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Nebraska (2027)"
-description: "172 open imaging and laboratory jobs in Nebraska, at Nebraska Medicine, Bryan Health, CommonSpirit Health and others, with the pay each posting states. Updated every day."
+description: "172 open imaging and laboratory jobs in Nebraska, at Nebraska Medicine, CommonSpirit Health, Bryan Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Nebraska (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Omaha](../cities/omaha-ne.md) (58), [Lincoln](../cities/lincoln-ne.md) (15), [Scottsbluff](../cities/scottsbluff-ne.md) (10), [Winnebago](../cities/winnebago-ne.md) (7), [Kearney](../cities/kearney-ne.md) (6), [North Platte](../cities/north-platte-ne.md) (6)
+By city: [Omaha](../cities/omaha-ne.md) (60), [Lincoln](../cities/lincoln-ne.md) (14), [Scottsbluff](../cities/scottsbluff-ne.md) (10), [Winnebago](../cities/winnebago-ne.md) (8), [Kearney](../cities/kearney-ne.md) (6), [North Platte](../cities/north-platte-ne.md) (6), [Hastings](../cities/hastings-ne.md) (5)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (73), [MRI technologists](#mri-technologists) (10), [Sonographers](#sonographers) (33), [Medical laboratory scientists](#medical-laboratory-scientists) (19), [Medical laboratory technicians](#medical-laboratory-technicians) (14), [Phlebotomists](#phlebotomists) (23)
+Jump to: [Radiologic technologists](#radiologic-technologists) (71), [MRI technologists](#mri-technologists) (10), [Sonographers](#sonographers) (34), [Medical laboratory scientists](#medical-laboratory-scientists) (19), [Medical laboratory technicians](#medical-laboratory-technicians) (13), [Phlebotomists](#phlebotomists) (25)
 
 ## Radiologic technologists
 
-**73 open in Nebraska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $31.62 and $40.00, with $39.41 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/nebraska?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**71 open in Nebraska. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $31.62 and $40.00, with $39.41 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/nebraska?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Nebraska Medicine | [CT Technologist](https://carejobs.now/jobs/nebraska-medicine/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 29 |
+| Nebraska Medicine | [Radiology Technologist](https://carejobs.now/jobs/nebraska-medicine/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 29 |
 | American Family Care | [X-Ray Technologist](https://carejobs.now/jobs/american-family-care/x-ray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 25 |
 | Ventura MedStaff | [Travel X-Ray - Omaha, NE](https://carejobs.now/jobs/ventura-medstaff/travel-x-ray-omaha-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $2,158-$2,416/wk | Dec 22 |
 | Cross Country Healthcare | [Travel Xray Technologist - Omaha, NE](https://carejobs.now/jobs/cross-country-healthcare/travel-xray-technologist-omaha-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $2,053-$2,309/wk | Dec 18 |
-| Bryan Health | [Mobile Mammography Technologist](https://carejobs.now/jobs/bryan-health/mobile-mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lincoln, NE |  | Dec 18 |
 | Cross Country Healthcare | [Travel CT Technologist - Omaha, NE](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-omaha-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $3032/wk | Dec 17 |
-| Nebraska Medicine | [CT Technologist](https://carejobs.now/jobs/nebraska-medicine/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 17 |
 | Nebraska Medicine | [Mammography Technologist](https://carejobs.now/jobs/nebraska-medicine/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 17 |
 | Avera Health | [Radiology Technologist](https://carejobs.now/jobs/avera-health/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Creighton, NE |  | Dec 16 |
 | CommonSpirit Health | [CT Technologist](https://carejobs.now/jobs/commonspirit-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, Lincoln and 1 more, NE |  | Dec 16 |
 | CommonSpirit Health | [Radiologic Technologist](https://carejobs.now/jobs/commonspirit-health/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha and Grand Island, NE | $24.27-$66.26/hr | Dec 16 |
 | Winnebago Comprehensive Healthcare System | [PRN Diagnostic Radiologic Technologist](https://carejobs.now/jobs/winnebago-comprehensive-healthcare-system/prn-diagnostic-radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winnebago, NE |  | Dec 15 |
 | Ventura MedStaff | [Travel Interventional Radiology Tech - Omaha, NE](https://carejobs.now/jobs/ventura-medstaff/travel-interventional-radiology-tech-omaha-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $3216/wk | Dec 15 |
-| Nebraska Medicine | [Interventional Radiology Technologist](https://carejobs.now/jobs/nebraska-medicine/interventional-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 14 |
 | CommonSpirit Health | [Interventional Technologist I](https://carejobs.now/jobs/commonspirit-health/interventional-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $30.76-$48.05/hr | Dec 13 |
 | Ventura MedStaff | [Travel Interventional Radiology Tech - Scottsbluff, NE](https://carejobs.now/jobs/ventura-medstaff/travel-interventional-radiology-tech-scottsbluff-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Scottsbluff, NE | $3287/wk | Dec 13 |
 | ARMStaffing | [Travel Radiology Interventional Radiology (IR Tech) - Scottsbluff, NE - $3119 Est. Wkly - Scottsbluff, NE](https://carejobs.now/jobs/armstaffing/travel-radiology-interventional-radiology-ir-tech-scottsbluff-ne-3119-est-wkly?utm_source=github&utm_medium=imaging-lab-jobs-list) | Scottsbluff, NE | $3119/wk | Dec 10 |
@@ -56,24 +55,25 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (73), [MRI techno
 | Great Plains Health | [Radiologic Technologist](https://carejobs.now/jobs/great-plains-health/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Platte, NE |  | Oct 27 |
 | Integrity Care Group | [Limited Medical Radiologic Technologist - Full Time](https://carejobs.now/jobs/integrity-care-group/limited-medical-radiologic-technologist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Papillion and Lincoln, NE |  | Oct 23 |
 | Integrity Care Group | [Radiology Technologist - Full Time](https://carejobs.now/jobs/integrity-care-group/radiology-technologist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Papillion and Lincoln, NE |  | Oct 23 |
+| Cherry County Hospital and Clinic | [Radiologic Technologist\*](https://carejobs.now/jobs/cherry-county-hospital-and-clinic/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Valentine, NE |  | Oct 20 |
 | Boys Town | [CT Technologist](https://carejobs.now/jobs/boys-town/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Oct 19 |
 | Great Plains Health | [Interventional Rad Tech - Heart Institute](https://carejobs.now/jobs/great-plains-health/interventional-rad-tech-heart-institute?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Platte, NE |  | Oct 15 |
-| Cherry County Hospital and Clinic | [Radiologic Technologist](https://carejobs.now/jobs/cherry-county-hospital-and-clinic/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Valentine, NE |  | Oct 8 |
 | Boys Town | [Radiology Technologist](https://carejobs.now/jobs/boys-town/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Oct 2 |
 | American Family Care | [XRay Technologist/medical assistant](https://carejobs.now/jobs/american-family-care/xray-technologist-medical-assistant?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $25-$35/hr | Sep 24 |
+| Winnebago Comprehensive Healthcare System | [Diagnostic Radiologic Tech (Rad/CT)](https://carejobs.now/jobs/winnebago-comprehensive-healthcare-system/diagnostic-radiologic-tech-rad-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winnebago, NE | $30.43-$36.99/hr | Sep 22 |
 
 ## MRI technologists
 
-**10 open in Nebraska. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/mri-technologist/nebraska?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**10 open in Nebraska. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/mri-technologist/nebraska?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Nebraska Medicine | [MRI Technologist](https://carejobs.now/jobs/nebraska-medicine/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 29 |
 | Cross Country Healthcare | [Travel MRI Technologist - Omaha, NE](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-omaha-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $2,663-$2,978/wk | Dec 17 |
 | CommonSpirit Health | [MRI Technologist](https://carejobs.now/jobs/commonspirit-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha and Lincoln, NE | $31.53-$85.72/hr | Dec 14 |
 | Children's Nebraska | [MRI Technologist / MRI](https://carejobs.now/jobs/childrens-nebraska/mri-technologist-mri?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Nov 20 |
 | Great Plains Health | [MRI Technologist](https://carejobs.now/jobs/great-plains-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Platte, NE |  | Oct 13 |
 | Nebraska Methodist Health System | [MRI Technologist - Full Time - Days](https://carejobs.now/jobs/nebraska-methodist-health-system/mri-technologist-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fremont, NE |  | Oct 6 |
-| Nebraska Medicine | [MRI Technologist](https://carejobs.now/jobs/nebraska-medicine/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Sep 24 |
 | Avera Health | [Flex MRI Technologist](https://carejobs.now/jobs/avera-health/flex-mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $40.00 - $40.00/hour | Sep 10 |
 | Boys Town | [MRI Technologist (On-Call)](https://carejobs.now/jobs/boys-town/mri-technologist-on-call?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Aug 27 |
 | Nebraska Health Imaging | [MRI Technologist PRN](https://carejobs.now/jobs/nebraska-health-imaging/mri-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Aug 5 |
@@ -81,10 +81,12 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (73), [MRI techno
 
 ## Sonographers
 
-**33 open in Nebraska. Updated Dec 29, 2026.** The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/nebraska?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**34 open in Nebraska. Updated Dec 30, 2026.** The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/nebraska?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Children's Nebraska | [Pediatric Cardiac Sonographer](https://carejobs.now/jobs/childrens-nebraska/pediatric-cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 29 |
+| Nebraska Medicine | [Sonographer - Vascular or Cardiac](https://carejobs.now/jobs/nebraska-medicine/sonographer-vascular-or-cardiac?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 29 |
 | Cross Country Healthcare | [Travel Ultrasonographer Echo - Omaha, NE](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-echo-omaha-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $2577/wk | Dec 23 |
 | Regional West Health Services | [Ultrasound Technologist/RVT](https://carejobs.now/jobs/regional-west-health-services/ultrasound-technologist-rvt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Scottsbluff, NE |  | Dec 18 |
 | Avera Health | [Sonographer](https://carejobs.now/jobs/avera-health/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $32.25-$56.02/hr | Dec 16 |
@@ -106,7 +108,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (73), [MRI techno
 | Children's Nebraska | [Pediatric Ultrasonographer- Hiring Bonus of $10,000](https://carejobs.now/jobs/childrens-nebraska/pediatric-ultrasonographer-hiring-bonus-of-10-000?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Sep 22 |
 | Avera Health | [Flex Sonographer](https://carejobs.now/jobs/avera-health/flex-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $40.00 - $40.00/hour | Sep 10 |
 | Bryan Health | [Sonographer](https://carejobs.now/jobs/bryan-health/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kearney, NE |  | Sep 9 |
-| Nebraska Medicine | [Sonographer - Vascular or Cardiac](https://carejobs.now/jobs/nebraska-medicine/sonographer-vascular-or-cardiac?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Aug 21 |
 | Nebraska Medicine | [Ultrasound Technologist](https://carejobs.now/jobs/nebraska-medicine/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Aug 21 |
 | Nebraska Methodist Health System | [Sonographer - Vascular - Part Time](https://carejobs.now/jobs/nebraska-methodist-health-system/sonographer-vascular-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Aug 20 |
 | Mary Lanning Healthcare | [Cardiac Sonographer (part-time)](https://carejobs.now/jobs/mary-lanning-healthcare/cardiac-sonographer-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hastings, NE |  | Aug 18 |
@@ -116,7 +117,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (73), [MRI techno
 
 ## Medical laboratory scientists
 
-**19 open in Nebraska. Updated Dec 29, 2026.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/nebraska?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**19 open in Nebraska. Updated Dec 30, 2026.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/nebraska?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -139,11 +140,10 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (73), [MRI techno
 
 ## Medical laboratory technicians
 
-**14 open in Nebraska. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-laboratory-technician/nebraska?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**13 open in Nebraska. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-laboratory-technician/nebraska?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| TRS Healthcare | [Travel Medical Lab Tech - General - Schuyler, NE](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-schuyler-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Schuyler, NE | $2221.14/wk | Dec 26 |
 | Winnebago Comprehensive Healthcare System | [Medical Laboratory Technician/Technologist](https://carejobs.now/jobs/winnebago-comprehensive-healthcare-system/medical-laboratory-technician-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winnebago, NE | $25.31 - $36.70/hour | Dec 24 |
 | ARMStaffing | [Travel Laboratory Medical Lab Technician - Winnebago, NE - $1959 Est. Wkly - Winnebago, NE](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-winnebago-ne-1959-est-wkly-winnebago-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winnebago, NE | $1959/wk | Dec 24 |
 | Ventura MedStaff | [Travel MT/MLT - Winnebago, NE](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-winnebago-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winnebago, NE | $1765/wk | Dec 24 |
@@ -160,23 +160,25 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (73), [MRI techno
 
 ## Phlebotomists
 
-**23 open in Nebraska. Updated Dec 29, 2026.** The 18 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/nebraska?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**25 open in Nebraska. Updated Dec 30, 2026.** The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/nebraska?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 28 |
+| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 29 |
+| Mary Lanning Healthcare | [Phlebotomist (part time)](https://carejobs.now/jobs/mary-lanning-healthcare/phlebotomist-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hastings, NE |  | Dec 29 |
 | Nebraska Medicine | [Inpatient Phlebotomist - Full Time - First Shift](https://carejobs.now/jobs/nebraska-medicine/inpatient-phlebotomist-full-time-first-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 28 |
-| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 24 |
 | Octapharma Plasma | [Phlebotomist 2](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-2?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 24 |
 | Bryan Health | [GIRMC Phlebotomist](https://carejobs.now/jobs/bryan-health/girmc-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grand Island, NE |  | Dec 24 |
 | Bryan Health | [Phlebotomist - part time evenings](https://carejobs.now/jobs/bryan-health/phlebotomist-part-time-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lincoln, NE |  | Dec 18 |
 | Nebraska Methodist Health System | [Phlebotomist I - Float](https://carejobs.now/jobs/nebraska-methodist-health-system/phlebotomist-i-float?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 18 |
 | Regional West Health Services | [Phlebotomist](https://carejobs.now/jobs/regional-west-health-services/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Scottsbluff, NE |  | Dec 11 |
+| Nebraska Cancer Specialists | [Phlebotomist](https://carejobs.now/jobs/nebraska-cancer-specialists/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 4 |
 | BioLife Plasma Services | [Sr. Plasma Center Tech. - Flex](https://carejobs.now/jobs/biolife-plasma-services/sr-plasma-center-tech-flex?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $17.00/hour | Dec 2 |
+| Premise Health | [Mobile Phlebotomist, PRN](https://carejobs.now/jobs/premise-health/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lincoln, NE |  | Dec 1 |
 | Nebraska Medicine | [Phlebotomist - Casual/PRN - Kearney, NE](https://carejobs.now/jobs/nebraska-medicine/phlebotomist-casual-prn-kearney-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kearney, NE |  | Nov 25 |
 | Nebraska Medicine | [Phlebotomist/EKG Technician - Full Time - Second Shift](https://carejobs.now/jobs/nebraska-medicine/phlebotomist-ekg-technician-full-time-second-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bellevue, NE |  | Nov 24 |
+| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Nov 6 |
 | Life Line Screening | [Traveling Phlebotomist/Medical Assistant](https://carejobs.now/jobs/life-line-screening/traveling-phlebotomist-medical-assistant?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $50000-$60000/yr | Oct 30 |
-| Premise Health | [Mobile Phlebotomist, PRN](https://carejobs.now/jobs/premise-health/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lincoln, NE |  | Oct 29 |
 | Mary Lanning Healthcare | [Phlebotomist](https://carejobs.now/jobs/mary-lanning-healthcare/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hastings, NE |  | Oct 19 |
 | Regional West Health Services | [Phlebotomist Lead - West Nebraska Blood Center](https://carejobs.now/jobs/regional-west-health-services/phlebotomist-lead-west-nebraska-blood-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Scottsbluff, NE |  | Oct 16 |
 | Nebraska Methodist Health System | [Phlebotomist - Full Time 40 Hours/Week - Afternoons/Evenings](https://carejobs.now/jobs/nebraska-methodist-health-system/phlebotomist-full-time-40-hours-week-afternoons-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nebraska |  | Oct 7 |

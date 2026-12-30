@@ -1,27 +1,35 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Maryland (2027)"
-description: "451 open imaging and laboratory jobs in Maryland, at University of Maryland Medical System, Luminis Health, MedStar Health and others, with the pay each posting states. Updated every day."
+description: "447 open imaging and laboratory jobs in Maryland, at Luminis Health, University of Maryland Medical System, MedStar Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Maryland (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Baltimore](../cities/baltimore-md.md) (61), [Annapolis](../cities/annapolis-md.md) (13), [Cumberland](../cities/cumberland-md.md) (10), [Glen Burnie](../cities/glen-burnie-md.md) (9), [Easton](../cities/easton-md.md) (8), [Towson](../cities/towson-md.md) (7), [Rockville](../cities/rockville-md.md) (6), [Silver Spring](../cities/silver-spring-md.md) (6), [Bethesda](../cities/bethesda-md.md) (5), [Clinton](../cities/clinton-md.md) (5), [Germantown](../cities/germantown-md.md) (5)
+By city: [Baltimore](../cities/baltimore-md.md) (59), [Annapolis](../cities/annapolis-md.md) (16), [Cumberland](../cities/cumberland-md.md) (10), [Glen Burnie](../cities/glen-burnie-md.md) (8), [Towson](../cities/towson-md.md) (8), [Easton](../cities/easton-md.md) (7), [Rockville](../cities/rockville-md.md) (6), [Clinton](../cities/clinton-md.md) (5), [Germantown](../cities/germantown-md.md) (5), [Silver Spring](../cities/silver-spring-md.md) (5)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (198), [MRI technologists](#mri-technologists) (32), [Sonographers](#sonographers) (77), [Medical laboratory scientists](#medical-laboratory-scientists) (50), [Medical laboratory technicians](#medical-laboratory-technicians) (10), [Phlebotomists](#phlebotomists) (84)
+Jump to: [Radiologic technologists](#radiologic-technologists) (194), [MRI technologists](#mri-technologists) (30), [Sonographers](#sonographers) (79), [Medical laboratory scientists](#medical-laboratory-scientists) (50), [Medical laboratory technicians](#medical-laboratory-technicians) (10), [Phlebotomists](#phlebotomists) (84)
 
 ## Radiologic technologists
 
-**198 open in Maryland. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $40.21 and $52.50, with $46.47 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**194 open in Maryland. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $40.21 and $52.50, with $46.47 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Luminis Health | [CT Technologist - Certified](https://carejobs.now/jobs/luminis-health/ct-technologist-certified?utm_source=github&utm_medium=imaging-lab-jobs-list) | Annapolis and Lanham, MD | $45.32 - $60/hour | Dec 13 |
+| Luminis Health | [Radiologic Technologist I](https://carejobs.now/jobs/luminis-health/radiologic-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Odenton, Annapolis and 3 more, MD | $34.51 - $42/hour | Nov 20 |
+| Luminis Health | [Radiologic Technologist - Float Pool](https://carejobs.now/jobs/luminis-health/radiologic-technologist-float-pool?utm_source=github&utm_medium=imaging-lab-jobs-list) | Annapolis, MD | $30 - $38/hour | Aug 21 |
+| Luminis Health | [CT Technologist I - Outpatient PRN](https://carejobs.now/jobs/luminis-health/ct-technologist-i-outpatient-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Odenton, Annapolis and 2 more, MD | $42 - $60/hour | Mar 29 |
+| Luminis Health | [Radiologic Technologist II](https://carejobs.now/jobs/luminis-health/radiologic-technologist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lanham, MD | $38 - $46/hour | Jun 16, 2025 |
+| Cross Country Healthcare | [Travel Mammographer - Aberdeen, MD](https://carejobs.now/jobs/cross-country-healthcare/travel-mammographer-aberdeen-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Aberdeen, MD | $2997/wk | Dec 29 |
+| TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Baltimore, MD](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $2,259-$2,668/wk | Dec 29 |
 | University of Maryland Medical System | [CT Radiographer II](https://carejobs.now/jobs/university-of-maryland-medical-system/ct-radiographer-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Aberdeen, Chestertown and 1 more, MD |  | Dec 28 |
+| Kaiser Permanente | [CT Technologist](https://carejobs.now/jobs/kaiser-permanente/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Largo, Halethorpe and 1 more, MD | $43.43-$70.15/hr | Dec 28 |
 | ARMStaffing | [Travel Radiology CT Tech - Hagerstown, MD - $2501 Est. Wkly - Hagerstown, MD](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-hagerstown-md-2501-est-wkly-hagerstown-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hagerstown, MD | $2501.8/wk | Dec 25 |
 | Ansible Government Solutions | [CT Technologist](https://carejobs.now/jobs/ansible-government-solutions/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD |  | Dec 24 |
 | TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Hagerstown, MD](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-hagerstown-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hagerstown, MD | $2662.2/wk | Dec 24 |
@@ -45,8 +53,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (198), [MRI techn
 | Global Diagnostic Services | [Part-Time Mobile X-Ray Technologist](https://carejobs.now/jobs/global-diagnostic-services/part-time-mobile-x-ray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Burtonsville, Beltsville and 5 more, MD |  | Dec 18 |
 | Global Diagnostic Services | [Part-Time X-Ray Technologist](https://carejobs.now/jobs/global-diagnostic-services/part-time-x-ray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenbelt and Windsormill, MD |  | Dec 18 |
 | Concentra | [Radiologic Technologist](https://carejobs.now/jobs/concentra/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Capitol Heights and Baltimore, MD |  | Dec 17 |
-| Cross Country Healthcare | [Travel CT Technologist - Baltimore, MD](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $2,478-$3,244/wk | Dec 17 |
-| Cross Country Healthcare | [Travel Interventional Radiology Technologist - Interventional Radiology CL - Baltimore, MD](https://carejobs.now/jobs/cross-country-healthcare/travel-interventional-radiology-technologist-interventional-radiology-cl-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $3,386-$3,489/wk | Dec 17 |
+| Cross Country Healthcare | [Travel CT Technologist - Baltimore, MD](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $2,478-$2,905/wk | Dec 17 |
 | Kaiser Permanente | [Radiology Technologist](https://carejobs.now/jobs/kaiser-permanente/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Temple Hills and Largo, MD | $40.13-$60.42/hr | Dec 17 |
 | RadNet | [Mammography Technologist 10K Bonus](https://carejobs.now/jobs/radnet/mammography-technologist-10k-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenbelt, Bowie and 1 more, MD | $36-$58/hr | Dec 16 |
 | RadNet | [Mammography Technologist](https://carejobs.now/jobs/radnet/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Aberdeen, Towson and 14 more, MD | $26-$80/hr | Dec 16 |
@@ -54,17 +61,10 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (198), [MRI techn
 | RadNet | [CT Technologist](https://carejobs.now/jobs/radnet/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Easton, Bowie and 12 more, MD | $31.70-$75/hr | Dec 16 |
 | Johns Hopkins Medicine | [Radiologic Technologist Lead - Columbia, MD](https://carejobs.now/jobs/johns-hopkins-medicine/radiologic-technologist-lead-columbia-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, MD |  | Dec 16 |
 | Ventura MedStaff | [Travel CT Tech - Baltimore, MD](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $2,644-$2,790/wk | Dec 16 |
-| Mercy Medical Center Baltimore | [Mammography Tech](https://carejobs.now/jobs/mercy-medical-center-baltimore/mammography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lutherville and Baltimore, MD | $35.26 - $63.47/Hr | Dec 15 |
-| StrideCare | [Radiologic Technologist](https://carejobs.now/jobs/stridecare/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Abingdon, MD |  | Dec 14 |
-| Unified Women's Healthcare | [Mammography Technologist Part-Time](https://carejobs.now/jobs/unified-womens-healthcare/mammography-technologist-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Silver Spring, MD |  | Dec 14 |
-| Johns Hopkins Medicine | [Radiologic Technologist - Lutherville, MD](https://carejobs.now/jobs/johns-hopkins-medicine/radiologic-technologist-lutherville-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lutherville, MD |  | Dec 14 |
-| Kaiser Permanente | [Interventional Radiology Technologist](https://carejobs.now/jobs/kaiser-permanente/interventional-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Halethorpe, MD | $45.6-$65.46/hr | Dec 14 |
-| Luminis Health | [CT Technologist - Certified](https://carejobs.now/jobs/luminis-health/ct-technologist-certified?utm_source=github&utm_medium=imaging-lab-jobs-list) | Annapolis and Lanham, MD | $45.32 - $60/hour | Dec 13 |
-| ChristianaCare | [CT Technologist / Casual All Shifts / Cecil Campus](https://carejobs.now/jobs/christianacare/ct-technologist-casual-all-shifts-cecil-campus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elkton, MD | $38.98 - $62.38/hour | Dec 12 |
 
 ## MRI technologists
 
-**32 open in Maryland. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $42.50 and $53.60, with $48.50 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**30 open in Maryland. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $42.50 and $53.60, with $48.50 in the middle. The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -76,11 +76,9 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (198), [MRI techn
 | Ventura MedStaff | [Travel MRI Tech - Leonardtown, MD](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-leonardtown-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Leonardtown, MD | $2167/wk | Dec 22 |
 | University of Maryland Medical System | [MRI Technologist II](https://carejobs.now/jobs/university-of-maryland-medical-system/mri-technologist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Queen Anne and Easton, MD |  | Dec 18 |
 | RadNet | [MRI Technologist](https://carejobs.now/jobs/radnet/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Timonium, Glen Burnie and 13 more, MD | $25-$60/hr | Dec 16 |
-| Johns Hopkins Medicine | [MRI Technologist - Bethesda, MD](https://carejobs.now/jobs/johns-hopkins-medicine/mri-technologist-bethesda-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bethesda, MD |  | Dec 16 |
 | University of Maryland Medical System | [MRI Technologist PRN](https://carejobs.now/jobs/university-of-maryland-medical-system/mri-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bel Air, Baltimore and 1 more, MD |  | Dec 14 |
 | ARMStaffing | [Travel Radiology MRI - Cumberland, MD - $2919 Est. Wkly - Cumberland, MD](https://carejobs.now/jobs/armstaffing/travel-radiology-mri-cumberland-md-2919-est-wkly-cumberland-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cumberland, MD | $2919/wk | Dec 13 |
 | Cross Country Healthcare | [Travel MRI Technologist - Cumberland, MD](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-cumberland-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cumberland, MD | $2936/wk | Dec 11 |
-| Cross Country Healthcare | [Travel MRI Technologist - Fulton, MD](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-fulton-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fulton, MD | $2871/wk | Dec 10 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Leonardtown, MD](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-leonardtown-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Leonardtown, MD | $2095.56/wk | Dec 10 |
 | RadNet | [MRI Technologist Team Lead](https://carejobs.now/jobs/radnet/mri-technologist-team-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Timonium, MD | $36.00 - $48.00 per hour | Dec 7 |
 | ChristianaCare | [MRI Technologist I - Outpatient - Full Time/ Day - Tatiana Copeland Breast Center - $5K Sign on Bonus](https://carejobs.now/jobs/christianacare/mri-technologist-i-outpatient-full-time-day-tatiana-copeland-breast-center-5k-sign-on?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elkton, MD |  | Dec 2 |
@@ -92,17 +90,20 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (198), [MRI techn
 | Johns Hopkins Medicine | [MRI Technologist - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/mri-technologist-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD |  | Oct 9 |
 | Adventist HealthCare | [MRI Tech, Variable Part-Time Evening Shift, MRI](https://carejobs.now/jobs/adventist-healthcare/mri-tech-variable-part-time-evening-shift-mri?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockville, MD | $39.96 - $59.94/hour | Oct 7 |
 | Adventist HealthCare | [MRI Tech, Variable Part-Time Weekend Evening, MRI](https://carejobs.now/jobs/adventist-healthcare/mri-tech-variable-part-time-weekend-evening-mri?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockville, MD | $39.96 - $59.94/hour | Sep 22 |
+| Johns Hopkins Medicine | [MRI Technologist - PRN - White Marsh, MD](https://carejobs.now/jobs/johns-hopkins-medicine/mri-technologist-prn-white-marsh-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | White Marsh, MD |  | Sep 8 |
 | RadNet | [MRI Technologist 20k Bonus](https://carejobs.now/jobs/radnet/mri-technologist-20k-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bethesda, MD | $50-$62 PER HOUR | Aug 28 |
 | UPMC | [Casual MRI Technologist](https://carejobs.now/jobs/upmc/casual-mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cumberland, MD | $33.81-$46.39/hr | Jul 22 |
 
 ## Sonographers
 
-**77 open in Maryland. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.43 and $50.70, with $46.47 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**79 open in Maryland. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $43.43 and $50.70, with $46.47 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Luminis Health | [Registered Ultrasound Technologist](https://carejobs.now/jobs/luminis-health/registered-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Annapolis, Gambrills and 2 more, MD | $41.20 - $50/hour | Sep 21 |
 | Luminis Health | [Ultrasound Technologist - Registered - AAD](https://carejobs.now/jobs/luminis-health/ultrasound-technologist-registered-aad?utm_source=github&utm_medium=imaging-lab-jobs-list) | Odenton, Annapolis and 3 more, MD | $41.20 - $50/hour | Aug 31 |
+| Advantis Medical | [Travel Ultrasound Tech - Towson, MD](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-towson-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Towson, MD | $1572/wk | Dec 30 |
+| Ventura MedStaff | [Travel Ultrasound - Towson, MD](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-towson-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Towson, MD | $2293/wk | Dec 30 |
 | UPMC | [Sonographer](https://carejobs.now/jobs/upmc/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cumberland, MD | $33.81-$50.68/hr | Dec 28 |
 | GBMC HealthCare | [Sonographer Supplemental Tier B](https://carejobs.now/jobs/gbmc-healthcare/sonographer-supplemental-tier-b?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $30.06 - $49.29/hour | Dec 24 |
 | Trinity Health | [Ultrasound Tech - Per Diem](https://carejobs.now/jobs/trinity-health/ultrasound-tech-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Germantown and Silver Spring, MD |  | Dec 24 |
@@ -139,24 +140,22 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (198), [MRI techn
 | Mercy Medical Center Baltimore | [Registered Vascular Technologist](https://carejobs.now/jobs/mercy-medical-center-baltimore/registered-vascular-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore and Lutherville, MD | $36.92 - $66.46/Hr | Nov 13 |
 | Mercy Medical Center Baltimore | [Ultrasound Tech](https://carejobs.now/jobs/mercy-medical-center-baltimore/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glen Burnie and Baltimore, MD | $37.75 - $67.95/Hr | Nov 13 |
 | Johns Hopkins Medicine | [Cardiac Sonographer (Pediatric) - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/cardiac-sonographer-pediatric-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD |  | Nov 6 |
-| Ansible Government Solutions | [Ultrasound Technologist (Sonographer, Ultrasonographer)](https://carejobs.now/jobs/ansible-government-solutions/ultrasound-technologist-sonographer-ultrasonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD |  | Oct 29 |
-| Ascension | [Echocardiography Tech](https://carejobs.now/jobs/ascension/echocardiography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $45.83-$63.88/hr | Oct 15 |
 
 ## Medical laboratory scientists
 
-**50 open in Maryland. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $37.75 and $46.52, with $42.01 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**50 open in Maryland. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $37.75 and $47.01, with $42.01 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Luminis Health | [Medical Lab Scientist I - Part-time - Night Shift - AAMC](https://carejobs.now/jobs/luminis-health/medical-lab-scientist-i-part-time-night-shift-aamc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Annapolis, MD | $39.50 - $44.52/hour | Dec 28 |
-| Luminis Health | [Medical Lab Scientist I - Part-time - Day Shift - AAMC](https://carejobs.now/jobs/luminis-health/medical-lab-scientist-i-part-time-day-shift-aamc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Annapolis, MD | $39.50 - $44.52/hour | Dec 28 |
+| University of Maryland Medical System | [Medical Laboratory Scientist I, Lab Services (Nights)](https://carejobs.now/jobs/university-of-maryland-medical-system/medical-laboratory-scientist-i-lab-services-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD |  | Dec 29 |
+| Luminis Health | [Medical Lab Scientist I - Part-time - Night Shift - Core Lab - AAMC](https://carejobs.now/jobs/luminis-health/medical-lab-scientist-i-part-time-night-shift-core-lab-aamc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Annapolis, MD | $39.50 - $44.52/hour | Dec 28 |
+| Luminis Health | [Medical Lab Scientist I - Part-time - Day Shift - Core Lab - AAMC](https://carejobs.now/jobs/luminis-health/medical-lab-scientist-i-part-time-day-shift-core-lab-aamc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Annapolis, MD | $39.50 - $44.52/hour | Dec 28 |
 | Johns Hopkins Medicine | [Medical Laboratory Scientist - Core Lab - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/medical-laboratory-scientist-core-lab-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD |  | Dec 28 |
+| University of Maryland Medical System | [Medical Laboratory Scientist I, Lab Services (Days)](https://carejobs.now/jobs/university-of-maryland-medical-system/medical-laboratory-scientist-i-lab-services-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD |  | Dec 25 |
 | Patient First | [Medical Technologist/Medical Laboratory Technician](https://carejobs.now/jobs/patient-first/medical-technologist-medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Waldorf, Bowie and 1 more, MD |  | Dec 24 |
 | Labcorp | [Clinical Laboratory Technologist - Microbiology - Part Time - Baltimore, MD](https://carejobs.now/jobs/labcorp/clinical-laboratory-technologist-microbiology-part-time-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $32.50 - $43.00/hour | Dec 19 |
 | University of Maryland Medical System | [Medical Laboratory Scientist I, Microbiology (Days)](https://carejobs.now/jobs/university-of-maryland-medical-system/medical-laboratory-scientist-i-microbiology-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD |  | Dec 18 |
 | Labcorp | [Clinical Laboratory Technologist - Microbiology - Baltimore, MD](https://carejobs.now/jobs/labcorp/clinical-laboratory-technologist-microbiology-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $32.50-$43/hr | Dec 17 |
-| University of Maryland Medical System | [Medical Laboratory Scientist II](https://carejobs.now/jobs/university-of-maryland-medical-system/medical-laboratory-scientist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cambridge, Easton and 3 more, MD |  | Dec 17 |
-| University of Maryland Medical System | [Medical Laboratory Scientist II, Microbiology (Days)](https://carejobs.now/jobs/university-of-maryland-medical-system/medical-laboratory-scientist-ii-microbiology-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD |  | Dec 16 |
 | Patient First | [Medical Laboratory Technologist / Medical Laboratory Technician](https://carejobs.now/jobs/patient-first/medical-laboratory-technologist-medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Laurel, MD | $31.50 - $35.50/hour | Dec 15 |
 | WVU Medicine | [Medical Technologist](https://carejobs.now/jobs/wvu-medicine/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oakland, MD |  | Dec 15 |
 | TidalHealth | [Medical Laboratory Scientist](https://carejobs.now/jobs/tidalhealth/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Salisbury, MD | $31.16-$48.3/hr | Dec 14 |
@@ -182,7 +181,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (198), [MRI techn
 
 ## Medical laboratory technicians
 
-**10 open in Maryland. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $33.19 and $35.99, with $34.25 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-laboratory-technician/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**10 open in Maryland. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $33.19 and $35.99, with $34.25 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-laboratory-technician/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -199,21 +198,21 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (198), [MRI techn
 
 ## Phlebotomists
 
-**84 open in Maryland. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $19.00 and $21.88, with $21.88 in the middle. The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**84 open in Maryland. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $19.00 and $21.88, with $21.88 in the middle. The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Riverdale and Baltimore, MD |  | Dec 28 |
+| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Riverdale and Baltimore, MD |  | Dec 29 |
+| Diamond Medical Laboratories | [4am Mobile Phlebotomist](https://carejobs.now/jobs/diamond-medical-laboratories/4am-mobile-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Aberdeen, MD | $18-$20/hr | Dec 29 |
+| Quest Diagnostics | [Phlebotomist II Part-Time](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Germantown, Annapolis and 1 more, MD | $20-$27.65/hr | Dec 29 |
 | Luminis Health | [Phlebotomist - Outpatient - Full-time - Kent Island](https://carejobs.now/jobs/luminis-health/phlebotomist-outpatient-full-time-kent-island?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kent Island, MD | $19.50 - $24/hour | Dec 28 |
-| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Towson, Frederick and 2 more, MD |  | Dec 28 |
-| Quest Diagnostics | [Phlebotomist II Part-Time](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Germantown, Annapolis and 1 more, MD | $20-$27.65/hr | Dec 28 |
 | Labcorp | [Phlebotomist - Easton, MD](https://carejobs.now/jobs/labcorp/phlebotomist-easton-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Easton, MD | $17.75 - $21.00 per hour | Dec 25 |
-| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hyattsville and Baltimore, MD |  | Dec 24 |
 | Labcorp | [Phlebotomist - Westminster, MD](https://carejobs.now/jobs/labcorp/phlebotomist-westminster-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Westminster, MD | $17.75 - $26.00 per hour | Dec 24 |
 | Labcorp | [Phlebotomist - Baltimore, MD](https://carejobs.now/jobs/labcorp/phlebotomist-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $17.75 - $26.00 per hour | Dec 24 |
 | Natera | [Sr Phlebotomist - Rockville, MD](https://carejobs.now/jobs/natera/sr-phlebotomist-rockville-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maryland |  | Dec 23 |
 | BioLife Plasma Services | [Plasma Center Technician / Entry Level Phlebotomist](https://carejobs.now/jobs/biolife-plasma-services/plasma-center-technician-entry-level-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Towson, Forestville and 2 more, MD | $16-$21/hr | Dec 23 |
 | Quest Diagnostics | [Phlebotomist III](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-iii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hagerstown, MD | $21.50-$25.75/hr | Dec 23 |
+| Quest Diagnostics | [Phlebotomist III Territory](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-iii-territory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Berwyn Heights and Lutherville-Timonium, MD | $21.80-$29.70/hr | Dec 23 |
 | Natera | [Sr Phlebotomist PRN - Towson, MD](https://carejobs.now/jobs/natera/sr-phlebotomist-prn-towson-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Towson, MD |  | Dec 22 |
 | Luminis Health | [Donor Center Technician - Lead - Full-time - AAMC](https://carejobs.now/jobs/luminis-health/donor-center-technician-lead-full-time-aamc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Annapolis, MD | $19 - $23/hour | Dec 21 |
 | Luminis Health | [Donor Center Technician - Full-time - AAMC](https://carejobs.now/jobs/luminis-health/donor-center-technician-full-time-aamc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Annapolis, MD | $17.50 - $30/hour | Dec 21 |
@@ -229,7 +228,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (198), [MRI techn
 | University of Maryland Medical System | [Phlebotomist III, Part-Time (Days)](https://carejobs.now/jobs/university-of-maryland-medical-system/phlebotomist-iii-part-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD |  | Dec 3 |
 | University of Maryland Medical System | [Phlebotomist Tech II, PRN](https://carejobs.now/jobs/university-of-maryland-medical-system/phlebotomist-tech-ii-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Easton, MD |  | Dec 1 |
 | Mercy Medical Center Baltimore | [Phlebotomist](https://carejobs.now/jobs/mercy-medical-center-baltimore/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glen Burnie and Baltimore, MD | $18.66 - $30.79/Hr | Nov 13 |
-| Diamond Medical Laboratories | [Mobile Phlebotomist Glen Burnie](https://carejobs.now/jobs/diamond-medical-laboratories/mobile-phlebotomist-glen-burnie?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glen Burnie, MD | $18-$20/hr | Nov 3 |
+| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hyattsville and Baltimore, MD |  | Nov 6 |
 | Diamond Medical Laboratories | [Mobile Phlebotomist Hyattsville](https://carejobs.now/jobs/diamond-medical-laboratories/mobile-phlebotomist-hyattsville?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hyattsville, MD | $18-$20/hr | Oct 29 |
 | Diamond Medical Laboratories | [Mobile Phlebotomy Stat 10am-6pm](https://carejobs.now/jobs/diamond-medical-laboratories/mobile-phlebotomy-stat-10am-6pm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Owings Mills, MD | $18-$20/hr | Oct 29 |
 | Ansible Government Solutions | [Certified Phlebotomy Technician](https://carejobs.now/jobs/ansible-government-solutions/certified-phlebotomy-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD |  | Oct 29 |

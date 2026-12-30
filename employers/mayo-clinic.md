@@ -5,19 +5,20 @@ description: "Open imaging and laboratory jobs at Mayo Clinic, with the pay each
 
 # Mayo Clinic: imaging and laboratory jobs (2027)
 
-**28 open imaging and laboratory jobs at Mayo Clinic on this list. Updated Dec 29, 2026.** [Mayo Clinic on CareJobs.Now](https://carejobs.now/employers/mayo-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**29 open imaging and laboratory jobs at Mayo Clinic on this list. Updated Dec 30, 2026.** [Mayo Clinic on CareJobs.Now](https://carejobs.now/employers/mayo-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [CT Technologist](https://carejobs.now/jobs/mayo-clinic/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, MN | $32.43-$56.40/hr | Jul 27 |
+| [Medical Technologist II MT - HLA Lab](https://carejobs.now/jobs/mayo-clinic/medical-technologist-ii-mt-hla-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jacksonville, FL | $32.43-$48.66/hr | Dec 29 |
+| [Medical Technologist MT - Microbiology](https://carejobs.now/jobs/mayo-clinic/medical-technologist-mt-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jacksonville, FL | $32.43-$48.66/hr | Dec 29 |
 | [Lead- Radiologic Technologist (CT)](https://carejobs.now/jobs/mayo-clinic/lead-radiologic-technologist-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | La Crosse, WI | $36.5-$54.77/hr | Dec 28 |
-| [Medical Technologist II MT - Chemistry](https://carejobs.now/jobs/mayo-clinic/medical-technologist-ii-mt-chemistry?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jacksonville, FL | $32.43-$48.66/hr | Dec 24 |
 | [Medical Technologist II MT- Microbiology](https://carejobs.now/jobs/mayo-clinic/medical-technologist-ii-mt-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jacksonville, FL | $32.43-$48.66/hr | Dec 24 |
-| [Radiologic Technologist](https://carejobs.now/jobs/mayo-clinic/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jacksonville, FL |  | Dec 24 |
+| [Radiologic Technologist](https://carejobs.now/jobs/mayo-clinic/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Menomonie and Eau Claire, WI |  | Dec 24 |
 | [Clinical Lab Technician - MLT - Hemepath Lab](https://carejobs.now/jobs/mayo-clinic/clinical-lab-technician-mlt-hemepath-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, MN | $26.52-$39.32/hr | Dec 23 |
 | [MRI Technologist](https://carejobs.now/jobs/mayo-clinic/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jacksonville, FL | $35.45-$56.40/hr | Dec 23 |
 | [Medical Technologist MT or Medical Lab Technician MLT- Laboratory](https://carejobs.now/jobs/mayo-clinic/medical-technologist-mt-or-medical-lab-technician-mlt-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Albert Lea, MN | $31.79-$48.66/hr | Dec 23 |

@@ -7,7 +7,7 @@ description: "51 open imaging and laboratory jobs in Wyoming, at Cheyenne Region
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (30), [Sonographe
 
 ## Radiologic technologists
 
-**30 open in Wyoming. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.01 and $35.36, with $35.14 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/wyoming?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**30 open in Wyoming. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.01 and $35.36, with $35.14 in the middle. The 24 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/wyoming?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -48,7 +48,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (30), [Sonographe
 
 ## Sonographers
 
-**7 open in Wyoming. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/sonographer/wyoming?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**7 open in Wyoming. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/sonographer/wyoming?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -62,7 +62,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (30), [Sonographe
 
 ## Medical laboratory scientists
 
-**8 open in Wyoming. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/wyoming?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**8 open in Wyoming. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/wyoming?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -77,11 +77,11 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (30), [Sonographe
 
 ## Phlebotomists
 
-**6 open in Wyoming. Updated Dec 29, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/phlebotomist/wyoming?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**6 open in Wyoming. Updated Dec 30, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/phlebotomist/wyoming?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sonora Quest Laboratories | [Apprentice Phlebotomy Technician](https://carejobs.now/jobs/sonora-quest-laboratories/apprentice-phlebotomy-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Casper, WY |  | Dec 29 |
+| Sonora Quest Laboratories | [Apprentice Phlebotomy Technician](https://carejobs.now/jobs/sonora-quest-laboratories/apprentice-phlebotomy-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Casper, WY |  | Dec 28 |
 | Vitalant | [Phlebotomist](https://carejobs.now/jobs/vitalant/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rock Springs, Cheyenne and 1 more, WY | $17.09-$21.02/hr | Dec 28 |
 | BioLife Plasma Services | [Part Time Phlebotomist / Medical Screener](https://carejobs.now/jobs/biolife-plasma-services/part-time-phlebotomist-medical-screener?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cheyenne, WY | $16.00/hour | Dec 17 |
 | Cheyenne Regional Medical Center | [FT Mobile Phlebotomist (M-Th 0800-1630)](https://carejobs.now/jobs/cheyenne-regional-medical-center/ft-mobile-phlebotomist-m-th-0800-1630?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cheyenne, WY |  | Dec 16 |

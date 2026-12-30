@@ -5,14 +5,15 @@ description: "Open imaging and laboratory jobs at Guthrie, with the pay each pos
 
 # Guthrie: imaging and laboratory jobs (2027)
 
-**11 open imaging and laboratory jobs at Guthrie on this list. Updated Dec 29, 2026.** [Guthrie on CareJobs.Now](https://carejobs.now/employers/guthrie?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**12 open imaging and laboratory jobs at Guthrie on this list. Updated Dec 30, 2026.** [Guthrie on CareJobs.Now](https://carejobs.now/employers/guthrie?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Medical Lab Technician -Laboratory Hematology - Full Time](https://carejobs.now/jobs/guthrie/medical-lab-technician-laboratory-hematology-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Binghamton, NY |  | Dec 29 |
 | [Cardiac Sonographer - Per Diem](https://carejobs.now/jobs/guthrie/cardiac-sonographer-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cortland, NY |  | Dec 23 |
 | [Mammographer - Per Diem](https://carejobs.now/jobs/guthrie/mammographer-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Binghamton, NY | $35.5 - $56.79/hour | Dec 23 |
 | [Phlebotomist I - Laboratory Collection - Part Time](https://carejobs.now/jobs/guthrie/phlebotomist-i-laboratory-collection-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Binghamton, NY | $17.34 - $24.32/hour | Dec 23 |
