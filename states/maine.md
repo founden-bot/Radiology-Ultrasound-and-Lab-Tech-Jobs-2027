@@ -55,7 +55,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (66), [MRI techno
 | Cary Medical Center | [CT/Xray Technologist](https://carejobs.now/jobs/cary-medical-center/ct-xray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Caribou, ME | $32.5-$50.8/hr | Jun 1 |
 | Cary Medical Center | [Radiology Technologist](https://carejobs.now/jobs/cary-medical-center/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Caribou, ME | $25.5-$37.5/hr | Jun 1 |
 | Penobscot Valley Hospital | [Radiology Technologist (Pdiem)](https://carejobs.now/jobs/penobscot-valley-hospital/radiology-technologist-pdiem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lincoln, ME | $24.63-$36.95/hr | Apr 29 |
-| Calais Community Hospital | [Radiology Technologist](https://carejobs.now/jobs/calais-community-hospital/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Calais, ME |  | Mar 5 |
+| Calais Community Hospital | [Radiology Technologist](https://carejobs.now/jobs/calais-community-hospital/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Calais, ME |  | Mar 5, 2026 |
 | Calais Community Hospital | [XRay/ CT Tech](https://carejobs.now/jobs/calais-community-hospital/xray-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Calais, ME |  | Apr 11, 2025 |
 
 ## MRI technologists

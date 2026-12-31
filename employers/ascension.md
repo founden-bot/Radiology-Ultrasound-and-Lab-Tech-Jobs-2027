@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at Ascension, with the pay each p
 
 # Ascension: imaging and laboratory jobs (2027)
 
-**24 open imaging and laboratory jobs at Ascension on this list. Updated Dec 30, 2026.** [Ascension on CareJobs.Now](https://carejobs.now/employers/ascension?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**25 open imaging and laboratory jobs at Ascension on this list. Updated Dec 30, 2026.** [Ascension on CareJobs.Now](https://carejobs.now/employers/ascension?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -36,4 +36,5 @@ description: "Open imaging and laboratory jobs at Ascension, with the pay each p
 | [Vascular Tech](https://carejobs.now/jobs/ascension/vascular-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wichita, KS | $36.65-$51.07/hr | Dec 11 |
 | [Technologist Computed Tomography](https://carejobs.now/jobs/ascension/technologist-computed-tomography?utm_source=github&utm_medium=imaging-lab-jobs-list) | Derby, KS | $33.93-$49.78/hr | Dec 8 |
 | [MRI Tech Travel](https://carejobs.now/jobs/ascension/mri-tech-travel?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $45.5-$89.28/hr | Oct 16 |
+| [Echocardiography Tech](https://carejobs.now/jobs/ascension/echocardiography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $45.83-$63.88/hr | Oct 15 |
 | [Medical Lab Technician (MLT)](https://carejobs.now/jobs/ascension/medical-lab-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newburgh, IN | $21.98-$30.65/hr | Sep 28 |

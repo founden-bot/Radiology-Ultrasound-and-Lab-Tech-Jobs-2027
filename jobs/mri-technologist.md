@@ -74,6 +74,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| The University of Kansas Health System | [MRI Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, Westwood and 3 more, KS |  | Dec 22 |
 | Methodist Le Bonheur Healthcare | [MRI Technologist / PRN / Germantown](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/mri-technologist-prn-germantown?utm_source=github&utm_medium=imaging-lab-jobs-list) | Germantown, TN |  | Dec 19 |
 | Geisinger | [MRI Technologist - Per Diem](https://carejobs.now/jobs/geisinger/mri-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, Jersey Shore and 1 more, PA |  | Dec 7 |
 | Geisinger | [MRI Technologist - Evenings](https://carejobs.now/jobs/geisinger/mri-technologist-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bloomsburg, Danville and 1 more, PA |  | Nov 30 |
@@ -81,8 +82,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | ThedaCare | [MRI Technologist](https://carejobs.now/jobs/thedacare/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Appleton and Neenah, WI |  | Oct 7 |
 | Geisinger | [MRI Technologist - Weekender Rotation](https://carejobs.now/jobs/geisinger/mri-technologist-weekender-rotation?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Jan 28, 2026 |
 | Geisinger | [MRI Technologist Weekend Nights](https://carejobs.now/jobs/geisinger/mri-technologist-weekend-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Nov 18, 2025 |
-| Luminis Health | [MRI Technologist I - Outpatient](https://carejobs.now/jobs/luminis-health/mri-technologist-i-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Odenton, Annapolis and 2 more, MD | $43.05 - $50/hour | Oct 24, 2025 |
-| Luminis Health | [MRI Technologist I - Inpatient](https://carejobs.now/jobs/luminis-health/mri-technologist-i-inpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lanham, MD | $43.05 - $50/hour | Jun 16, 2025 |
 | ARMStaffing | [Travel Radiology MRI - Sellersville, PA - $3139 Est. Wkly - Sellersville, PA](https://carejobs.now/jobs/armstaffing/travel-radiology-mri-sellersville-pa-3139-est-wkly-sellersville-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sellersville, PA | $3139/wk | Dec 30 |
 | ARMStaffing | [Travel Radiology MRI - White Plains, NY - $3212 Est. Wkly - White Plains, NY](https://carejobs.now/jobs/armstaffing/travel-radiology-mri-white-plains-ny-3212-est-wkly-white-plains-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | White Plains, NY | $3212/wk | Dec 30 |
 | Ascension | [MRI Tech](https://carejobs.now/jobs/ascension/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pensacola, FL | $33.45-$56.45/hr | Dec 30 |
@@ -274,3 +273,4 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Ventura MedStaff | [Travel MRI Tech - Everett, WA](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-everett-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Everett, WA | $2,144-$2,402/wk | Dec 23 |
 | Advantis Medical | [Travel MRI Tech - Attleboro, MA](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-attleboro-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Attleboro, MA | $2553/wk | Dec 22 |
 | Advantis Medical | [Travel MRI Tech - Columbia, MO](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-columbia-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, MO | $2080/wk | Dec 22 |
+| Advantis Medical | [Travel MRI Tech - Coquille, OR](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-coquille-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | Coquille, OR | $2665/wk | Dec 22 |

@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at Johns Hopkins Medicine, with t
 
 # Johns Hopkins Medicine: imaging and laboratory jobs (2027)
 
-**16 open imaging and laboratory jobs at Johns Hopkins Medicine on this list. Updated Dec 30, 2026.** [Johns Hopkins Medicine on CareJobs.Now](https://carejobs.now/employers/johns-hopkins-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**17 open imaging and laboratory jobs at Johns Hopkins Medicine on this list. Updated Dec 30, 2026.** [Johns Hopkins Medicine on CareJobs.Now](https://carejobs.now/employers/johns-hopkins-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -17,6 +17,7 @@ description: "Open imaging and laboratory jobs at Johns Hopkins Medicine, with t
 | [Medical Laboratory Scientist - Core Lab - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/medical-laboratory-scientist-core-lab-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD |  | Dec 28 |
 | [Radiologic Technologist - White Marsh, MD](https://carejobs.now/jobs/johns-hopkins-medicine/radiologic-technologist-white-marsh-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | White Marsh, MD |  | Dec 23 |
 | [Radiologic Technologist Lead - Columbia, MD](https://carejobs.now/jobs/johns-hopkins-medicine/radiologic-technologist-lead-columbia-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, MD |  | Dec 16 |
+| [Radiologic Technologist - Lutherville, MD](https://carejobs.now/jobs/johns-hopkins-medicine/radiologic-technologist-lutherville-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lutherville, MD |  | Dec 14 |
 | [Cardiac Sonographer Senior PRN - Bethesda, MD](https://carejobs.now/jobs/johns-hopkins-medicine/cardiac-sonographer-senior-prn-bethesda-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bethesda, MD |  | Dec 8 |
 | [Cardiac Sonographer - Falls Church, VA](https://carejobs.now/jobs/johns-hopkins-medicine/cardiac-sonographer-falls-church-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Falls Church, VA |  | Dec 1 |
 | [Sonographer Senior PRN - Washington, DC](https://carejobs.now/jobs/johns-hopkins-medicine/sonographer-senior-prn-washington-dc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Washington, DC |  | Nov 25 |

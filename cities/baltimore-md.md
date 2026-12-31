@@ -1,11 +1,11 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Baltimore, MD (2027)"
-description: "59 open imaging and laboratory jobs in Baltimore, Maryland, with the pay each posting states. Updated every day."
+description: "62 open imaging and laboratory jobs in Baltimore, Maryland, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Baltimore, MD (2027)
 
-**59 open imaging and laboratory jobs in Baltimore, MD, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Maryland: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**62 open imaging and laboratory jobs in Baltimore, MD, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Maryland: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/maryland?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -38,6 +38,7 @@ description: "59 open imaging and laboratory jobs in Baltimore, Maryland, with t
 | Advantis Medical | [Travel Echo Tech - Baltimore, MD](https://carejobs.now/jobs/advantis-medical/travel-echo-tech-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2819/wk | Dec 15 |
 | MedStar Health | [Phlebotomy Speciallty Technician - PRN](https://carejobs.now/jobs/medstar-health/phlebotomy-speciallty-technician-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | $20.04 - $35.45 /Hr | Dec 15 |
 | MedStar Health | [Phlebotomy Specialty Technician](https://carejobs.now/jobs/medstar-health/phlebotomy-specialty-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | $20.04 - $35.45 /Hr | Dec 15 |
+| Mercy Medical Center Baltimore | [Mammography Tech](https://carejobs.now/jobs/mercy-medical-center-baltimore/mammography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $35.26 - $63.47/Hr | Dec 15 |
 | University of Maryland Medical System | [Cardiac Sonographer II](https://carejobs.now/jobs/university-of-maryland-medical-system/cardiac-sonographer-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 15 |
 | ARMStaffing | [Travel Radiology Ultrasound - Sonographer - Baltimore, MD - $2736 Est. Wkly - Baltimore, MD](https://carejobs.now/jobs/armstaffing/travel-radiology-ultrasound-sonographer-baltimore-md-2736-est-wkly-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2736/wk | Dec 14 |
 | University of Maryland Medical System | [Cardiac Sonographer I](https://carejobs.now/jobs/university-of-maryland-medical-system/cardiac-sonographer-i?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 14 |
@@ -67,8 +68,10 @@ description: "59 open imaging and laboratory jobs in Baltimore, Maryland, with t
 | Johns Hopkins Medicine | [Cardiac Sonographer (Pediatric) - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/cardiac-sonographer-pediatric-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 6 |
 | Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 6 |
 | Ansible Government Solutions | [Certified Phlebotomy Technician](https://carejobs.now/jobs/ansible-government-solutions/certified-phlebotomy-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 29 |
+| Ansible Government Solutions | [Ultrasound Technologist (Sonographer, Ultrasonographer)](https://carejobs.now/jobs/ansible-government-solutions/ultrasound-technologist-sonographer-ultrasonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 29 |
 | GBMC HealthCare | [Medical Technologist - PRN - Nights](https://carejobs.now/jobs/gbmc-healthcare/medical-technologist-prn-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | $30.06 - $49.29/hour | Oct 22 |
 | GBMC HealthCare | [Medical Technologist - Blood Bank & Core Lab - Nights - Full-Time](https://carejobs.now/jobs/gbmc-healthcare/medical-technologist-blood-bank-core-lab-nights-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | $30.06 - $49.29/hour | Oct 19 |
+| Ascension | [Echocardiography Tech](https://carejobs.now/jobs/ascension/echocardiography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $45.83-$63.88/hr | Oct 15 |
 | Johns Hopkins Medicine | [MRI Technologist - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/mri-technologist-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 9 |
 | Ansible Government Solutions | [Medical Technologist (MT, CLS, MLS)](https://carejobs.now/jobs/ansible-government-solutions/medical-technologist-mt-cls-mls?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 5 |
 | DOCS Health | [Phlebotomist](https://carejobs.now/jobs/docs-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Apr 24 |

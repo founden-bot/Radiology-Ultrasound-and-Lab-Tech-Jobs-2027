@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at The University of Kansas Healt
 
 # The University of Kansas Health System: imaging and laboratory jobs (2027)
 
-**25 open imaging and laboratory jobs at The University of Kansas Health System on this list. Updated Dec 30, 2026.** [The University of Kansas Health System on CareJobs.Now](https://carejobs.now/employers/the-university-of-kansas-health-system?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**26 open imaging and laboratory jobs at The University of Kansas Health System on this list. Updated Dec 30, 2026.** [The University of Kansas Health System on CareJobs.Now](https://carejobs.now/employers/the-university-of-kansas-health-system?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -13,6 +13,8 @@ description: "Open imaging and laboratory jobs at The University of Kansas Healt
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [MRI Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, Westwood and 3 more, KS |  | Dec 22 |
+| [Cardiac or Cardiovascular Sonographer](https://carejobs.now/jobs/the-university-of-kansas-health-system/cardiac-or-cardiovascular-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, KS |  | Oct 19 |
 | [CT Technologist - Weekend Option Days](https://carejobs.now/jobs/the-university-of-kansas-health-system/ct-technologist-weekend-option-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Paola, KS |  | Dec 30 |
 | [Medical Lab Scientist - Microbiology](https://carejobs.now/jobs/the-university-of-kansas-health-system/medical-lab-scientist-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Topeka and Kansas City, KS |  | Dec 30 |
 | [Medical Lab Scientist - SF](https://carejobs.now/jobs/the-university-of-kansas-health-system/medical-lab-scientist-sf?utm_source=github&utm_medium=imaging-lab-jobs-list) | Topeka, KS |  | Dec 30 |
@@ -22,7 +24,6 @@ description: "Open imaging and laboratory jobs at The University of Kansas Healt
 | [Radiology Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olathe and Kansas City, KS |  | Dec 29 |
 | [Ambulatory PRN Float phlebotomist](https://carejobs.now/jobs/the-university-of-kansas-health-system/ambulatory-prn-float-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olathe, KS |  | Dec 26 |
 | [Radiologic Technologist - GB](https://carejobs.now/jobs/the-university-of-kansas-health-system/radiologic-technologist-gb?utm_source=github&utm_medium=imaging-lab-jobs-list) | Great Bend, KS |  | Dec 24 |
-| [MRI Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, Westwood and 3 more, KS |  | Dec 22 |
 | [PRN Phlebotomist](https://carejobs.now/jobs/the-university-of-kansas-health-system/prn-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Liberty, MO |  | Dec 18 |
 | [CT Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Liberty, MO |  | Dec 17 |
 | [Radiologic Technologist - PRN](https://carejobs.now/jobs/the-university-of-kansas-health-system/radiologic-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Liberty, MO |  | Dec 13 |

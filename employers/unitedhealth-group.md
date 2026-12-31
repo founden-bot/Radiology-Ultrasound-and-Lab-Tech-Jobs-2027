@@ -13,11 +13,11 @@ description: "Open imaging and laboratory jobs at UnitedHealth Group, with the p
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Certified Medical Assistant Prohealth Family Practice Danbury CT](https://carejobs.now/jobs/unitedhealth-group/certified-medical-assistant-prohealth-family-practice-danbury-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Danbury, CT | $16 - $29 per hour | Dec 21 |
 | [Echocardiographer](https://carejobs.now/jobs/unitedhealth-group/echocardiographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | East Rutherford, NJ |  | Dec 29 |
 | [Phlebotomist Per Diem](https://carejobs.now/jobs/unitedhealth-group/phlebotomist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brewster and Mount Kisco, NY | $16-$29/hr | Dec 28 |
 | [Part-Time Ultrasound Technologist I/II/III - Kelsey-Seybold Clinic: Northwest Campus](https://carejobs.now/jobs/unitedhealth-group/part-time-ultrasound-technologist-i-ii-iii-kelsey-seybold-clinic-northwest-campus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cypress, TX | $29 - $52 per hour | Dec 23 |
 | [Radiology Technologist Weekends - Snohomish](https://carejobs.now/jobs/unitedhealth-group/radiology-technologist-weekends-snohomish?utm_source=github&utm_medium=imaging-lab-jobs-list) | Snohomish, WA | $27.00 - $47.00 per hour | Dec 22 |
+| [Certified Medical Assistant Prohealth Family Practice Danbury CT](https://carejobs.now/jobs/unitedhealth-group/certified-medical-assistant-prohealth-family-practice-danbury-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Danbury, CT | $16 - $29 per hour | Dec 21 |
 | [Per Diem Mammography Technologist - Atrius Health](https://carejobs.now/jobs/unitedhealth-group/per-diem-mammography-technologist-atrius-health?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chelmsford and Weymouth, MA | $29-$60.05/hr | Dec 21 |
 | [Per Diem Mammography Technologist - Kenmore - Atrius Health](https://carejobs.now/jobs/unitedhealth-group/per-diem-mammography-technologist-kenmore-atrius-health?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $29.00 to $52.00 per hour | Dec 21 |
 | [CT Technician](https://carejobs.now/jobs/unitedhealth-group/ct-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ | $29.00 to $52.00 per hour | Dec 20 |

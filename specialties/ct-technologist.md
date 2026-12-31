@@ -1,11 +1,11 @@
 ---
 title: "CT Tech Jobs (2027)"
-description: "665 open jobs whose title says CT tech, with the place and the pay each posting states. Updated every day."
+description: "660 open jobs whose title says CT tech, with the place and the pay each posting states. Updated every day."
 ---
 
 # CT Tech Jobs (2027)
 
-**665 open jobs on this list whose title names this work, in 50 states and Washington, DC. Updated Dec 30, 2026.**
+**660 open jobs on this list whose title names this work, in 50 states and Washington, DC. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -14,12 +14,9 @@ description: "665 open jobs whose title says CT tech, with the place and the pay
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Glens Falls Hospital | [CT Technologist - CT Scan](https://carejobs.now/jobs/glens-falls-hospital/ct-technologist-ct-scan?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glens Falls, NY | $33.08 - $49.62/ hour | Dec 29 |
-| UnitedHealth Group | [Certified Medical Assistant Prohealth Family Practice Danbury CT](https://carejobs.now/jobs/unitedhealth-group/certified-medical-assistant-prohealth-family-practice-danbury-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Danbury, CT | $16 - $29 per hour | Dec 21 |
-| Geisinger | [CT Technologist - Part Time Days](https://carejobs.now/jobs/geisinger/ct-technologist-part-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Dec 17 |
 | Geisinger | [CT Technologist - Weekender Evenings](https://carejobs.now/jobs/geisinger/ct-technologist-weekender-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Dec 17 |
 | Geisinger | [CT Technologist - Nights](https://carejobs.now/jobs/geisinger/ct-technologist-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre and Scranton, PA |  | Dec 16 |
 | Geisinger | [CT Technologist Per Diem](https://carejobs.now/jobs/geisinger/ct-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lewistown, Tunkhannock and 1 more, PA |  | Dec 16 |
-| Luminis Health | [CT Technologist - Certified](https://carejobs.now/jobs/luminis-health/ct-technologist-certified?utm_source=github&utm_medium=imaging-lab-jobs-list) | Annapolis and Lanham, MD | $45.32 - $60/hour | Dec 13 |
 | Methodist Le Bonheur Healthcare | [CT Technologist / Full Time / Nights / University](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/ct-technologist-full-time-nights-university?utm_source=github&utm_medium=imaging-lab-jobs-list) | Memphis, TN |  | Dec 10 |
 | Ochsner Health | [CT Technologist - PRN](https://carejobs.now/jobs/ochsner-health/ct-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Slidell, LA |  | Dec 8 |
 | Ochsner Health | [CT Technologist- Evenings](https://carejobs.now/jobs/ochsner-health/ct-technologist-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Slidell, LA |  | Dec 2 |
@@ -32,10 +29,7 @@ description: "665 open jobs whose title says CT tech, with the place and the pay
 | Mayo Clinic | [CT Technologist](https://carejobs.now/jobs/mayo-clinic/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, MN | $32.43-$56.40/hr | Jul 27 |
 | Ochsner Health | [CT Technologist – Interventional Radiology Department - OMC New Orleans - Full Time (Days)](https://carejobs.now/jobs/ochsner-health/ct-technologist-interventional-radiology-department-omc-new-orleans-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA |  | Jun 23 |
 | Ochsner Health | [CT Technologist - Kenner - PRN](https://carejobs.now/jobs/ochsner-health/ct-technologist-kenner-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kenner, LA |  | May 12 |
-| Luminis Health | [CT Technologist I - Outpatient PRN](https://carejobs.now/jobs/luminis-health/ct-technologist-i-outpatient-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Odenton, Annapolis and 2 more, MD | $42 - $60/hour | Mar 29 |
-| Geisinger | [CT Technologist -Per Diem - Rotation](https://carejobs.now/jobs/geisinger/ct-technologist-per-diem-rotation?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Jan 28, 2026 |
 | Ochsner Health | [CT Technologist - Ochsner Kenner (230p-11p)](https://carejobs.now/jobs/ochsner-health/ct-technologist-ochsner-kenner-230p-11p?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kenner, LA |  | Nov 18, 2025 |
-| Geisinger | [CT Technologist - GLH - Per Diem - Rotation](https://carejobs.now/jobs/geisinger/ct-technologist-glh-per-diem-rotation?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lewistown, PA |  | Oct 4, 2024 |
 | ARMStaffing | [Travel CT Tech CT Tech - Lodi, CA - $2728 Est. Wkly - Lodi, CA](https://carejobs.now/jobs/armstaffing/travel-ct-tech-ct-tech-lodi-ca-2728-est-wkly-lodi-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lodi, CA | $2728.6/wk | Dec 30 |
 | ARMStaffing | [Travel Radiology CT Tech - Asheville, NC - $2390 Est. Wkly - Asheville, NC](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-asheville-nc-2390-est-wkly-asheville-nc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Asheville, NC | $2390.61/wk | Dec 30 |
 | ARMStaffing | [Travel Radiology CT Tech - Bradenton, FL - $2092 Est. Wkly - Bradenton, FL](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-bradenton-fl-2092-est-wkly-bradenton-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bradenton, FL | $2092.91/wk | Dec 30 |
@@ -213,3 +207,9 @@ description: "665 open jobs whose title says CT tech, with the place and the pay
 | TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Ellsworth, ME](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-ellsworth-me?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ellsworth, ME | $3004.2/wk | Dec 26 |
 | Ventura MedStaff | [Travel CT Tech - Englewood, CO](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-englewood-co?utm_source=github&utm_medium=imaging-lab-jobs-list) | Englewood, CO | $2199/wk | Dec 26 |
 | Ventura MedStaff | [Travel CT Tech - Jasper, TN](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-jasper-tn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jasper, TN | $1928/wk | Dec 26 |
+| Ventura MedStaff | [Travel CT Tech - Richmond, VA](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-richmond-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, VA | $2353/wk | Dec 26 |
+| Ventura MedStaff | [Travel CT Tech - Rockport, ME](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-rockport-me?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockport, ME | $2683/wk | Dec 26 |
+| Ventura MedStaff | [Travel CT Tech - Springfield, TN](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-springfield-tn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, TN | $1,933-$2,147/wk | Dec 26 |
+| Ventura MedStaff | [Travel CT Tech - Wichita, KS](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-wichita-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wichita, KS | $2779/wk | Dec 26 |
+| ARMStaffing | [Travel Radiology CT Tech - Fremont, OH - $2619 Est. Wkly - Fremont, OH](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-fremont-oh-2619-est-wkly-fremont-oh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fremont, OH | $2619/wk | Dec 25 |
+| ARMStaffing | [Travel Radiology CT Tech - Hagerstown, MD - $2501 Est. Wkly - Hagerstown, MD](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-hagerstown-md-2501-est-wkly-hagerstown-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hagerstown, MD | $2501.8/wk | Dec 25 |

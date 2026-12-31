@@ -1,11 +1,11 @@
 ---
 title: "Echo Tech Jobs (2027)"
-description: "474 open jobs whose title says echo tech, with the place and the pay each posting states. Updated every day."
+description: "476 open jobs whose title says echo tech, with the place and the pay each posting states. Updated every day."
 ---
 
 # Echo Tech Jobs (2027)
 
-**474 open jobs on this list whose title names this work, in 50 states and Washington, DC. Updated Dec 30, 2026.**
+**476 open jobs on this list whose title names this work, in 50 states and Washington, DC. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -15,6 +15,7 @@ description: "474 open jobs whose title says echo tech, with the place and the p
 |---|---|---|---|---|
 | Glens Falls Hospital | [Cardiac Sonographer - Adirondack Cardiology (Echocardiology)](https://carejobs.now/jobs/glens-falls-hospital/cardiac-sonographer-adirondack-cardiology-echocardiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Queensbury and Glens Falls, NY | $37.07 - $55.61 / hour | Dec 29 |
 | Optima Medical | [Cardiac Sonographer](https://carejobs.now/jobs/optima-medical/cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bullhead City and Kingman, AZ |  | Oct 20 |
+| The University of Kansas Health System | [Cardiac or Cardiovascular Sonographer](https://carejobs.now/jobs/the-university-of-kansas-health-system/cardiac-or-cardiovascular-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, KS |  | Oct 19 |
 | ARMStaffing | [Travel Radiology Echo - Cardiac Sonographer - Longview, TX - $2339 Est. Wkly - Longview, TX](https://carejobs.now/jobs/armstaffing/travel-radiology-echo-cardiac-sonographer-longview-tx-2339-est-wkly-longview-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Longview, TX | $2339/wk | Dec 30 |
 | ARMStaffing | [Travel Radiology Echo - Cardiac Sonographer - New Albany, OH - $2598 Est. Wkly - New Albany, OH](https://carejobs.now/jobs/armstaffing/travel-radiology-echo-cardiac-sonographer-new-albany-oh-2598-est-wkly-new-albany-oh?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Albany, OH | $2598/wk | Dec 30 |
 | Ventura MedStaff | [Travel Echo Tech - New Albany, OH](https://carejobs.now/jobs/ventura-medstaff/travel-echo-tech-new-albany-oh?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Albany, OH | $2686/wk | Dec 30 |
@@ -212,4 +213,3 @@ description: "474 open jobs whose title says echo tech, with the place and the p
 | Northside Hospital | [Cardiac Sonographer (Resource/PRN)](https://carejobs.now/jobs/northside-hospital/cardiac-sonographer-resource-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA |  | Dec 17 |
 | Ochsner Health | [PRN - Pediatric Cardiac Sonographer](https://carejobs.now/jobs/ochsner-health/prn-pediatric-cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Monroe, LA |  | Dec 17 |
 | Piedmont Healthcare | [Cardiac Sonographer, PRN, Days](https://carejobs.now/jobs/piedmont-healthcare/cardiac-sonographer-prn-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cartersville, Stockbridge and 1 more, GA |  | Dec 17 |
-| Providence | [Echocardiograph Technologist - Echocardiology](https://carejobs.now/jobs/providence/echocardiograph-technologist-echocardiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fortuna and Eureka, CA | $46.81-$72.66/hr | Dec 17 |

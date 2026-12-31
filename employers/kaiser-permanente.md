@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at Kaiser Permanente, with the pa
 
 # Kaiser Permanente: imaging and laboratory jobs (2027)
 
-**40 open imaging and laboratory jobs at Kaiser Permanente on this list. Updated Dec 30, 2026.** [Kaiser Permanente on CareJobs.Now](https://carejobs.now/employers/kaiser-permanente?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**41 open imaging and laboratory jobs at Kaiser Permanente on this list. Updated Dec 30, 2026.** [Kaiser Permanente on CareJobs.Now](https://carejobs.now/employers/kaiser-permanente?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -41,6 +41,7 @@ description: "Open imaging and laboratory jobs at Kaiser Permanente, with the pa
 | [Radiologic Tech/Mammography](https://carejobs.now/jobs/kaiser-permanente/radiologic-tech-mammography?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lone Tree, Lafayette and 2 more, CO | $48.42-$63.32/hr | Dec 16 |
 | [Radiologic Technologist CT & MRI](https://carejobs.now/jobs/kaiser-permanente/radiologic-technologist-ct-mri?utm_source=github&utm_medium=imaging-lab-jobs-list) | Denver and Lone Tree, CO | $51.84-$69.14/hr | Dec 16 |
 | [Laboratory Specialist II, Phlebotomy - River Front Medical Clinic (32 hrs)](https://carejobs.now/jobs/kaiser-permanente/laboratory-specialist-ii-phlebotomy-river-front-medical-clinic-32-hrs?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spokane, WA | $21.77-$28.13/hr | Dec 15 |
+| [Interventional Radiology Technologist](https://carejobs.now/jobs/kaiser-permanente/interventional-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Halethorpe, MD | $45.6-$65.46/hr | Dec 14 |
 | [CT Technologist 1.0 FTE (M-F 7a-3:30p) - Olympia](https://carejobs.now/jobs/kaiser-permanente/ct-technologist-1-0-fte-m-f-7a-3-30p-olympia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olympia, WA | $47.13-$76.02/hr | Dec 13 |
 | [CT Tech Sr - $15k Sign On Bonus!](https://carejobs.now/jobs/kaiser-permanente/ct-tech-sr-15k-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Honolulu, HI | $57.81-$59.77/hr | Dec 11 |
 | [Radiologic Technologist I](https://carejobs.now/jobs/kaiser-permanente/radiologic-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Honolulu and Wailuku, HI | $46.49-$50.48/hr | Dec 11 |

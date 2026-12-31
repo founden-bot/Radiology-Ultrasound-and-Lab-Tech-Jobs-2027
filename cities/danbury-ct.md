@@ -13,9 +13,9 @@ description: "6 open imaging and laboratory jobs in Danbury, Connecticut, with t
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| UnitedHealth Group | [Certified Medical Assistant Prohealth Family Practice Danbury CT](https://carejobs.now/jobs/unitedhealth-group/certified-medical-assistant-prohealth-family-practice-danbury-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | $16 - $29 per hour | Dec 21 |
 | Akumin | [MRI Technologist](https://carejobs.now/jobs/akumin/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | GoHealth Urgent Care | [Radiologic Technologist- Flex](https://carejobs.now/jobs/gohealth-urgent-care/radiologic-technologist-flex?utm_source=github&utm_medium=imaging-lab-jobs-list) | $26-$52/hr | Dec 23 |
 | Northwell Health | [$3,486/Weekly - Travel CT Technologist - FlexStaff](https://carejobs.now/jobs/northwell-health/3-486-weekly-travel-ct-technologist-flexstaff?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 23 |
+| UnitedHealth Group | [Certified Medical Assistant Prohealth Family Practice Danbury CT](https://carejobs.now/jobs/unitedhealth-group/certified-medical-assistant-prohealth-family-practice-danbury-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | $16 - $29 per hour | Dec 21 |
 | Northwell Health | [$3,486/Weekly - CT Technologist Contract - FlexStaff](https://carejobs.now/jobs/northwell-health/3-486-weekly-ct-technologist-contract-flexstaff?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 16 |
 | Connecticut Children's | [Echocardiographer Fetal / Pediatric III - Danbury/Westport - Per Diem](https://carejobs.now/jobs/connecticut-childrens/echocardiographer-fetal-pediatric-iii-danbury-westport-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Jul 17, 2025 |

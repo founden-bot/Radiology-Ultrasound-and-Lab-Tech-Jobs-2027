@@ -1,11 +1,11 @@
 ---
 title: "IR Tech Jobs (2027)"
-description: "182 open jobs whose title says IR tech, with the place and the pay each posting states. Updated every day."
+description: "184 open jobs whose title says IR tech, with the place and the pay each posting states. Updated every day."
 ---
 
 # IR Tech Jobs (2027)
 
-**182 open jobs on this list whose title names this work, in 47 states and Washington, DC. Updated Dec 30, 2026.**
+**184 open jobs on this list whose title names this work, in 47 states and Washington, DC. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -99,6 +99,7 @@ description: "182 open jobs whose title says IR tech, with the place and the pay
 | TRS Healthcare | [Travel Interventional Rad Tech - Interventional Radiology - Madison, WI](https://carejobs.now/jobs/trs-healthcare/travel-interventional-rad-tech-interventional-radiology-madison-wi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madison, WI | $3237.42/wk | Dec 23 |
 | TRS Healthcare | [Travel Interventional Rad Tech - Interventional Radiology - Oklahoma City, OK](https://carejobs.now/jobs/trs-healthcare/travel-interventional-rad-tech-interventional-radiology-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK | $3,118-$3,230/wk | Dec 23 |
 | TRS Healthcare | [Travel X-ray Tech - Interventional Radiology - Elkhart, IN](https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-interventional-radiology-elkhart-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elkhart, IN | $3221.94/wk | Dec 23 |
+| Temple Health | [INTERVENTIONAL RAD TECH I, Full-Time Days, M-F (8a-4:30p) Chestnut Hill](https://carejobs.now/jobs/temple-health/interventional-rad-tech-i-full-time-days-m-f-8a-4-30p-chestnut-hill?utm_source=github&utm_medium=imaging-lab-jobs-list) | Philadelphia, PA |  | Dec 23 |
 | Trinity Health | [IR Technologist , 30,000 Sign on Bonus](https://carejobs.now/jobs/trinity-health/ir-technologist-30-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Athens, GA |  | Dec 23 |
 | UCLA Health | [Interventional Radiology Technologist](https://carejobs.now/jobs/ucla-health/interventional-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Los Angeles, CA | $62.3-$82.19/hr | Dec 23 |
 | Bon Secours | [Interventional Radiology Technologist (IR) - St. Francis Downtown](https://carejobs.now/jobs/bon-secours/interventional-radiology-technologist-ir-st-francis-downtown?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenville, SC |  | Dec 22 |
@@ -154,6 +155,7 @@ description: "182 open jobs whose title says IR tech, with the place and the pay
 | Ventura MedStaff | [Travel Interventional Radiology Tech - Indianapolis, IN](https://carejobs.now/jobs/ventura-medstaff/travel-interventional-radiology-tech-indianapolis-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Indianapolis, IN | $3180/wk | Dec 16 |
 | IU Health | [Interventional Radiology Technologist - Cardiac Cath Lab](https://carejobs.now/jobs/iu-health/interventional-radiology-technologist-cardiac-cath-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, IN |  | Dec 15 |
 | Ventura MedStaff | [Travel Interventional Radiology Tech - Omaha, NE](https://carejobs.now/jobs/ventura-medstaff/travel-interventional-radiology-tech-omaha-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $3216/wk | Dec 15 |
+| Kaiser Permanente | [Interventional Radiology Technologist](https://carejobs.now/jobs/kaiser-permanente/interventional-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Halethorpe, MD | $45.6-$65.46/hr | Dec 14 |
 | Universal Health Services | [Interventional Radiological Tech (FT Varied)](https://carejobs.now/jobs/universal-health-services/interventional-radiological-tech-ft-varied?utm_source=github&utm_medium=imaging-lab-jobs-list) | Henderson, NV | $41.02-$54.35/hr | Dec 14 |
 | Universal Health Services | [Interventional Radiology Tech (Full Time Days) Cardiac Cath](https://carejobs.now/jobs/universal-health-services/interventional-radiology-tech-full-time-days-cardiac-cath?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV | $37.98-$50.32/hr | Dec 14 |
 | CommonSpirit Health | [Interventional Technologist I](https://carejobs.now/jobs/commonspirit-health/interventional-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $30.76-$48.05/hr | Dec 13 |

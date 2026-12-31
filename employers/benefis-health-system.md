@@ -14,7 +14,7 @@ description: "Open imaging and laboratory jobs at Benefis Health System, with th
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Ultrasound Technologist (Part Time)](https://carejobs.now/jobs/benefis-health-system/ultrasound-technologist-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Great Falls, MT | $37.19/hourly | Nov 13 |
-| [Clinical Lab Scientist/Clinical Lab Technician (Full Time)](https://carejobs.now/jobs/benefis-health-system/clinical-lab-scientist-clinical-lab-technician-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Montana |  | Mar 5 |
+| [Clinical Lab Scientist/Clinical Lab Technician (Full Time)](https://carejobs.now/jobs/benefis-health-system/clinical-lab-scientist-clinical-lab-technician-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Montana |  | Mar 5, 2026 |
 | [Limited License Radiologic Technologist, Radiology (Part Time)](https://carejobs.now/jobs/benefis-health-system/limited-license-radiologic-technologist-radiology-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Montana |  | Dec 16, 2025 |
 | [Clinical Lab Scientist or Medical Lab Technician (Full Time/Part Time/Registry)](https://carejobs.now/jobs/benefis-health-system/clinical-lab-scientist-or-medical-lab-technician-full-time-part-time-registry?utm_source=github&utm_medium=imaging-lab-jobs-list) | Montana |  | Oct 31, 2025 |
 | [Community Hospitals Radiologic/CT Technologist (Full Time/Part Time)](https://carejobs.now/jobs/benefis-health-system/community-hospitals-radiologic-ct-technologist-full-time-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Choteau, MT |  | Aug 4, 2025 |

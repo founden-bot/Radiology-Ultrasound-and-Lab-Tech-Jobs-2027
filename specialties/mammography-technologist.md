@@ -1,11 +1,11 @@
 ---
 title: "Mammo Tech Jobs (2027)"
-description: "137 open jobs whose title says mammo tech, with the place and the pay each posting states. Updated every day."
+description: "138 open jobs whose title says mammo tech, with the place and the pay each posting states. Updated every day."
 ---
 
 # Mammo Tech Jobs (2027)
 
-**137 open jobs on this list whose title names this work, in 46 states and Washington, DC. Updated Dec 30, 2026.**
+**138 open jobs on this list whose title names this work, in 46 states and Washington, DC. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -104,6 +104,7 @@ description: "137 open jobs whose title says mammo tech, with the place and the 
 | Avera Health | [Mammography Technologist](https://carejobs.now/jobs/avera-health/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sioux Falls, SD | $34.25 - $51.50/hour | Dec 15 |
 | DMC Primary Care | [Derry Imaging - Mammographer](https://carejobs.now/jobs/dmc-primary-care/derry-imaging-mammographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Raymond and Bedford, NH |  | Dec 15 |
 | Hartford HealthCare | [Registration Assistant - Mammography](https://carejobs.now/jobs/hartford-healthcare/registration-assistant-mammography?utm_source=github&utm_medium=imaging-lab-jobs-list) | Torrington, CT |  | Dec 15 |
+| Mercy Medical Center Baltimore | [Mammography Tech](https://carejobs.now/jobs/mercy-medical-center-baltimore/mammography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lutherville and Baltimore, MD | $35.26 - $63.47/Hr | Dec 15 |
 | UMass Memorial Health | [Mammographer, MRMC - 40 Hr Days](https://carejobs.now/jobs/umass-memorial-health/mammographer-mrmc-40-hr-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milford, MA | $32.06 - $57.70/hour | Dec 15 |
 | Trinity Health | [Mammography Tech](https://carejobs.now/jobs/trinity-health/mammography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nampa, ID |  | Dec 14 |
 | Unified Women's Healthcare | [Mammography Technologist Part-Time](https://carejobs.now/jobs/unified-womens-healthcare/mammography-technologist-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tucson, AZ |  | Dec 14 |

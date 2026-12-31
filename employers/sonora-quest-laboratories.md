@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at Sonora Quest Laboratories, wit
 
 # Sonora Quest Laboratories: imaging and laboratory jobs (2027)
 
-**15 open imaging and laboratory jobs at Sonora Quest Laboratories on this list. Updated Dec 30, 2026.** [Sonora Quest Laboratories on CareJobs.Now](https://carejobs.now/employers/sonora-quest-laboratories?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**14 open imaging and laboratory jobs at Sonora Quest Laboratories on this list. Updated Dec 30, 2026.** [Sonora Quest Laboratories on CareJobs.Now](https://carejobs.now/employers/sonora-quest-laboratories?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -14,7 +14,6 @@ description: "Open imaging and laboratory jobs at Sonora Quest Laboratories, wit
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Phlebotomy Tech I](https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomy-tech-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sterling, CO |  | Dec 15 |
-| [Medical Lab Technician/Medical Lab Scientist - Blood Bank DAYS](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-medical-lab-scientist-blood-bank-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ |  | Nov 12 |
 | [Phlebotomy Technician - NEW Cancer Clinic](https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomy-technician-new-cancer-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Scottsdale, AZ |  | Nov 3 |
 | [Apprentice Phlebotomy Technician](https://carejobs.now/jobs/sonora-quest-laboratories/apprentice-phlebotomy-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Casper, WY |  | Dec 28 |
 | [Mobile Phlebotomist - Southern AZ](https://carejobs.now/jobs/sonora-quest-laboratories/mobile-phlebotomist-southern-az?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tucson, AZ |  | Dec 28 |

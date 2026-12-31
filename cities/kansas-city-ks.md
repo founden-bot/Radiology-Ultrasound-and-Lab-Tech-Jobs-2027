@@ -1,11 +1,11 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Kansas City, KS (2027)"
-description: "13 open imaging and laboratory jobs in Kansas City, Kansas, with the pay each posting states. Updated every day."
+description: "14 open imaging and laboratory jobs in Kansas City, Kansas, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Kansas City, KS (2027)
 
-**13 open imaging and laboratory jobs in Kansas City, KS, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Kansas: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**14 open imaging and laboratory jobs in Kansas City, KS, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Kansas: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -13,10 +13,11 @@ description: "13 open imaging and laboratory jobs in Kansas City, Kansas, with t
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| The University of Kansas Health System | [MRI Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 22 |
+| The University of Kansas Health System | [Cardiac or Cardiovascular Sonographer](https://carejobs.now/jobs/the-university-of-kansas-health-system/cardiac-or-cardiovascular-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 19 |
 | The University of Kansas Health System | [Medical Lab Scientist - Microbiology](https://carejobs.now/jobs/the-university-of-kansas-health-system/medical-lab-scientist-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
 | The University of Kansas Health System | [Diagnostic Medical Sonographer](https://carejobs.now/jobs/the-university-of-kansas-health-system/diagnostic-medical-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | The University of Kansas Health System | [Radiology Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
-| The University of Kansas Health System | [MRI Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 22 |
 | Prime Healthcare | [CT Technologist](https://carejobs.now/jobs/prime-healthcare/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 17 |
 | Prime Healthcare | [Phlebotomy Technician](https://carejobs.now/jobs/prime-healthcare/phlebotomy-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 17 |
 | Ventura MedStaff | [Travel MRI Tech - Kansas City, KS](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-kansas-city-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2595/wk | Dec 15 |

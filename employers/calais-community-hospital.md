@@ -14,7 +14,7 @@ description: "Open imaging and laboratory jobs at Calais Community Hospital, wit
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Phlebotomist](https://carejobs.now/jobs/calais-community-hospital/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Calais, ME |  | Aug 17 |
-| [Radiology Technologist](https://carejobs.now/jobs/calais-community-hospital/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Calais, ME |  | Mar 5 |
+| [Radiology Technologist](https://carejobs.now/jobs/calais-community-hospital/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Calais, ME |  | Mar 5, 2026 |
 | [XRay/ CT Tech](https://carejobs.now/jobs/calais-community-hospital/xray-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Calais, ME |  | Apr 11, 2025 |
 | [Cardiac Sonographer/Echocaridaogram (DECH/CCH)](https://carejobs.now/jobs/calais-community-hospital/cardiac-sonographer-echocaridaogram-dech-cch?utm_source=github&utm_medium=imaging-lab-jobs-list) | Calais, ME |  | Jun 10, 2024 |
 | [Sonographer](https://carejobs.now/jobs/calais-community-hospital/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Calais, ME |  | May 31, 2024 |

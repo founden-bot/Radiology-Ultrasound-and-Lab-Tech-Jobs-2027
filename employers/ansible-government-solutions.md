@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at Ansible Government Solutions, 
 
 # Ansible Government Solutions: imaging and laboratory jobs (2027)
 
-**18 open imaging and laboratory jobs at Ansible Government Solutions on this list. Updated Dec 30, 2026.** [Ansible Government Solutions on CareJobs.Now](https://carejobs.now/employers/ansible-government-solutions?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**19 open imaging and laboratory jobs at Ansible Government Solutions on this list. Updated Dec 30, 2026.** [Ansible Government Solutions on CareJobs.Now](https://carejobs.now/employers/ansible-government-solutions?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -21,6 +21,7 @@ description: "Open imaging and laboratory jobs at Ansible Government Solutions, 
 | [MRI Technologist (MR)](https://carejobs.now/jobs/ansible-government-solutions/mri-technologist-mr?utm_source=github&utm_medium=imaging-lab-jobs-list) | Toms River Township, NJ |  | Oct 29 |
 | [Medical Laboratory Technician](https://carejobs.now/jobs/ansible-government-solutions/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Diego, Loma Linda and 1 more, CA | $28.06-$48.10/hr | Oct 29 |
 | [Medical Laboratory Technician (MLT)](https://carejobs.now/jobs/ansible-government-solutions/medical-laboratory-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ |  | Oct 29 |
+| [Ultrasound Technologist (Sonographer, Ultrasonographer)](https://carejobs.now/jobs/ansible-government-solutions/ultrasound-technologist-sonographer-ultrasonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD |  | Oct 29 |
 | [Certified Phlebotomy Technician (CPT)](https://carejobs.now/jobs/ansible-government-solutions/certified-phlebotomy-technician-cpt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Prescott and Show Low, AZ |  | Oct 26 |
 | [Medical Technologist (MT)](https://carejobs.now/jobs/ansible-government-solutions/medical-technologist-mt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix and Prescott, AZ |  | Oct 26 |
 | [MRI Technologist (MRI Tech)](https://carejobs.now/jobs/ansible-government-solutions/mri-technologist-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Las Vegas, NV |  | Oct 12 |

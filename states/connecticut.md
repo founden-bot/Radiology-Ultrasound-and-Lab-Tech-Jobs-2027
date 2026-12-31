@@ -21,7 +21,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (224), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Certified Medical Assistant Prohealth Family Practice Danbury CT](https://carejobs.now/jobs/unitedhealth-group/certified-medical-assistant-prohealth-family-practice-danbury-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Danbury, CT | $16 - $29 per hour | Dec 21 |
 | Advantis Medical | [Travel CT Tech - Farmington, CT](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-farmington-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Farmington, CT | $2,797-$3,499/wk | Dec 29 |
 | Stamford Health | [CT Tech](https://carejobs.now/jobs/stamford-health/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Stamford, CT |  | Dec 29 |
 | Hartford HealthCare | [Specialty Interventional Technologist (AART) ($20,000 Signing Bonus) / Cardiac Laboratory](https://carejobs.now/jobs/hartford-healthcare/specialty-interventional-technologist-aart-20-000-signing-bonus-cardiac-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bridgeport, CT |  | Dec 29 |
@@ -41,6 +40,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (224), [MRI techn
 | GoHealth Urgent Care | [Radiologic Technologist - Sign On Bonus $7,500](https://carejobs.now/jobs/gohealth-urgent-care/radiologic-technologist-sign-on-bonus-7-500?utm_source=github&utm_medium=imaging-lab-jobs-list) | Willimantic, Wethersfield and 7 more, CT | $35-$45.50/hr | Dec 22 |
 | Trinity Health | [Interventional Radiology Technologist Per Diem](https://carejobs.now/jobs/trinity-health/interventional-radiology-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hartford, CT |  | Dec 22 |
 | Trinity Health | [Radiologic Technologist Per Diem](https://carejobs.now/jobs/trinity-health/radiologic-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hartford, CT |  | Dec 22 |
+| UnitedHealth Group | [Certified Medical Assistant Prohealth Family Practice Danbury CT](https://carejobs.now/jobs/unitedhealth-group/certified-medical-assistant-prohealth-family-practice-danbury-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Danbury, CT | $16 - $29 per hour | Dec 21 |
 | UnitedHealth Group | [Certified Medical Assistant ProHealth Pediatrics Mansfield CT](https://carejobs.now/jobs/unitedhealth-group/certified-medical-assistant-prohealth-pediatrics-mansfield-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mansfield Center, CT | $16.00 to $29.00 per hour | Dec 18 |
 | UnitedHealth Group | [Medical Assistant ProHealth Family Practice Manchester CT](https://carejobs.now/jobs/unitedhealth-group/medical-assistant-prohealth-family-practice-manchester-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Manchester, CT | $16.00 to $25.00 per hour | Dec 18 |
 | Hartford HealthCare | [Mammographer - Women's Center for Wellness](https://carejobs.now/jobs/hartford-healthcare/mammographer-women-s-center-for-wellness?utm_source=github&utm_medium=imaging-lab-jobs-list) | South Windsor, CT |  | Dec 17 |

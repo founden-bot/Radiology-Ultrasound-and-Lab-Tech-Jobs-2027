@@ -1900,7 +1900,8 @@
    "where": "Tucson, AZ",
    "states": [
     "AZ",
-    "KS"
+    "KS",
+    "MD"
    ],
    "specialty": "Mammo tech",
    "posted_on": "2026-12-14",
@@ -3608,21 +3609,6 @@
    "url": "https://carejobs.now/jobs/kaiser-permanente/radiologic-technologist-ct-mri?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
-   "title": "Certified Medical Assistant Prohealth Family Practice Danbury CT",
-   "employer": "UnitedHealth Group",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Danbury, CT",
-   "states": [
-    "CT"
-   ],
-   "pay": "$16 - $29 per hour",
-   "specialty": "CT tech",
-   "posted_on": "2026-12-21",
-   "url": "https://carejobs.now/jobs/unitedhealth-group/certified-medical-assistant-prohealth-family-practice-danbury-ct?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
    "title": "Travel CT Tech - Farmington, CT",
    "employer": "Advantis Medical",
    "kinds": [
@@ -3823,6 +3809,7 @@
    "states": [
     "CT",
     "NY",
+    "PA",
     "VA"
    ],
    "pay": "$26–$52/hr",
@@ -3882,6 +3869,21 @@
    ],
    "posted_on": "2026-12-22",
    "url": "https://carejobs.now/jobs/trinity-health/radiologic-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Certified Medical Assistant Prohealth Family Practice Danbury CT",
+   "employer": "UnitedHealth Group",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Danbury, CT",
+   "states": [
+    "CT"
+   ],
+   "pay": "$16 - $29 per hour",
+   "specialty": "CT tech",
+   "posted_on": "2026-12-21",
+   "url": "https://carejobs.now/jobs/unitedhealth-group/certified-medical-assistant-prohealth-family-practice-danbury-ct?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Certified Medical Assistant ProHealth Pediatrics Mansfield CT",
@@ -4471,7 +4473,8 @@
     "MD",
     "MI",
     "MO",
-    "OH"
+    "OH",
+    "PA"
    ],
    "posted_on": "2026-12-23",
    "url": "https://carejobs.now/jobs/all-stat-portable/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
@@ -9827,78 +9830,6 @@
    "url": "https://carejobs.now/jobs/calais-community-hospital/xray-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
-   "title": "CT Technologist - Certified",
-   "employer": "Luminis Health",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Annapolis and Lanham, MD",
-   "states": [
-    "MD"
-   ],
-   "pay": "$45.32 - $60/hour",
-   "specialty": "CT tech",
-   "posted_on": "2026-12-13",
-   "url": "https://carejobs.now/jobs/luminis-health/ct-technologist-certified?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Radiologic Technologist I",
-   "employer": "Luminis Health",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Odenton, Annapolis and 3 more, MD",
-   "states": [
-    "MD"
-   ],
-   "pay": "$34.51 - $42/hour",
-   "posted_on": "2026-11-20",
-   "url": "https://carejobs.now/jobs/luminis-health/radiologic-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Radiologic Technologist - Float Pool",
-   "employer": "Luminis Health",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Annapolis, MD",
-   "states": [
-    "MD"
-   ],
-   "pay": "$30 - $38/hour",
-   "posted_on": "2026-08-21",
-   "url": "https://carejobs.now/jobs/luminis-health/radiologic-technologist-float-pool?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "CT Technologist I - Outpatient PRN",
-   "employer": "Luminis Health",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Odenton, Annapolis and 2 more, MD",
-   "states": [
-    "MD"
-   ],
-   "pay": "$42 - $60/hour",
-   "specialty": "CT tech",
-   "posted_on": "2026-03-29",
-   "url": "https://carejobs.now/jobs/luminis-health/ct-technologist-i-outpatient-prn?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Radiologic Technologist II",
-   "employer": "Luminis Health",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Lanham, MD",
-   "states": [
-    "MD"
-   ],
-   "pay": "$38 - $46/hour",
-   "posted_on": "2025-06-16",
-   "url": "https://carejobs.now/jobs/luminis-health/radiologic-technologist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
    "title": "Travel Mammographer - Aberdeen, MD",
    "employer": "Cross Country Healthcare",
    "kinds": [
@@ -10300,6 +10231,63 @@
    "specialty": "CT tech",
    "posted_on": "2026-12-16",
    "url": "https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Mammography Tech",
+   "employer": "Mercy Medical Center Baltimore",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Lutherville and Baltimore, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": "$35.26 - $63.47/Hr",
+   "specialty": "Mammo tech",
+   "posted_on": "2026-12-15",
+   "url": "https://carejobs.now/jobs/mercy-medical-center-baltimore/mammography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Radiologic Technologist",
+   "employer": "StrideCare",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Abingdon, MD",
+   "states": [
+    "MD",
+    "SC"
+   ],
+   "posted_on": "2026-12-14",
+   "url": "https://carejobs.now/jobs/stridecare/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Radiologic Technologist - Lutherville, MD",
+   "employer": "Johns Hopkins Medicine",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Lutherville, MD",
+   "states": [
+    "MD"
+   ],
+   "posted_on": "2026-12-14",
+   "url": "https://carejobs.now/jobs/johns-hopkins-medicine/radiologic-technologist-lutherville-md?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Interventional Radiology Technologist",
+   "employer": "Kaiser Permanente",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Halethorpe, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": "$45.6-$65.46/hr",
+   "specialty": "IR tech",
+   "posted_on": "2026-12-14",
+   "url": "https://carejobs.now/jobs/kaiser-permanente/interventional-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Travel Xray Technologist - Hyannis, MA",
@@ -18558,34 +18546,6 @@
    "url": "https://carejobs.now/jobs/geisinger/ct-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
-   "title": "CT Technologist - Part Time Days",
-   "employer": "Geisinger",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Wilkes-Barre, PA",
-   "states": [
-    "PA"
-   ],
-   "specialty": "CT tech",
-   "posted_on": "2026-12-17",
-   "url": "https://carejobs.now/jobs/geisinger/ct-technologist-part-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "CT Technologist - GLH - Per Diem - Rotation",
-   "employer": "Geisinger",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Lewistown, PA",
-   "states": [
-    "PA"
-   ],
-   "specialty": "CT tech",
-   "posted_on": "2024-10-04",
-   "url": "https://carejobs.now/jobs/geisinger/ct-technologist-glh-per-diem-rotation?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
    "title": "CT Technologist - Nights",
    "employer": "Geisinger",
    "kinds": [
@@ -18598,20 +18558,6 @@
    "specialty": "CT tech",
    "posted_on": "2026-12-16",
    "url": "https://carejobs.now/jobs/geisinger/ct-technologist-nights?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "CT Technologist -Per Diem - Rotation",
-   "employer": "Geisinger",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Wilkes-Barre, PA",
-   "states": [
-    "PA"
-   ],
-   "specialty": "CT tech",
-   "posted_on": "2026-01-28",
-   "url": "https://carejobs.now/jobs/geisinger/ct-technologist-per-diem-rotation?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "CT Technologist - Weekender Evenings",
@@ -19048,6 +18994,20 @@
    "specialty": "CT tech",
    "posted_on": "2026-12-23",
    "url": "https://carejobs.now/jobs/advantis-medical/travel-ct-tech-uniontown-pa?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "INTERVENTIONAL RAD TECH I, Full-Time Days, M-F (8a-4:30p) Chestnut Hill",
+   "employer": "Temple Health",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Philadelphia, PA",
+   "states": [
+    "PA"
+   ],
+   "specialty": "IR tech",
+   "posted_on": "2026-12-23",
+   "url": "https://carejobs.now/jobs/temple-health/interventional-rad-tech-i-full-time-days-m-f-8a-4-30p-chestnut-hill?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Mammography Technologist - Up to $20,000 Sign On Bonus - Providence, RI",
@@ -19764,19 +19724,6 @@
    "specialty": "CT tech",
    "posted_on": "2026-12-16",
    "url": "https://carejobs.now/jobs/anmed/ct-technologist-iii?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Radiologic Technologist",
-   "employer": "StrideCare",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Columbia, SC",
-   "states": [
-    "SC"
-   ],
-   "posted_on": "2026-12-14",
-   "url": "https://carejobs.now/jobs/stridecare/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Radiology Technologist",
@@ -28566,6 +28513,20 @@
    "url": "https://carejobs.now/jobs/broadlawns-medical-center/mri-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
+   "title": "MRI Technologist",
+   "employer": "The University of Kansas Health System",
+   "kinds": [
+    "mri-technologist"
+   ],
+   "where": "Kansas City, Westwood and 3 more, KS",
+   "states": [
+    "KS",
+    "MO"
+   ],
+   "posted_on": "2026-12-22",
+   "url": "https://carejobs.now/jobs/the-university-of-kansas-health-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
    "title": "Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Ottawa, KS",
    "employer": "TRS Healthcare",
    "kinds": [
@@ -28591,20 +28552,6 @@
    ],
    "posted_on": "2026-12-28",
    "url": "https://carejobs.now/jobs/nutex-health/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "MRI Technologist",
-   "employer": "The University of Kansas Health System",
-   "kinds": [
-    "mri-technologist"
-   ],
-   "where": "Kansas City, Westwood and 3 more, KS",
-   "states": [
-    "KS",
-    "MO"
-   ],
-   "posted_on": "2026-12-22",
-   "url": "https://carejobs.now/jobs/the-university-of-kansas-health-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Travel MRI Tech - Liberal, KS",
@@ -29601,34 +29548,6 @@
    "url": "https://carejobs.now/jobs/down-east-community-hospital/radiologic-technologist-mri-prn?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
-   "title": "MRI Technologist I - Outpatient",
-   "employer": "Luminis Health",
-   "kinds": [
-    "mri-technologist"
-   ],
-   "where": "Odenton, Annapolis and 2 more, MD",
-   "states": [
-    "MD"
-   ],
-   "pay": "$43.05 - $50/hour",
-   "posted_on": "2025-10-24",
-   "url": "https://carejobs.now/jobs/luminis-health/mri-technologist-i-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "MRI Technologist I - Inpatient",
-   "employer": "Luminis Health",
-   "kinds": [
-    "mri-technologist"
-   ],
-   "where": "Lanham, MD",
-   "states": [
-    "MD"
-   ],
-   "pay": "$43.05 - $50/hour",
-   "posted_on": "2025-06-16",
-   "url": "https://carejobs.now/jobs/luminis-health/mri-technologist-i-inpatient?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
    "title": "MRI Technologist",
    "employer": "UPMC",
    "kinds": [
@@ -29902,6 +29821,34 @@
    "pay": "$33.81-$46.39/hr",
    "posted_on": "2026-07-22",
    "url": "https://carejobs.now/jobs/upmc/casual-mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "MRI Technologist I - Outpatient",
+   "employer": "Luminis Health",
+   "kinds": [
+    "mri-technologist"
+   ],
+   "where": "Odenton, Annapolis and 2 more, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": "$43.05 - $50/hour",
+   "posted_on": "2025-10-24",
+   "url": "https://carejobs.now/jobs/luminis-health/mri-technologist-i-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "MRI Technologist I - Inpatient",
+   "employer": "Luminis Health",
+   "kinds": [
+    "mri-technologist"
+   ],
+   "where": "Lanham, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": "$43.05 - $50/hour",
+   "posted_on": "2025-06-16",
+   "url": "https://carejobs.now/jobs/luminis-health/mri-technologist-i-inpatient?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Travel MRI Tech - Boston, MA",
@@ -45759,6 +45706,20 @@
    "url": "https://carejobs.now/jobs/jackson-county-regional-health-center/prn-ultrasonographer?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
+   "title": "Cardiac or Cardiovascular Sonographer",
+   "employer": "The University of Kansas Health System",
+   "kinds": [
+    "sonographer"
+   ],
+   "where": "Kansas City, KS",
+   "states": [
+    "KS"
+   ],
+   "specialty": "Echo tech",
+   "posted_on": "2026-10-19",
+   "url": "https://carejobs.now/jobs/the-university-of-kansas-health-system/cardiac-or-cardiovascular-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
    "title": "Diagnostic Medical Sonographer",
    "employer": "The University of Kansas Health System",
    "kinds": [
@@ -47405,34 +47366,6 @@
    "url": "https://carejobs.now/jobs/calais-community-hospital/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
-   "title": "Registered Ultrasound Technologist",
-   "employer": "Luminis Health",
-   "kinds": [
-    "sonographer"
-   ],
-   "where": "Annapolis, Gambrills and 2 more, MD",
-   "states": [
-    "MD"
-   ],
-   "pay": "$41.20 - $50/hour",
-   "posted_on": "2026-09-21",
-   "url": "https://carejobs.now/jobs/luminis-health/registered-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Ultrasound Technologist - Registered - AAD",
-   "employer": "Luminis Health",
-   "kinds": [
-    "sonographer"
-   ],
-   "where": "Odenton, Annapolis and 3 more, MD",
-   "states": [
-    "MD"
-   ],
-   "pay": "$41.20 - $50/hour",
-   "posted_on": "2026-08-31",
-   "url": "https://carejobs.now/jobs/luminis-health/ultrasound-technologist-registered-aad?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
    "title": "Travel Ultrasound Tech - Towson, MD",
    "employer": "Advantis Medical",
    "kinds": [
@@ -47886,6 +47819,34 @@
    "specialty": "Echo tech",
    "posted_on": "2026-11-06",
    "url": "https://carejobs.now/jobs/johns-hopkins-medicine/cardiac-sonographer-pediatric-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Ultrasound Technologist (Sonographer, Ultrasonographer)",
+   "employer": "Ansible Government Solutions",
+   "kinds": [
+    "sonographer"
+   ],
+   "where": "Baltimore, MD",
+   "states": [
+    "MD"
+   ],
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/ansible-government-solutions/ultrasound-technologist-sonographer-ultrasonographer?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Echocardiography Tech",
+   "employer": "Ascension",
+   "kinds": [
+    "sonographer"
+   ],
+   "where": "Baltimore, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": "$45.83-$63.88/hr",
+   "specialty": "Echo tech",
+   "posted_on": "2026-10-15",
+   "url": "https://carejobs.now/jobs/ascension/echocardiography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Registered Diagnostic Medical Sonographer I",
@@ -60586,19 +60547,6 @@
    ],
    "posted_on": "2026-07-29",
    "url": "https://carejobs.now/jobs/alaska-native-tribal-health-consortium/medical-laboratory-scientist-iii-doe-7-500-00-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Medical Lab Technician/Medical Lab Scientist - Blood Bank DAYS",
-   "employer": "Sonora Quest Laboratories",
-   "kinds": [
-    "medical-laboratory-scientist"
-   ],
-   "where": "Phoenix, AZ",
-   "states": [
-    "AZ"
-   ],
-   "posted_on": "2026-11-12",
-   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-medical-lab-scientist-blood-bank-days?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Medical Technologist",

@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Phoenix](../cities/phoenix-az.md) (46), [Tucson](../cities/tucson-az.md) (26), [Bullhead City](../cities/bullhead-city-az.md) (16), [Gilbert](../cities/gilbert-az.md) (13), [Lake Havasu City](../cities/lake-havasu-city-az.md) (11), [Mesa](../cities/mesa-az.md) (11), [Scottsdale](../cities/scottsdale-az.md) (10), [Flagstaff](../cities/flagstaff-az.md) (8), [Kingman](../cities/kingman-az.md) (8), [Prescott](../cities/prescott-az.md) (8), [Tempe](../cities/tempe-az.md) (8), [Chandler](../cities/chandler-az.md) (7), [Glendale](../cities/glendale-az.md) (6), [Goodyear](../cities/goodyear-az.md) (5)
+By city: [Phoenix](../cities/phoenix-az.md) (45), [Tucson](../cities/tucson-az.md) (26), [Bullhead City](../cities/bullhead-city-az.md) (16), [Gilbert](../cities/gilbert-az.md) (13), [Lake Havasu City](../cities/lake-havasu-city-az.md) (11), [Mesa](../cities/mesa-az.md) (11), [Scottsdale](../cities/scottsdale-az.md) (10), [Flagstaff](../cities/flagstaff-az.md) (8), [Kingman](../cities/kingman-az.md) (8), [Prescott](../cities/prescott-az.md) (8), [Tempe](../cities/tempe-az.md) (8), [Chandler](../cities/chandler-az.md) (7), [Glendale](../cities/glendale-az.md) (6), [Goodyear](../cities/goodyear-az.md) (5)
 
 Jump to: [Radiologic technologists](#radiologic-technologists) (229), [MRI technologists](#mri-technologists) (25), [Sonographers](#sonographers) (54), [Medical laboratory scientists](#medical-laboratory-scientists) (44), [Medical laboratory technicians](#medical-laboratory-technicians) (30), [Phlebotomists](#phlebotomists) (64)
 
@@ -143,11 +143,10 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (229), [MRI techn
 
 ## Medical laboratory scientists
 
-**44 open in Arizona. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $31.08 and $34.75, with $31.08 in the middle. The 33 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**44 open in Arizona. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $31.08 and $34.75, with $31.08 in the middle. The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sonora Quest Laboratories | [Medical Lab Technician/Medical Lab Scientist - Blood Bank DAYS](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-medical-lab-scientist-blood-bank-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ |  | Nov 12 |
 | LifePoint Health | [Medical Technologist](https://carejobs.now/jobs/lifepoint-health/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lake Havasu City, AZ |  | Dec 29 |
 | Labcorp | [Medical Technologist - Mircobiology - Phoenix, AZ](https://carejobs.now/jobs/labcorp/medical-technologist-mircobiology-phoenix-az?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ |  | Dec 23 |
 | Onvida Health | [Medical Lab Scientist Point of Care - Yuma, AZ](https://carejobs.now/jobs/onvida-health/medical-lab-scientist-point-of-care-yuma-az?utm_source=github&utm_medium=imaging-lab-jobs-list) | Yuma, AZ |  | Dec 22 |

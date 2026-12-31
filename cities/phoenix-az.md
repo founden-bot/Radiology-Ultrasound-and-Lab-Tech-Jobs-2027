@@ -1,11 +1,11 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Phoenix, AZ (2027)"
-description: "46 open imaging and laboratory jobs in Phoenix, Arizona, with the pay each posting states. Updated every day."
+description: "45 open imaging and laboratory jobs in Phoenix, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Phoenix, AZ (2027)
 
-**46 open imaging and laboratory jobs in Phoenix, AZ, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Arizona: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**45 open imaging and laboratory jobs in Phoenix, AZ, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Arizona: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -13,7 +13,6 @@ description: "46 open imaging and laboratory jobs in Phoenix, Arizona, with the 
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Sonora Quest Laboratories | [Medical Lab Technician/Medical Lab Scientist - Blood Bank DAYS](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-medical-lab-scientist-blood-bank-days?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 12 |
 | HonorHealth | [MRI Tech](https://carejobs.now/jobs/honorhealth/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | SimonMed Imaging | [X-Ray Technologist](https://carejobs.now/jobs/simonmed-imaging/x-ray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | Cross Country Healthcare | [Travel Xray Technologist - Phoenix, AZ](https://carejobs.now/jobs/cross-country-healthcare/travel-xray-technologist-phoenix-az?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,698-$2,675/wk | Dec 28 |

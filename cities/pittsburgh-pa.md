@@ -1,11 +1,11 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Pittsburgh, PA (2027)"
-description: "28 open imaging and laboratory jobs in Pittsburgh, Pennsylvania, with the pay each posting states. Updated every day."
+description: "29 open imaging and laboratory jobs in Pittsburgh, Pennsylvania, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Pittsburgh, PA (2027)
 
-**28 open imaging and laboratory jobs in Pittsburgh, PA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Pennsylvania: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**29 open imaging and laboratory jobs in Pittsburgh, PA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Pennsylvania: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -27,6 +27,7 @@ description: "28 open imaging and laboratory jobs in Pittsburgh, Pennsylvania, w
 | Allegheny Health Network | [CT Technologist Senior - SEIU - E / AGH - Pittsburgh, PA](https://carejobs.now/jobs/allegheny-health-network/ct-technologist-senior-seiu-e-agh-pittsburgh-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 24 |
 | UPMC | [MRI Technologist](https://carejobs.now/jobs/upmc/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $33.81-$50.68/hr | Dec 24 |
 | UPMC | [X-Ray Technologist - Night Program](https://carejobs.now/jobs/upmc/x-ray-technologist-night-program?utm_source=github&utm_medium=imaging-lab-jobs-list) | $28.69-$42.89/hr | Dec 24 |
+| GoHealth Urgent Care | [Radiologic Technologist- Flex](https://carejobs.now/jobs/gohealth-urgent-care/radiologic-technologist-flex?utm_source=github&utm_medium=imaging-lab-jobs-list) | $26-$52/hr | Dec 23 |
 | UPMC | [Lead Medical Laboratory Scientist](https://carejobs.now/jobs/upmc/lead-medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $31.52-$49.66/hr | Dec 23 |
 | UPMC | [Medical Laboratory Scientist/ Medical Lab Technician (Hematology/Oncology) - Day Shift](https://carejobs.now/jobs/upmc/medical-laboratory-scientist-medical-lab-technician-hematology-oncology-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | $28.61-$37.68/hr | Dec 22 |
 | Allegheny Health Network | [Vascular Lab Technologist - SEIU - E - Pittsburgh, PA](https://carejobs.now/jobs/allegheny-health-network/vascular-lab-technologist-seiu-e-pittsburgh-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 21 |

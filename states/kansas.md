@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Wichita](../cities/wichita-ks.md) (35), [Topeka](../cities/topeka-ks.md) (21), [Overland Park](../cities/overland-park-ks.md) (18), [Kansas City](../cities/kansas-city-ks.md) (13), [Lenexa](../cities/lenexa-ks.md) (6), [McPherson](../cities/mcpherson-ks.md) (6), [Ottawa](../cities/ottawa-ks.md) (6), [Shawnee Mission](../cities/shawnee-mission-ks.md) (6), [Great Bend](../cities/great-bend-ks.md) (5), [Olathe](../cities/olathe-ks.md) (5)
+By city: [Wichita](../cities/wichita-ks.md) (35), [Topeka](../cities/topeka-ks.md) (21), [Overland Park](../cities/overland-park-ks.md) (18), [Kansas City](../cities/kansas-city-ks.md) (14), [Lenexa](../cities/lenexa-ks.md) (6), [McPherson](../cities/mcpherson-ks.md) (6), [Ottawa](../cities/ottawa-ks.md) (6), [Shawnee Mission](../cities/shawnee-mission-ks.md) (6), [Great Bend](../cities/great-bend-ks.md) (5), [Olathe](../cities/olathe-ks.md) (5)
 
 Jump to: [Radiologic technologists](#radiologic-technologists) (138), [MRI technologists](#mri-technologists) (33), [Sonographers](#sonographers) (46), [Medical laboratory scientists](#medical-laboratory-scientists) (36), [Medical laboratory technicians](#medical-laboratory-technicians) (10), [Phlebotomists](#phlebotomists) (42)
 
@@ -68,11 +68,11 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (138), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| The University of Kansas Health System | [MRI Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, Westwood and 3 more, KS |  | Dec 22 |
 | Ascension | [MRI Tech](https://carejobs.now/jobs/ascension/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wichita and Manhattan, KS | $33.45-$56.45/hr | Dec 30 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Ottawa, KS](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-ottawa-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ottawa, KS | $2300.7/wk | Dec 29 |
 | Nutex Health | [MRI Tech](https://carejobs.now/jobs/nutex-health/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Topeka, KS |  | Dec 28 |
 | AdventHealth | [MRI Technologist](https://carejobs.now/jobs/adventhealth/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ottawa, KS | $29.33-$64.12/hr | Dec 24 |
-| The University of Kansas Health System | [MRI Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, Westwood and 3 more, KS |  | Dec 22 |
 | Advantis Medical | [Travel MRI Tech - Liberal, KS](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-liberal-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Liberal, KS | $2832/wk | Dec 16 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Liberal, KS](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-liberal-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Liberal, KS | $2941.14/wk | Dec 16 |
 | Ventura MedStaff | [Travel MRI Tech - Liberal, KS](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-liberal-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Liberal, KS | $2887/wk | Dec 16 |
@@ -94,10 +94,11 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (138), [MRI techn
 
 ## Sonographers
 
-**46 open in Kansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $43.88 and $49.28, with $46.14 in the middle. The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**46 open in Kansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $43.88 and $49.28, with $46.14 in the middle. The 33 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| The University of Kansas Health System | [Cardiac or Cardiovascular Sonographer](https://carejobs.now/jobs/the-university-of-kansas-health-system/cardiac-or-cardiovascular-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, KS |  | Oct 19 |
 | Ascension | [Sonography Tech](https://carejobs.now/jobs/ascension/sonography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Derby and Wichita, KS | $39.58-$62.71/hr | Dec 29 |
 | The University of Kansas Health System | [Diagnostic Medical Sonographer](https://carejobs.now/jobs/the-university-of-kansas-health-system/diagnostic-medical-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, KS |  | Dec 29 |
 | Ventura MedStaff | [Travel Ultrasound - Olathe, KS](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-olathe-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olathe, KS | $2,953-$3,093/wk | Dec 29 |
@@ -129,7 +130,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (138), [MRI techn
 | LMH Health | [Ultrasound Technologist - PRN](https://carejobs.now/jobs/lmh-health/ultrasound-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawrence, KS |  | Jul 2 |
 | HaysMed | [Radiologic & Ultrasound Technologist](https://carejobs.now/jobs/haysmed/radiologic-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Quinter, KS |  | Jun 25 |
 | Hutchinson Regional Healthcare System | [Ultrasound Technologist III - PRN](https://carejobs.now/jobs/hutchinson-regional-healthcare-system/ultrasound-technologist-iii-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hutchinson, KS |  | May 11 |
-| Gove County Medical Center | [Radiologic & Ultrasound Technologist - FT](https://carejobs.now/jobs/gove-county-medical-center/radiologic-ultrasound-technologist-ft?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas |  | Mar 5 |
+| Gove County Medical Center | [Radiologic & Ultrasound Technologist - FT](https://carejobs.now/jobs/gove-county-medical-center/radiologic-ultrasound-technologist-ft?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas |  | Mar 5, 2026 |
 
 ## Medical laboratory scientists
 

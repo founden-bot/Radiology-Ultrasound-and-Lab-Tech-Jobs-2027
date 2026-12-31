@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Philadelphia](../cities/philadelphia-pa.md) (35), [Pittsburgh](../cities/pittsburgh-pa.md) (28), [Allentown](../cities/allentown-pa.md) (14), [Wilkes-Barre](../cities/wilkes-barre-pa.md) (13), [Bethlehem](../cities/bethlehem-pa.md) (10), [York](../cities/york-pa.md) (9), [Erie](../cities/erie-pa.md) (8), [Danville](../cities/danville-pa.md) (7), [Scranton](../cities/scranton-pa.md) (7), [Easton](../cities/easton-pa.md) (6), [Johnstown](../cities/johnstown-pa.md) (6), [Hazleton](../cities/hazleton-pa.md) (5)
+By city: [Philadelphia](../cities/philadelphia-pa.md) (36), [Pittsburgh](../cities/pittsburgh-pa.md) (29), [Allentown](../cities/allentown-pa.md) (14), [Wilkes-Barre](../cities/wilkes-barre-pa.md) (11), [Bethlehem](../cities/bethlehem-pa.md) (10), [York](../cities/york-pa.md) (9), [Erie](../cities/erie-pa.md) (8), [Danville](../cities/danville-pa.md) (7), [Scranton](../cities/scranton-pa.md) (7), [Easton](../cities/easton-pa.md) (6), [Johnstown](../cities/johnstown-pa.md) (6), [Hazleton](../cities/hazleton-pa.md) (5)
 
 Jump to: [Radiologic technologists](#radiologic-technologists) (521), [MRI technologists](#mri-technologists) (147), [Sonographers](#sonographers) (136), [Medical laboratory scientists](#medical-laboratory-scientists) (139), [Medical laboratory technicians](#medical-laboratory-technicians) (49), [Phlebotomists](#phlebotomists) (137)
 
@@ -22,10 +22,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (521), [MRI techn
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Geisinger | [CT Technologist Per Diem](https://carejobs.now/jobs/geisinger/ct-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lewistown, Tunkhannock and 1 more, PA |  | Dec 16 |
-| Geisinger | [CT Technologist - Part Time Days](https://carejobs.now/jobs/geisinger/ct-technologist-part-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Dec 17 |
-| Geisinger | [CT Technologist - GLH - Per Diem - Rotation](https://carejobs.now/jobs/geisinger/ct-technologist-glh-per-diem-rotation?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lewistown, PA |  | Oct 4, 2024 |
 | Geisinger | [CT Technologist - Nights](https://carejobs.now/jobs/geisinger/ct-technologist-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre and Scranton, PA |  | Dec 16 |
-| Geisinger | [CT Technologist -Per Diem - Rotation](https://carejobs.now/jobs/geisinger/ct-technologist-per-diem-rotation?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Jan 28, 2026 |
 | Geisinger | [CT Technologist - Weekender Evenings](https://carejobs.now/jobs/geisinger/ct-technologist-weekender-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Dec 17 |
 | ARMStaffing | [Travel Radiology Interventional Radiology (IR Tech) - Pittsburgh, PA - $3320 Est. Wkly - Pittsburgh, PA](https://carejobs.now/jobs/armstaffing/travel-radiology-interventional-radiology-ir-tech-pittsburgh-pa-3320-est-wkly-pittsburgh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pittsburgh, PA | $3320/wk | Dec 30 |
 | ARMStaffing | [Travel Radiology X-Ray - Wilkes Barre, PA - $2499 Est. Wkly - Wilkes Barre, PA](https://carejobs.now/jobs/armstaffing/travel-radiology-x-ray-wilkes-barre-pa-2499-est-wkly-wilkes-barre-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA | $2499/wk | Dec 30 |
@@ -61,6 +58,9 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (521), [MRI techn
 | Allegheny Health Network | [Radiology Technologist / Jefferson Hospital - Jefferson Hills, PA](https://carejobs.now/jobs/allegheny-health-network/radiology-technologist-jefferson-hospital-jefferson-hills-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jefferson Hills, PA |  | Dec 23 |
 | Allegheny Health Network | [Radiology Tech - Part Time / SVH - Erie, PA](https://carejobs.now/jobs/allegheny-health-network/radiology-tech-part-time-svh-erie-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Erie, PA |  | Dec 23 |
 | Advantis Medical | [Travel CT Tech - Uniontown, PA](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-uniontown-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Uniontown, PA | $2,622-$2,889/wk | Dec 23 |
+| Temple Health | [INTERVENTIONAL RAD TECH I, Full-Time Days, M-F (8a-4:30p) Chestnut Hill](https://carejobs.now/jobs/temple-health/interventional-rad-tech-i-full-time-days-m-f-8a-4-30p-chestnut-hill?utm_source=github&utm_medium=imaging-lab-jobs-list) | Philadelphia, PA |  | Dec 23 |
+| All-Stat Portable | [Radiologic Technologist](https://carejobs.now/jobs/all-stat-portable/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Castle, PA |  | Dec 23 |
+| GoHealth Urgent Care | [Radiologic Technologist- Flex](https://carejobs.now/jobs/gohealth-urgent-care/radiologic-technologist-flex?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pittsburgh, PA | $26-$52/hr | Dec 23 |
 
 ## MRI technologists
 
