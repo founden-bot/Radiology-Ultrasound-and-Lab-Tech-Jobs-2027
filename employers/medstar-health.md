@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at MedStar Health, with the pay e
 
 # MedStar Health: imaging and laboratory jobs (2027)
 
-**22 open imaging and laboratory jobs at MedStar Health on this list. Updated Dec 30, 2026.** [MedStar Health on CareJobs.Now](https://carejobs.now/employers/medstar-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**21 open imaging and laboratory jobs at MedStar Health on this list. Updated Dec 31, 2026.** [MedStar Health on CareJobs.Now](https://carejobs.now/employers/medstar-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -26,7 +26,6 @@ description: "Open imaging and laboratory jobs at MedStar Health, with the pay e
 | [Medical Laboratory Scientist - Every other Weekend](https://carejobs.now/jobs/medstar-health/medical-laboratory-scientist-every-other-weekend?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $36.57 - $66.98 /Hr | Dec 1 |
 | [MRI Technologist II](https://carejobs.now/jobs/medstar-health/mri-technologist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $35.68-$78.27/hr | Nov 27 |
 | [CT Technologist II](https://carejobs.now/jobs/medstar-health/ct-technologist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Washington, DC | $35.68-$78.27/hr | Nov 25 |
-| [Ultrasound Technologist - PRN](https://carejobs.now/jobs/medstar-health/ultrasound-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore and Clinton, MD | $35.68-$66.98/hr | Nov 25 |
 | [Radiology Technologist](https://carejobs.now/jobs/medstar-health/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Washington, DC | $30.47 - $55.36 /Hr | Nov 24 |
 | [Phlebotomist](https://carejobs.now/jobs/medstar-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Washington, DC | $20.04-$35.45/hr | Nov 21 |
 | [MRI Technologist](https://carejobs.now/jobs/medstar-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Clinton, MD | $40.23 - $66.97 /Hr | Oct 29 |

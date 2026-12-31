@@ -5,17 +5,17 @@ description: "Open imaging and laboratory jobs at UofL Health, with the pay each
 
 # UofL Health: imaging and laboratory jobs (2027)
 
-**18 open imaging and laboratory jobs at UofL Health on this list. Updated Dec 30, 2026.** [UofL Health on CareJobs.Now](https://carejobs.now/employers/uofl-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**18 open imaging and laboratory jobs at UofL Health on this list. Updated Dec 31, 2026.** [UofL Health on CareJobs.Now](https://carejobs.now/employers/uofl-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Rad Tech, Outpatient Care Center, Part-time, 8a-4:30p - Louisville, KY](https://carejobs.now/jobs/uofl-health/rad-tech-outpatient-care-center-part-time-8a-4-30p-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 30 |
 | [CT Tech, South Hospital, Tuesday- Thurs, 7p-7a - Shepherdsville, KY](https://carejobs.now/jobs/uofl-health/ct-tech-south-hospital-tuesday-thurs-7p-7a-shepherdsville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shepherdsville, KY |  | Dec 28 |
 | [CT Technologist, UofL Hospital, Part Time, 10a-6:30p - Louisville, KY](https://carejobs.now/jobs/uofl-health/ct-technologist-uofl-hospital-part-time-10a-6-30p-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 28 |
-| [Mammography Technologist, Medical Center East, 7:30a-4p - Louisville, KY](https://carejobs.now/jobs/uofl-health/mammography-technologist-medical-center-east-7-30a-4p-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 28 |
 | [MRI Tech, Internal Agency, Days - Louisville, KY](https://carejobs.now/jobs/uofl-health/mri-tech-internal-agency-days-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 24 |
 | [MRI Tech, Internal Agency, Nights - Louisville, KY](https://carejobs.now/jobs/uofl-health/mri-tech-internal-agency-nights-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 24 |
 | [Phlebotomist, UofL Hospital, Lab, 11a-7:30p - Louisville, KY](https://carejobs.now/jobs/uofl-health/phlebotomist-uofl-hospital-lab-11a-7-30p-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 22 |

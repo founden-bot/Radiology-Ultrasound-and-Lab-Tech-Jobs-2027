@@ -5,14 +5,15 @@ description: "Open imaging and laboratory jobs at Nebraska Medicine, with the pa
 
 # Nebraska Medicine: imaging and laboratory jobs (2027)
 
-**13 open imaging and laboratory jobs at Nebraska Medicine on this list. Updated Dec 30, 2026.** [Nebraska Medicine on CareJobs.Now](https://carejobs.now/employers/nebraska-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**13 open imaging and laboratory jobs at Nebraska Medicine on this list. Updated Dec 31, 2026.** [Nebraska Medicine on CareJobs.Now](https://carejobs.now/employers/nebraska-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Phlebotomist - Emergency Department - Third Shift](https://carejobs.now/jobs/nebraska-medicine/phlebotomist-emergency-department-third-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 31 |
 | [CT Technologist](https://carejobs.now/jobs/nebraska-medicine/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 29 |
 | [MRI Technologist](https://carejobs.now/jobs/nebraska-medicine/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 29 |
 | [Radiology Technologist](https://carejobs.now/jobs/nebraska-medicine/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 29 |
@@ -22,7 +23,6 @@ description: "Open imaging and laboratory jobs at Nebraska Medicine, with the pa
 | [Mammography Technologist](https://carejobs.now/jobs/nebraska-medicine/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 17 |
 | [Medical Lab Scientist - Core Lab - 2nd Shift](https://carejobs.now/jobs/nebraska-medicine/medical-lab-scientist-core-lab-2nd-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 7 |
 | [Phlebotomist - Casual/PRN - Kearney, NE](https://carejobs.now/jobs/nebraska-medicine/phlebotomist-casual-prn-kearney-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kearney, NE |  | Nov 25 |
-| [Phlebotomist/EKG Technician - Full Time - Second Shift](https://carejobs.now/jobs/nebraska-medicine/phlebotomist-ekg-technician-full-time-second-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bellevue, NE |  | Nov 24 |
 | [Medical Laboratory Scientist (MLS) - Point of Care Testing Coordinator](https://carejobs.now/jobs/nebraska-medicine/medical-laboratory-scientist-mls-point-of-care-testing-coordinator?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Oct 23 |
 | [Ultrasound Technologist](https://carejobs.now/jobs/nebraska-medicine/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Aug 21 |
 | [Sonographer – Cardiac](https://carejobs.now/jobs/nebraska-medicine/sonographer-cardiac?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Jun 8 |

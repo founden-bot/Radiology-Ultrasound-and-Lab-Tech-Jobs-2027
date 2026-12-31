@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at Huntsville Hospital Health Sys
 
 # Huntsville Hospital Health System: imaging and laboratory jobs (2027)
 
-**21 open imaging and laboratory jobs at Huntsville Hospital Health System on this list. Updated Dec 30, 2026.** [Huntsville Hospital Health System on CareJobs.Now](https://carejobs.now/employers/hh-health-system?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**20 open imaging and laboratory jobs at Huntsville Hospital Health System on this list. Updated Dec 31, 2026.** [Huntsville Hospital Health System on CareJobs.Now](https://carejobs.now/employers/hh-health-system?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -16,7 +16,6 @@ description: "Open imaging and laboratory jobs at Huntsville Hospital Health Sys
 | [Certified X-Ray Tech - TOC - HSV](https://carejobs.now/jobs/hh-health-system/certified-x-ray-tech-toc-hsv?utm_source=github&utm_medium=imaging-lab-jobs-list) | Huntsville, AL |  | Dec 17 |
 | [Mammography Technologist - The Breast Center - PRN -1st Shift](https://carejobs.now/jobs/hh-health-system/mammography-technologist-the-breast-center-prn-1st-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Huntsville, AL |  | Dec 17 |
 | [Phlebotomy Technician 1- Lab- PRN- 3rd Shift](https://carejobs.now/jobs/hh-health-system/phlebotomy-technician-1-lab-prn-3rd-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Huntsville, AL |  | Dec 12 |
-| [Angiography Technologist](https://carejobs.now/jobs/hh-health-system/angiography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Huntsville, AL |  | Dec 10 |
 | [Phlebotomy Technician 1- Lab- PT- 1st Shift](https://carejobs.now/jobs/hh-health-system/phlebotomy-technician-1-lab-pt-1st-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Huntsville, AL |  | Dec 10 |
 | [Ultrasound Technologist - OBED - PRN -Shift Varies](https://carejobs.now/jobs/hh-health-system/ultrasound-technologist-obed-prn-shift-varies?utm_source=github&utm_medium=imaging-lab-jobs-list) | Huntsville, AL |  | Dec 10 |
 | [Phlebotomy Technician 1- Lab- PRN- Shift Varies](https://carejobs.now/jobs/hh-health-system/phlebotomy-technician-1-lab-prn-shift-varies?utm_source=github&utm_medium=imaging-lab-jobs-list) | Huntsville, AL |  | Dec 9 |

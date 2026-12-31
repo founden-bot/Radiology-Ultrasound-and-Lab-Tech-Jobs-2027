@@ -1,15 +1,15 @@
 ---
 title: "Medical Laboratory Technician (MLT) Jobs by State (2027)"
-description: "1,010 open jobs for medical laboratory technicians, by state, with the pay each posting states. Updated every day."
+description: "1,134 open jobs for medical laboratory technicians, by state, with the pay each posting states. Updated every day."
 ---
 
 # Medical Laboratory Technician (MLT) Jobs by State (2027)
 
-**1,010 open in 41 states. Updated Dec 30, 2026.** Half of the hourly pay in the postings is between $28.56 and $36.41, with $31.88 in the middle. [All of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**1,134 open in 46 states. Updated Dec 31, 2026.** Half of the hourly pay in the postings is between $27.94 and $36.50, with $31.64 in the middle. [All of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [Pay, state by state](https://carejobs.now/salaries/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) · [All imaging and laboratory jobs](../README.md) · [Other kinds of job](../README.md#by-kind-of-job)
 
@@ -19,47 +19,52 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | State | Open jobs | Pay in the postings, an hour |
 |---|---|---|
-| [Alabama](../states/alabama.md) | 54 | $18.88 to $28.63 |
-| [Arizona](../states/arizona.md) | 30 |  |
-| [Arkansas](../states/arkansas.md) | 14 |  |
-| [California](../states/california.md) | 31 | $28.85 to $41.69 |
-| [Colorado](../states/colorado.md) | 15 | $30.91 to $35.30 |
-| [Florida](../states/florida.md) | 37 | $23.93 to $31.26 |
-| [Georgia](../states/georgia.md) | 35 | $28.16 to $29.86 |
-| [Illinois](../states/illinois.md) | 34 | $29.84 to $35.14 |
-| [Indiana](../states/indiana.md) | 24 | $25.79 to $30.58 |
-| [Iowa](../states/iowa.md) | 24 |  |
-| [Kansas](../states/kansas.md) | 10 |  |
-| [Kentucky](../states/kentucky.md) | 37 | $16.59 to $34.55 |
-| [Louisiana](../states/louisiana.md) | 14 |  |
-| [Maine](../states/maine.md) | 7 | $32.87 to $36.99 |
+| [Alabama](../states/alabama.md) | 56 | $18.88 to $28.63 |
+| [Alaska](../states/alaska.md) | 8 | $20.26 to $30.54 |
+| [Arizona](../states/arizona.md) | 35 |  |
+| [Arkansas](../states/arkansas.md) | 17 |  |
+| [California](../states/california.md) | 41 | $28.92 to $42.21 |
+| [Colorado](../states/colorado.md) | 24 | $29.32 to $37.64 |
+| [Connecticut](../states/connecticut.md) | 5 |  |
+| [Florida](../states/florida.md) | 43 | $21.07 to $31.13 |
+| [Georgia](../states/georgia.md) | 49 | $23.95 to $29.78 |
+| [Idaho](../states/idaho.md) | 8 |  |
+| [Illinois](../states/illinois.md) | 47 | $29.83 to $37.50 |
+| [Indiana](../states/indiana.md) | 27 | $25.79 to $30.58 |
+| [Iowa](../states/iowa.md) | 32 |  |
+| [Kansas](../states/kansas.md) | 13 |  |
+| [Kentucky](../states/kentucky.md) | 45 | $16.59 to $34.55 |
+| [Louisiana](../states/louisiana.md) | 18 |  |
+| [Maine](../states/maine.md) | 10 | $32.87 to $36.99 |
 | [Maryland](../states/maryland.md) | 10 | $33.19 to $35.99 |
-| [Massachusetts](../states/massachusetts.md) | 34 | $34.78 to $38.98 |
-| [Michigan](../states/michigan.md) | 24 |  |
-| [Minnesota](../states/minnesota.md) | 33 | $29.92 to $32.86 |
+| [Massachusetts](../states/massachusetts.md) | 32 | $35.00 to $40.17 |
+| [Michigan](../states/michigan.md) | 41 | $25.00 to $32.68 |
+| [Minnesota](../states/minnesota.md) | 37 | $29.97 to $32.91 |
 | [Mississippi](../states/mississippi.md) | 23 |  |
-| [Missouri](../states/missouri.md) | 23 | $21.48 to $31.05 |
+| [Missouri](../states/missouri.md) | 25 | $21.48 to $31.05 |
 | [Montana](../states/montana.md) | 6 |  |
-| [Nebraska](../states/nebraska.md) | 13 |  |
-| [Nevada](../states/nevada.md) | 6 |  |
-| [New Hampshire](../states/new-hampshire.md) | 5 |  |
-| [New Jersey](../states/new-jersey.md) | 17 | $32.57 to $39.00 |
-| [New Mexico](../states/new-mexico.md) | 7 |  |
-| [New York](../states/new-york.md) | 22 | $23.38 to $33.12 |
-| [North Carolina](../states/north-carolina.md) | 34 | $26.77 to $32.55 |
-| [Ohio](../states/ohio.md) | 50 | $29.28 to $32.46 |
-| [Oklahoma](../states/oklahoma.md) | 12 |  |
-| [Oregon](../states/oregon.md) | 6 |  |
-| [Pennsylvania](../states/pennsylvania.md) | 49 | $27.94 to $32.27 |
+| [Nebraska](../states/nebraska.md) | 19 |  |
+| [Nevada](../states/nevada.md) | 10 |  |
+| [New Hampshire](../states/new-hampshire.md) | 11 |  |
+| [New Jersey](../states/new-jersey.md) | 20 | $32.57 to $39.00 |
+| [New Mexico](../states/new-mexico.md) | 8 |  |
+| [New York](../states/new-york.md) | 24 | $23.92 to $33.50 |
+| [North Carolina](../states/north-carolina.md) | 39 | $22.97 to $32.09 |
+| [Ohio](../states/ohio.md) | 53 | $30.13 to $39.02 |
+| [Oklahoma](../states/oklahoma.md) | 11 |  |
+| [Oregon](../states/oregon.md) | 11 | $32.14 to $39.95 |
+| [Pennsylvania](../states/pennsylvania.md) | 57 | $27.94 to $32.27 |
 | [Rhode Island](../states/rhode-island.md) | 5 |  |
-| [South Carolina](../states/south-carolina.md) | 45 |  |
-| [South Dakota](../states/south-dakota.md) | 7 |  |
-| [Tennessee](../states/tennessee.md) | 47 |  |
-| [Texas](../states/texas.md) | 94 |  |
-| [Virginia](../states/virginia.md) | 22 | $28.62 to $35.94 |
-| [Washington](../states/washington.md) | 21 | $38.29 to $39.50 |
-| [West Virginia](../states/west-virginia.md) | 27 |  |
-| [Wisconsin](../states/wisconsin.md) | 26 | $29.74 to $33.74 |
+| [South Carolina](../states/south-carolina.md) | 56 |  |
+| [South Dakota](../states/south-dakota.md) | 9 |  |
+| [Tennessee](../states/tennessee.md) | 54 | $21.25 to $26.75 |
+| [Texas](../states/texas.md) | 110 | $16.00 to $34.24 |
+| [Utah](../states/utah.md) | 9 |  |
+| [Virginia](../states/virginia.md) | 25 | $28.62 to $35.94 |
+| [Washington](../states/washington.md) | 24 | $38.11 to $39.83 |
+| [West Virginia](../states/west-virginia.md) | 28 |  |
+| [Wisconsin](../states/wisconsin.md) | 36 | $29.48 to $33.12 |
+| [Wyoming](../states/wyoming.md) | 5 |  |
 
 ## Jobs
 
@@ -67,17 +72,100 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Burnett Medical Center | [Medical Laboratory Technician](https://carejobs.now/jobs/burnett-medical-center/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grantsburg, WI |  | Oct 7 |
+| ARMStaffing | [Travel Laboratory Medical Lab Technician - Dallas, TX - $1429 Est. Wkly - Dallas, TX](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-dallas-tx-1429-est-wkly-dallas-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX | $1429.3/wk | Dec 31 |
+| ARMStaffing | [Travel Laboratory Medical Lab Technician - Du Bois, PA - $1917 Est. Wkly - Du Bois, PA](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-du-bois-pa-1917-est-wkly-du-bois-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) | DuBois, PA | $1917/wk | Dec 31 |
+| ARMStaffing | [Travel Laboratory Medical Lab Technician - King City, CA - $2082 Est. Wkly - King City, CA](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-king-city-ca-2082-est-wkly-king-city-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | King City, CA | $2082.6/wk | Dec 31 |
+| Ventura MedStaff | [Travel MT/MLT - Dallas, TX](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-dallas-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX | $1581/wk | Dec 31 |
+| Ventura MedStaff | [Travel MT/MLT - Philadelphia, PA](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-philadelphia-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Philadelphia, PA | $3,099-$3,139/wk | Dec 31 |
+| AHS Staffing | [\*CHS Travel:MLT - Laboratory Technician- DAYS](https://carejobs.now/jobs/ahs-staffing/chs-travel-mlt-laboratory-technician-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Longview, TX | $947.70/week | Dec 30 |
+| AHS Staffing | [Laboratory Technician/Technologist](https://carejobs.now/jobs/ahs-staffing/laboratory-technician-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brewster, WA | $25.59/hr | Dec 30 |
+| AHS Staffing | [Medical Lab Tech - Nights (AGENCY)](https://carejobs.now/jobs/ahs-staffing/medical-lab-tech-nights-agency?utm_source=github&utm_medium=imaging-lab-jobs-list) | Coos Bay, OR | $15.05/hr | Dec 30 |
+| AHS Staffing | [Medical Lab Technician - General](https://carejobs.now/jobs/ahs-staffing/medical-lab-technician-general?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rushville, IL | $15/hr | Dec 30 |
+| AHS Staffing | [Medical Lab Technician Laboratory](https://carejobs.now/jobs/ahs-staffing/medical-lab-technician-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brewton, AL |  | Dec 30 |
+| AHS Staffing | [Medical Laboratory Technician I](https://carejobs.now/jobs/ahs-staffing/medical-laboratory-technician-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shelby, NC | $290.00/week | Dec 30 |
+| AHS Staffing | [Travel Medical Lab Technician - Medical Lab Technician](https://carejobs.now/jobs/ahs-staffing/travel-medical-lab-technician-medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | LaGrange, GA |  | Dec 30 |
+| AHS Staffing | [Travel- MLT/ Laboratory (736)/10pm-630am /13 weeks](https://carejobs.now/jobs/ahs-staffing/travel-mlt-laboratory-736-10pm-630am-13-weeks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brownsville, TX | $1437.59/week | Dec 30 |
+| AHS Staffing | [Travel- MLT/ Laboratory (736)/2pm-1030pm /13 weeks](https://carejobs.now/jobs/ahs-staffing/travel-mlt-laboratory-736-2pm-1030pm-13-weeks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brownsville, TX | $1437.59/week | Dec 30 |
 | ARMStaffing | [Travel Laboratory Medical Lab Technician - Flint, MI - $1399 Est. Wkly - Flint, MI](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-flint-mi-1399-est-wkly-flint-mi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Flint, MI | $1399.8/wk | Dec 30 |
 | ARMStaffing | [Travel Laboratory Medical Lab Technician - Janesville, WI - $2069 Est. Wkly - Janesville, WI](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-janesville-wi-2069-est-wkly-janesville-wi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Janesville, WI | $2069.8/wk | Dec 30 |
 | ARMStaffing | [Travel Laboratory Medical Lab Technician - Johns Island, SC - $1626 Est. Wkly - Johns Island, SC](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-johns-island-sc-1626-est-wkly-johns-island-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Johns Island, SC | $1626.1/wk | Dec 30 |
+| AdventHealth | [Medical Laboratory Technician III](https://carejobs.now/jobs/adventhealth/medical-laboratory-technician-iii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ottawa, KS | $22.04 - $54.55/hour | Dec 30 |
+| Amare Medical Network | [Travel Medical Laboratory Technician](https://carejobs.now/jobs/amare-medical-network/travel-medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Westerville, OH | $54.23/hr | Dec 30 |
+| Amergis Healthcare Staffing | [Medical Labatory Technician (MLT)](https://carejobs.now/jobs/amergis/medical-labatory-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Palo Alto, CA |  | Dec 30 |
+| Atlas MedStaff | [Med Lab Tech: Med Lab Tech](https://carejobs.now/jobs/atlas-medstaff/med-lab-tech-med-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Englewood, CO |  | Dec 30 |
+| CHRISTUS Health | [Medical Laboratory Technician I - Lab AdminGeneral - Bossier City, LA](https://carejobs.now/jobs/christus-health/medical-laboratory-technician-i-lab-admingeneral-bossier-city-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bossier City, LA |  | Dec 30 |
+| CHRISTUS Health | [Medical Laboratory Technician II - Lab AdminGeneral - Coushatta, LA](https://carejobs.now/jobs/christus-health/medical-laboratory-technician-ii-lab-admingeneral-coushatta-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Coushatta, LA |  | Dec 30 |
+| CHS (Community Health Systems) | [Medical Lab Tech - PRN Nights](https://carejobs.now/jobs/chs-community-health-systems/medical-lab-tech-prn-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | La Porte, IN |  | Dec 30 |
+| CHS (Community Health Systems) | [Medical Lab Technician](https://carejobs.now/jobs/chs-community-health-systems/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham and Enterprise, AL |  | Dec 30 |
+| Clear Choice Resources | [Travel Laboratory - MLT](https://carejobs.now/jobs/clear-choice-resources/travel-laboratory-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Eureka Springs, AR |  | Dec 30 |
+| Coast Medical Service | [Allied: Med Lab Tech](https://carejobs.now/jobs/coast-medical-service/allied-med-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage, AK |  | Dec 30 |
+| CompHealth | [Wisconsin Facility Needs a Traveling Medical Laboratory Technician - Janesville, WI](https://carejobs.now/jobs/comphealth/wisconsin-facility-needs-a-traveling-medical-laboratory-technician-janesville-wi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Janesville, WI | $1648-$2323/wk | Dec 30 |
+| Concentric Healthcare Solutions | [42102 - Travel: Medical Laboratory Technician NIGHTS](https://carejobs.now/jobs/concentric-healthcare-solutions/42102-travel-medical-laboratory-technician-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Coushatta, LA |  | Dec 30 |
+| Concentric Healthcare Solutions | [IA\\MercyOne Dakota Dunes\\Med Lab Tech](https://carejobs.now/jobs/concentric-healthcare-solutions/ia-mercyone-dakota-dunes-med-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dakota Dunes, SD |  | Dec 30 |
+| Concentric Healthcare Solutions | [LPNT Central Travel Tech: Lab MLT (5p-5a) Clinch Valley Medical Center, VA](https://carejobs.now/jobs/concentric-healthcare-solutions/lpnt-central-travel-tech-lab-mlt-5p-5a-clinch-valley-medical-center-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richlands, VA |  | Dec 30 |
+| Concentric Healthcare Solutions | [LPNT-West Travel Tech: Lab MLT (6a-6p) Valley View Medical Center, Fort Mohave, AZ](https://carejobs.now/jobs/concentric-healthcare-solutions/lpnt-west-travel-tech-lab-mlt-6a-6p-valley-view-medical-center-fort-mohave-az?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Mohave, AZ |  | Dec 30 |
+| Concentric Healthcare Solutions | [Medical Lab Tech](https://carejobs.now/jobs/concentric-healthcare-solutions/medical-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boise, ID |  | Dec 30 |
+| Converdia Health Staffing | [Travel Laboratory - MLT](https://carejobs.now/jobs/converdia-health-staffing/travel-laboratory-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Englewood and Westminster, CO | $794-$2,107/wk | Dec 30 |
+| Fastaff Travel Nursing | [Medical Laboratory Technician (MLT)](https://carejobs.now/jobs/fastaff/medical-laboratory-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Camden, NJ | $2,203/week | Dec 30 |
+| Favorite Staffing | [Medical Laboratory Technician - Jackson, MS](https://carejobs.now/jobs/favorite-staffing/medical-laboratory-technician-jackson-ms?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS | $1529-$1857/wk | Dec 30 |
+| Favorite Staffing | [Medical Laboratory Technician - Lawrenceville, GA](https://carejobs.now/jobs/favorite-staffing/medical-laboratory-technician-lawrenceville-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawrenceville, GA | $853-$1036/wk | Dec 30 |
+| Houston Methodist | [Medical Laboratory Technician - Houston, TX](https://carejobs.now/jobs/houston-methodist/medical-laboratory-technician-houston-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 30 |
 | IU Health | [Medical Laboratory Technician - Sendout Testing](https://carejobs.now/jobs/iu-health/medical-laboratory-technician-sendout-testing?utm_source=github&utm_medium=imaging-lab-jobs-list) | Indianapolis, IN |  | Dec 30 |
+| Jefferson Health | [Medical Lab Technician (MLT)/MT Generalist (Including Blood Bank)- Full Time - Evening Shift - 75 Hours Bi-Weekly - $20,000 Sign On Bonus](https://carejobs.now/jobs/jefferson-health/medical-lab-technician-mlt-mt-generalist-including-blood-bank-full-time-evening-shift-75?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hazleton, PA |  | Dec 30 |
+| Jefferson Health | [Medical Technician (MLT) - Per Diem - Evening Shift](https://carejobs.now/jobs/jefferson-health/medical-technician-mlt-per-diem-evening-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hazleton, PA |  | Dec 30 |
+| Kaiser Permanente | [Medical Laboratory Technician](https://carejobs.now/jobs/kaiser-permanente/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Los Angeles, CA | $30.29-$48.27/hr | Dec 30 |
+| Labcorp | [Medical Lab Technician - Portland, OR](https://carejobs.now/jobs/labcorp/medical-lab-technician-portland-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR |  | Dec 30 |
+| Lucid Staffing Solutions | [Travel Laboratory: MLT - Spruce Pine, NC](https://carejobs.now/jobs/lucid-staffing-solutions/travel-laboratory-mlt-spruce-pine-nc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spruce Pine, NC | $1830.61/week | Dec 30 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Anchorage, AK](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-anchorage-ak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage, AK |  | Dec 30 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Berkeley, CA](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-berkeley-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | Berkeley, CA | $1,332.51/week | Dec 30 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Council Bluffs, IA](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-council-bluffs-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Council Bluffs, IA | $2,044.11/week | Dec 30 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Flint, MI](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-flint-mi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Flint, MI | $1,475.85/week | Dec 30 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Johns Island, SC](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-johns-island-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Johns Island, SC | $1,725.75/week | Dec 30 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - King City, CA](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-king-city-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | King City, CA | $2,051.87/week | Dec 30 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Lawrenceville, GA](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-lawrenceville-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawrenceville, GA | $942.25/week | Dec 30 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Murray, KY](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-murray-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Murray, KY | $1,783.26/week | Dec 30 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Philadelphia, PA](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-philadelphia-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Philadelphia, PA | $3,014.73/week | Dec 30 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Richlands, VA](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-richlands-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richlands, VA | $1,497.42/week | Dec 30 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Spruce Pine, NC](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-spruce-pine-nc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spruce Pine, NC | $1,675.45/week | Dec 30 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Westwood, NJ](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-westwood-nj?utm_source=github&utm_medium=imaging-lab-jobs-list) | Westwood, NJ | $1,950.25/week | Dec 30 |
+| Mary Lanning Healthcare | [Medical Lab Technician (MLT)](https://carejobs.now/jobs/mary-lanning-healthcare/medical-lab-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hastings, NE |  | Dec 30 |
+| McLaren Health Care | [Medical Laboratory Technician](https://carejobs.now/jobs/mclaren-health-care/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bay City and Mount Clemens, MI |  | Dec 30 |
+| Modern Healthcare Solutions | [Med Lab Tech](https://carejobs.now/jobs/modern-healthcare-solutions/med-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Clemens and Flint, MI |  | Dec 30 |
+| Modern Healthcare Solutions | [Travel Med Lab Tech](https://carejobs.now/jobs/modern-healthcare-solutions/travel-med-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | LaGrange, GA | $1,445-$2,248/wk | Dec 30 |
+| Penn State Health | [Medical Laboratory Technician - Chemistry](https://carejobs.now/jobs/penn-state-health/medical-laboratory-technician-chemistry?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reading, PA |  | Dec 30 |
+| Penn State Health | [Medical Laboratory Technician - Pathology](https://carejobs.now/jobs/penn-state-health/medical-laboratory-technician-pathology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lancaster, PA |  | Dec 30 |
+| Prime Healthcare Staffing | [Travel Medical Laboratory Technician - Lab](https://carejobs.now/jobs/prime-healthcare-staffing/travel-medical-laboratory-technician-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Westminster, CO | $1,244-$1,499/wk | Dec 30 |
+| ProCare USA | [Travel Medical Lab Tech - Anchorage, AK](https://carejobs.now/jobs/procare-usa/travel-medical-lab-tech-anchorage-ak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage, AK | $1889.2/wk | Dec 30 |
+| ProCare USA | [Travel Medical Lab Tech - Maryville, TN](https://carejobs.now/jobs/procare-usa/travel-medical-lab-tech-maryville-tn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maryville, TN | $1534.68/wk | Dec 30 |
+| Pulse Healthcare Services | [Allied Technician - Lab Tech](https://carejobs.now/jobs/pulse-healthcare-services/allied-technician-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC | $35.50/hr | Dec 30 |
+| Pulse Healthcare Services | [Travel Allied Technician - Lab Tech](https://carejobs.now/jobs/pulse-healthcare-services/travel-allied-technician-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Westminster, CO | $42.13-$57.80/hr | Dec 30 |
+| Quest Diagnostics | [Medical Laboratory Technician I - Serology](https://carejobs.now/jobs/quest-diagnostics/medical-laboratory-technician-i-serology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Miramar, FL | $21.07+ per hour | Dec 30 |
+| Regional West Health Services | [Medical Lab Technician-RWMC ONSITE](https://carejobs.now/jobs/regional-west-health-services/medical-lab-technician-rwmc-onsite?utm_source=github&utm_medium=imaging-lab-jobs-list) | Scottsbluff, NE |  | Dec 30 |
+| Revolution Healthcare Services | [Laboratory Services: Medical Lab Technician - Anchorage, AK](https://carejobs.now/jobs/revolution-healthcare-services/laboratory-services-medical-lab-technician-anchorage-ak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage, AK | $14/hr | Dec 30 |
+| Revolution Healthcare Services | [Laboratory Services: Medical Lab Technician - Maryville, TN](https://carejobs.now/jobs/revolution-healthcare-services/laboratory-services-medical-lab-technician-maryville-tn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maryville, TN | $16/hr | Dec 30 |
+| Revolution Healthcare Services | [Laboratory Services: Medical Lab Technician - Spruce Pine, NC](https://carejobs.now/jobs/revolution-healthcare-services/laboratory-services-medical-lab-technician-spruce-pine-nc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spruce Pine, NC | $17/hr | Dec 30 |
+| Richmond University Medical Center | [Lab Tech](https://carejobs.now/jobs/richmond-university-medical-center/lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Staten Island, NY | $68.991 - $71.674/hour | Dec 30 |
+| START Center for Cancer Research | [Pharmacokinetic (PK) Lab Technician](https://carejobs.now/jobs/start-center-for-cancer-research/pharmacokinetic-pk-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grand Rapids, MI |  | Dec 30 |
+| Santa Cruz Community Health | [Med Lab Tech PRN](https://carejobs.now/jobs/santa-cruz-community-health/med-lab-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sullivan, IN |  | Dec 30 |
+| Skyline Med Staff | [MLT - Med Lab Tech](https://carejobs.now/jobs/skyline-med-staff/mlt-med-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawrence, KS |  | Dec 30 |
+| Skyline Med Staff | [Travel MLT - Med Lab Tech](https://carejobs.now/jobs/skyline-med-staff/travel-mlt-med-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Avalon, CA | $1,248-$2,689/wk | Dec 30 |
+| Staff Relief, Inc. | [Medical Lab Tech (MLT) - ALLIED - Travel - Maryville, TN](https://carejobs.now/jobs/staff-relief-inc/medical-lab-tech-mlt-allied-travel-maryville-tn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maryville, TN | $1731.6/wk | Dec 30 |
 | Stony Brook Medicine | [Clinin Lab Tech - Microbiology Lab - Part Time](https://carejobs.now/jobs/stony-brook-medicine/clinin-lab-tech-microbiology-lab-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Stony Brook, NY |  | Dec 30 |
+| TGL MedStaff | [Travel Medical Laboratory Technician (MLT)](https://carejobs.now/jobs/tgl-medstaff/travel-medical-laboratory-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawrenceville, Stockbridge and 1 more, GA | $854-$2,042/wk | Dec 30 |
+| Talent4Health | [Travel Medical Laboratory Technician](https://carejobs.now/jobs/talent4health/travel-medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rushville, IL | $1,973-$2,211/wk | Dec 30 |
+| Trustaff | [Medical Laboratory Technician (MLT)](https://carejobs.now/jobs/trustaff/medical-laboratory-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brewton, AL | $1,235-$3,169/wk | Dec 30 |
+| UCSF Health | [Hospital Lab Technician 2 - Part Time](https://carejobs.now/jobs/ucsf-health/hospital-lab-technician-2-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Francisco, CA | $48.22-$60.19/hr | Dec 30 |
+| UW Medicine | [Clinical Laboratory Technician 1 - Phlebotomy & Specimen Processing Services - UWMC-Montlake](https://carejobs.now/jobs/uw-medicine/clinical-laboratory-technician-1-phlebotomy-specimen-processing-services-uwmc-montlake?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $38.46 hourly | Dec 30 |
+| UW Medicine | [Clinical Laboratory Technician 2, HMC Phlebotomy & Specimen Processing Services Team](https://carejobs.now/jobs/uw-medicine/clinical-laboratory-technician-2-hmc-phlebotomy-specimen-processing-services-team?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $40.85 hourly | Dec 30 |
 | Ventura MedStaff | [Travel MT/MLT - Anaconda, MT](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-anaconda-mt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anaconda, MT | $2467/wk | Dec 30 |
 | Ventura MedStaff | [Travel MT/MLT - Janesville, WI](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-janesville-wi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Janesville, WI | $2327/wk | Dec 30 |
+| Ventura MedStaff | [Travel MT/MLT - King City, CA](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-king-city-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | King City, CA | $2361/wk | Dec 30 |
+| Vitalant | [Lab Technician](https://carejobs.now/jobs/vitalant/lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tempe, AZ |  | Dec 30 |
+| Vitalant | [Laboratory Technician 1](https://carejobs.now/jobs/vitalant/laboratory-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tempe, AZ |  | Dec 30 |
+| Voca Healthcare | [Travel Medical Lab Technician](https://carejobs.now/jobs/voca-healthcare/travel-medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Westminster, CO | $32.12-$55.69/hr | Dec 30 |
 | ARMStaffing | [Travel Laboratory Medical Lab Technician - Atlanta, GA - $1770 Est. Wkly - Atlanta, GA](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-atlanta-ga-1770-est-wkly-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA | $1770.07/wk | Dec 29 |
-| ARMStaffing | [Travel Laboratory Medical Lab Technician - Austin, TX - $1585 Est. Wkly - Austin, TX](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-austin-tx-1585-est-wkly-austin-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, TX | $1585.5/wk | Dec 29 |
 | Allegheny Health Network | [Medical Laboratory Technician - Full Time - Rotational Hours - Jefferson Hospital - Jefferson Hills, PA](https://carejobs.now/jobs/allegheny-health-network/medical-laboratory-technician-full-time-rotational-hours-jefferson-hospital-jefferson?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jefferson Hills, PA |  | Dec 29 |
+| Anders Group | [Travel Medical Laboratory Tech](https://carejobs.now/jobs/anders-group/travel-medical-laboratory-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | LaGrange, GA |  | Dec 29 |
 | Appling Healthcare | [PRN Lab MLT/MT](https://carejobs.now/jobs/appling-healthcare/prn-lab-mlt-mt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baxley, GA |  | Dec 29 |
 | Baylor Scott & White Health | [Lab Tech 2](https://carejobs.now/jobs/baylor-scott-and-white-health/lab-tech-2?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Worth, Bee Cave and 3 more, TX |  | Dec 29 |
 | Baylor Scott & White Health | [Lab Tech 3](https://carejobs.now/jobs/baylor-scott-and-white-health/lab-tech-3?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grapevine, TX |  | Dec 29 |
@@ -87,17 +175,32 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Cleveland Clinic | [Lab Technician II](https://carejobs.now/jobs/cleveland-clinic/lab-technician-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Akron and Cleveland, OH |  | Dec 29 |
 | Guthrie | [Medical Lab Technician -Laboratory Hematology - Full Time](https://carejobs.now/jobs/guthrie/medical-lab-technician-laboratory-hematology-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Binghamton, NY |  | Dec 29 |
 | Henry Ford Health | [Med Lab Technician](https://carejobs.now/jobs/henry-ford-health/med-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson and West Bloomfield Township, MI |  | Dec 29 |
+| Lucid Staffing Solutions | [Travel Laboratory: MLT - Flint, MI](https://carejobs.now/jobs/lucid-staffing-solutions/travel-laboratory-mlt-flint-mi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Flint, MI | $1393.48/week | Dec 29 |
+| Lucid Staffing Solutions | [Travel Laboratory: MLT - Mount Clemens, MI](https://carejobs.now/jobs/lucid-staffing-solutions/travel-laboratory-mlt-mount-clemens-mi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Clemens, MI | $1596.45/week | Dec 29 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Atlanta, GA](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA | $1,654.04/week | Dec 29 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Austin, TX](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-austin-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, TX | $1,571.97/week | Dec 29 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Batesville, AR](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-batesville-ar?utm_source=github&utm_medium=imaging-lab-jobs-list) | Batesville, AR | $1,743.4/week | Dec 29 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Bossier City, LA](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-bossier-city-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bossier City, LA | $1,563.3/week | Dec 29 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Dallas, TX](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-dallas-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX |  | Dec 29 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Denver, CO](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-denver-co?utm_source=github&utm_medium=imaging-lab-jobs-list) | Denver, CO | $1,538.98/week | Dec 29 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Janesville, WI](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-janesville-wi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Janesville, WI | $2,140.54/week | Dec 29 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - LaGrange, GA](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-lagrange-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | LaGrange, GA | $1,572.69/week | Dec 29 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Lebanon, KY](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-lebanon-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, KY | $1,512.84/week | Dec 29 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Omaha, NE](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-omaha-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $2,075.86/week | Dec 29 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Radcliff, KY](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-radcliff-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Radcliff, KY | $1,952.78/week | Dec 29 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Salt Lake City, UT](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-salt-lake-city-ut?utm_source=github&utm_medium=imaging-lab-jobs-list) | Salt Lake City, UT | $1,840.51/week | Dec 29 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Santa Fe, NM](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-santa-fe-nm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Fe, NM | $1,892.17/week | Dec 29 |
 | Northeast Georgia Health System | [Clinic Lab Tech - The Longstreet Clinic - Laboratory Services](https://carejobs.now/jobs/northeast-georgia-health-system/clinic-lab-tech-the-longstreet-clinic-laboratory-services?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gainesville, GA |  | Dec 29 |
+| ProCare USA | [Travel Medical Lab Tech - Flint, MI](https://carejobs.now/jobs/procare-usa/travel-medical-lab-tech-flint-mi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Flint, MI | $1327.68/wk | Dec 29 |
+| Revolution Healthcare Services | [Laboratory Services: Medical Lab Technician - Flint, MI](https://carejobs.now/jobs/revolution-healthcare-services/laboratory-services-medical-lab-technician-flint-mi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Flint, MI | $16/hr | Dec 29 |
 | Sonic Healthcare USA | [Medical Laboratory Technician - Microbiology](https://carejobs.now/jobs/sonic-healthcare-usa/medical-laboratory-technician-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tyler, TX |  | Dec 29 |
 | Spartanburg Regional Healthcare System | [MLT Lab Tech II](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/mlt-lab-tech-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spartanburg, SC |  | Dec 29 |
 | TRS Healthcare | [Travel Medical Lab Tech - Emergency Room - Anaconda, MT](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-emergency-room-anaconda-mt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anaconda, MT | $2437.86/wk | Dec 29 |
 | TRS Healthcare | [Travel Medical Lab Tech - General - Denton, TX](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-denton-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Denton, TX | $1462.68/wk | Dec 29 |
 | TRS Healthcare | [Travel Medical Lab Tech - General - Flint, MI](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-flint-mi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Flint, MI | $1441.08/wk | Dec 29 |
 | TRS Healthcare | [Travel Medical Lab Tech - General - Janesville, WI](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-janesville-wi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Janesville, WI | $2778.86/wk | Dec 29 |
-| TRS Healthcare | [Travel Medical Lab Tech - General - Johns Island, SC](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-johns-island-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Johns Island, SC | $1,508-$1,616/wk | Dec 29 |
+| TRS Healthcare | [Travel Medical Lab Tech - General - Johns Island, SC](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-johns-island-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Johns Island, SC | $1616.4/wk | Dec 29 |
 | UTMB Health | [Med Lab Technician, Lab Srvcs - ADC Lab (Casual = 19.99 hours, No Benefits; Variable shift)](https://carejobs.now/jobs/utmb-health/med-lab-technician-lab-srvcs-adc-lab-casual-19-99-hours-no-benefits-variable-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Galveston, TX |  | Dec 29 |
-| Ventura MedStaff | [Travel MT/MLT - Austin, TX](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-austin-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, TX | $1581/wk | Dec 29 |
-| Ventura MedStaff | [Travel MT/MLT - Council Bluffs, IA](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-council-bluffs-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Council Bluffs, IA | $2005/wk | Dec 29 |
 | Ventura MedStaff | [Travel MT/MLT - Detroit, MI](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-detroit-mi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Detroit, MI | $1,601-$1,804/wk | Dec 29 |
 | Ventura MedStaff | [Travel MT/MLT - Lebanon, KY](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-lebanon-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, KY | $1317/wk | Dec 29 |
 | Ventura MedStaff | [Travel MT/MLT - Winnemucca, NV](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-winnemucca-nv?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winnemucca, NV | $2227/wk | Dec 29 |
@@ -108,17 +211,24 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | CHS (Community Health Systems) | [Medical Lab Tech Part-Time](https://carejobs.now/jobs/chs-community-health-systems/medical-lab-tech-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL |  | Dec 28 |
 | Harrison County Community Hospital District | [Medical Laboratory Technician (MLT)-PRN](https://carejobs.now/jobs/harrison-county-community-hospital-district/medical-laboratory-technician-mlt-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bethany, MO |  | Dec 28 |
 | HealthPartners | [Medical Laboratory Technician](https://carejobs.now/jobs/healthpartners/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lakeville, Burnsville and 5 more, MN | $24.76-$38.07/hr | Dec 28 |
+| Lucid Staffing Solutions | [Travel Laboratory: MLT - Fort Dodge, IA](https://carejobs.now/jobs/lucid-staffing-solutions/travel-laboratory-mlt-fort-dodge-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Dodge, IA | $1604.88/week | Dec 28 |
+| Lucid Staffing Solutions | [Travel Laboratory: MLT - Littleton, NH](https://carejobs.now/jobs/lucid-staffing-solutions/travel-laboratory-mlt-littleton-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Littleton, NH | $2233.99/week | Dec 28 |
+| Lucid Staffing Solutions | [Travel Laboratory: MLT - Salt Lake City, UT](https://carejobs.now/jobs/lucid-staffing-solutions/travel-laboratory-mlt-salt-lake-city-ut?utm_source=github&utm_medium=imaging-lab-jobs-list) | Salt Lake City, UT | $1753.05/week | Dec 28 |
 | MUSC Health | [Medical Laboratory Technician I](https://carejobs.now/jobs/musc-health/medical-laboratory-technician-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston and Orangeburg, SC |  | Dec 28 |
 | Madison Health | [Medical Laboratory Technician](https://carejobs.now/jobs/madison-health/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | London, OH | $25.29-$36.67/hr | Dec 28 |
 | Mercy Health (Ohio and Kentucky) | [Medical Laboratory Technician I (MLT) - Core Laboratory - West Hospital - PRN](https://carejobs.now/jobs/mercy-health-ohio-kentucky/medical-laboratory-technician-i-mlt-core-laboratory-west-hospital-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Green Township, OH |  | Dec 28 |
 | Opelousas General Health System | [Medical Lab Technician](https://carejobs.now/jobs/opelousas-general-health-system/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Opelousas, LA |  | Dec 28 |
+| ProCare USA | [Travel Medical Lab Tech - Austin, TX](https://carejobs.now/jobs/procare-usa/travel-medical-lab-tech-austin-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, TX | $1393.92/wk | Dec 28 |
 | Providence | [Medical Laboratory Technician](https://carejobs.now/jobs/providence/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Monica, CA | $29.62-$45.31/hr | Dec 28 |
+| Revolution Healthcare Services | [Laboratory Services: Medical Lab Technician - Atlanta, GA](https://carejobs.now/jobs/revolution-healthcare-services/laboratory-services-medical-lab-technician-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA | $16/hr | Dec 28 |
+| Revolution Healthcare Services | [Laboratory Services: Medical Lab Technician - Austin, TX](https://carejobs.now/jobs/revolution-healthcare-services/laboratory-services-medical-lab-technician-austin-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, TX | $16/hr | Dec 28 |
+| Revolution Healthcare Services | [Laboratory Services: Medical Lab Technician - Millcreek, UT](https://carejobs.now/jobs/revolution-healthcare-services/laboratory-services-medical-lab-technician-millcreek-ut?utm_source=github&utm_medium=imaging-lab-jobs-list) | Millcreek, UT | $16/hr | Dec 28 |
 | TRS Healthcare | [Travel Medical Lab Tech - General - Conway, SC](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-conway-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Conway, SC | $1656/wk | Dec 28 |
 | TRS Healthcare | [Travel Medical Lab Tech - General - Fort Dodge, IA](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-fort-dodge-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Dodge, IA | $1654.2/wk | Dec 28 |
 | TRS Healthcare | [Travel Medical Lab Tech - General - York, ME](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-york-me?utm_source=github&utm_medium=imaging-lab-jobs-list) | York, ME | $1736.58/wk | Dec 28 |
 | UAB Medicine | [Medical Lab Technician Certified - Core Lab - Evening (047)](https://carejobs.now/jobs/uab-medicine/medical-lab-technician-certified-core-lab-evening-047?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL | $21.80 - $35.45 / hour | Dec 28 |
 | UW Medicine | [Clinical Laboratory Technician 1 - Genetics and Solid Tumor Laboratory Specimen Processing - UW Medical Center-Montlake (100% FTE, Days)](https://carejobs.now/jobs/uw-medicine/clinical-laboratory-technician-1-genetics-and-solid-tumor-laboratory-specimen-processing?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $38.46 hourly | Dec 28 |
-| UW Medicine | [Hematopathology Clinical Laboratory Technician 2](https://carejobs.now/jobs/uw-medicine/hematopathology-clinical-laboratory-technician-2?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $40.85 hourly | Dec 28 |
+| GHR Healthcare | [Travel Lab Tech Hospital - Miami, FL](https://carejobs.now/jobs/ghr-healthcare-llc/travel-lab-tech-hospital-miami-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Miami, FL | $1,420 - $1,530/week | Dec 27 |
 | Wellstar Health System | [Medical Lab Tech FT Nights](https://carejobs.now/jobs/wellstar-health-system/medical-lab-tech-ft-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marietta, GA |  | Dec 27 |
 | Wellstar Health System | [Medical Lab Tech FT-Days](https://carejobs.now/jobs/wellstar-health-system/medical-lab-tech-ft-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marietta, GA |  | Dec 27 |
 | Wellstar Health System | [Medical Lab Tech PT-Days](https://carejobs.now/jobs/wellstar-health-system/medical-lab-tech-pt-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marietta, GA |  | Dec 27 |
@@ -131,17 +241,17 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | ARMStaffing | [Travel Laboratory Medical Lab Technician - Winnebago, NE - $1959 Est. Wkly - Winnebago, NE](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-winnebago-ne-1959-est-wkly-winnebago-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winnebago, NE | $1959/wk | Dec 24 |
 | Deaconess Health System | [Medical Lab Technician Outpatient](https://carejobs.now/jobs/deaconess-health-system/medical-lab-technician-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hopkinsville, KY | $28.71 - $40.19/hour | Dec 24 |
 | Labcorp | [Laboratory Technician - Denver, PA](https://carejobs.now/jobs/labcorp/laboratory-technician-denver-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Denver, PA | $22/hr | Dec 24 |
+| ProCare USA | [Travel Medical Lab Tech - San Antonio, TX](https://carejobs.now/jobs/procare-usa/travel-medical-lab-tech-san-antonio-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX | $1393.92/wk | Dec 24 |
+| Revolution Healthcare Services | [Laboratory Services: Medical Lab Technician - San Antonio, TX](https://carejobs.now/jobs/revolution-healthcare-services/laboratory-services-medical-lab-technician-san-antonio-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX | $16/hr | Dec 24 |
 | TRS Healthcare | [Travel Medical Lab Tech - General - Council Bluffs, IA](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-council-bluffs-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Council Bluffs, IA | $2109.24/wk | Dec 24 |
 | Ventura MedStaff | [Travel MT/MLT - Bullhead City, AZ](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-bullhead-city-az?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bullhead City, AZ | $1,244-$1,608/wk | Dec 24 |
 | Ventura MedStaff | [Travel MT/MLT - Englewood, CO](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-englewood-co?utm_source=github&utm_medium=imaging-lab-jobs-list) | Englewood, CO | $1575/wk | Dec 24 |
 | Ventura MedStaff | [Travel MT/MLT - Ruidoso, NM](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-ruidoso-nm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ruidoso, NM | $1797/wk | Dec 24 |
 | Ventura MedStaff | [Travel MT/MLT - Santa Fe, NM](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-santa-fe-nm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Fe, NM | $1,363-$1,809/wk | Dec 24 |
-| Ventura MedStaff | [Travel MT/MLT - Topeka, KS](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-topeka-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Topeka, KS | $2207/wk | Dec 24 |
 | Ventura MedStaff | [Travel MT/MLT - West Branch, MI](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-west-branch-mi?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Branch, MI | $1,681-$2,095/wk | Dec 24 |
 | Ventura MedStaff | [Travel MT/MLT - Winnebago, NE](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-winnebago-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winnebago, NE | $1765/wk | Dec 24 |
 | Winnebago Comprehensive Healthcare System | [Medical Laboratory Technician/Technologist](https://carejobs.now/jobs/winnebago-comprehensive-healthcare-system/medical-laboratory-technician-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winnebago, NE | $25.31 - $36.70/hour | Dec 24 |
 | ARMStaffing | [Travel Laboratory Medical Lab Technician - Avalon, CA - $2756 Est. Wkly - Avalon, CA](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-avalon-ca-2756-est-wkly-avalon-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | Avalon, CA | $2756.2/wk | Dec 23 |
-| ARMStaffing | [Travel Laboratory Medical Lab Technician - Charleston, SC - $1466 Est. Wkly - Charleston, SC](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-charleston-sc-1466-est-wkly-charleston-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC | $1466.1/wk | Dec 23 |
 | ARMStaffing | [Travel Laboratory Medical Lab Technician - Johns Island, SC - $1525 Est. Wkly - Johns Island, SC](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-johns-island-sc-1525-est-wkly-johns-island-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Johns Island, SC | $1525.1/wk | Dec 23 |
 | American Health Associates | [Medical Laboratory Technician (MLT)](https://carejobs.now/jobs/american-health-associates/medical-laboratory-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pinellas Park, FL |  | Dec 23 |
 | Baptist Memorial Health Care | [Technician-Medical Laboratory](https://carejobs.now/jobs/baptist-memorial-health-care/technician-medical-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Paragould and West Memphis, AR |  | Dec 23 |
@@ -150,120 +260,15 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Essentia Health | [Medical Laboratory Technician or Scientist - Moose Lake, MN](https://carejobs.now/jobs/essentia-health/medical-laboratory-technician-or-scientist-moose-lake-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Moose Lake, MN |  | Dec 23 |
 | Headlands Research | [Laboratory Technician / Phlebotomist](https://carejobs.now/jobs/headlands-research/laboratory-technician-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Scottsdale, AZ |  | Dec 23 |
 | HonorHealth | [Medical Lab Tech Free Standing ER Prasada Nights](https://carejobs.now/jobs/honorhealth/medical-lab-tech-free-standing-er-prasada-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Peoria, AZ |  | Dec 23 |
-| Houston Methodist | [Medical Laboratory Technician - Houston, TX](https://carejobs.now/jobs/houston-methodist/medical-laboratory-technician-houston-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 23 |
 | Kaiser Permanente | [Laboratory Technician - Float](https://carejobs.now/jobs/kaiser-permanente/laboratory-technician-float?utm_source=github&utm_medium=imaging-lab-jobs-list) | Denver, CO | $33.54-$45.59/hr | Dec 23 |
 | Labcorp | [Clinical Laboratory Technician - Hematology - Tampa, FL](https://carejobs.now/jobs/labcorp/clinical-laboratory-technician-hematology-tampa-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tampa, FL |  | Dec 23 |
 | Labcorp | [Medical Laboratory Technician - Oklahoma City, OK](https://carejobs.now/jobs/labcorp/medical-laboratory-technician-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 23 |
 | LifePoint Health | [Medical Lab Technician](https://carejobs.now/jobs/lifepoint-health/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lake Havasu City and Sierra Vista, AZ |  | Dec 23 |
 | Mayo Clinic | [Clinical Lab Technician - MLT - Hemepath Lab](https://carejobs.now/jobs/mayo-clinic/clinical-lab-technician-mlt-hemepath-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, MN | $26.52-$39.32/hr | Dec 23 |
+| ProCare USA | [Travel Medical Lab Tech - Bullhead City, AZ](https://carejobs.now/jobs/procare-usa/travel-medical-lab-tech-bullhead-city-az?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bullhead City, AZ | $1317.6/wk | Dec 23 |
+| ProCare USA | [Travel Medical Lab Tech - West Branch, MI](https://carejobs.now/jobs/procare-usa/travel-medical-lab-tech-west-branch-mi?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Branch, MI | $1915.2/wk | Dec 23 |
 | Roswell Park Comprehensive Cancer Center | [Clinical Laboratory Technician I](https://carejobs.now/jobs/roswell-park/clinical-laboratory-technician-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York |  | Dec 23 |
 | Sonic Healthcare USA | [Lab Technician I](https://carejobs.now/jobs/sonic-healthcare-usa/lab-technician-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX |  | Dec 23 |
 | Sonic Healthcare USA | [Medical Laboratory Technician/Technologist](https://carejobs.now/jobs/sonic-healthcare-usa/medical-laboratory-technician-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX |  | Dec 23 |
 | South Shore Health | [Lab Technician/Technologist-Core Lab](https://carejobs.now/jobs/south-shore-health/lab-technician-technologist-core-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Weymouth, MA | $30.40 - $43.50/hour | Dec 23 |
-| Sutter Health | [Medical Laboratory Technician](https://carejobs.now/jobs/sutter-health/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Roseville, Davis and 1 more, CA | $48.03-$75.55/hr | Dec 23 |
 | TRS Healthcare | [Travel Medical Lab Tech - General - Winnebago, NE](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-winnebago-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winnebago, NE | $1951.86/wk | Dec 23 |
-| UAB Medicine | [Laboratory Technician - Cytology Lab - AM (012)](https://carejobs.now/jobs/uab-medicine/laboratory-technician-cytology-lab-am-012?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL | $15.00 - $22.75 / hour | Dec 23 |
-| UW Medicine | [Clinical Laboratory Technician Lead, UWMC Northwest Specimen Processing Services](https://carejobs.now/jobs/uw-medicine/clinical-laboratory-technician-lead-uwmc-northwest-specimen-processing-services?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $45.34 hourly | Dec 23 |
-| University of Arkansas for Medical Sciences | [Medical Lab Technician - Chemistry PRN](https://carejobs.now/jobs/university-of-arkansas-for-medical-sciences/medical-lab-technician-chemistry-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Little Rock, AR | $24.57 per hour | Dec 23 |
-| WellNow Urgent Care | [Lab Technician](https://carejobs.now/jobs/wellnow-urgent-care/lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Liverpool, NY | $25/hr | Dec 23 |
-| Cleveland Clinic | [Lab Technician III](https://carejobs.now/jobs/cleveland-clinic/lab-technician-iii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cleveland, OH |  | Dec 22 |
-| Crawford Memorial Hospital | [Medical Laboratory Technician- Nights, Rotating weekends](https://carejobs.now/jobs/crawford-memorial-hospital/medical-laboratory-technician-nights-rotating-weekends?utm_source=github&utm_medium=imaging-lab-jobs-list) | Robinson, IL | $26.5-$33.12/hr | Dec 22 |
-| Essentia Health | [Medical Laboratory Technician or Scientist - Ashland, WI](https://carejobs.now/jobs/essentia-health/medical-laboratory-technician-or-scientist-ashland-wi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ashland, WI |  | Dec 22 |
-| HonorHealth | [Medical Laboratory Technician](https://carejobs.now/jobs/honorhealth/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Scottsdale, AZ |  | Dec 22 |
-| LCMC Health | [MLT PRN Variable Schedule](https://carejobs.now/jobs/lcmc-health/mlt-prn-variable-schedule?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marrero, LA |  | Dec 22 |
-| Mass General Brigham | [Reserach Lab Tech - Kozberg Lab](https://carejobs.now/jobs/mass-general-brigham/reserach-lab-tech-kozberg-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $20.16 - $29.01/Hourly | Dec 22 |
-| Penn State Health | [Medical Laboratory Technician - Automated Testing Laboratory](https://carejobs.now/jobs/penn-state-health/medical-laboratory-technician-automated-testing-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hershey, PA |  | Dec 22 |
-| Spartanburg Regional Healthcare System | [MLT II PRN- Pelham Medical Center](https://carejobs.now/jobs/spartanburg-regional-healthcare-system/mlt-ii-prn-pelham-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greer, SC |  | Dec 22 |
-| TRS Healthcare | [Travel Medical Lab Tech - General - Charleston, SC](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-charleston-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC | $1619.94/wk | Dec 22 |
-| United Health Services (New York) | [Certified Clinical Laboratory Technician](https://carejobs.now/jobs/united-health-services-new-york/certified-clinical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Johnson City, NY | $29.19 - $43.78 per hour | Dec 22 |
-| WVU Medicine | [200012 - Medical Laboratory Technician](https://carejobs.now/jobs/wvu-medicine/200012-medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | South Charleston, WV |  | Dec 22 |
-| Appalachian Regional Healthcare System | [Medical Lab Technician (Float)](https://carejobs.now/jobs/appalachian-regional-healthcare-system/medical-lab-technician-float?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boone, NC | $23.42/hour | Dec 21 |
-| Baptist Memorial Health Care | [Technician-Gastrointestinal Lab](https://carejobs.now/jobs/baptist-memorial-health-care/technician-gastrointestinal-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Memphis, TN |  | Dec 21 |
-| CHS (Community Health Systems) | [Medical Lab Tech $10K Sign-On Bonus](https://carejobs.now/jobs/chs-community-health-systems/medical-lab-tech-10k-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Victoria, TX |  | Dec 21 |
-| CentraCare | [Medical Lab Technician](https://carejobs.now/jobs/centracare/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Willmar and St. Cloud, MN | $25.70-$40.11/hr | Dec 21 |
-| Henry Ford Health | [Medical Lab Technician](https://carejobs.now/jobs/henry-ford-health/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Detroit, MI |  | Dec 21 |
-| Memorial Health System (Gulfport) | [Medical Lab Technician - Laboratory - Nights - FT - Biloxi Location](https://carejobs.now/jobs/memorial-health-system-gulfport/medical-lab-technician-laboratory-nights-ft-biloxi-location?utm_source=github&utm_medium=imaging-lab-jobs-list) | Biloxi, MS |  | Dec 21 |
-| Mercy | [Medical Lab Technician II - Onsite- Mercy Cassville](https://carejobs.now/jobs/mercy/medical-lab-technician-ii-onsite-mercy-cassville?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cassville, MO |  | Dec 21 |
-| Mercy Health (Ohio and Kentucky) | [Medical Lab Technician (MLT) - Springfield Regional Medical Center - PRN](https://carejobs.now/jobs/mercy-health-ohio-kentucky/medical-lab-technician-mlt-springfield-regional-medical-center-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, OH |  | Dec 21 |
-| Methodist Health System (Dallas) | [Medical Laboratory Technician](https://carejobs.now/jobs/methodist-health-system-dallas/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX |  | Dec 21 |
-| Methodist Health System (Dallas) | [Medical Laboratory Technician - Microbiology - Full time](https://carejobs.now/jobs/methodist-health-system-dallas/medical-laboratory-technician-microbiology-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX |  | Dec 21 |
-| Southern Illinois Healthcare | [Chemistry Lead - Medical Lab Tech or Scientist](https://carejobs.now/jobs/southern-illinois-healthcare/chemistry-lead-medical-lab-tech-or-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Carbondale, IL | $26.62 - $41.26/hour | Dec 21 |
-| TRS Healthcare | [Travel Medical Lab Tech - General - Atlanta, GA](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA | $1,787-$1,899/wk | Dec 21 |
-| UAB Medicine | [Laboratory Technician - Surgical Pathology Lab - AM (025)](https://carejobs.now/jobs/uab-medicine/laboratory-technician-surgical-pathology-lab-am-025?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL | $15.00 - $22.75 / hour | Dec 21 |
-| UCSF Health | [Hospital Lab Technician 1](https://carejobs.now/jobs/ucsf-health/hospital-lab-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Francisco, CA | $42.03-$52.46/hr | Dec 21 |
-| UMass Memorial Health | [Medical Lab Technician, Marlborough Hospital, 16hr, Mixed Shift](https://carejobs.now/jobs/umass-memorial-health/medical-lab-technician-marlborough-hospital-16hr-mixed-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marlborough and Groton, MA | $27.41 - $44.99/hour | Dec 21 |
-| UMass Memorial Health | [Medical Lab Technician, Marlborough Hospital, 24hr, Mixed Shift](https://carejobs.now/jobs/umass-memorial-health/medical-lab-technician-marlborough-hospital-24hr-mixed-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marlborough and Groton, MA | $27.41 - $44.99/hour | Dec 21 |
-| UMass Memorial Health | [Medical Lab Technician, Marlborough Hospital, 40hr, Mixed Shift](https://carejobs.now/jobs/umass-memorial-health/medical-lab-technician-marlborough-hospital-40hr-mixed-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marlborough and Groton, MA | $27.41 - $44.99/hour | Dec 21 |
-| UW Health | [Nutrition Lab Technician](https://carejobs.now/jobs/uw-health/nutrition-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madison, WI |  | Dec 21 |
-| UofL Health | [Medical Lab Technician, Mary and Elizabeth Hospital, Part-time, 5a-130p - Louisville, KY](https://carejobs.now/jobs/uofl-health/medical-lab-technician-mary-and-elizabeth-hospital-part-time-5a-130p-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 21 |
-| UofL Health | [Medical Lab Technician, Medical Center Southwest, Part-time, Varied Hours - Louisville, KY](https://carejobs.now/jobs/uofl-health/medical-lab-technician-medical-center-southwest-part-time-varied-hours-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 21 |
-| UofL Health | [Medical Lab Technician, South Hospital, 6p-6a - Shepherdsville, KY](https://carejobs.now/jobs/uofl-health/medical-lab-technician-south-hospital-6p-6a-shepherdsville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shepherdsville, KY |  | Dec 21 |
-| TRS Healthcare | [Travel Medical Lab Tech - General - Westminster, CO](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-westminster-co?utm_source=github&utm_medium=imaging-lab-jobs-list) | Westminster, CO | $1574.94/wk | Dec 20 |
-| ARMStaffing | [Travel Laboratory Medical Lab Technician - Du Bois, PA - $1917 Est. Wkly - Du Bois, PA](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-du-bois-pa-1917-est-wkly-du-bois-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) | DuBois, PA | $1917/wk | Dec 19 |
-| ARMStaffing | [Travel Laboratory Medical Lab Technician - Saint Marys, PA - $1728 Est. Wkly - Saint Marys, PA](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-saint-marys-pa-1728-est-wkly-saint-marys-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Marys, PA | $1728.8/wk | Dec 19 |
-| University of Iowa Health Care | [Medical Laboratory Technician - Cedar Rapids Laboratory & Urgent Care Clinic 100%](https://carejobs.now/jobs/university-of-iowa-health-care/medical-laboratory-technician-cedar-rapids-laboratory-urgent-care-clinic-100?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA | $47,711 - $87,753/year | Dec 19 |
-| ARMStaffing | [Travel Laboratory Medical Lab Technician - Vicksburg, MS - $1340 Est. Wkly - Vicksburg, MS](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-vicksburg-ms-1340-est-wkly-vicksburg-ms?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vicksburg, MS | $1340.8/wk | Dec 18 |
-| ARMStaffing | [Travel Laboratory Medical Lab Technician - West Branch, MI - $1961 Est. Wkly - West Branch, MI](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-west-branch-mi-1961-est-wkly-west-branch-mi?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Branch, MI | $1961.8/wk | Dec 18 |
-| Aculabs | [Overnight Laboratory Technician](https://carejobs.now/jobs/aculabs/overnight-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | East Brunswick Township, NJ | $38-$40/hr | Dec 18 |
-| AdventHealth | [Medical Laboratory Technician I AMHG Oncology and Hematology at Altamonte](https://carejobs.now/jobs/adventhealth/medical-laboratory-technician-i-amhg-oncology-and-hematology-at-altamonte?utm_source=github&utm_medium=imaging-lab-jobs-list) | Altamonte Springs, FL | $21.77 - $40.48/hour | Dec 18 |
-| Baptist Health (Kentucky) | [Medical Laboratory Technician - Full Time Nights - Glenmary Freestanding ED](https://carejobs.now/jobs/baptist-health-kentucky/medical-laboratory-technician-full-time-nights-glenmary-freestanding-ed?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 18 |
-| Baylor Scott & White Health | [Lab Tech II](https://carejobs.now/jobs/baylor-scott-and-white-health/lab-tech-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Irving, Grapevine and 1 more, TX |  | Dec 18 |
-| Everleap Fertility | [Andrology Lab Technician](https://carejobs.now/jobs/everleap-fertility/andrology-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Basking Ridge and West Orange Township, NJ | $21-$24/hr | Dec 18 |
-| Health Network Laboratories | [Lab Technician Technologist - Generalist - LVH Pocono](https://carejobs.now/jobs/health-network-laboratories/lab-technician-technologist-generalist-lvh-pocono?utm_source=github&utm_medium=imaging-lab-jobs-list) | East Stroudsburg, PA |  | Dec 18 |
-| Kaiser Permanente | [Medical Laboratory Technician](https://carejobs.now/jobs/kaiser-permanente/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Los Angeles, CA | $30.29-$48.27/hr | Dec 18 |
-| Keck Medicine of USC | [Lab Tech - Laboratory - Full Time 8 Hours Days (4:30am to 1:00PM) (Union, Non-Exempt)](https://carejobs.now/jobs/keck-medicine-of-usc/lab-tech-laboratory-full-time-8-hours-days-4-30am-to-1-00pm-union-non-exempt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Arcadia, CA | $23.69 - $30.95/hour | Dec 18 |
-| MerrimackHealth | [Medical Laboratory Technician I (MLT)](https://carejobs.now/jobs/merrimackhealth/medical-laboratory-technician-i-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lawrence, MA |  | Dec 18 |
-| National Vision | [LEAD Production Lab Tech - Optical Manufacturing (3-day schedule +differential!)](https://carejobs.now/jobs/national-vision/lead-production-lab-tech-optical-manufacturing-3-day-schedule-differential?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plano, TX |  | Dec 18 |
-| Penn State Health | [Medical Laboratory Technician - Blood Bank](https://carejobs.now/jobs/penn-state-health/medical-laboratory-technician-blood-bank?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hershey, PA |  | Dec 18 |
-| Roswell Park Comprehensive Cancer Center | [Senior Laboratory Technician](https://carejobs.now/jobs/roswell-park/senior-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Buff Life Sciences, NY | $24.07 - $30.63 hourly | Dec 18 |
-| ScionHealth | [MLT Night PRN](https://carejobs.now/jobs/scionhealth/mlt-night-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Palestine, TX |  | Dec 18 |
-| TRS Healthcare | [Travel Medical Lab Tech - General - Barbourville, KY](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-barbourville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Barbourville, KY | $1633.32/wk | Dec 18 |
-| TRS Healthcare | [Travel Medical Lab Tech - General - Bullhead City, AZ](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-bullhead-city-az?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bullhead City, AZ | $966.36/wk | Dec 18 |
-| TRS Healthcare | [Travel Medical Lab Tech - General - Hazard, KY](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-hazard-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hazard, KY | $1901.04/wk | Dec 18 |
-| TRS Healthcare | [Travel Medical Lab Tech - General - Sulphur, OK](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-sulphur-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sulphur, OK | $1991.16/wk | Dec 18 |
-| The Ohio State University Wexner Medical Center | [Medical Laboratory Technician - Processing - Columbus, OH](https://carejobs.now/jobs/ohio-state-wexner-medical-center/medical-laboratory-technician-processing-columbus-oh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbus, OH |  | Dec 18 |
-| University of Iowa Health Care | [Laboratory Technician II - Core Laboratory 2nd Shift](https://carejobs.now/jobs/university-of-iowa-health-care/laboratory-technician-ii-core-laboratory-2nd-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 18 |
-| Ventura MedStaff | [Travel MT/MLT - Charleston, SC](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-charleston-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC | $1,390-$1,624/wk | Dec 18 |
-| Ventura MedStaff | [Travel MT/MLT - Chester, MT](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-chester-mt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chester, MT | $1737/wk | Dec 18 |
-| WVU Medicine | [Afternoon - Microbiology - Medical Tech/ Medical Lab Tech](https://carejobs.now/jobs/wvu-medicine/afternoon-microbiology-medical-tech-medical-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Morgantown, WV |  | Dec 18 |
-| ARMStaffing | [Travel Laboratory Medical Lab Technician - Littleton, NH - $1931 Est. Wkly - Littleton, NH](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-littleton-nh-1931-est-wkly-littleton-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Littleton, NH | $1931.8/wk | Dec 17 |
-| ARMStaffing | [Travel Laboratory Medical Lab Technician - Scranton, PA - $1546 Est. Wkly - Scranton, PA](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-scranton-pa-1546-est-wkly-scranton-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Scranton, PA | $1546.8/wk | Dec 17 |
-| Appalachian Regional Healthcare | [Medical Laboratory Technician](https://carejobs.now/jobs/appalachian-regional-healthcare/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hazard and Barbourville, KY |  | Dec 17 |
-| Baptist Memorial Health Care | [Technician-Medical Laboratory PRN](https://carejobs.now/jobs/baptist-memorial-health-care/technician-medical-laboratory-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 17 |
-| CHS (Community Health Systems) | [Medical Lab Tech - Evenings](https://carejobs.now/jobs/chs-community-health-systems/medical-lab-tech-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vicksburg, MS |  | Dec 17 |
-| Children's of Alabama | [Lead Medical Lab Technician (MLT) - Trussville, AL](https://carejobs.now/jobs/childrens-of-alabama/lead-medical-lab-technician-mlt-trussville-al?utm_source=github&utm_medium=imaging-lab-jobs-list) | Trussville, AL |  | Dec 17 |
-| Duke Health | [Medical Lab Technician II - Central Automated Lab - First Shift](https://carejobs.now/jobs/duke-health/medical-lab-technician-ii-central-automated-lab-first-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Durham, NC |  | Dec 17 |
-| Labcorp | [Clinical Laboratory Technician - Flow Cytometry - Durham, NC](https://carejobs.now/jobs/labcorp/clinical-laboratory-technician-flow-cytometry-durham-nc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Durham, NC |  | Dec 17 |
-| Labcorp | [Medical Lab Technician for Hospital Stat Lab - Seattle, WA](https://carejobs.now/jobs/labcorp/medical-lab-technician-for-hospital-stat-lab-seattle-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seattle, WA | $29.44 - $44.24 per hour | Dec 17 |
-| Owensboro Health | [Medical Laboratory Technician](https://carejobs.now/jobs/owensboro-health/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Owensboro and Leitchfield, KY |  | Dec 17 |
-| Owensboro Health | [Medical Laboratory Technician - Twin Lakes Medical Center](https://carejobs.now/jobs/owensboro-health/medical-laboratory-technician-twin-lakes-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Leitchfield, KY |  | Dec 17 |
-| Penn State Health | [Medical Lab Technician - Automated Lab](https://carejobs.now/jobs/penn-state-health/medical-lab-technician-automated-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Enola, PA |  | Dec 17 |
-| ScionHealth | [Laboratory Technician](https://carejobs.now/jobs/scionhealth/laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 17 |
-| Southcoast Health System | [Medical Lab Tech](https://carejobs.now/jobs/southcoast-health-system/medical-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Bedford, MA | $32.32-$41.78/hr | Dec 17 |
-| Sutter Health | [Medical Lab Technician](https://carejobs.now/jobs/sutter-health/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Livermore, CA | $53.97 to $75.55 / hour | Dec 17 |
-| SynergenX Health Holdings | [Medical Lab Technician - Hematology](https://carejobs.now/jobs/synergenx-health-holdings/medical-lab-technician-hematology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 17 |
-| TRS Healthcare | [Travel Medical Lab Tech - General - Keene, NH](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-keene-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Keene, NH | $1563.42/wk | Dec 17 |
-| TRS Healthcare | [Travel Medical Lab Tech - General - Louisville, KY](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY | $1567.08/wk | Dec 17 |
-| TRS Healthcare | [Travel Medical Lab Tech - General - Rockford, IL](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-rockford-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockford, IL | $1,535-$1,647/wk | Dec 17 |
-| TRS Healthcare | [Travel Medical Lab Tech - General - West Branch, MI](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-west-branch-mi?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Branch, MI | $1,932-$2,044/wk | Dec 17 |
-| Trinity Health | [Medical Lab Technician MLT](https://carejobs.now/jobs/trinity-health/medical-lab-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cedar Falls, IA |  | Dec 17 |
-| UK St. Claire | [Medical Laboratory Technician II (Full Time)](https://carejobs.now/jobs/uk-st-claire/medical-laboratory-technician-ii-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Morehead, KY |  | Dec 17 |
-| University Hospitals | [Medical Laboratory Technician/ Scientist](https://carejobs.now/jobs/university-hospitals/medical-laboratory-technician-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Geneva, Conneaut and 1 more, OH |  | Dec 17 |
-| University of Iowa Health Care | [Laboratory Technician II - Tissue Bank](https://carejobs.now/jobs/university-of-iowa-health-care/laboratory-technician-ii-tissue-bank?utm_source=github&utm_medium=imaging-lab-jobs-list) | Iowa City, IA |  | Dec 17 |
-| University of Mississippi Medical Center | [Milk Lab Technician - Children's of Mississippi - PRN](https://carejobs.now/jobs/university-of-mississippi-medical-center/milk-lab-technician-children-s-of-mississippi-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 17 |
-| Ventura MedStaff | [Travel MT/MLT - Vicksburg, MS](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-vicksburg-ms?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vicksburg, MS | $1244/wk | Dec 17 |
-| WVU Medicine | [Staff Medical Laboratory Tech/Medical Tech](https://carejobs.now/jobs/wvu-medicine/staff-medical-laboratory-tech-medical-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Morgantown, WV |  | Dec 17 |
-| Beth Israel Lahey Health | [MLT](https://carejobs.now/jobs/beth-israel-lahey-health/mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plymouth, MA | $33.67 - $52.12/hour | Dec 16 |
-| Beth Israel Lahey Health | [Medical Lab Tech (ACSP OR HEW Certified) 36/N](https://carejobs.now/jobs/beth-israel-lahey-health/medical-lab-tech-acsp-or-hew-certified-36-n?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plymouth, MA | $32.35 - $50.07/hour | Dec 16 |
-| Brown University Health | [Medical Laboratory Technician- Chem/Heme - Providence, RI](https://carejobs.now/jobs/brown-university-health/medical-laboratory-technician-chem-heme-providence-ri?utm_source=github&utm_medium=imaging-lab-jobs-list) | Providence, RI |  | Dec 16 |
-| Children's of Alabama | [Medical Lab Technician Hematology](https://carejobs.now/jobs/childrens-of-alabama/medical-lab-technician-hematology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL |  | Dec 16 |
-| CommonSpirit Health | [Lab Technician Southwest Facility](https://carejobs.now/jobs/commonspirit-health/lab-technician-southwest-facility?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bakersfield, CA | $28.27-$33.8/hr | Dec 16 |
-| Fairview Health Services | [Medical Laboratory Technician](https://carejobs.now/jobs/fairview-health-services/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edina, Wyoming and 4 more, MN | $27.88-$41.35/hr | Dec 16 |
-| Forrest General Hospital | [MED LAB TECH](https://carejobs.now/jobs/forrest-general-hospital/med-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tylertown, Prentiss and 2 more, MS |  | Dec 16 |
-| LifePoint Health | [Medical Lab Technician (MLT)](https://carejobs.now/jobs/lifepoint-health/medical-lab-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ishpeming and Marquette, MI |  | Dec 16 |
-| LifePoint Health | [Medical Lab Technician (MLT) PRN](https://carejobs.now/jobs/lifepoint-health/medical-lab-technician-mlt-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maysville, KY |  | Dec 16 |
-| Memorial Health System (Gulfport) | [Medical Laboratory Technician - Laboratory - Evenings - FT](https://carejobs.now/jobs/memorial-health-system-gulfport/medical-laboratory-technician-laboratory-evenings-ft?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gulfport, MS |  | Dec 16 |
-| Novant Health | [Medical Lab Technician](https://carejobs.now/jobs/novant-health/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilmington, NC |  | Dec 16 |
-| Novant Health | [Medical Lab Technician - Core Lab](https://carejobs.now/jobs/novant-health/medical-lab-technician-core-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mint Hill, NC |  | Dec 16 |
-| Piedmont Healthcare | [Medical Lab Tech, Nights, PRN](https://carejobs.now/jobs/piedmont-healthcare/medical-lab-tech-nights-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbus, GA |  | Dec 16 |
-| SSM Health | [Medical Laboratory Technician](https://carejobs.now/jobs/ssm-health/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Centralia, IL |  | Dec 16 |

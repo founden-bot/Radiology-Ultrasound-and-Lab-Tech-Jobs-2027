@@ -5,56 +5,45 @@ description: "Open imaging and laboratory jobs at Trinity Health, with the pay e
 
 # Trinity Health: imaging and laboratory jobs (2027)
 
-**93 open imaging and laboratory jobs at Trinity Health on this list. Updated Dec 30, 2026.** [Trinity Health on CareJobs.Now](https://carejobs.now/employers/trinity-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**71 open imaging and laboratory jobs at Trinity Health on this list. Updated Dec 31, 2026.** [Trinity Health on CareJobs.Now](https://carejobs.now/employers/trinity-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Medical Assistant - Bariatric Surgery - Middlebury CT](https://carejobs.now/jobs/trinity-health/medical-assistant-bariatric-surgery-middlebury-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Middlebury, CT | $18.70 - $28.90/hour | Dec 30 |
+| [Medical Technologist, Chemistry - Full Time - St. Peter's Hospital](https://carejobs.now/jobs/trinity-health/medical-technologist-chemistry-full-time-st-peter-s-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Albany, NY | $33.10 - $47.65/hour | Dec 30 |
+| [Medical Technologist, Micro - Part Time - St. Peter's Hospital](https://carejobs.now/jobs/trinity-health/medical-technologist-micro-part-time-st-peter-s-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Albany, NY | $33.10 - $47.65/hour | Dec 30 |
+| [Phlebotomist](https://carejobs.now/jobs/trinity-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pontiac and Brighton, MI |  | Dec 30 |
+| [Phlebotomist/Ambulatory Care Aid (Overland Clinic) Full-time Days (Boise)](https://carejobs.now/jobs/trinity-health/phlebotomist-ambulatory-care-aid-overland-clinic-full-time-days-boise?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boise, ID |  | Dec 30 |
+| [Travel CT Tech](https://carejobs.now/jobs/trinity-health/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dubuque, IA |  | Dec 30 |
 | [Med Lab Scientist Evening](https://carejobs.now/jobs/trinity-health/med-lab-scientist-evening?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nampa and Boise, ID |  | Dec 29 |
 | [Medical Lab Technologist - FT FSED at Deerfield Beach](https://carejobs.now/jobs/trinity-health/medical-lab-technologist-ft-fsed-at-deerfield-beach?utm_source=github&utm_medium=imaging-lab-jobs-list) | Deerfield Beach, FL |  | Dec 29 |
-| [Medical Technologist/Medical Lab Technician - Microbiology Lab](https://carejobs.now/jobs/trinity-health/medical-technologist-medical-lab-technician-microbiology-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Langhorne, PA |  | Dec 29 |
+| [Medical Technologist/Medical Lab Technician - Microbiology Lab - per diem](https://carejobs.now/jobs/trinity-health/medical-technologist-medical-lab-technician-microbiology-lab-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Langhorne, PA |  | Dec 29 |
 | [Nuclear Medical Technologist](https://carejobs.now/jobs/trinity-health/nuclear-medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Livonia, Chelsea and 2 more, MI |  | Dec 29 |
 | [Phlebotomist (Inpatient) - 40 hrs - 5am - 1:30pm - rotating wknds & holidays](https://carejobs.now/jobs/trinity-health/phlebotomist-inpatient-40-hrs-5am-1-30pm-rotating-wknds-holidays?utm_source=github&utm_medium=imaging-lab-jobs-list) | Waterbury, CT | $20.20 - $31.20/hour | Dec 29 |
 | [Phlebotomy Technician - PRN (Nampa)](https://carejobs.now/jobs/trinity-health/phlebotomy-technician-prn-nampa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boise, ID |  | Dec 29 |
 | [Phlebotomy Technician part-time mixed shifts (Nampa)](https://carejobs.now/jobs/trinity-health/phlebotomy-technician-part-time-mixed-shifts-nampa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nampa, ID |  | Dec 28 |
 | [Radiologic Technologist Days](https://carejobs.now/jobs/trinity-health/radiologic-technologist-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Des Moines, IA |  | Dec 28 |
-| [Radiology Technologist - Imaging Union Lake](https://carejobs.now/jobs/trinity-health/radiology-technologist-imaging-union-lake?utm_source=github&utm_medium=imaging-lab-jobs-list) | Commerce Township, MI |  | Dec 28 |
 | [Core Lab - Medical Lab Scientist](https://carejobs.now/jobs/trinity-health/core-lab-medical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Berwyn, IL |  | Dec 24 |
 | [Medical Lab Scientist - Blood Bank](https://carejobs.now/jobs/trinity-health/medical-lab-scientist-blood-bank?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maywood, IL |  | Dec 24 |
 | [Ultrasound Tech - Per Diem](https://carejobs.now/jobs/trinity-health/ultrasound-tech-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Germantown and Silver Spring, MD |  | Dec 24 |
-| [CT Tech - Per Diem](https://carejobs.now/jobs/trinity-health/ct-tech-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Germantown, MD |  | Dec 23 |
-| [CT Tech II - Samaritan Hospital- Nights](https://carejobs.now/jobs/trinity-health/ct-tech-ii-samaritan-hospital-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Troy, NY | $41.45 - $56.86 per hour | Dec 23 |
-| [CT Technologist , CT Tech $20,000 Sign on Bonus](https://carejobs.now/jobs/trinity-health/ct-technologist-ct-tech-20-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Athens, GA |  | Dec 23 |
 | [Diagnostic Medical Sonographer](https://carejobs.now/jobs/trinity-health/diagnostic-medical-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boise, ID |  | Dec 23 |
-| [FT Nights Radiologic Tech- Samaritan Hospital](https://carejobs.now/jobs/trinity-health/ft-nights-radiologic-tech-samaritan-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Troy, NY | $41.45 - $56.86 per hour | Dec 23 |
-| [IR Technologist , 30,000 Sign on Bonus](https://carejobs.now/jobs/trinity-health/ir-technologist-30-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Athens, GA |  | Dec 23 |
 | [MRI Tech - Per Diem](https://carejobs.now/jobs/trinity-health/mri-tech-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilmington, DE |  | Dec 23 |
+| [MRI Tech MC Dublin $15,000 sign on bonus](https://carejobs.now/jobs/trinity-health/mri-tech-mc-dublin-15-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dublin, OH | $37.00 - $ 54.00 per hour | Dec 23 |
 | [Med Lab Scientist PRN](https://carejobs.now/jobs/trinity-health/med-lab-scientist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Eagle, ID |  | Dec 23 |
-| [Radiographer Assistant](https://carejobs.now/jobs/trinity-health/radiographer-assistant?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dubuque, IA |  | Dec 23 |
-| [Radiology Tech - Per Diem](https://carejobs.now/jobs/trinity-health/radiology-tech-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Germantown, MD |  | Dec 23 |
-| [Radiology Technologist Per Diem](https://carejobs.now/jobs/trinity-health/radiology-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Stafford Springs, CT |  | Dec 23 |
 | [Breast Sonographer](https://carejobs.now/jobs/trinity-health/breast-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Syracuse, NY | $39.45 - $59.20/hour | Dec 22 |
-| [CT Radiographer - Mount Carmel St. Ann's - Full-time](https://carejobs.now/jobs/trinity-health/ct-radiographer-mount-carmel-st-ann-s-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Westerville, OH |  | Dec 22 |
 | [Casual MRI Technologist](https://carejobs.now/jobs/trinity-health/casual-mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbus, OH |  | Dec 22 |
-| [Diagnostic Radiologic Technologist](https://carejobs.now/jobs/trinity-health/diagnostic-radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Waterloo, IA |  | Dec 22 |
-| [Interventional Radiographer $15,000 SIGN ON BONUS- Mount Carmel St. Ann's](https://carejobs.now/jobs/trinity-health/interventional-radiographer-15-000-sign-on-bonus-mount-carmel-st-ann-s?utm_source=github&utm_medium=imaging-lab-jobs-list) | Westerville, OH |  | Dec 22 |
-| [Interventional Radiographer - Cardiac Cath Lab](https://carejobs.now/jobs/trinity-health/interventional-radiographer-cardiac-cath-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbus, OH |  | Dec 22 |
-| [Interventional Radiology Technologist Per Diem](https://carejobs.now/jobs/trinity-health/interventional-radiology-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hartford, CT |  | Dec 22 |
-| [MRI Tech MC Dublin $15,000 sign on bonus](https://carejobs.now/jobs/trinity-health/mri-tech-mc-dublin-15-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dublin, OH |  | Dec 22 |
 | [Medical Laboratory Scientist](https://carejobs.now/jobs/trinity-health/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grand Haven and Pontiac, MI |  | Dec 22 |
 | [Phlebotomy Technician](https://carejobs.now/jobs/trinity-health/phlebotomy-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ludington, MI |  | Dec 22 |
-| [Radiologic Technologist Per Diem](https://carejobs.now/jobs/trinity-health/radiologic-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hartford, CT |  | Dec 22 |
 | [Sonographer (Nights/Weekends) - Mount Carmel Grove City $15000 sign on bonus](https://carejobs.now/jobs/trinity-health/sonographer-nights-weekends-mount-carmel-grove-city-15000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grove City, OH |  | Dec 22 |
-| [Travel CT Tech](https://carejobs.now/jobs/trinity-health/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ann Arbor, Muskegon and 2 more, MI |  | Dec 22 |
 | [Ultrasound Technologist](https://carejobs.now/jobs/trinity-health/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Muskegon and Grand Rapids, MI |  | Dec 22 |
 | [Weekend Only Day Shift MRI Technologist](https://carejobs.now/jobs/trinity-health/weekend-only-day-shift-mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbus, OH |  | Dec 22 |
 | [Medical Technologist - Samaritan Hospital - Full Time](https://carejobs.now/jobs/trinity-health/medical-technologist-samaritan-hospital-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Troy, NY | $33.10 - $47.65/hour | Dec 21 |
 | [Phlebotomist, Inpatient - 24 hrs - 6am-2:30pm](https://carejobs.now/jobs/trinity-health/phlebotomist-inpatient-24-hrs-6am-2-30pm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hartford, CT | $20.20 - $31.20/hour | Dec 21 |
-| [Phlebotomy Technician (Eagle Health Plaza) full-time day](https://carejobs.now/jobs/trinity-health/phlebotomy-technician-eagle-health-plaza-full-time-day?utm_source=github&utm_medium=imaging-lab-jobs-list) | Eagle, ID |  | Dec 21 |
-| [Ultrasound Technologist Per Diem](https://carejobs.now/jobs/trinity-health/ultrasound-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Lauderdale, FL |  | Dec 21 |
+| [Ultrasound Technologist Per Diem](https://carejobs.now/jobs/trinity-health/ultrasound-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Syracuse, NY |  | Dec 21 |
 | [Clinic Echo Technologist](https://carejobs.now/jobs/trinity-health/clinic-echo-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Muskegon, MI |  | Dec 18 |
 | [MLT Medical Lab Technician or MLS Medical Lab Scientist - Days](https://carejobs.now/jobs/trinity-health/mlt-medical-lab-technician-or-mls-medical-lab-scientist-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grove City, OH |  | Dec 18 |
 | [MRI Technologist, PRN](https://carejobs.now/jobs/trinity-health/mri-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Athens, GA |  | Dec 18 |
@@ -63,7 +52,6 @@ description: "Open imaging and laboratory jobs at Trinity Health, with the pay e
 | [Phlebotomist - 24 hrs - Nights - 11pm - 7:30am - Specimen Processing](https://carejobs.now/jobs/trinity-health/phlebotomist-24-hrs-nights-11pm-7-30am-specimen-processing?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hartford, CT | $20.20 - $31.20/hour | Dec 18 |
 | [Phlebotomist - Full Time](https://carejobs.now/jobs/trinity-health/phlebotomist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Syracuse, NY | $17.85 - $25.90/hour | Dec 18 |
 | [Senior Phlebotomist](https://carejobs.now/jobs/trinity-health/senior-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Syracuse, NY |  | Dec 18 |
-| [CT Technologist](https://carejobs.now/jobs/trinity-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shelby, Chelsea and 7 more, MI |  | Dec 17 |
 | [MRI Technologist](https://carejobs.now/jobs/trinity-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Muskegon, Brighton and 4 more, MI |  | Dec 17 |
 | [Med Technologist MLS](https://carejobs.now/jobs/trinity-health/med-technologist-mls?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mason City, IA |  | Dec 17 |
 | [Medical Lab Technician MLT](https://carejobs.now/jobs/trinity-health/medical-lab-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cedar Falls, IA |  | Dec 17 |
@@ -73,26 +61,16 @@ description: "Open imaging and laboratory jobs at Trinity Health, with the pay e
 | [Ultrasound Technician - OB/GYN Practice - Watertown](https://carejobs.now/jobs/trinity-health/ultrasound-technician-ob-gyn-practice-watertown?utm_source=github&utm_medium=imaging-lab-jobs-list) | Watertown, CT | $36.40 - $60.00/hour | Dec 17 |
 | [Medical Lab Scientist Days](https://carejobs.now/jobs/trinity-health/medical-lab-scientist-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boise, ID |  | Dec 16 |
 | [Phlebotomist - Samaritan Hospital - Full Time](https://carejobs.now/jobs/trinity-health/phlebotomist-samaritan-hospital-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Troy, NY | $17.85 - $22.20/hour | Dec 16 |
-| [Sonographer I](https://carejobs.now/jobs/trinity-health/sonographer-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Clinton, IA |  | Dec 16 |
-| [Inpatient Phlebotomist - 1st shift Per Diem](https://carejobs.now/jobs/trinity-health/inpatient-phlebotomist-1st-shift-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grand Rapids, MI |  | Dec 15 |
 | [Inpatient Phlebotomist 1st Shift PD](https://carejobs.now/jobs/trinity-health/inpatient-phlebotomist-1st-shift-pd?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grand Rapids, MI |  | Dec 15 |
 | [Mammography Tech](https://carejobs.now/jobs/trinity-health/mammography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nampa, ID |  | Dec 14 |
 | [Radiologic Technologist – Clinic Float](https://carejobs.now/jobs/trinity-health/radiologic-technologist-clinic-float?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boise, ID |  | Dec 14 |
 | [Medical Technologist - PRN](https://carejobs.now/jobs/trinity-health/medical-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilmington, DE |  | Dec 11 |
-| [MRI Technologist, Days](https://carejobs.now/jobs/trinity-health/mri-technologist-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maywood, IL | $37.00 - $59.00 per hour | Dec 10 |
-| [Full-Time Days MRI Tech- Outpatient Office](https://carejobs.now/jobs/trinity-health/full-time-days-mri-tech-outpatient-office?utm_source=github&utm_medium=imaging-lab-jobs-list) | Albany, NY | $37.60 - $52.26/hour | Dec 9 |
 | [MRI Tech 4x10's](https://carejobs.now/jobs/trinity-health/mri-tech-4x10-s?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mishawaka, IN |  | Dec 9 |
-| [MRI Technologist, Evenings](https://carejobs.now/jobs/trinity-health/mri-technologist-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maywood, IL | $37.00 - $59.00 per hour | Dec 9 |
 | [Medical Lab Tech- Casual - Nights](https://carejobs.now/jobs/trinity-health/medical-lab-tech-casual-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Westerville, OH |  | Dec 7 |
 | [Medical Technologist $5,000 Signing Bonus](https://carejobs.now/jobs/trinity-health/medical-technologist-5-000-signing-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mishawaka, IN |  | Dec 4 |
-| [Cardiac Echo Sonographer Adult/Ped's](https://carejobs.now/jobs/trinity-health/cardiac-echo-sonographer-adult-ped-s?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mishawaka, IN |  | Dec 2 |
-| [Full- Time Days MRI Technologist - St. Peter's Hospital](https://carejobs.now/jobs/trinity-health/full-time-days-mri-technologist-st-peter-s-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Albany, NY | $38.45 - $53.86/hour | Dec 2 |
 | [MRI Tech](https://carejobs.now/jobs/trinity-health/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Clive and Des Moines, IA |  | Dec 2 |
-| [Sonographer](https://carejobs.now/jobs/trinity-health/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mason City and Dubuque, IA |  | Dec 2 |
-| [Medical Technologist- Per Diem](https://carejobs.now/jobs/trinity-health/medical-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Philadelphia, Darby and 2 more, PA |  | Dec 1 |
 | [Medical Technologist](https://carejobs.now/jobs/trinity-health/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mishawaka, IN |  | Nov 24 |
 | [MRI Technologist I](https://carejobs.now/jobs/trinity-health/mri-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Davenport, IA |  | Nov 19 |
-| [Cardiac Echo Sonographer, PT](https://carejobs.now/jobs/trinity-health/cardiac-echo-sonographer-pt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mishawaka, IN |  | Nov 18 |
 | [MRI Technologist Per Diem](https://carejobs.now/jobs/trinity-health/mri-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Waterbury and Hartford, CT |  | Nov 17 |
 | [Travel Ultrasound Tech](https://carejobs.now/jobs/trinity-health/travel-ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boise, ID |  | Nov 17 |
 | [Echocardiographer Per Diem](https://carejobs.now/jobs/trinity-health/echocardiographer-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hartford, CT |  | Nov 12 |

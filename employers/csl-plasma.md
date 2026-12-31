@@ -5,14 +5,15 @@ description: "Open imaging and laboratory jobs at CSL Plasma, with the pay each 
 
 # CSL Plasma: imaging and laboratory jobs (2027)
 
-**37 open imaging and laboratory jobs at CSL Plasma on this list. Updated Dec 30, 2026.** [CSL Plasma on CareJobs.Now](https://carejobs.now/employers/csl-plasma?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**36 open imaging and laboratory jobs at CSL Plasma on this list. Updated Dec 31, 2026.** [CSL Plasma on CareJobs.Now](https://carejobs.now/employers/csl-plasma?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Sr Phlebotomist - Philadelphia, PA](https://carejobs.now/jobs/csl-plasma/sr-phlebotomist-philadelphia-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Philadelphia, PA |  | Dec 30 |
 | [Phlebotomist - Michigan City, IN](https://carejobs.now/jobs/csl-plasma/phlebotomist-michigan-city-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Michigan City, IN |  | Dec 29 |
 | [Sr Phlebotomist - Jacksonville, FL](https://carejobs.now/jobs/csl-plasma/sr-phlebotomist-jacksonville-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jacksonville, FL |  | Dec 29 |
 | [Phlebotomist - Montgomery, AL](https://carejobs.now/jobs/csl-plasma/phlebotomist-montgomery-al?utm_source=github&utm_medium=imaging-lab-jobs-list) | Montgomery, AL |  | Dec 28 |
@@ -31,9 +32,7 @@ description: "Open imaging and laboratory jobs at CSL Plasma, with the pay each 
 | [Phlebotomy - Muskegon, MI](https://carejobs.now/jobs/csl-plasma/phlebotomy-muskegon-mi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Muskegon, MI |  | Dec 14 |
 | [Phlebotomist - Albuquerque, NM](https://carejobs.now/jobs/csl-plasma/phlebotomist-albuquerque-nm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Albuquerque, NM |  | Dec 11 |
 | [Phlebotomist - Winston-Salem, NC](https://carejobs.now/jobs/csl-plasma/phlebotomist-winston-salem-nc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winston-Salem, NC |  | Dec 11 |
-| [Phlebotomist (Bilingual – English/Spanish) - Greece, NY](https://carejobs.now/jobs/csl-plasma/phlebotomist-bilingual-english-spanish-greece-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greece, NY | $18.68/hour | Dec 8 |
 | [Phlebotomist - Dover, DE](https://carejobs.now/jobs/csl-plasma/phlebotomist-dover-de?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dover, DE |  | Dec 8 |
-| [Phlebotomist - Rochester, NY](https://carejobs.now/jobs/csl-plasma/phlebotomist-rochester-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NY | $18.68/hour | Dec 8 |
 | [Phlebotomist - Baltimore, MD](https://carejobs.now/jobs/csl-plasma/phlebotomist-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD |  | Dec 6 |
 | [Phlebotomist - Auburn, AL](https://carejobs.now/jobs/csl-plasma/phlebotomist-auburn-al?utm_source=github&utm_medium=imaging-lab-jobs-list) | Auburn, AL |  | Dec 4 |
 | [Phlebotomist - Manhattan, KS](https://carejobs.now/jobs/csl-plasma/phlebotomist-manhattan-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Manhattan, KS |  | Dec 4 |

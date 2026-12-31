@@ -1,24 +1,23 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Mobile, AL (2027)"
-description: "22 open imaging and laboratory jobs in Mobile, Alabama, with the pay each posting states. Updated every day."
+description: "21 open imaging and laboratory jobs in Mobile, Alabama, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Mobile, AL (2027)
 
-**22 open imaging and laboratory jobs in Mobile, AL, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Alabama: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**21 open imaging and laboratory jobs in Mobile, AL, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Alabama: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Alabama](../states/alabama.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Modern Healthcare Solutions | [Sonographer](https://carejobs.now/jobs/modern-healthcare-solutions/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
 | Labcorp | [Clinical Laboratory Technologist - Mobile, AL](https://carejobs.now/jobs/labcorp/clinical-laboratory-technologist-mobile-al?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 20 |
 | Infirmary Health | [Mammography Technologist](https://carejobs.now/jobs/infirmary-health/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 16 |
 | USA Health | [Cardiovascular Sonographer - Prov Cardiology Diagnostic - Providence](https://carejobs.now/jobs/usa-health/cardiovascular-sonographer-prov-cardiology-diagnostic-providence?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 4 |
-| Fresenius Medical Care | [Interventional Radiology Technologist Surgery Center - Mobile, AL](https://carejobs.now/jobs/fresenius-medical-care/interventional-radiology-technologist-surgery-center-mobile-al?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 3 |
 | USA Health | [Phlebotomist I PRN - CW Laboratory - Children's and Women's Hospital](https://carejobs.now/jobs/usa-health/phlebotomist-i-prn-cw-laboratory-children-s-and-women-s-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 1 |
-| USA Health | [Radiologic Technologist - Hospital - Radiology - University Hospital](https://carejobs.now/jobs/usa-health/radiologic-technologist-hospital-radiology-university-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 27 |
 | USA Health | [Cardiovascular Sonographer PRN - Prov Cardiology Diagnostic - Providence](https://carejobs.now/jobs/usa-health/cardiovascular-sonographer-prn-prov-cardiology-diagnostic-providence?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 13 |
 | USA Health | [Rad Tech - MRI PRN - CW MRI - Children's and Women's Hospital](https://carejobs.now/jobs/usa-health/rad-tech-mri-prn-cw-mri-children-s-and-women-s-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 13 |
 | Infirmary Health | [Phlebotomist - Infirmary Medical Clinics](https://carejobs.now/jobs/infirmary-health/phlebotomist-infirmary-medical-clinics?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 12 |

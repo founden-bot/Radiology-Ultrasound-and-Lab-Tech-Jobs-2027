@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at Ochsner Health, with the pay e
 
 # Ochsner Health: imaging and laboratory jobs (2027)
 
-**33 open imaging and laboratory jobs at Ochsner Health on this list. Updated Dec 30, 2026.** [Ochsner Health on CareJobs.Now](https://carejobs.now/employers/ochsner-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**32 open imaging and laboratory jobs at Ochsner Health on this list. Updated Dec 31, 2026.** [Ochsner Health on CareJobs.Now](https://carejobs.now/employers/ochsner-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -29,7 +29,6 @@ description: "Open imaging and laboratory jobs at Ochsner Health, with the pay e
 | [Phlebotomist Specimen Processor - Evenings-FT](https://carejobs.now/jobs/ochsner-health/phlebotomist-specimen-processor-evenings-ft?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baton Rouge, LA |  | Dec 22 |
 | [Phlebotomist Specimen Processor - SMH Full-Time Morning](https://carejobs.now/jobs/ochsner-health/phlebotomist-specimen-processor-smh-full-time-morning?utm_source=github&utm_medium=imaging-lab-jobs-list) | Slidell, LA |  | Dec 22 |
 | [Sonographer- PRN](https://carejobs.now/jobs/ochsner-health/sonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baton Rouge and Slidell, LA |  | Dec 22 |
-| [CT Tech - In House Agency - OMC New Orleans](https://carejobs.now/jobs/ochsner-health/ct-tech-in-house-agency-omc-new-orleans?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA |  | Dec 17 |
 | [PRN - Pediatric Cardiac Sonographer](https://carejobs.now/jobs/ochsner-health/prn-pediatric-cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Monroe, LA |  | Dec 17 |
 | [Radiologic Technologist- Days- Imaging Center](https://carejobs.now/jobs/ochsner-health/radiologic-technologist-days-imaging-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Meridian, MS |  | Dec 17 |
 | [Clinical Medical Lab Scientist - OHC Covington](https://carejobs.now/jobs/ochsner-health/clinical-medical-lab-scientist-ohc-covington?utm_source=github&utm_medium=imaging-lab-jobs-list) | Covington, LA |  | Dec 15 |

@@ -1,35 +1,59 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Minnesota (2027)"
-description: "358 open imaging and laboratory jobs in Minnesota, at Allina Health, HealthPartners, Fairview Health Services and others, with the pay each posting states. Updated every day."
+description: "433 open imaging and laboratory jobs in Minnesota, at Allina Health, HealthPartners, Fairview Health Services and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Minnesota (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Minneapolis](../cities/minneapolis-mn.md) (34), [Rochester](../cities/rochester-mn.md) (12), [St. Paul](../cities/st-paul-mn.md) (11), [St. Cloud](../cities/st-cloud-mn.md) (10), [Duluth](../cities/duluth-mn.md) (9), [Edina](../cities/edina-mn.md) (9), [St. Louis Park](../cities/st-louis-park-mn.md) (8), [Burnsville](../cities/burnsville-mn.md) (6), [Northfield](../cities/northfield-mn.md) (6), [Woodbury](../cities/woodbury-mn.md) (6), [Bemidji](../cities/bemidji-mn.md) (5), [Detroit Lakes](../cities/detroit-lakes-mn.md) (5)
+By city: [Minneapolis](../cities/minneapolis-mn.md) (39), [St. Cloud](../cities/st-cloud-mn.md) (26), [Rochester](../cities/rochester-mn.md) (13), [Plymouth](../cities/plymouth-mn.md) (10), [St. Paul](../cities/st-paul-mn.md) (10), [Bemidji](../cities/bemidji-mn.md) (9), [Duluth](../cities/duluth-mn.md) (9), [Edina](../cities/edina-mn.md) (8), [Robbinsdale](../cities/robbinsdale-mn.md) (8), [Burnsville](../cities/burnsville-mn.md) (6), [Northfield](../cities/northfield-mn.md) (6), [Madelia](../cities/madelia-mn.md) (5)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI technologists](#mri-technologists) (39), [Sonographers](#sonographers) (57), [Medical laboratory scientists](#medical-laboratory-scientists) (35), [Medical laboratory technicians](#medical-laboratory-technicians) (33), [Phlebotomists](#phlebotomists) (32)
+Jump to: [Radiologic technologists](#radiologic-technologists) (201), [MRI technologists](#mri-technologists) (51), [Sonographers](#sonographers) (73), [Medical laboratory scientists](#medical-laboratory-scientists) (37), [Medical laboratory technicians](#medical-laboratory-technicians) (37), [Phlebotomists](#phlebotomists) (34)
 
 ## Radiologic technologists
 
-**162 open in Minnesota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $39.16 and $46.69, with $43.34 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**201 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $39.16 and $46.90, with $43.54 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Mayo Clinic | [CT Technologist](https://carejobs.now/jobs/mayo-clinic/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, MN | $32.43-$56.40/hr | Jul 27 |
+| Trustaff | [Radiology Tech](https://carejobs.now/jobs/trustaff/radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plymouth, MN | $1,151-$3,056/wk | Dec 31 |
+| Trustaff | [CT Technologist](https://carejobs.now/jobs/trustaff/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Northfield, MN | $1,367-$3,701/wk | Dec 31 |
+| Cross Country Healthcare | [Travel CT Technologist - Fergus Falls, MN](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-fergus-falls-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fergus Falls, MN | $3311/wk | Dec 30 |
+| AHS Staffing | [CT Tech Radiology / Cardiology](https://carejobs.now/jobs/ahs-staffing/ct-tech-radiology-cardiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $22.21-$44.32/hr | Dec 30 |
+| AHS Staffing | [Radiology / Cardiology - CT Tech @ CentraCare Plaza](https://carejobs.now/jobs/ahs-staffing/radiology-cardiology-ct-tech-centracare-plaza?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $37.32/hr | Dec 30 |
+| Trustaff | [CT Tech](https://carejobs.now/jobs/trustaff/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bemidji and Little Falls, MN | $1,852-$3,211/wk | Dec 30 |
+| Voca Healthcare | [Travel CT Tech](https://carejobs.now/jobs/voca-healthcare/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madelia and Bemidji, MN | $54.81-$88.49/hr | Dec 30 |
+| Voca Healthcare | [Travel X-Ray Technician](https://carejobs.now/jobs/voca-healthcare/travel-x-ray-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plymouth, MN | $53.83-$63.74/hr | Dec 30 |
+| Talent4Health | [Travel Interventional Radiology Technologist](https://carejobs.now/jobs/talent4health/travel-interventional-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, MN | $2,361-$3,504/wk | Dec 30 |
+| Pulse Healthcare Services | [Allied Technician - Radiology Tech](https://carejobs.now/jobs/pulse-healthcare-services/allied-technician-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $44.50-$57/hr | Dec 30 |
+| Pulse Healthcare Services | [Travel Allied Technician - Radiology Tech](https://carejobs.now/jobs/pulse-healthcare-services/travel-allied-technician-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $53.92-$63.19/hr | Dec 30 |
+| Malone Healthcare | [CT Tech - Slayton, MN](https://carejobs.now/jobs/malone-healthcare/ct-tech-slayton-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Slayton, MN |  | Dec 30 |
+| Converdia Health Staffing | [Travel Radiology - CT](https://carejobs.now/jobs/converdia-health-staffing/travel-radiology-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madelia, Little Falls and 1 more, MN | $1,627-$3,216/wk | Dec 30 |
+| Convergence Medical Staffing | [Travel CT Tech - CT](https://carejobs.now/jobs/convergence-medical-staffing/travel-ct-tech-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $1,731-$3,687/wk | Dec 30 |
+| Convergence Medical Staffing | [Travel Rad Tech - General](https://carejobs.now/jobs/convergence-medical-staffing/travel-rad-tech-general?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plymouth, MN | $1,327-$3,507/wk | Dec 30 |
+| Convergence Medical Staffing | [Travel Rad Tech - Interventional Radiology](https://carejobs.now/jobs/convergence-medical-staffing/travel-rad-tech-interventional-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $2,259-$3,404/wk | Dec 30 |
+| Prime Healthcare Staffing | [Travel CT Tech](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud and Madelia, MN | $1,669-$3,136/wk | Dec 30 |
+| Prime Healthcare Staffing | [Travel Interventional Radiology Tech](https://carejobs.now/jobs/prime-healthcare-staffing/travel-interventional-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $2,102-$3,434/wk | Dec 30 |
+| Prime Healthcare Staffing | [Travel Rad Tech/X-Ray Tech](https://carejobs.now/jobs/prime-healthcare-staffing/travel-rad-tech-x-ray-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plymouth, MN | $1,236-$2,553/wk | Dec 30 |
+| Malone Healthcare | [X-Ray Tech - Plymouth, MN](https://carejobs.now/jobs/malone-healthcare/x-ray-tech-plymouth-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plymouth, MN | $2,150.13/week | Dec 30 |
+| Wayward Medical | [Travel Radiology: CT](https://carejobs.now/jobs/wayward/travel-radiology-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, MN |  | Dec 30 |
+| iDEAL Hire | [Tech CT - Bemidji, MN](https://carejobs.now/jobs/ideal-hire/tech-ct-bemidji-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bemidji, MN | $3024/wk | Dec 30 |
+| iDEAL Hire | [Tech CT - Hallock, MN](https://carejobs.now/jobs/ideal-hire/tech-ct-hallock-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hallock, MN | $2744/wk | Dec 30 |
+| Northfield Hospital & Clinics | [CT Technologist](https://carejobs.now/jobs/northfield-hospital-and-clinics/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Northfield, MN | $43.19 per hour | Dec 30 |
 | Ventura MedStaff | [Travel CT Tech - Bemidji, MN](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-bemidji-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bemidji, MN | $2905/wk | Dec 30 |
+| Wellspring One | [Travel Allied: CT Technologist - Bemidji, MN](https://carejobs.now/jobs/wellspring-one/travel-allied-ct-technologist-bemidji-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bemidji, MN | $2,617-$3,031/wk | Dec 30 |
+| Wellspring One | [Travel Allied: CT Technologist - Saint Cloud, MN](https://carejobs.now/jobs/wellspring-one/travel-allied-ct-technologist-saint-cloud-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $2,455-$2,671/wk | Dec 30 |
 | Advantis Medical | [Travel X-Ray Tech - Plymouth, MN](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-plymouth-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plymouth, MN | $2421/wk | Dec 29 |
 | TRS Healthcare | [Travel X-ray Tech - Radiology - General X-Ray - Plymouth, MN](https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-radiology-general-x-ray-plymouth-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plymouth, MN | $2318.7/wk | Dec 29 |
 | Hennepin Healthcare | [Computed Tomography (CT) Technologist II (Days)](https://carejobs.now/jobs/hennepin-healthcare/computed-tomography-ct-technologist-ii-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $37.43-$56.15/hr | Dec 29 |
 | RAYUS Radiology | [Radiologic Technologist](https://carejobs.now/jobs/rayus-radiology/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alexandria, MN |  | Dec 29 |
+| Atlas MedStaff | [X-Ray Tech: X-Ray Tech](https://carejobs.now/jobs/atlas-medstaff/x-ray-tech-x-ray-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plymouth, MN |  | Dec 29 |
 | Ventura MedStaff | [Travel X-Ray - Minneapolis, MN](https://carejobs.now/jobs/ventura-medstaff/travel-x-ray-minneapolis-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $2415/wk | Dec 29 |
-| HealthPartners | [Radiologic Technologist](https://carejobs.now/jobs/healthpartners/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Arden Hills, Bloomington and 4 more, MN | $32.33-$52.70/hr | Dec 28 |
-| Cross Country Healthcare | [Travel CT Technologist - Fergus Falls, MN](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-fergus-falls-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fergus Falls, MN | $3311/wk | Dec 28 |
 | Ventura MedStaff | [Travel CT Tech - Madelia, MN](https://carejobs.now/jobs/ventura-medstaff/travel-ct-tech-madelia-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madelia, MN | $2747/wk | Dec 25 |
 | TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Brainerd, MN](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-brainerd-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brainerd, MN | $3095.94/wk | Dec 24 |
 | Cross Country Healthcare | [Travel Interventional Radiology Technologist - Interventional Radiology CL - Rochester, MN](https://carejobs.now/jobs/cross-country-healthcare/travel-interventional-radiology-technologist-interventional-radiology-cl-rochester-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, MN | $3267/wk | Dec 23 |
@@ -37,38 +61,22 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI techn
 | Allina Health | [Radiologic Technologist](https://carejobs.now/jobs/allina-health/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, St. Paul and 4 more, MN | $34.24-$52.44/hr | Dec 23 |
 | Aspirus Health | [LV Imaging Technologist - Diagnostic Radiology](https://carejobs.now/jobs/aspirus/lv-imaging-technologist-diagnostic-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Two Harbors, MN | $32.18 - $46.66 Hourly | Dec 23 |
 | Sanford Health | [Radiology Technologist](https://carejobs.now/jobs/sanford-health/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bagley, MN |  | Dec 23 |
-| Mayo Clinic | [Procedural Assistant - Interventional Radiology](https://carejobs.now/jobs/mayo-clinic/procedural-assistant-interventional-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mankato, MN | $20-$23.93/hr | Dec 22 |
-| Essentia Health | [Surgical Radiologic Technologist - Duluth, MN](https://carejobs.now/jobs/essentia-health/surgical-radiologic-technologist-duluth-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Duluth, MN |  | Dec 22 |
-| RAYUS Radiology | [CT Technologist - PRN](https://carejobs.now/jobs/rayus-radiology/ct-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alexandria and St. Louis Park, MN |  | Dec 22 |
-| Cross Country Healthcare | [Travel CT Technologist - Worthington, MN](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-worthington-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Worthington, MN | $2889/wk | Dec 21 |
-| Advantis Medical | [Travel CT Tech - St. Paul, MN](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-st-paul-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Paul, MN | $2831/wk | Dec 18 |
-| Mayo Clinic | [HTM Imaging Tech II](https://carejobs.now/jobs/mayo-clinic/htm-imaging-tech-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, MN | $36.71-$51.4/hr | Dec 18 |
-| TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Madelia, MN](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-madelia-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madelia, MN | $2,836-$3,535/wk | Dec 18 |
-| Sanford Health | [Network Radiology Technologist](https://carejobs.now/jobs/sanford-health/network-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | East Grand Forks, MN | $27.50 - $44.00/hour | Dec 18 |
-| HealthPartners | [CT Technologist, Hospital](https://carejobs.now/jobs/healthpartners/ct-technologist-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis Park, MN | $42.02-$58.52/hr | Dec 17 |
-| Essentia Health | [Radiologic Technologist - Deer River, MN](https://carejobs.now/jobs/essentia-health/radiologic-technologist-deer-river-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Deer River, MN |  | Dec 17 |
-| Hennepin Healthcare | [Computed Tomography (CT) Technologist II (Multiple Openings) - $15,000 Signing Bonus](https://carejobs.now/jobs/hennepin-healthcare/computed-tomography-ct-technologist-ii-multiple-openings-15-000-signing-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN |  | Dec 16 |
-| Hennepin Healthcare | [Radiology Technologist (Multiple Openings) - $15,000 Signing Bonus](https://carejobs.now/jobs/hennepin-healthcare/radiology-technologist-multiple-openings-15-000-signing-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN |  | Dec 16 |
-| Avera Health | [Radiology Technologist](https://carejobs.now/jobs/avera-health/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marshall and Granite Falls, MN |  | Dec 16 |
-| CommonSpirit Health | [Radiologic Technologist](https://carejobs.now/jobs/commonspirit-health/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Little Falls, MN | $24.27-$66.26/hr | Dec 16 |
-| Fairview Health Services | [Radiologic Technologist - Flex - Up to $11,250 Sign-On Bonus](https://carejobs.now/jobs/fairview-health-services/radiologic-technologist-flex-up-to-11-250-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Eagan and Woodbury, MN | $35.58-$50.24/hr | Dec 14 |
-| Fairview Health Services | [CT Technologist - Up to $13,500 Sign-On Bonus](https://carejobs.now/jobs/fairview-health-services/ct-technologist-up-to-13-500-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edina, MN | $41.51-$57.06/hr | Dec 14 |
-| Select Medical | [CT Technologist- Per Diem](https://carejobs.now/jobs/select-medical/ct-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Golden Valley, MN | $40-$43/hr | Dec 12 |
-| Mayo Clinic | [Radiologic Technologist (BI)](https://carejobs.now/jobs/mayo-clinic/radiologic-technologist-bi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Red Wing and Owatonna, MN | $35.45-$53.15/hr | Dec 11 |
-| RAYUS Radiology | [Radiologic Technologist Float](https://carejobs.now/jobs/rayus-radiology/radiologic-technologist-float?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis Park, MN | $30-$48.53/hr | Dec 11 |
-| Essentia Health | [CT Technologist - Team Lead - Brainerd, MN](https://carejobs.now/jobs/essentia-health/ct-technologist-team-lead-brainerd-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brainerd, MN |  | Dec 10 |
-| Allina Health | [Mammography Technologist](https://carejobs.now/jobs/allina-health/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Buffalo and Minneapolis, MN | $40.08-$58.24/hr | Dec 10 |
-| Sanford Health | [Network Radiology Technologist, Multi-Modality](https://carejobs.now/jobs/sanford-health/network-radiology-technologist-multi-modality?utm_source=github&utm_medium=imaging-lab-jobs-list) | Detroit Lakes, Wheaton and 2 more, MN |  | Dec 10 |
-| Fairview Health Services | [CT Technologist - Baylor - Up to $13,500 Sign-On Bonus](https://carejobs.now/jobs/fairview-health-services/ct-technologist-baylor-up-to-13-500-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $41.51-$57.06/hr | Dec 7 |
-| Concentra | [Radiologic Technologist up to $7500 Bonus](https://carejobs.now/jobs/concentra/radiologic-technologist-up-to-7500-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Paul and Shakopee, MN |  | Dec 3 |
 
 ## MRI technologists
 
-**39 open in Minnesota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $47.33 and $50.65, with $49.67 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**51 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $46.98 and $50.63, with $49.45 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mayo Clinic | [MRI Technologist](https://carejobs.now/jobs/mayo-clinic/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Prague and Rochester, MN | $35.45-$56.40/hr | Dec 23 |
+| Trustaff | [MRI Tech](https://carejobs.now/jobs/trustaff/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Robbinsdale, MN | $1,459-$3,245/wk | Dec 31 |
+| Talent4Health | [Travel MRI Technologist](https://carejobs.now/jobs/talent4health/travel-mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minnesota | $1,739-$3,363/wk | Dec 30 |
+| Converdia Health Staffing | [Travel MRI Tech](https://carejobs.now/jobs/converdia-health-staffing/travel-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $1,744-$3,062/wk | Dec 30 |
+| Modern Healthcare Solutions | [Travel MRI Tech](https://carejobs.now/jobs/modern-healthcare-solutions/travel-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Robbinsdale, MN | $1,635-$3,052/wk | Dec 30 |
+| Convergence Medical Staffing | [Travel MRI Tech - MRI](https://carejobs.now/jobs/convergence-medical-staffing/travel-mri-tech-mri?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $1,771-$3,260/wk | Dec 30 |
+| Prime Healthcare Staffing | [Travel MRI Tech](https://carejobs.now/jobs/prime-healthcare-staffing/travel-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud and Robbinsdale, MN | $1,686-$2,888/wk | Dec 30 |
+| Anders Group | [Travel MRI Tech](https://carejobs.now/jobs/anders-group/travel-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN |  | Dec 30 |
+| Wellspring One | [Travel Allied: MRI Technologist - Saint Cloud, MN](https://carejobs.now/jobs/wellspring-one/travel-allied-mri-technologist-saint-cloud-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $2671/wk | Dec 30 |
 | Ventura MedStaff | [Travel MRI Tech - Saint Cloud, MN](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-saint-cloud-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $2653/wk | Dec 28 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Saint Cloud, MN](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-saint-cloud-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $2698.92/wk | Dec 25 |
 | RAYUS Radiology | [MRI Technologist](https://carejobs.now/jobs/rayus-radiology/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sartell, MN |  | Dec 18 |
@@ -77,13 +85,14 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI techn
 | Fairview Health Services | [MRI Technologist - Casual](https://carejobs.now/jobs/fairview-health-services/mri-technologist-casual?utm_source=github&utm_medium=imaging-lab-jobs-list) | Burnsville, Edina and 2 more, MN | $41.22-$58.19/hr | Dec 16 |
 | Hennepin Healthcare | [MRI Technologist I or II (Days)](https://carejobs.now/jobs/hennepin-healthcare/mri-technologist-i-or-ii-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $41.95-$56.5/hr | Dec 16 |
 | Cross Country Healthcare | [Travel MRI Technologist - Minneapolis, MN](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-minneapolis-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $2,930-$3,273/wk | Dec 15 |
+| GLC Group (GLC On-The-Go) | [MRI Technologist - Robbinsdale, MN](https://carejobs.now/jobs/glc-on-the-go/mri-technologist-robbinsdale-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Robbinsdale, MN |  | Dec 12 |
+| Revolution Healthcare Services | [Radiology/Imaging: MRI Tech - Robbinsdale, MN](https://carejobs.now/jobs/revolution-healthcare-services/radiology-imaging-mri-tech-robbinsdale-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Robbinsdale, MN | $34/hr | Dec 11 |
 | HealthPartners | [MRI Clinic Technologist](https://carejobs.now/jobs/healthpartners/mri-clinic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Paul and St. Louis Park, MN | $41.51-$59.70/hr | Dec 11 |
 | HealthPartners | [Technologist, MRI Clinic](https://carejobs.now/jobs/healthpartners/technologist-mri-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Burnsville and Maple Grove, MN | $41.51-$59.70/hr | Dec 11 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Robbinsdale, MN](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-robbinsdale-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Robbinsdale, MN | $2778.42/wk | Dec 11 |
 | Allina Health | [MRI Technologist Baylor](https://carejobs.now/jobs/allina-health/mri-technologist-baylor?utm_source=github&utm_medium=imaging-lab-jobs-list) | Buffalo, MN | $40.08 to $54.93 per hour | Dec 10 |
 | Advantis Medical | [Travel MRI Tech - Robbinsdale, MN](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-robbinsdale-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Robbinsdale, MN | $2595/wk | Dec 4 |
 | CentraCare | [MRI Technologist](https://carejobs.now/jobs/centracare/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $41.14-$61.72/hr | Dec 3 |
-| Ventura MedStaff | [Travel MRI Tech - South International Falls, MN](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-south-international-falls-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | South International Falls, MN | $2687/wk | Nov 28 |
 | Ventura MedStaff | [Travel MRI Tech - Hutchinson, MN](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-hutchinson-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hutchinson, MN | $3427/wk | Nov 27 |
 | Cross Country Healthcare | [Travel MRI Technologist - Rochester, MN](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-rochester-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, MN | $3058/wk | Nov 17 |
 | HealthPartners | [Radiology MRI Per Diem Technologist](https://carejobs.now/jobs/healthpartners/radiology-mri-per-diem-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Paul and Woodbury, MN | $42.86-$59.7/hr | Nov 12 |
@@ -93,6 +102,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI techn
 | Ansible Government Solutions | [MRI Technologist](https://carejobs.now/jobs/ansible-government-solutions/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN |  | Oct 29 |
 | Allina Health | [MRI Technologist Flex Pool](https://carejobs.now/jobs/allina-health/mri-technologist-flex-pool?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plymouth, MN | $56.00 per hour | Oct 20 |
 | Northfield Hospital & Clinics | [MRI Technologist](https://carejobs.now/jobs/northfield-hospital-and-clinics/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Northfield, MN | $44.92 per hour | Oct 1 |
+| GLC Group (GLC On-The-Go) | [MRI Tech - International Falls, MN](https://carejobs.now/jobs/glc-on-the-go/mri-tech-international-falls-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | International Falls, MN | $2,089 - $2,199/week | Sep 23 |
 | Essentia Health | [MRI Technologist - Casual/PRN - Virginia, MN](https://carejobs.now/jobs/essentia-health/mri-technologist-casual-prn-virginia-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Virginia, MN |  | Sep 15 |
 | Advantis Medical | [Travel MRI Tech - International Falls, MN](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-international-falls-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | International Falls, MN | $2542/wk | Sep 4 |
 | Fairview Health Services | [MRI Technologist - Up to $15,000 Sign-On Bonus](https://carejobs.now/jobs/fairview-health-services/mri-technologist-up-to-15-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $36.12-$58.19/hr | Aug 26 |
@@ -101,12 +111,26 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI techn
 
 ## Sonographers
 
-**57 open in Minnesota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $47.25 and $53.48, with $49.88 in the middle. The 39 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**73 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $46.00 and $53.48, with $49.86 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Trustaff | [Echo Tech](https://carejobs.now/jobs/trustaff/echo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $1,372-$3,211/wk | Dec 31 |
+| AHS Staffing | [Temp - Sonographer - Cardiac (Days) Robbinsdale, MN](https://carejobs.now/jobs/ahs-staffing/temp-sonographer-cardiac-days-robbinsdale-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Robbinsdale, MN | $25.76/hr | Dec 30 |
+| AHS Staffing | [Ultrasound Tech Maternal Fetal Radiology / Cardiology](https://carejobs.now/jobs/ahs-staffing/ultrasound-tech-maternal-fetal-radiology-cardiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $24.80-$36.54/hr | Dec 30 |
+| Voca Healthcare | [Travel Ultrasound Technologist](https://carejobs.now/jobs/voca-healthcare/travel-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $53.94-$76.42/hr | Dec 30 |
+| Converdia Health Staffing | [Travel Sonography - Ultrasound Tech](https://carejobs.now/jobs/converdia-health-staffing/travel-sonography-ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $1,838-$2,775/wk | Dec 30 |
+| Convergence Medical Staffing | [Travel ECHO Tech - Echocardiology](https://carejobs.now/jobs/convergence-medical-staffing/travel-echo-tech-echocardiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $1,825-$2,715/wk | Dec 30 |
+| Convergence Medical Staffing | [Travel Ultrasound Tech - Ultrasound](https://carejobs.now/jobs/convergence-medical-staffing/travel-ultrasound-tech-ultrasound?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $2,102-$3,127/wk | Dec 30 |
+| Prime Healthcare Staffing | [Travel Ultrasound Tech](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $1,756-$2,744/wk | Dec 30 |
+| Skyline Med Staff | [Travel Vascular Tech](https://carejobs.now/jobs/skyline-med-staff/travel-vascular-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $2,419-$2,707/wk | Dec 30 |
+| Health Carousel Travel Nursing | [Travel Sonographer / Ultrasound Technologist](https://carejobs.now/jobs/health-carousel/travel-sonographer-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grand Rapids, MN | $2,275-$2,847/wk | Dec 30 |
 | CentraCare | [Diagnostic Medical Sonographer](https://carejobs.now/jobs/centracare/diagnostic-medical-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud and Monticello, MN | $38.04-$61.72/hr | Dec 29 |
+| Anders Group | [Travel Ultrasound Tech](https://carejobs.now/jobs/anders-group/travel-ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN |  | Dec 29 |
+| Malone Healthcare | [Sonographer/Ultrasound - Tech - Minneapolis, MN](https://carejobs.now/jobs/malone-healthcare/sonographer-ultrasound-tech-minneapolis-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $2,419.91/week | Dec 29 |
+| Atlas MedStaff | [Echo Tech: Echo Tech](https://carejobs.now/jobs/atlas-medstaff/echo-tech-echo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN |  | Dec 29 |
 | TRS Healthcare | [Travel Echo/Cardiac Sono Tech - Radiology - Sono/Echo - Minneapolis, MN](https://carejobs.now/jobs/trs-healthcare/travel-echo-cardiac-sono-tech-radiology-sono-echo-minneapolis-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $2640.54/wk | Dec 28 |
+| Atlas MedStaff | [Echo Tech: Vascular](https://carejobs.now/jobs/atlas-medstaff/echo-tech-vascular?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, MN |  | Dec 28 |
 | Ventura MedStaff | [Travel Ultrasound - Saint Cloud, MN](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-saint-cloud-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $2,243-$2,527/wk | Dec 24 |
 | TRS Healthcare | [Travel Vascular Sono/US Tech - Radiology - Saint Cloud, MN](https://carejobs.now/jobs/trs-healthcare/travel-vascular-sono-us-tech-radiology-saint-cloud-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $2562.12/wk | Dec 23 |
 | TRS Healthcare | [Travel Sono/US Tech - Radiology - OB/Maternal Fetal - Saint Cloud, MN](https://carejobs.now/jobs/trs-healthcare/travel-sono-us-tech-radiology-ob-maternal-fetal-saint-cloud-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $2487.52/wk | Dec 23 |
@@ -120,6 +144,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI techn
 | Fairview Health Services | [Echocardiographer- East Bank](https://carejobs.now/jobs/fairview-health-services/echocardiographer-east-bank?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $45.8-$66.16/hr | Dec 15 |
 | Fairview Health Services | [Ultrasound Technologist - Baylor](https://carejobs.now/jobs/fairview-health-services/ultrasound-technologist-baylor?utm_source=github&utm_medium=imaging-lab-jobs-list) | Woodbury, MN | $43.65-$63.04/hr | Dec 14 |
 | Fairview Health Services | [Echocardiographer- St John's+ Woodwinds](https://carejobs.now/jobs/fairview-health-services/echocardiographer-st-john-s-woodwinds?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maplewood, MN | $45.8-$66.16/hr | Dec 10 |
+| CrossMed | [Allied Ultrasound/Sonographer](https://carejobs.now/jobs/crossmed/allied-ultrasound-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, New Ulm and 1 more, MN | $1,744-$3,169/wk | Dec 10 |
 | CCRM Fertility | [Diagnostic Medical Sonographer](https://carejobs.now/jobs/ccrm-fertility/diagnostic-medical-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edina, MN | $34-$55/hr | Dec 10 |
 | Sanford Health | [Diagnostic Medical Sonographer - Luverne Medical Center / PRN](https://carejobs.now/jobs/sanford-health/diagnostic-medical-sonographer-luverne-medical-center-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Luverne, MN | $32.00 - $49.50/hour | Dec 10 |
 | Hennepin Healthcare | [Cardiac Sonographer (Echo Tech)](https://carejobs.now/jobs/hennepin-healthcare/cardiac-sonographer-echo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $41.84-$55.78/hr | Dec 9 |
@@ -130,27 +155,15 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI techn
 | Essentia Health | [Sonographer - Duluth, MN](https://carejobs.now/jobs/essentia-health/sonographer-duluth-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Duluth, MN |  | Dec 3 |
 | Sanford Health | [Cardiac Sonographer](https://carejobs.now/jobs/sanford-health/cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Thief River Falls, MN |  | Dec 1 |
 | Hennepin Healthcare | [Maternal-Fetal Medicine (MFM) Sonographer](https://carejobs.now/jobs/hennepin-healthcare/maternal-fetal-medicine-mfm-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $40.18-$60.28/hr | Nov 28 |
-| Ventura MedStaff | [Travel Ultrasound - Rochester, MN](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-rochester-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, MN | $3313/wk | Nov 27 |
-| Allina Health | [Diagnostic Sonographer](https://carejobs.now/jobs/allina-health/diagnostic-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Woodbury, Buffalo and 2 more, MN | $40.08 to $54.93 per hour | Nov 21 |
-| Sanford Health | [Diagnostic Medical Sonographer - Bemidji, MN - PRN](https://carejobs.now/jobs/sanford-health/diagnostic-medical-sonographer-bemidji-mn-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bemidji, MN | $32.50 - $49.50/hour | Nov 20 |
-| Northfield Hospital & Clinics | [Ultrasound Technologist](https://carejobs.now/jobs/northfield-hospital-and-clinics/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Northfield, MN | $44.41 - $62.69/hour | Nov 19 |
-| Mayo Clinic | [Ultrasound Sonographer](https://carejobs.now/jobs/mayo-clinic/ultrasound-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin and Albert Lea, MN | $38.71-$58.09/hr | Nov 18 |
-| Essentia Health | [Diagnostic Sonographer - Duluth, MN](https://carejobs.now/jobs/essentia-health/diagnostic-sonographer-duluth-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Duluth, MN |  | Nov 6 |
-| RAYUS Radiology | [Sonographer, Vascular Technologist - PRN](https://carejobs.now/jobs/rayus-radiology/sonographer-vascular-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maplewood, MN | $31.65 - $51.29/hour | Nov 5 |
-| HealthPartners | [Sonographer, Maternal Fetal Medicine](https://carejobs.now/jobs/healthpartners/sonographer-maternal-fetal-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis Park, Maple Grove and 1 more, MN | $46.03-$63.85/hr | Oct 22 |
-| Northfield Hospital & Clinics | [Ultrasound Technologist - Casual](https://carejobs.now/jobs/northfield-hospital-and-clinics/ultrasound-technologist-casual?utm_source=github&utm_medium=imaging-lab-jobs-list) | Northfield, MN | $44.41 - $62.69/hour | Oct 19 |
-| CentraCare | [Cardiac Sonographer (Echo Tech)](https://carejobs.now/jobs/centracare/cardiac-sonographer-echo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $42.76-$64.18/hr | Oct 13 |
-| Children's Minnesota | [Echo Sonographer](https://carejobs.now/jobs/childrens-minnesota/echo-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $42.93-$62.31/hr | Oct 7 |
-| Mayo Clinic | [Cardiac Sonographer - $15,000 Sign-on Bonus](https://carejobs.now/jobs/mayo-clinic/cardiac-sonographer-15-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mankato and Rochester, MN | $39.86-$59.84/hr | Oct 7 |
-| Essentia Health | [Sonographer - Detroit Lakes, MN](https://carejobs.now/jobs/essentia-health/sonographer-detroit-lakes-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Detroit Lakes, MN |  | Sep 25 |
-| Minnesota Women's Care | [Sonographer](https://carejobs.now/jobs/minnesota-womens-care/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Woodbury, MN | $42-$52/hr | Sep 8 |
 
 ## Medical laboratory scientists
 
-**35 open in Minnesota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.25 and $42.22, with $40.55 in the middle. The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**37 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $35.25 and $42.22, with $40.55 in the middle. The 34 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Talent4Health | [Travel Medical Technologist](https://carejobs.now/jobs/talent4health/travel-medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, MN | $1,149-$2,482/wk | Dec 30 |
+| Amergis Healthcare Staffing | [Medical Technologist / Clinical Lab Scientist](https://carejobs.now/jobs/amergis/medical-technologist-clinical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Paul, MN |  | Dec 30 |
 | HealthPartners | [Medical Laboratory Scientist](https://carejobs.now/jobs/healthpartners/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Paul and St. Louis Park, MN | $33.29-$51.18/hr | Dec 29 |
 | HealthPartners | [Medical Laboratory Technician or Medical Laboratory Scientist](https://carejobs.now/jobs/healthpartners/medical-laboratory-technician-or-medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Stillwater, MN | $25.38-$38.07/hr | Dec 28 |
 | Cross Country Healthcare | [Travel Medical Laboratory Technologist - Duluth, MN](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-duluth-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Duluth, MN | $2037/wk | Dec 23 |
@@ -186,10 +199,13 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI techn
 
 ## Medical laboratory technicians
 
-**33 open in Minnesota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $29.92 and $32.86, with $31.53 in the middle. The 26 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**37 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $29.97 and $32.91, with $31.58 in the middle. The 30 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Voca Healthcare | [Travel Medical Lab Technician](https://carejobs.now/jobs/voca-healthcare/travel-medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, MN | $32.12-$55.69/hr | Dec 30 |
+| Talent4Health | [Travel Medical Laboratory Technician](https://carejobs.now/jobs/talent4health/travel-medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Duluth, MN | $1,973-$2,211/wk | Dec 30 |
+| Atlas MedStaff | [Med Lab Tech: Med Lab Tech](https://carejobs.now/jobs/atlas-medstaff/med-lab-tech-med-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Duluth, MN |  | Dec 30 |
 | CentraCare | [Medical Lab Technician / Plaza](https://carejobs.now/jobs/centracare/medical-lab-technician-plaza?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $25.7-$38.57/hr | Dec 29 |
 | HealthPartners | [Medical Laboratory Technician](https://carejobs.now/jobs/healthpartners/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lakeville, Burnsville and 5 more, MN | $24.76-$38.07/hr | Dec 28 |
 | Mayo Clinic | [Clinical Lab Technician - MLT - Hemepath Lab](https://carejobs.now/jobs/mayo-clinic/clinical-lab-technician-mlt-hemepath-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, MN | $26.52-$39.32/hr | Dec 23 |
@@ -198,6 +214,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI techn
 | Fairview Health Services | [Medical Laboratory Technician](https://carejobs.now/jobs/fairview-health-services/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edina, Wyoming and 4 more, MN | $27.88-$41.35/hr | Dec 16 |
 | Allina Health | [Medical Lab Technician](https://carejobs.now/jobs/allina-health/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shakopee, Buffalo and 1 more, MN | $27.65-$40.99/hr | Dec 9 |
 | Allina Health | [Medical Lab Technician - Clinic](https://carejobs.now/jobs/allina-health/medical-lab-technician-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shakopee, MN | $26.07 to $35.72 per hour | Dec 9 |
+| CompHealth | [A Medical Laboratory Technician Is Wanted for Traveling Help - Madelia, MN](https://carejobs.now/jobs/comphealth/a-medical-laboratory-technician-is-wanted-for-traveling-help-madelia-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madelia, MN | $1648-$2323/wk | Dec 9 |
 | Allina Health | [Medical Laboratory Technician - Float Pool](https://carejobs.now/jobs/allina-health/medical-laboratory-technician-float-pool?utm_source=github&utm_medium=imaging-lab-jobs-list) | Owatonna, MN | $26.07 to $35.72 per hour | Nov 25 |
 | Fairview Health Services | [Medical Lab Technician, Full-Time](https://carejobs.now/jobs/fairview-health-services/medical-lab-technician-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hibbing, MN | $26.32-$36.84/hr | Nov 18 |
 | HealthPartners | [Medical Laboratory Technician or Medical Assistant](https://carejobs.now/jobs/healthpartners/medical-laboratory-technician-or-medical-assistant?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elk River, MN | $28.52-$34.32/hr | Nov 17 |
@@ -219,13 +236,17 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI techn
 
 ## Phlebotomists
 
-**32 open in Minnesota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $20.63 and $25.07, with $23.45 in the middle. The 23 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**34 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.50 and $25.06, with $22.55 in the middle. The 25 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brooklyn Park, MN |  | Dec 29 |
+| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brooklyn Park, MN |  | Dec 31 |
+| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brooklyn Park and Maplewood, MN |  | Dec 31 |
+| AHS Staffing | [Phlebotomist - General](https://carejobs.now/jobs/ahs-staffing/phlebotomist-general?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $16.37/hr | Dec 30 |
+| Mayo Clinic | [Phlebotomist I OR II](https://carejobs.now/jobs/mayo-clinic/phlebotomist-i-or-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Red Wing, Austin and 3 more, MN | $20-$25.09/hr | Dec 30 |
+| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis and Brooklyn Center, MN |  | Dec 30 |
+| Sanford Health | [Phlebotomist](https://carejobs.now/jobs/sanford-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Walker, MN | $15.50-$25.50/hr | Dec 30 |
 | Quest Diagnostics | [Mobile Phlebotomist (Part-Time/PRN)](https://carejobs.now/jobs/quest-diagnostics/mobile-phlebotomist-part-time-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oakdale, MN |  | Dec 29 |
-| Mayo Clinic | [Phlebotomist I OR II](https://carejobs.now/jobs/mayo-clinic/phlebotomist-i-or-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Red Wing, Austin and 3 more, MN | $20-$25.09/hr | Dec 23 |
 | Mayo Clinic | [Outpatient Lab Service Tech - Phlebotomist (Full Time)](https://carejobs.now/jobs/mayo-clinic/outpatient-lab-service-tech-phlebotomist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, MN | $20.46-$28.25/hr | Dec 22 |
 | BioLife Plasma Services | [Plasma Center Technician](https://carejobs.now/jobs/biolife-plasma-services/plasma-center-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mounds View, MN |  | Dec 18 |
 | Allina Health | [Phlebotomist and EKG Assistant](https://carejobs.now/jobs/allina-health/phlebotomist-and-ekg-assistant?utm_source=github&utm_medium=imaging-lab-jobs-list) | Coon Rapids, MN | $21.82 to $28.25 per hour | Dec 17 |
@@ -234,12 +255,10 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (162), [MRI techn
 | BioLife Plasma Services | [Phlebotomist](https://carejobs.now/jobs/biolife-plasma-services/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mankato and St. Paul, MN |  | Dec 15 |
 | Osceola Medical Center | [Phlebotomist - 1.0 FTE - Scandia Clinic](https://carejobs.now/jobs/osceola-medical-center/phlebotomist-1-0-fte-scandia-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Scandia, MN |  | Dec 11 |
 | Aspirus Health | [Phlebotomist I - Lab Support](https://carejobs.now/jobs/aspirus/phlebotomist-i-lab-support?utm_source=github&utm_medium=imaging-lab-jobs-list) | Duluth, MN | $17.44 - $25.28 Hourly | Dec 11 |
+| CrossMed | [Allied Phlebotomist](https://carejobs.now/jobs/crossmed/allied-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bemidji, MN | $824-$1,437/wk | Dec 9 |
 | Sanford Health | [Phlebotomist - AF1851 - Bemidji](https://carejobs.now/jobs/sanford-health/phlebotomist-af1851-bemidji?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bemidji, MN | $19.46 - $25.11/hour | Dec 8 |
-| Sanford Health | [Phlebotomist](https://carejobs.now/jobs/sanford-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Walker, MN | $15.50-$25.50/hr | Dec 4 |
 | Mayo Clinic | [Outpatient Lab Service Tech - Phlebotomist (Part Time)](https://carejobs.now/jobs/mayo-clinic/outpatient-lab-service-tech-phlebotomist-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, MN | $20.46-$28.25/hr | Dec 3 |
-| Quest Diagnostics | [Phlebotomist III Territory (Float)](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-iii-territory-float?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN |  | Dec 3 |
 | Biodesix | [Mobile Phlebotomy (Contract)](https://carejobs.now/jobs/biodesix/mobile-phlebotomy-contract?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Paul, MN |  | Nov 19 |
-| Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brooklyn Park and Maplewood, MN |  | Nov 6 |
 | Sanford Health | [Phlebotomist / Bemidji Clinic](https://carejobs.now/jobs/sanford-health/phlebotomist-bemidji-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bemidji, MN | $15.50 - $23.50/hour | Oct 30 |
 | CCRM Fertility | [Per Diem Phlebotomist](https://carejobs.now/jobs/ccrm-fertility/per-diem-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edina, MN | $19-$22/hr | Oct 29 |
 | Hennepin Healthcare | [Phlebotomy EKG Technician](https://carejobs.now/jobs/hennepin-healthcare/phlebotomy-ekg-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $21.77-$28.39/hr | Oct 21 |

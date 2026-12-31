@@ -5,17 +5,16 @@ description: "Open imaging and laboratory jobs at Freeman Health System, with th
 
 # Freeman Health System: imaging and laboratory jobs (2027)
 
-**10 open imaging and laboratory jobs at Freeman Health System on this list. Updated Dec 30, 2026.** [Freeman Health System on CareJobs.Now](https://carejobs.now/employers/freeman-health-system?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**9 open imaging and laboratory jobs at Freeman Health System on this list. Updated Dec 31, 2026.** [Freeman Health System on CareJobs.Now](https://carejobs.now/employers/freeman-health-system?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Echo Technician Certified / FOP Freeman Heart and Vascular Institute - Cardiology / Freeman Joplin / Full-Time / Day Shift / No Weekends or Call Required](https://carejobs.now/jobs/freeman-health-system/echo-technician-certified-fop-freeman-heart-and-vascular-institute-cardiology-freeman?utm_source=github&utm_medium=imaging-lab-jobs-list) | Joplin, MO |  | Dec 22 |
-| [MRI Technologist / Freeman West / Full-Time](https://carejobs.now/jobs/freeman-health-system/mri-technologist-freeman-west-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Joplin, MO |  | Dec 9 |
-| [Radiology/Lab Tech - Urgent Care - PRN](https://carejobs.now/jobs/freeman-health-system/radiology-lab-tech-urgent-care-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Webb City, MO |  | Nov 24 |
+| [Radiology/Lab Tech - Urgent Care - PRN](https://carejobs.now/jobs/freeman-health-system/radiology-lab-tech-urgent-care-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Webb City, MO |  | Nov 25 |
 | [Phlebotomist / Freeman Bentonville / Full-Time Nights](https://carejobs.now/jobs/freeman-health-system/phlebotomist-freeman-bentonville-full-time-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Missouri |  | Nov 20 |
 | [Medical Technologist / Freeman Bentonville/ PRN](https://carejobs.now/jobs/freeman-health-system/medical-technologist-freeman-bentonville-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Missouri |  | Nov 13 |
 | [Phlebotomist / Freeman Springdale / PRN](https://carejobs.now/jobs/freeman-health-system/phlebotomist-freeman-springdale-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Missouri |  | Nov 10 |

@@ -5,18 +5,20 @@ description: "Open imaging and laboratory jobs at CHRISTUS Health, with the pay 
 
 # CHRISTUS Health: imaging and laboratory jobs (2027)
 
-**30 open imaging and laboratory jobs at CHRISTUS Health on this list. Updated Dec 30, 2026.** [CHRISTUS Health on CareJobs.Now](https://carejobs.now/employers/christus-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**29 open imaging and laboratory jobs at CHRISTUS Health on this list. Updated Dec 31, 2026.** [CHRISTUS Health on CareJobs.Now](https://carejobs.now/employers/christus-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Phlebotomist - Lab AdminGeneral - Texarkana, TX](https://carejobs.now/jobs/christus-health/phlebotomist-lab-admingeneral-texarkana-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Texarkana, TX |  | Nov 11 |
-| [Phlebotomist - General Lab - Texarkana, TX](https://carejobs.now/jobs/christus-health/phlebotomist-general-lab-texarkana-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Texarkana, TX |  | Sep 3 |
-| [Radiology Technologist - Radiology Diagnostic - Beaumont, TX](https://carejobs.now/jobs/christus-health/radiology-technologist-radiology-diagnostic-beaumont-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Beaumont, TX |  | Dec 28 |
-| [Radiology Technologist - Ambulatory Surgery Center - Kerrville, TX](https://carejobs.now/jobs/christus-health/radiology-technologist-ambulatory-surgery-center-kerrville-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kerrville, TX |  | Dec 23 |
+| [Non Certified Surgical Technician - Radiology Interventional - Alexandria, LA](https://carejobs.now/jobs/christus-health/non-certified-surgical-technician-radiology-interventional-alexandria-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alexandria, LA |  | Dec 31 |
+| [Radiology Technologist - Radiology Diagnostic - Alexandria, LA](https://carejobs.now/jobs/christus-health/radiology-technologist-radiology-diagnostic-alexandria-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alexandria, LA |  | Dec 31 |
+| [Medical Laboratory Technician I - Lab AdminGeneral - Bossier City, LA](https://carejobs.now/jobs/christus-health/medical-laboratory-technician-i-lab-admingeneral-bossier-city-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bossier City, LA |  | Dec 30 |
+| [Medical Laboratory Technician II - Lab AdminGeneral - Coushatta, LA](https://carejobs.now/jobs/christus-health/medical-laboratory-technician-ii-lab-admingeneral-coushatta-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Coushatta, LA |  | Dec 30 |
+| [Phlebotomist - Lab AdminGeneral - Shreveport, LA](https://carejobs.now/jobs/christus-health/phlebotomist-lab-admingeneral-shreveport-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shreveport, LA |  | Dec 30 |
+| [Ultrasound Technologist - Imaging Ultrasound - Shreveport, LA](https://carejobs.now/jobs/christus-health/ultrasound-technologist-imaging-ultrasound-shreveport-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shreveport, LA |  | Dec 30 |
 | [Radiology Technologist - Radiology Diagnostic - Lake Charles, LA](https://carejobs.now/jobs/christus-health/radiology-technologist-radiology-diagnostic-lake-charles-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lake Charles, LA |  | Dec 23 |
 | [Clinical Laboratory Scientist Lead - Lab AdminGeneral - Marshall, TX](https://carejobs.now/jobs/christus-health/clinical-laboratory-scientist-lead-lab-admingeneral-marshall-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marshall, TX |  | Dec 22 |
 | [Echocardiogram Technician - Respiratory Pulmonary Rehab - Alamogordo, NM](https://carejobs.now/jobs/christus-health/echocardiogram-technician-respiratory-pulmonary-rehab-alamogordo-nm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alamogordo, NM |  | Dec 22 |
@@ -24,10 +26,7 @@ description: "Open imaging and laboratory jobs at CHRISTUS Health, with the pay 
 | [Cardiac Sonographer - Cardiology Non Invasive - PRN - Santa Fe, NM](https://carejobs.now/jobs/christus-health/cardiac-sonographer-cardiology-non-invasive-prn-santa-fe-nm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Fe, NM |  | Dec 21 |
 | [Clinical Laboratory Scientist II - Santa Fe, NM](https://carejobs.now/jobs/christus-health/clinical-laboratory-scientist-ii-santa-fe-nm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Fe, NM |  | Dec 21 |
 | [Medical Laboratory Technician I - Lab AdminGeneral - Longview, TX](https://carejobs.now/jobs/christus-health/medical-laboratory-technician-i-lab-admingeneral-longview-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Longview, TX |  | Dec 15 |
-| [Phlebotomist - Lab AdminGeneral - Shreveport, LA](https://carejobs.now/jobs/christus-health/phlebotomist-lab-admingeneral-shreveport-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shreveport, LA |  | Dec 14 |
 | [Phlebotomist - Lab AdminGeneral - Alexandria, LA](https://carejobs.now/jobs/christus-health/phlebotomist-lab-admingeneral-alexandria-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alexandria, LA |  | Dec 11 |
-| [Medical Laboratory Technician I - Lab AdminGeneral - Kilgore, TX](https://carejobs.now/jobs/christus-health/medical-laboratory-technician-i-lab-admingeneral-kilgore-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kilgore, TX |  | Dec 9 |
-| [Mammography Technologist - Radiology OP - Lake Charles, LA](https://carejobs.now/jobs/christus-health/mammography-technologist-radiology-op-lake-charles-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lake Charles, LA |  | Dec 2 |
 | [Phlebotomist - Lab AdminGeneral - Santa Fe, NM](https://carejobs.now/jobs/christus-health/phlebotomist-lab-admingeneral-santa-fe-nm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Fe, NM |  | Dec 1 |
 | [Clinical Laboratory Scientist II - Lab AdminGeneral - Santa Fe, NM](https://carejobs.now/jobs/christus-health/clinical-laboratory-scientist-ii-lab-admingeneral-santa-fe-nm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Fe, NM |  | Nov 20 |
 | [Medical Laboratory Technician I - Lab AdminGeneral - Alexandria, LA](https://carejobs.now/jobs/christus-health/medical-laboratory-technician-i-lab-admingeneral-alexandria-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alexandria, LA |  | Oct 23 |

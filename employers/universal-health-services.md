@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at Universal Health Services, wit
 
 # Universal Health Services: imaging and laboratory jobs (2027)
 
-**34 open imaging and laboratory jobs at Universal Health Services on this list. Updated Dec 30, 2026.** [Universal Health Services on CareJobs.Now](https://carejobs.now/employers/universal-health-services?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**26 open imaging and laboratory jobs at Universal Health Services on this list. Updated Dec 31, 2026.** [Universal Health Services on CareJobs.Now](https://carejobs.now/employers/universal-health-services?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -26,16 +26,9 @@ description: "Open imaging and laboratory jobs at Universal Health Services, wit
 | [Phlebotomist - Summerlin Hospital (Full-Time)](https://carejobs.now/jobs/universal-health-services/phlebotomist-summerlin-hospital-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV | $18-$23.31/hr | Dec 11 |
 | [Phlebotomist - Valley Hospital (Per Diem)](https://carejobs.now/jobs/universal-health-services/phlebotomist-valley-hospital-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV | $18-$23.31/hr | Dec 11 |
 | [Tech - Interventional Radiological](https://carejobs.now/jobs/universal-health-services/tech-interventional-radiological?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV | $41.02-$54.35/hr | Dec 11 |
-| [MRI TECH - PRN](https://carejobs.now/jobs/universal-health-services/mri-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Denison, TX |  | Dec 10 |
 | [Medical Technologist(Non-Reg) - Laboratory- PT- Varied Shifts](https://carejobs.now/jobs/universal-health-services/medical-technologist-non-reg-laboratory-pt-varied-shifts?utm_source=github&utm_medium=imaging-lab-jobs-list) | Enid, OK |  | Dec 10 |
-| [Radiographer - Radiology- FT- Day Shift](https://carejobs.now/jobs/universal-health-services/radiographer-radiology-ft-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Enid, OK |  | Dec 10 |
 | [Technologist - MRI - PRN](https://carejobs.now/jobs/universal-health-services/technologist-mri-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corona, CA | $44.74-$64.88/hr | Dec 10 |
 | [Tech - Ultrasound (Weekend/Night)](https://carejobs.now/jobs/universal-health-services/tech-ultrasound-weekend-night?utm_source=github&utm_medium=imaging-lab-jobs-list) | Washington, DC | $39.96-$59.94/hr | Dec 9 |
-| [MLT / Tech / Northwest Georgia FED / Full Time / Nights / 7 on 7 off](https://carejobs.now/jobs/universal-health-services/mlt-tech-northwest-georgia-fed-full-time-nights-7-on-7-off?utm_source=github&utm_medium=imaging-lab-jobs-list) | Amarillo, TX |  | Dec 4 |
-| [Sonographer - Ultrasound - PRN](https://carejobs.now/jobs/universal-health-services/sonographer-ultrasound-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Enid, OK |  | Dec 4 |
-| [Sonographer-General-Ultrasound-FT](https://carejobs.now/jobs/universal-health-services/sonographer-general-ultrasound-ft?utm_source=github&utm_medium=imaging-lab-jobs-list) | Enid, OK |  | Dec 4 |
-| [MLT / Tech / Full Time / Nights / With Weekend Rotations](https://carejobs.now/jobs/universal-health-services/mlt-tech-full-time-nights-with-weekend-rotations?utm_source=github&utm_medium=imaging-lab-jobs-list) | Amarillo, TX |  | Dec 3 |
-| [Ultrasound Tech](https://carejobs.now/jobs/universal-health-services/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Aiken, SC |  | Dec 2 |
 | [CLINICAL LAB SCIENTIST, Full Time Nights](https://carejobs.now/jobs/universal-health-services/clinical-lab-scientist-full-time-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sparks, NV | $39.25-$64.88/hr | Dec 1 |
 | [Medical Lab Technician](https://carejobs.now/jobs/universal-health-services/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Aiken, SC |  | Nov 30 |
 | [Medical Laboratory Technologist - Henderson Hospital (Full-Time)](https://carejobs.now/jobs/universal-health-services/medical-laboratory-technologist-henderson-hospital-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Henderson, NV | $35.16-$46.59/hr | Nov 30 |
@@ -46,4 +39,3 @@ description: "Open imaging and laboratory jobs at Universal Health Services, wit
 | [Medical Lab Tech- PRN - Evening Shift](https://carejobs.now/jobs/universal-health-services/medical-lab-tech-prn-evening-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Enid, OK |  | Oct 29 |
 | [TECH - MLT](https://carejobs.now/jobs/universal-health-services/tech-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Palmdale, CA | $28.51-$41.34/hr | Oct 22 |
 | [Phlebotomist-PRN-Varied Shifts](https://carejobs.now/jobs/universal-health-services/phlebotomist-prn-varied-shifts?utm_source=github&utm_medium=imaging-lab-jobs-list) | Enid, OK |  | Oct 21 |
-| [MRI Technologist](https://carejobs.now/jobs/universal-health-services/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Aiken, SC |  | Oct 13 |

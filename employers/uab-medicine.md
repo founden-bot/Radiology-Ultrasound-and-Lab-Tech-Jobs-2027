@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at UAB Medicine, with the pay eac
 
 # UAB Medicine: imaging and laboratory jobs (2027)
 
-**15 open imaging and laboratory jobs at UAB Medicine on this list. Updated Dec 30, 2026.** [UAB Medicine on CareJobs.Now](https://carejobs.now/employers/uab-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**13 open imaging and laboratory jobs at UAB Medicine on this list. Updated Dec 31, 2026.** [UAB Medicine on CareJobs.Now](https://carejobs.now/employers/uab-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -23,8 +23,6 @@ description: "Open imaging and laboratory jobs at UAB Medicine, with the pay eac
 | [Cardiac Sonographer - Echo Hospital - Flexi (887)](https://carejobs.now/jobs/uab-medicine/cardiac-sonographer-echo-hospital-flexi-887?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL | $29.25 - $47.55 / hour | Dec 17 |
 | [Radiology Technologist - Radiologic Operations Clinic](https://carejobs.now/jobs/uab-medicine/radiology-technologist-radiologic-operations-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL |  | Dec 17 |
 | [OBGYN Sonographer - OBGYN Clinic - Part Time](https://carejobs.now/jobs/uab-medicine/obgyn-sonographer-obgyn-clinic-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL |  | Dec 16 |
-| [Radiologic Technologist - Hybrid OR - Days](https://carejobs.now/jobs/uab-medicine/radiologic-technologist-hybrid-or-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL |  | Dec 11 |
-| [CT Technologist - Days](https://carejobs.now/jobs/uab-medicine/ct-technologist-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL |  | Dec 4 |
 | [MRI Technologist - UAB Hospital - Multiple Shifts](https://carejobs.now/jobs/uab-medicine/mri-technologist-uab-hospital-multiple-shifts?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL | $32.25 - $52.40 / hour | Nov 5 |
 | [MRI Technologist - Gardendale Radiology MRI - AM (021)](https://carejobs.now/jobs/uab-medicine/mri-technologist-gardendale-radiology-mri-am-021?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL | $32.25 - $52.40 / hour | Oct 6 |
 | [MRI Technologist - UAB Hospital-Highlands - Multiple Shifts](https://carejobs.now/jobs/uab-medicine/mri-technologist-uab-hospital-highlands-multiple-shifts?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL | $32.25 - $52.40 / hour | Oct 1 |

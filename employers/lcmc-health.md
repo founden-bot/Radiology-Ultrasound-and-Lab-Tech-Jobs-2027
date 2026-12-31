@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at LCMC Health, with the pay each
 
 # LCMC Health: imaging and laboratory jobs (2027)
 
-**18 open imaging and laboratory jobs at LCMC Health on this list. Updated Dec 30, 2026.** [LCMC Health on CareJobs.Now](https://carejobs.now/employers/lcmc-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**18 open imaging and laboratory jobs at LCMC Health on this list. Updated Dec 31, 2026.** [LCMC Health on CareJobs.Now](https://carejobs.now/employers/lcmc-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 

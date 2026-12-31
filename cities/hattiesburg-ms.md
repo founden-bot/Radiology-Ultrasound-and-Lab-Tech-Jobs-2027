@@ -1,13 +1,13 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Hattiesburg, MS (2027)"
-description: "12 open imaging and laboratory jobs in Hattiesburg, Mississippi, with the pay each posting states. Updated every day."
+description: "11 open imaging and laboratory jobs in Hattiesburg, Mississippi, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Hattiesburg, MS (2027)
 
-**12 open imaging and laboratory jobs in Hattiesburg, MS, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Mississippi: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**11 open imaging and laboratory jobs in Hattiesburg, MS, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Mississippi: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Mississippi](../states/mississippi.md) · [All imaging and laboratory jobs](../README.md)
 
@@ -23,5 +23,4 @@ description: "12 open imaging and laboratory jobs in Hattiesburg, Mississippi, w
 | Hattiesburg Clinic | [Lab Technician - The Children's Clinic](https://carejobs.now/jobs/hattiesburg-clinic/lab-technician-the-children-s-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 5 |
 | Hattiesburg Clinic | [MRI Technologist - Imaging (PRN)](https://carejobs.now/jobs/hattiesburg-clinic/mri-technologist-imaging-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 5 |
 | Forrest General Hospital | [Ultrasound Tech](https://carejobs.now/jobs/forrest-general-hospital/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Sep 1 |
-| Forrest General Hospital | [CAT Scan Tech](https://carejobs.now/jobs/forrest-general-hospital/cat-scan-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | May 21 |
 | Forrest General Hospital | [Echo-Vascular Tech](https://carejobs.now/jobs/forrest-general-hospital/echo-vascular-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Jan 23, 2026 |

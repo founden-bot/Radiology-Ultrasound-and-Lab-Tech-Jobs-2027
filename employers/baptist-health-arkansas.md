@@ -5,14 +5,15 @@ description: "Open imaging and laboratory jobs at Baptist Health (Arkansas), wit
 
 # Baptist Health (Arkansas): imaging and laboratory jobs (2027)
 
-**11 open imaging and laboratory jobs at Baptist Health (Arkansas) on this list. Updated Dec 30, 2026.** [Baptist Health (Arkansas) on CareJobs.Now](https://carejobs.now/employers/baptist-health-arkansas?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**11 open imaging and laboratory jobs at Baptist Health (Arkansas) on this list. Updated Dec 31, 2026.** [Baptist Health (Arkansas) on CareJobs.Now](https://carejobs.now/employers/baptist-health-arkansas?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Medical Sonographer I](https://carejobs.now/jobs/baptist-health-arkansas/medical-sonographer-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Little Rock, North Little Rock and 1 more, AR |  | Dec 30 |
 | [Medical Lab Scientist I](https://carejobs.now/jobs/baptist-health-arkansas/medical-lab-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Little Rock, Malvern and 3 more, AR |  | Dec 23 |
 | [Rad Tech PRN Job 1 (Days)](https://carejobs.now/jobs/baptist-health-arkansas/rad-tech-prn-job-1-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Magnolia, AR |  | Dec 21 |
 | [Rad Tech PRN Job 1-Radiology (Nights)](https://carejobs.now/jobs/baptist-health-arkansas/rad-tech-prn-job-1-radiology-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Magnolia, AR |  | Dec 21 |
@@ -22,5 +23,4 @@ description: "Open imaging and laboratory jobs at Baptist Health (Arkansas), wit
 | [MRI Tech PRN](https://carejobs.now/jobs/baptist-health-arkansas/mri-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Stuttgart and Little Rock, AR |  | Nov 23 |
 | [Medical Lab Technician MLT](https://carejobs.now/jobs/baptist-health-arkansas/medical-lab-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Magnolia, El Dorado and 1 more, AR |  | Nov 17 |
 | [IHA Travel Medical Sonographer](https://carejobs.now/jobs/baptist-health-arkansas/iha-travel-medical-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Little Rock, AR |  | Nov 12 |
-| [Medical Sonographer I](https://carejobs.now/jobs/baptist-health-arkansas/medical-sonographer-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Little Rock, Little Rock and 1 more, AR |  | Nov 5 |
 | [Clinic Phlebotomist- Camden Location](https://carejobs.now/jobs/baptist-health-arkansas/clinic-phlebotomist-camden-location?utm_source=github&utm_medium=imaging-lab-jobs-list) | Little Rock, AR |  | Sep 22 |

@@ -5,16 +5,15 @@ description: "Open imaging and laboratory jobs at Valleywise Health System, with
 
 # Valleywise Health System: imaging and laboratory jobs (2027)
 
-**6 open imaging and laboratory jobs at Valleywise Health System on this list. Updated Dec 30, 2026.** [Valleywise Health System on CareJobs.Now](https://carejobs.now/employers/valleywise-health-system?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**5 open imaging and laboratory jobs at Valleywise Health System on this list. Updated Dec 31, 2026.** [Valleywise Health System on CareJobs.Now](https://carejobs.now/employers/valleywise-health-system?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Phlebotomy Technician I (Pool)](https://carejobs.now/jobs/valleywise-health-system/phlebotomy-technician-i-pool?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ | $22/hr | Dec 23 |
-| [Radiologic Technologist Pool](https://carejobs.now/jobs/valleywise-health-system/radiologic-technologist-pool?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ | $38/hr | Dec 15 |
+| [Phlebotomy Technician I Emergency Room](https://carejobs.now/jobs/valleywise-health-system/phlebotomy-technician-i-emergency-room?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ | $17.79-$28.46/hr | Dec 8 |
 | [Medical Technologist - Blood Bank](https://carejobs.now/jobs/valleywise-health-system/medical-technologist-blood-bank?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ | $28.08-$41.42/hr | Dec 4 |
 | [Cardiac Sonographer Pool](https://carejobs.now/jobs/valleywise-health-system/cardiac-sonographer-pool?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ | $51/hr | Nov 18 |
 | [Medical Technologist](https://carejobs.now/jobs/valleywise-health-system/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ | $28.08-$41.42/hr | Nov 11 |

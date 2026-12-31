@@ -5,21 +5,18 @@ description: "Open imaging and laboratory jobs at Henry Ford Health, with the pa
 
 # Henry Ford Health: imaging and laboratory jobs (2027)
 
-**14 open imaging and laboratory jobs at Henry Ford Health on this list. Updated Dec 30, 2026.** [Henry Ford Health on CareJobs.Now](https://carejobs.now/employers/henry-ford-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**11 open imaging and laboratory jobs at Henry Ford Health on this list. Updated Dec 31, 2026.** [Henry Ford Health on CareJobs.Now](https://carejobs.now/employers/henry-ford-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Medical Laboratory Scientist - Molecular Diagnostics](https://carejobs.now/jobs/henry-ford-health/medical-laboratory-scientist-molecular-diagnostics?utm_source=github&utm_medium=imaging-lab-jobs-list) | Detroit, MI |  | Dec 30 |
 | [Magnetic Resonance Technologist](https://carejobs.now/jobs/henry-ford-health/magnetic-resonance-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Clinton Township, MI |  | Dec 29 |
 | [Med Lab Technician](https://carejobs.now/jobs/henry-ford-health/med-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson and West Bloomfield Township, MI |  | Dec 29 |
-| [Medical Laboratory Scientist - Molecular Diagnostics](https://carejobs.now/jobs/henry-ford-health/medical-laboratory-scientist-molecular-diagnostics?utm_source=github&utm_medium=imaging-lab-jobs-list) | Detroit, MI |  | Dec 29 |
 | [Registered Sonographer](https://carejobs.now/jobs/henry-ford-health/registered-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, MI |  | Dec 29 |
-| [CT Technologist](https://carejobs.now/jobs/henry-ford-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Novi, Wyandotte and 16 more, MI |  | Dec 28 |
-| [Radiographer](https://carejobs.now/jobs/henry-ford-health/radiographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Clinton Township, Macomb Township and 1 more, MI |  | Dec 28 |
-| [Radiologic Technologist](https://carejobs.now/jobs/henry-ford-health/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Southfield, Jackson and 10 more, MI |  | Dec 28 |
 | [Ultrasound Technologist](https://carejobs.now/jobs/henry-ford-health/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Detroit, West Bloomfield Township and 6 more, MI |  | Dec 28 |
 | [Medical Lab Technician](https://carejobs.now/jobs/henry-ford-health/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Detroit, MI |  | Dec 21 |
 | [Medical Laboratory Scientist](https://carejobs.now/jobs/henry-ford-health/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson and Wyandotte, MI |  | Dec 21 |

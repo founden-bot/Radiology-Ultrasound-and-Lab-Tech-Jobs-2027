@@ -1,13 +1,13 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in New Orleans, LA (2027)"
-description: "23 open imaging and laboratory jobs in New Orleans, Louisiana, with the pay each posting states. Updated every day."
+description: "28 open imaging and laboratory jobs in New Orleans, Louisiana, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in New Orleans, LA (2027)
 
-**23 open imaging and laboratory jobs in New Orleans, LA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Louisiana: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**28 open imaging and laboratory jobs in New Orleans, LA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Louisiana: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Louisiana](../states/louisiana.md) · [All imaging and laboratory jobs](../README.md)
 
@@ -15,7 +15,13 @@ description: "23 open imaging and laboratory jobs in New Orleans, Louisiana, wit
 |---|---|---|---|
 | Ochsner Health | [CT Technologist WOW (Work on Weekend) - FT - Main Campus](https://carejobs.now/jobs/ochsner-health/ct-technologist-wow-work-on-weekend-ft-main-campus?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 25 |
 | Ochsner Health | [CT Technologist – Interventional Radiology Department - OMC New Orleans - Full Time (Days)](https://carejobs.now/jobs/ochsner-health/ct-technologist-interventional-radiology-department-omc-new-orleans-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Jun 23 |
+| Trustaff | [CT Technologist](https://carejobs.now/jobs/trustaff/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,367-$3,701/wk | Dec 31 |
+| Trustaff | [Radiology Tech](https://carejobs.now/jobs/trustaff/radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,151-$3,056/wk | Dec 31 |
+| Amare Medical Network | [Travel Radiology/Imaging - CT Tech](https://carejobs.now/jobs/amare-medical-network/travel-radiology-imaging-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
+| TGL MedStaff | [Travel Radiology - CT](https://carejobs.now/jobs/tgl-medstaff/travel-radiology-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,235-$3,489/wk | Dec 30 |
 | Advantis Medical | [Travel CT Tech - New Orleans, LA](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-new-orleans-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2924/wk | Dec 29 |
+| Atlas MedStaff | [CT Tech: CT Tech](https://carejobs.now/jobs/atlas-medstaff/ct-tech-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
+| Atlas MedStaff | [X-Ray Tech: X-Ray Tech](https://carejobs.now/jobs/atlas-medstaff/x-ray-tech-x-ray-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | LCMC Health | [Phlebotomist](https://carejobs.now/jobs/lcmc-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - New Orleans, LA](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-new-orleans-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2858.7/wk | Dec 29 |
 | LCMC Health | [CLS/MT- Blood Bank PRN](https://carejobs.now/jobs/lcmc-health/cls-mt-blood-bank-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 22 |
@@ -23,7 +29,6 @@ description: "23 open imaging and laboratory jobs in New Orleans, Louisiana, wit
 | LCMC Health | [CT/Xray Technologist](https://carejobs.now/jobs/lcmc-health/ct-xray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 18 |
 | LCMC Health | [Cardiac Ultrasound Technologist](https://carejobs.now/jobs/lcmc-health/cardiac-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 18 |
 | LCMC Health | [Clinical Laboratory Scientist](https://carejobs.now/jobs/lcmc-health/clinical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 18 |
-| Ochsner Health | [CT Tech - In House Agency - OMC New Orleans](https://carejobs.now/jobs/ochsner-health/ct-tech-in-house-agency-omc-new-orleans?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 17 |
 | LCMC Health | [Medical Lab Technician](https://carejobs.now/jobs/lcmc-health/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 15 |
 | Ochsner Health | [Medical Lab Scientist - Core Lab - Nights](https://carejobs.now/jobs/ochsner-health/medical-lab-scientist-core-lab-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 15 |
 | LCMC Health | [CLS/MT-Microbiology PRN](https://carejobs.now/jobs/lcmc-health/cls-mt-microbiology-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 10 |

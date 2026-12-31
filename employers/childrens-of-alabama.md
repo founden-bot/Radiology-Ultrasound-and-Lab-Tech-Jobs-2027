@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at Children's of Alabama, with th
 
 # Children's of Alabama: imaging and laboratory jobs (2027)
 
-**9 open imaging and laboratory jobs at Children's of Alabama on this list. Updated Dec 30, 2026.** [Children's of Alabama on CareJobs.Now](https://carejobs.now/employers/childrens-of-alabama?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**8 open imaging and laboratory jobs at Children's of Alabama on this list. Updated Dec 31, 2026.** [Children's of Alabama on CareJobs.Now](https://carejobs.now/employers/childrens-of-alabama?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -16,7 +16,6 @@ description: "Open imaging and laboratory jobs at Children's of Alabama, with th
 | [Medical Technologist POC Testing](https://carejobs.now/jobs/childrens-of-alabama/medical-technologist-poc-testing?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL |  | Dec 28 |
 | [Lead Medical Lab Technician (MLT) - Trussville, AL](https://carejobs.now/jobs/childrens-of-alabama/lead-medical-lab-technician-mlt-trussville-al?utm_source=github&utm_medium=imaging-lab-jobs-list) | Trussville, AL |  | Dec 17 |
 | [Medical Lab Technician Hematology](https://carejobs.now/jobs/childrens-of-alabama/medical-lab-technician-hematology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL |  | Dec 16 |
-| [Radiology Technologist Diagnostic Imaging - 5k Sign On](https://carejobs.now/jobs/childrens-of-alabama/radiology-technologist-diagnostic-imaging-5k-sign-on?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL |  | Dec 3 |
 | [Medical Lab Technician (MLT) - Homewood/Hwy. 31](https://carejobs.now/jobs/childrens-of-alabama/medical-lab-technician-mlt-homewood-hwy-31?utm_source=github&utm_medium=imaging-lab-jobs-list) | Homewood, AL |  | Nov 18 |
 | [Float Medical Technologist Lab Satellite](https://carejobs.now/jobs/childrens-of-alabama/float-medical-technologist-lab-satellite?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL |  | Nov 10 |
 | [MRI Technologist](https://carejobs.now/jobs/childrens-of-alabama/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL |  | Nov 8 |

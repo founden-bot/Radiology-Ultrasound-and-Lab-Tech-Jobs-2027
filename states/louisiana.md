@@ -1,23 +1,23 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Louisiana (2027)"
-description: "427 open imaging and laboratory jobs in Louisiana, at Ochsner Health, LCMC Health, FMOL Health and others, with the pay each posting states. Updated every day."
+description: "450 open imaging and laboratory jobs in Louisiana, at Ochsner Health, LCMC Health, CHRISTUS Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Louisiana (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [New Orleans](../cities/new-orleans-la.md) (23), [Shreveport](../cities/shreveport-la.md) (18), [Baton Rouge](../cities/baton-rouge-la.md) (15), [Lake Charles](../cities/lake-charles-la.md) (12), [Lafayette](../cities/lafayette-la.md) (11), [Monroe](../cities/monroe-la.md) (11), [Covington](../cities/covington-la.md) (10), [Houma](../cities/houma-la.md) (9), [Metairie](../cities/metairie-la.md) (8), [Bossier City](../cities/bossier-city-la.md) (7), [West Monroe](../cities/west-monroe-la.md) (7), [Marrero](../cities/marrero-la.md) (6), [Opelousas](../cities/opelousas-la.md) (6), [Minden](../cities/minden-la.md) (5), [Slidell](../cities/slidell-la.md) (5)
+By city: [New Orleans](../cities/new-orleans-la.md) (28), [Shreveport](../cities/shreveport-la.md) (23), [Baton Rouge](../cities/baton-rouge-la.md) (14), [Bossier City](../cities/bossier-city-la.md) (13), [Monroe](../cities/monroe-la.md) (13), [Lake Charles](../cities/lake-charles-la.md) (11), [Lafayette](../cities/lafayette-la.md) (10), [Metairie](../cities/metairie-la.md) (10), [Covington](../cities/covington-la.md) (9), [Houma](../cities/houma-la.md) (9), [Alexandria](../cities/alexandria-la.md) (6), [Marrero](../cities/marrero-la.md) (6), [Opelousas](../cities/opelousas-la.md) (5), [Slidell](../cities/slidell-la.md) (5), [West Monroe](../cities/west-monroe-la.md) (5)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (194), [MRI technologists](#mri-technologists) (19), [Sonographers](#sonographers) (66), [Medical laboratory scientists](#medical-laboratory-scientists) (77), [Medical laboratory technicians](#medical-laboratory-technicians) (14), [Phlebotomists](#phlebotomists) (57)
+Jump to: [Radiologic technologists](#radiologic-technologists) (203), [MRI technologists](#mri-technologists) (19), [Sonographers](#sonographers) (74), [Medical laboratory scientists](#medical-laboratory-scientists) (82), [Medical laboratory technicians](#medical-laboratory-technicians) (18), [Phlebotomists](#phlebotomists) (54)
 
 ## Radiologic technologists
 
-**194 open in Louisiana. Updated Dec 30, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**203 open in Louisiana. Updated Dec 31, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -30,8 +30,22 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (194), [MRI techn
 | Ochsner Health | [CT Technologist – Interventional Radiology Department - OMC New Orleans - Full Time (Days)](https://carejobs.now/jobs/ochsner-health/ct-technologist-interventional-radiology-department-omc-new-orleans-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA |  | Jun 23 |
 | Ochsner Health | [CT Technologist - Kenner - PRN](https://carejobs.now/jobs/ochsner-health/ct-technologist-kenner-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kenner, LA |  | May 12 |
 | Ochsner Health | [CT Technologist - Ochsner Kenner (230p-11p)](https://carejobs.now/jobs/ochsner-health/ct-technologist-ochsner-kenner-230p-11p?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kenner, LA |  | Nov 18, 2025 |
+| Trustaff | [Radiology Tech](https://carejobs.now/jobs/trustaff/radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA | $1,151-$3,056/wk | Dec 31 |
+| Trustaff | [CT Technologist](https://carejobs.now/jobs/trustaff/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA | $1,367-$3,701/wk | Dec 31 |
+| CHRISTUS Health | [Non Certified Surgical Technician - Radiology Interventional - Alexandria, LA](https://carejobs.now/jobs/christus-health/non-certified-surgical-technician-radiology-interventional-alexandria-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alexandria, LA |  | Dec 31 |
+| CHRISTUS Health | [Radiology Technologist - Radiology Diagnostic - Alexandria, LA](https://carejobs.now/jobs/christus-health/radiology-technologist-radiology-diagnostic-alexandria-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alexandria, LA |  | Dec 31 |
+| ADN Healthcare | [Travel CT Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shreveport, LA |  | Dec 30 |
+| ADN Healthcare | [Travel Radiologic Technologist - Radiology Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-radiologic-technologist-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shreveport, LA |  | Dec 30 |
+| Solis Mammography | [Mammography Technologist](https://carejobs.now/jobs/solis-mammography/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Youngsville, LA |  | Dec 30 |
+| TGL MedStaff | [Travel Radiology - CT](https://carejobs.now/jobs/tgl-medstaff/travel-radiology-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA | $1,235-$3,489/wk | Dec 30 |
+| Amare Medical Network | [Travel Radiology/Imaging - CT Tech](https://carejobs.now/jobs/amare-medical-network/travel-radiology-imaging-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA |  | Dec 30 |
+| Amare Medical Network | [Travel Radiology/Imaging - Interventional Radiology](https://carejobs.now/jobs/amare-medical-network/travel-radiology-imaging-interventional-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Metairie and Baton Rouge, LA | $71.65-$85.96/hr | Dec 30 |
+| Anders Group | [Travel CT Tech](https://carejobs.now/jobs/anders-group/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jefferson, LA |  | Dec 30 |
 | Advantis Medical | [Travel CT Tech - New Orleans, LA](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-new-orleans-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA | $2924/wk | Dec 29 |
 | TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - New Orleans, LA](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-new-orleans-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA | $2858.7/wk | Dec 29 |
+| Atlas MedStaff | [CT Tech: CT Tech](https://carejobs.now/jobs/atlas-medstaff/ct-tech-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA |  | Dec 29 |
+| Atlas MedStaff | [Rad Tech: Rad Tech](https://carejobs.now/jobs/atlas-medstaff/rad-tech-rad-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shreveport, LA |  | Dec 29 |
+| Atlas MedStaff | [X-Ray Tech: X-Ray Tech](https://carejobs.now/jobs/atlas-medstaff/x-ray-tech-x-ray-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA |  | Dec 29 |
 | TRS Healthcare | [Travel X-ray Tech - Radiology - General X-Ray - Bossier City, LA](https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-radiology-general-x-ray-bossier-city-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bossier City, LA | $2648.46/wk | Dec 28 |
 | Advantis Medical | [Travel X-Ray Tech - Metairie, LA](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-metairie-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Metairie, LA | $2127/wk | Dec 28 |
 | TRS Healthcare | [Travel X-ray Tech - Radiology - General X-Ray - Shreveport, LA](https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-radiology-general-x-ray-shreveport-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shreveport, LA | $2384.08/wk | Dec 28 |
@@ -41,30 +55,16 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (194), [MRI techn
 | LCMC Health | [Radiology Tech, Urgent Care - PRN (Float)](https://carejobs.now/jobs/lcmc-health/radiology-tech-urgent-care-prn-float?utm_source=github&utm_medium=imaging-lab-jobs-list) | Metairie, LA |  | Dec 23 |
 | St. Tammany Health System | [CAT Scan Tech](https://carejobs.now/jobs/st-tammany-health-system/cat-scan-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Covington, LA |  | Dec 23 |
 | Ochsner Health | [Interventional Radiology Technologist (IR Tech) - OMC New Orleans - Full Time (Days)](https://carejobs.now/jobs/ochsner-health/interventional-radiology-technologist-ir-tech-omc-new-orleans-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA |  | Dec 22 |
-| Solis Mammography | [Mammography Technologist](https://carejobs.now/jobs/solis-mammography/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Youngsville, LA |  | Dec 21 |
 | Advantis Medical | [Travel X-Ray Tech - Marrero, LA](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-marrero-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marrero, LA | $2127/wk | Dec 18 |
 | SouthStar Urgent Care | [Radiologic Technologist](https://carejobs.now/jobs/southstar-urgent-care/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Slidell, Minden and 1 more, LA |  | Dec 18 |
 | LCMC Health | [CT Technologist](https://carejobs.now/jobs/lcmc-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Covington and Metairie, LA |  | Dec 18 |
 | LCMC Health | [CT/Xray Technologist](https://carejobs.now/jobs/lcmc-health/ct-xray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA |  | Dec 18 |
 | SouthStar Urgent Care | [Radiologic Technologist - SIGN ON BONUS](https://carejobs.now/jobs/southstar-urgent-care/radiologic-technologist-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, Opelousas and 1 more, LA |  | Dec 17 |
 | SouthStar Urgent Care | [Radiologic Technologist - SIGN ON BONUS - Lafayette Midtown](https://carejobs.now/jobs/southstar-urgent-care/radiologic-technologist-sign-on-bonus-lafayette-midtown?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, LA |  | Dec 17 |
-| Concentra | [Radiologic Technologist](https://carejobs.now/jobs/concentra/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jefferson, LA |  | Dec 17 |
-| Glenwood Regional Medical Center | [CT Tech Nights In House Contract - West Monroe, LA](https://carejobs.now/jobs/glenwood-regional-medical-center/ct-tech-nights-in-house-contract-west-monroe-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Monroe, LA |  | Dec 17 |
-| Ochsner Health | [CT Tech - In House Agency - OMC New Orleans](https://carejobs.now/jobs/ochsner-health/ct-tech-in-house-agency-omc-new-orleans?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA |  | Dec 17 |
-| Glenwood Regional Medical Center | [CT Tech FT Days - West Monroe, LA](https://carejobs.now/jobs/glenwood-regional-medical-center/ct-tech-ft-days-west-monroe-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Monroe, LA |  | Dec 16 |
-| FMOL Health | [CT Technologist 2 PRN Premium](https://carejobs.now/jobs/fmol-health/ct-technologist-2-prn-premium?utm_source=github&utm_medium=imaging-lab-jobs-list) | Monroe and Gonzales, LA |  | Dec 14 |
-| Minden Medical Center | [Radiology Technologist](https://carejobs.now/jobs/minden-medical-center/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minden, LA |  | Dec 14 |
-| Opelousas General Health System | [Mammography Tech](https://carejobs.now/jobs/opelousas-general-health-system/mammography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Opelousas, LA |  | Dec 9 |
-| FMOL Health | [CT Technologist 1 Main Campus](https://carejobs.now/jobs/fmol-health/ct-technologist-1-main-campus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baton Rouge, LA |  | Dec 9 |
-| Fast Pace Health | [X-Ray Technologist](https://carejobs.now/jobs/fast-pace-health/x-ray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shreveport, Lake Charles and 9 more, LA |  | Dec 8 |
-| FMOL Health | [Radiology Technologist 1 Childrens Hospital](https://carejobs.now/jobs/fmol-health/radiology-technologist-1-childrens-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baton Rouge, LA |  | Dec 8 |
-| Ochsner LSU Health System of North Louisiana | [Interventional Radiology Technologist- Imaging - Monroe - In house Agency (IHA) - PRN](https://carejobs.now/jobs/ochsner-lsu-health-system-of-north-louisiana/interventional-radiology-technologist-imaging-monroe-in-house-agency-iha-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Monroe, LA |  | Dec 3 |
-| CHRISTUS Health | [Mammography Technologist - Radiology OP - Lake Charles, LA](https://carejobs.now/jobs/christus-health/mammography-technologist-radiology-op-lake-charles-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lake Charles, LA |  | Dec 2 |
-| St. Tammany Health System | [CAT Scan Tech - WOW (Nights)](https://carejobs.now/jobs/st-tammany-health-system/cat-scan-tech-wow-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Covington, LA |  | Dec 1 |
 
 ## MRI technologists
 
-**19 open in Louisiana. Updated Dec 30, 2026.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**19 open in Louisiana. Updated Dec 31, 2026.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -87,11 +87,20 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (194), [MRI techn
 
 ## Sonographers
 
-**66 open in Louisiana. Updated Dec 30, 2026.** The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**74 open in Louisiana. Updated Dec 31, 2026.** The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| FMOL Health | [Ultrasonographer 2 PRN Premium](https://carejobs.now/jobs/fmol-health/ultrasonographer-2-prn-premium?utm_source=github&utm_medium=imaging-lab-jobs-list) | Monroe, LA |  | Dec 28 |
+| Trustaff | [Ultrasound Tech](https://carejobs.now/jobs/trustaff/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Monroe, LA | $1,704-$2,973/wk | Dec 31 |
+| Trustaff | [Echo Tech](https://carejobs.now/jobs/trustaff/echo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bogalusa, LA | $1,372-$3,211/wk | Dec 31 |
+| CHRISTUS Health | [Ultrasound Technologist - Imaging Ultrasound - Shreveport, LA](https://carejobs.now/jobs/christus-health/ultrasound-technologist-imaging-ultrasound-shreveport-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shreveport, LA |  | Dec 30 |
+| FMOL Health | [Ultrasonographer 2 PRN Premium](https://carejobs.now/jobs/fmol-health/ultrasonographer-2-prn-premium?utm_source=github&utm_medium=imaging-lab-jobs-list) | Walker and Monroe, LA |  | Dec 30 |
+| Voca Healthcare | [Travel Ultrasound Technologist](https://carejobs.now/jobs/voca-healthcare/travel-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Monroe, LA | $53.94-$76.42/hr | Dec 30 |
+| FMOL Health | [Ultrasonographer - Healthy Moms Clinic](https://carejobs.now/jobs/fmol-health/ultrasonographer-healthy-moms-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Monroe, LA |  | Dec 30 |
+| Gifted Healthcare | [Local Ultrasound Tech - Monroe, LA](https://carejobs.now/jobs/gifted-healthcare/local-ultrasound-tech-monroe-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Monroe, LA |  | Dec 30 |
+| Malone Healthcare | [Sonographer/Ultrasound - Tech - Shreveport, LA](https://carejobs.now/jobs/malone-healthcare/sonographer-ultrasound-tech-shreveport-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shreveport, LA | $2,331.38/week | Dec 30 |
+| Atlas MedStaff | [Echo Tech: Echo Tech](https://carejobs.now/jobs/atlas-medstaff/echo-tech-echo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bogalusa and Shreveport, LA |  | Dec 29 |
+| Health Carousel Travel Nursing | [Travel Cardiac Sonographer (Echo)](https://carejobs.now/jobs/health-carousel/travel-cardiac-sonographer-echo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bogalusa, LA | $2,335-$2,777/wk | Dec 28 |
 | LCMC Health | [Cardiac Sonographer - PRN](https://carejobs.now/jobs/lcmc-health/cardiac-sonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marrero, LA |  | Dec 22 |
 | Ochsner Health | [Echo Sonographer West Bank Campus (PRN)](https://carejobs.now/jobs/ochsner-health/echo-sonographer-west-bank-campus-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Terrytown, LA |  | Dec 22 |
 | Ochsner Health | [Sonographer- PRN](https://carejobs.now/jobs/ochsner-health/sonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baton Rouge and Slidell, LA |  | Dec 22 |
@@ -102,7 +111,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (194), [MRI techn
 | Ochsner Health | [PRN - Pediatric Cardiac Sonographer](https://carejobs.now/jobs/ochsner-health/prn-pediatric-cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Monroe, LA |  | Dec 17 |
 | LCMC Health | [Ultrasound tech](https://carejobs.now/jobs/lcmc-health/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Metairie, LA |  | Dec 10 |
 | FMOL Health | [Ultrasonographer - WOW](https://carejobs.now/jobs/fmol-health/ultrasonographer-wow?utm_source=github&utm_medium=imaging-lab-jobs-list) | Monroe, LA |  | Dec 9 |
-| FMOL Health | [Ultrasonographer 3](https://carejobs.now/jobs/fmol-health/ultrasonographer-3?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, LA |  | Nov 27 |
 | Solis Mammography | [Sonographer](https://carejobs.now/jobs/solis-mammography/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, LA |  | Nov 16 |
 | Global Diagnostic Services | [Mobile Part-Time Ultrasound Technologist](https://carejobs.now/jobs/global-diagnostic-services/mobile-part-time-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marrero, Kenner and 1 more, LA |  | Nov 11 |
 | Opelousas General Health System | [Reg. Ultrasound Tech](https://carejobs.now/jobs/opelousas-general-health-system/reg-ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Opelousas, LA |  | Nov 5 |
@@ -123,10 +131,13 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (194), [MRI techn
 
 ## Medical laboratory scientists
 
-**77 open in Louisiana. Updated Dec 30, 2026.** The 32 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**82 open in Louisiana. Updated Dec 31, 2026.** The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| AHS Staffing | [42103 - Travel: Clinical Laboratory Scientist - NIGHTS](https://carejobs.now/jobs/ahs-staffing/42103-travel-clinical-laboratory-scientist-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bossier City, LA | $1262.26/week | Dec 30 |
+| Wellspring One | [Travel Allied: Medical Laboratory Scientist - Bossier City, LA](https://carejobs.now/jobs/wellspring-one/travel-allied-medical-laboratory-scientist-bossier-city-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bossier City, LA | $1699/wk | Dec 30 |
+| Willis-Knighton Health System | [Medical Laboratory Scientist](https://carejobs.now/jobs/willis-knighton-health-system/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shreveport, LA |  | Dec 30 |
 | Ochsner LSU Health System of North Louisiana | [Clinical/Medical Lab Scientist or Medical Lab Technician - Transfusion Services - Kings Hwy - PRN](https://carejobs.now/jobs/ochsner-lsu-health-system-of-north-louisiana/clinical-medical-lab-scientist-or-medical-lab-technician-transfusion-services-kings-hwy?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shreveport, LA |  | Dec 29 |
 | Opelousas General Health System | [Medical Technologist](https://carejobs.now/jobs/opelousas-general-health-system/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Opelousas, LA |  | Dec 28 |
 | LCMC Health | [CLS/MT- Blood Bank PRN](https://carejobs.now/jobs/lcmc-health/cls-mt-blood-bank-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA |  | Dec 22 |
@@ -134,7 +145,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (194), [MRI techn
 | Cross Country Healthcare | [Travel Medical Technologist - Bossier City, LA](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-technologist-bossier-city-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bossier City, LA | $1351/wk | Dec 17 |
 | Ochsner Health | [Clinical Medical Lab Scientist - OHC Covington](https://carejobs.now/jobs/ochsner-health/clinical-medical-lab-scientist-ohc-covington?utm_source=github&utm_medium=imaging-lab-jobs-list) | Covington, LA |  | Dec 15 |
 | Ochsner Health | [Medical Lab Scientist - Core Lab - Nights](https://carejobs.now/jobs/ochsner-health/medical-lab-scientist-core-lab-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA |  | Dec 15 |
-| Willis-Knighton Health System | [Medical Laboratory Scientist](https://carejobs.now/jobs/willis-knighton-health-system/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shreveport, LA |  | Dec 14 |
+| CrossMed | [Allied Medical Technologist/Medical Lab Technologist](https://carejobs.now/jobs/crossmed/allied-medical-technologist-medical-lab-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baton Rouge and Metairie, LA | $1,045-$2,717/wk | Dec 10 |
 | LCMC Health | [CLS/MT-Microbiology PRN](https://carejobs.now/jobs/lcmc-health/cls-mt-microbiology-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA |  | Dec 10 |
 | FMOL Health | [Medical Technologist](https://carejobs.now/jobs/fmol-health/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Monroe, LA |  | Dec 4 |
 | Ochsner Health | [Clinical/Medical Laboratory Scientist/Technician](https://carejobs.now/jobs/ochsner-health/clinical-medical-laboratory-scientist-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA |  | Nov 30 |
@@ -144,6 +155,8 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (194), [MRI techn
 | Thibodaux Regional Health System | [Medical Technologist](https://carejobs.now/jobs/thibodaux-regional-health-system/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Thibodaux, LA |  | Nov 16 |
 | Labcorp | [Clinical Laboratory Technologist](https://carejobs.now/jobs/labcorp/clinical-laboratory-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alexandria, Shreveport and 2 more, LA |  | Nov 12 |
 | FMOL Health | [Medical Technologist 1 - Lake Hematology PRN](https://carejobs.now/jobs/fmol-health/medical-technologist-1-lake-hematology-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baton Rouge, LA |  | Nov 9 |
+| GLC Group (GLC On-The-Go) | [Clinical Laboratory Scientist - Bossier City, LA](https://carejobs.now/jobs/glc-on-the-go/clinical-laboratory-scientist-bossier-city-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bossier City, LA | $60/hour | Nov 6 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel Medical Technologist/Clinical Lab Scientist - Laboratory - Bossier City, LA](https://carejobs.now/jobs/epic-travel-staffing/travel-medical-technologist-clinical-lab-scientist-laboratory-bossier-city-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bossier City, LA | $1283-$1533/wk | Nov 5 |
 | TRS Healthcare | [Travel Medical Technologist - Lab - General - Bossier City, LA](https://carejobs.now/jobs/trs-healthcare/travel-medical-technologist-lab-general-bossier-city-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bossier City, LA | $1556.28/wk | Nov 5 |
 | Lake Charles Memorial Health System | [Medical Technologist](https://carejobs.now/jobs/lake-charles-memorial-health-system/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lake Charles, LA |  | Nov 5 |
 | Labcorp | [Clinical Laboratory Technologist - Floater](https://carejobs.now/jobs/labcorp/clinical-laboratory-technologist-floater?utm_source=github&utm_medium=imaging-lab-jobs-list) | Metairie and Baton Rouge, LA |  | Nov 4 |
@@ -162,10 +175,14 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (194), [MRI techn
 
 ## Medical laboratory technicians
 
-**14 open in Louisiana. Updated Dec 30, 2026.** The 12 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**18 open in Louisiana. Updated Dec 31, 2026.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| CHRISTUS Health | [Medical Laboratory Technician I - Lab AdminGeneral - Bossier City, LA](https://carejobs.now/jobs/christus-health/medical-laboratory-technician-i-lab-admingeneral-bossier-city-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bossier City, LA |  | Dec 30 |
+| CHRISTUS Health | [Medical Laboratory Technician II - Lab AdminGeneral - Coushatta, LA](https://carejobs.now/jobs/christus-health/medical-laboratory-technician-ii-lab-admingeneral-coushatta-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Coushatta, LA |  | Dec 30 |
+| Concentric Healthcare Solutions | [42102 - Travel: Medical Laboratory Technician NIGHTS](https://carejobs.now/jobs/concentric-healthcare-solutions/42102-travel-medical-laboratory-technician-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Coushatta, LA |  | Dec 30 |
+| Malone Healthcare | [Medical Laboratory Technician - Tech - Bossier City, LA](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-bossier-city-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bossier City, LA | $1,563.3/week | Dec 29 |
 | Opelousas General Health System | [Medical Lab Technician](https://carejobs.now/jobs/opelousas-general-health-system/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Opelousas, LA |  | Dec 28 |
 | LCMC Health | [MLT PRN Variable Schedule](https://carejobs.now/jobs/lcmc-health/mlt-prn-variable-schedule?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marrero, LA |  | Dec 22 |
 | LCMC Health | [Medical Lab Technician](https://carejobs.now/jobs/lcmc-health/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA |  | Dec 15 |
@@ -181,13 +198,15 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (194), [MRI techn
 
 ## Phlebotomists
 
-**57 open in Louisiana. Updated Dec 30, 2026.** The 39 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**54 open in Louisiana. Updated Dec 31, 2026.** The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Lake Charles Memorial Health System | [Phlebotomist / Inpatient - Days](https://carejobs.now/jobs/lake-charles-memorial-health-system/phlebotomist-inpatient-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lake Charles, LA |  | Dec 31 |
+| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baton Rouge, LA |  | Dec 31 |
+| CHRISTUS Health | [Phlebotomist - Lab AdminGeneral - Shreveport, LA](https://carejobs.now/jobs/christus-health/phlebotomist-lab-admingeneral-shreveport-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shreveport, LA |  | Dec 30 |
 | Lake Charles Memorial Health System | [Phlebotomist / Part Time - Nights](https://carejobs.now/jobs/lake-charles-memorial-health-system/phlebotomist-part-time-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lake Charles, LA |  | Dec 30 |
-| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baton Rouge, LA |  | Dec 29 |
-| PathGroup | [Patient Services Technician/Phlebotomist](https://carejobs.now/jobs/pathgroup/patient-services-technician-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houma, LA |  | Dec 29 |
+| Willis-Knighton Health System | [Phlebotomist](https://carejobs.now/jobs/willis-knighton-health-system/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shreveport, LA |  | Dec 30 |
 | LCMC Health | [Phlebotomist](https://carejobs.now/jobs/lcmc-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marrero and New Orleans, LA |  | Dec 29 |
 | Sonic Healthcare USA | [Phlebotomist - Float](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-float?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baton Rouge, LA |  | Dec 29 |
 | Terrebonne General Health System | [Lead Phlebotomist](https://carejobs.now/jobs/terrebonne-general-health-system/lead-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houma, LA |  | Dec 29 |
@@ -197,26 +216,21 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (194), [MRI techn
 | Ochsner Health | [Phlebotomist - OLGMC Lab - FT-Day](https://carejobs.now/jobs/ochsner-health/phlebotomist-olgmc-lab-ft-day?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, LA |  | Dec 22 |
 | Ochsner Health | [Phlebotomist Specimen Processor - Evenings-FT](https://carejobs.now/jobs/ochsner-health/phlebotomist-specimen-processor-evenings-ft?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baton Rouge, LA |  | Dec 22 |
 | Ochsner Health | [Phlebotomist Specimen Processor - SMH Full-Time Morning](https://carejobs.now/jobs/ochsner-health/phlebotomist-specimen-processor-smh-full-time-morning?utm_source=github&utm_medium=imaging-lab-jobs-list) | Slidell, LA |  | Dec 22 |
-| Octapharma Plasma | [Phlebotomist 3](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-3?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baton Rouge, LA |  | Dec 21 |
-| Quest Diagnostics | [Phlebotomist I](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Loranger, LA |  | Dec 19 |
 | FMOL Health | [Phlebotomist 2 PRN Premium](https://carejobs.now/jobs/fmol-health/phlebotomist-2-prn-premium?utm_source=github&utm_medium=imaging-lab-jobs-list) | Monroe, LA |  | Dec 18 |
 | LCMC Health | [Phlebotomist - 7 on/7 off Evening Shift](https://carejobs.now/jobs/lcmc-health/phlebotomist-7-on-7-off-evening-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Covington, LA |  | Dec 18 |
 | LCMC Health | [Phlebotomist FT outpt 8:00am- 4:30pm Days M-F](https://carejobs.now/jobs/lcmc-health/phlebotomist-ft-outpt-8-00am-4-30pm-days-m-f?utm_source=github&utm_medium=imaging-lab-jobs-list) | Metairie, LA |  | Dec 18 |
 | Labcorp | [IOP Phlebotomist - Marrero, LA](https://carejobs.now/jobs/labcorp/iop-phlebotomist-marrero-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marrero, LA |  | Dec 17 |
-| CHRISTUS Health | [Phlebotomist - Lab AdminGeneral - Shreveport, LA](https://carejobs.now/jobs/christus-health/phlebotomist-lab-admingeneral-shreveport-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shreveport, LA |  | Dec 14 |
-| Willis-Knighton Health System | [Phlebotomist](https://carejobs.now/jobs/willis-knighton-health-system/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shreveport, LA |  | Dec 14 |
+| PathGroup | [Patient Services Technician/Phlebotomist](https://carejobs.now/jobs/pathgroup/patient-services-technician-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houma, LA |  | Dec 15 |
 | Labcorp | [Phlebotomist - Lafayette, LA](https://carejobs.now/jobs/labcorp/phlebotomist-lafayette-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, LA |  | Dec 13 |
 | CHRISTUS Health | [Phlebotomist - Lab AdminGeneral - Alexandria, LA](https://carejobs.now/jobs/christus-health/phlebotomist-lab-admingeneral-alexandria-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alexandria, LA |  | Dec 11 |
 | Opelousas General Health System | [Phlebotomist](https://carejobs.now/jobs/opelousas-general-health-system/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Opelousas, LA |  | Dec 3 |
 | Terrebonne General Health System | [Phlebotomist (Full-Time)](https://carejobs.now/jobs/terrebonne-general-health-system/phlebotomist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houma, LA |  | Dec 2 |
-| Premise Health | [Mobile Phlebotomist, PRN](https://carejobs.now/jobs/premise-health/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shreveport, LA |  | Dec 1 |
 | BioLife Plasma Services | [Biolife Phlebotomist](https://carejobs.now/jobs/biolife-plasma-services/biolife-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, LA | $16-$18/hr | Nov 25 |
 | BioLife Plasma Services | [Phlebotomist - Quick Advancement Opportunities](https://carejobs.now/jobs/biolife-plasma-services/phlebotomist-quick-advancement-opportunities?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baton Rouge, LA | $16.00/hour | Nov 25 |
 | BioLife Plasma Services | [Senior Phlebotomist](https://carejobs.now/jobs/biolife-plasma-services/senior-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bossier City, LA | $17.00/hour | Nov 25 |
-| Savoy Medical Management Group | [Phlebotomist - PRN](https://carejobs.now/jobs/savoy-medical-management-group/phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mamou, LA |  | Nov 24 |
-| Savoy Medical Management Group | [Phlebotomist - Full time](https://carejobs.now/jobs/savoy-medical-management-group/phlebotomist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mamou, LA |  | Nov 24 |
 | Labcorp | [IOP Phlebotomist - New Orleans, LA](https://carejobs.now/jobs/labcorp/iop-phlebotomist-new-orleans-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA |  | Nov 21 |
 | Thibodaux Regional Health System | [Phlebotomist - Physician Services](https://carejobs.now/jobs/thibodaux-regional-health-system/phlebotomist-physician-services?utm_source=github&utm_medium=imaging-lab-jobs-list) | Raceland, LA |  | Nov 5 |
+| Premise Health | [Mobile Phlebotomist, PRN](https://carejobs.now/jobs/premise-health/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shreveport, LA |  | Oct 29 |
 | FMOL Health | [Phlebotomist 1 PRN Premium](https://carejobs.now/jobs/fmol-health/phlebotomist-1-prn-premium?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, LA |  | Oct 28 |
 | St. Tammany Health System | [Phlebotomist](https://carejobs.now/jobs/st-tammany-health-system/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Covington and Mandeville, LA |  | Oct 5 |
 | Franklin Medical Center | [Phlebotomist- Part Time](https://carejobs.now/jobs/franklin-medical-center/phlebotomist-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winnsboro, LA |  | Jul 31 |

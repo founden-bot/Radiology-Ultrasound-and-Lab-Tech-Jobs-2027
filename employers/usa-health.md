@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at USA Health, with the pay each 
 
 # USA Health: imaging and laboratory jobs (2027)
 
-**14 open imaging and laboratory jobs at USA Health on this list. Updated Dec 30, 2026.** [USA Health on CareJobs.Now](https://carejobs.now/employers/usa-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**13 open imaging and laboratory jobs at USA Health on this list. Updated Dec 31, 2026.** [USA Health on CareJobs.Now](https://carejobs.now/employers/usa-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -15,7 +15,6 @@ description: "Open imaging and laboratory jobs at USA Health, with the pay each 
 |---|---|---|---|
 | [Cardiovascular Sonographer - Prov Cardiology Diagnostic - Providence](https://carejobs.now/jobs/usa-health/cardiovascular-sonographer-prov-cardiology-diagnostic-providence?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mobile, AL |  | Dec 4 |
 | [Phlebotomist I PRN - CW Laboratory - Children's and Women's Hospital](https://carejobs.now/jobs/usa-health/phlebotomist-i-prn-cw-laboratory-children-s-and-women-s-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mobile, AL |  | Dec 1 |
-| [Radiologic Technologist - Hospital - Radiology - University Hospital](https://carejobs.now/jobs/usa-health/radiologic-technologist-hospital-radiology-university-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mobile, AL |  | Nov 27 |
 | [Cardiovascular Sonographer PRN - Prov Cardiology Diagnostic - Providence](https://carejobs.now/jobs/usa-health/cardiovascular-sonographer-prn-prov-cardiology-diagnostic-providence?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mobile, AL |  | Nov 13 |
 | [Rad Tech - MRI PRN - CW MRI - Children's and Women's Hospital](https://carejobs.now/jobs/usa-health/rad-tech-mri-prn-cw-mri-children-s-and-women-s-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mobile, AL |  | Nov 13 |
 | [Medical Laboratory Technician - University Hospital](https://carejobs.now/jobs/usa-health/medical-laboratory-technician-university-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mobile, AL |  | Nov 6 |

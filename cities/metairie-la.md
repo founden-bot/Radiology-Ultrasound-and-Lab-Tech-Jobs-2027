@@ -1,22 +1,24 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Metairie, LA (2027)"
-description: "8 open imaging and laboratory jobs in Metairie, Louisiana, with the pay each posting states. Updated every day."
+description: "10 open imaging and laboratory jobs in Metairie, Louisiana, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Metairie, LA (2027)
 
-**8 open imaging and laboratory jobs in Metairie, LA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs. All of them in Louisiana: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**10 open imaging and laboratory jobs in Metairie, LA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Louisiana: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Louisiana](../states/louisiana.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Amare Medical Network | [Travel Radiology/Imaging - Interventional Radiology](https://carejobs.now/jobs/amare-medical-network/travel-radiology-imaging-interventional-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | $71.65-$85.96/hr | Dec 30 |
 | Advantis Medical | [Travel X-Ray Tech - Metairie, LA](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-metairie-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2127/wk | Dec 28 |
 | LCMC Health | [Radiology Tech, Urgent Care - PRN (Float)](https://carejobs.now/jobs/lcmc-health/radiology-tech-urgent-care-prn-float?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 23 |
 | LCMC Health | [CT Technologist](https://carejobs.now/jobs/lcmc-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 18 |
 | LCMC Health | [Phlebotomist FT outpt 8:00am- 4:30pm Days M-F](https://carejobs.now/jobs/lcmc-health/phlebotomist-ft-outpt-8-00am-4-30pm-days-m-f?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 18 |
+| CrossMed | [Allied Medical Technologist/Medical Lab Technologist](https://carejobs.now/jobs/crossmed/allied-medical-technologist-medical-lab-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,045-$2,717/wk | Dec 10 |
 | LCMC Health | [Ultrasound tech](https://carejobs.now/jobs/lcmc-health/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 10 |
 | Labcorp | [Clinical Laboratory Technologist - Floater](https://carejobs.now/jobs/labcorp/clinical-laboratory-technologist-floater?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 4 |
 | Catholic Charities Archdiocese of New Orleans | [Sonographer - Metairie, LA](https://carejobs.now/jobs/catholic-charities-archdiocese-of-new-orleans/sonographer-metairie-la?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 7 |

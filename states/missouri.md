@@ -1,44 +1,59 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Missouri (2027)"
-description: "610 open imaging and laboratory jobs in Missouri, at Mercy, BJC HealthCare, CoxHealth and others, with the pay each posting states. Updated every day."
+description: "672 open imaging and laboratory jobs in Missouri, at Mercy, SSM Health, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Missouri (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [St. Louis](../cities/st-louis-mo.md) (43), [Kansas City](../cities/kansas-city-mo.md) (23), [Springfield](../cities/springfield-mo.md) (16), [Columbia](../cities/columbia-mo.md) (14), [Independence](../cities/independence-mo.md) (11), [Cape Girardeau](../cities/cape-girardeau-mo.md) (9), [Liberty](../cities/liberty-mo.md) (9), [Warrensburg](../cities/warrensburg-mo.md) (6), [Bridgeton](../cities/bridgeton-mo.md) (5), [Chesterfield](../cities/chesterfield-mo.md) (5), [Joplin](../cities/joplin-mo.md) (5), [Poplar Bluff](../cities/poplar-bluff-mo.md) (5)
+By city: [St. Louis](../cities/st-louis-mo.md) (52), [Columbia](../cities/columbia-mo.md) (21), [Kansas City](../cities/kansas-city-mo.md) (20), [Springfield](../cities/springfield-mo.md) (17), [Independence](../cities/independence-mo.md) (13), [Poplar Bluff](../cities/poplar-bluff-mo.md) (12), [Bridgeton](../cities/bridgeton-mo.md) (9), [Cape Girardeau](../cities/cape-girardeau-mo.md) (7), [Lee's Summit](../cities/lee-s-summit-mo.md) (7), [Liberty](../cities/liberty-mo.md) (7), [Fenton](../cities/fenton-mo.md) (6), [Monett](../cities/monett-mo.md) (5)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (256), [MRI technologists](#mri-technologists) (83), [Sonographers](#sonographers) (131), [Medical laboratory scientists](#medical-laboratory-scientists) (60), [Medical laboratory technicians](#medical-laboratory-technicians) (23), [Phlebotomists](#phlebotomists) (57)
+Jump to: [Radiologic technologists](#radiologic-technologists) (269), [MRI technologists](#mri-technologists) (111), [Sonographers](#sonographers) (146), [Medical laboratory scientists](#medical-laboratory-scientists) (64), [Medical laboratory technicians](#medical-laboratory-technicians) (25), [Phlebotomists](#phlebotomists) (57)
 
 ## Radiologic technologists
 
-**256 open in Missouri. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $34.42 and $42.17, with $41.32 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/missouri?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**269 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $34.42 and $42.17, with $41.32 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/missouri?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Trustaff | [CT Technologist](https://carejobs.now/jobs/trustaff/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bridgeton and St. Louis, MO | $1,367-$3,701/wk | Dec 31 |
+| Trustaff | [Interventional Radiology Tech](https://carejobs.now/jobs/trustaff/interventional-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Kansas City, MO | $2,602-$3,511/wk | Dec 30 |
+| Health Advocates Network | [Interventional Radiographer](https://carejobs.now/jobs/health-advocates-network/interventional-radiographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Poplar Bluff, MO |  | Dec 30 |
+| Health Advocates Network | [Special Procedures Tech](https://carejobs.now/jobs/health-advocates-network/special-procedures-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, MO |  | Dec 30 |
+| Health Advocates Network | [Xray Tech](https://carejobs.now/jobs/health-advocates-network/xray-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Independence, MO |  | Dec 30 |
+| Convergence Medical Staffing | [Travel Rad Tech - General](https://carejobs.now/jobs/convergence-medical-staffing/travel-rad-tech-general?utm_source=github&utm_medium=imaging-lab-jobs-list) | Independence, MO | $1,327-$3,507/wk | Dec 30 |
+| Amare Medical Network | [Travel Radiology/Imaging - Interventional Radiology](https://carejobs.now/jobs/amare-medical-network/travel-radiology-imaging-interventional-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia and St. Louis, MO | $71.65-$85.96/hr | Dec 30 |
+| Malone Healthcare | [CT Tech - St. Louis, MO](https://carejobs.now/jobs/malone-healthcare/ct-tech-st-louis-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $2,484.83/week | Dec 30 |
+| Health Carousel Travel Nursing | [Travel Computed Tomography Technologist](https://carejobs.now/jobs/health-carousel/travel-computed-tomography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis and Bridgeton, MO | $2,284-$3,526/wk | Dec 30 |
+| Anders Group | [Travel CT Tech](https://carejobs.now/jobs/anders-group/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis and Bridgeton, MO |  | Dec 30 |
+| All-Stat Portable | [Radiologic Technologist](https://carejobs.now/jobs/all-stat-portable/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis and Kansas City, MO |  | Dec 30 |
+| American Family Care | [X-Ray Technologist](https://carejobs.now/jobs/american-family-care/x-ray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cape Girardeau, MO |  | Dec 30 |
+| Favorite Staffing | [X-ray Technician - Kansas City, MO](https://carejobs.now/jobs/favorite-staffing/x-ray-technician-kansas-city-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, MO |  | Dec 30 |
+| GoHealth Urgent Care | [Radiologic Technologist](https://carejobs.now/jobs/gohealth-urgent-care/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, Webb City and 1 more, MO |  | Dec 30 |
+| Mercy | [Mammography Technologist - Full - Time (DAYS) - $5,000 Sign on Bonus!](https://carejobs.now/jobs/mercy/mammography-technologist-full-time-days-5-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO |  | Dec 30 |
 | Advantis Medical | [Travel CT Tech - St. Louis, MO](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-st-louis-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $2,751-$3,258/wk | Dec 29 |
 | CHS (Community Health Systems) | [Radiologic Technologist](https://carejobs.now/jobs/chs-community-health-systems/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Poplar Bluff, MO |  | Dec 29 |
+| Health Carousel Travel Nursing | [Travel IR/Special Procedures Technologist](https://carejobs.now/jobs/health-carousel/travel-ir-special-procedures-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bridgeton, MO | $2,327-$3,540/wk | Dec 29 |
 | TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Saint Louis, MO](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-saint-louis-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $2,614-$3,428/wk | Dec 29 |
+| Atlas MedStaff | [CT Tech: CT Tech](https://carejobs.now/jobs/atlas-medstaff/ct-tech-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO |  | Dec 29 |
+| Atlas MedStaff | [SP/IR Tech: SP/IR Tech](https://carejobs.now/jobs/atlas-medstaff/sp-ir-tech-sp-ir-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Kansas City, MO |  | Dec 29 |
 | Saint Francis Healthcare System | [Mammography Technologist](https://carejobs.now/jobs/saint-francis-healthcare-system/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cape Girardeau, MO |  | Dec 29 |
 | Saint Francis Healthcare System | [Mammography Technologist - PRN](https://carejobs.now/jobs/saint-francis-healthcare-system/mammography-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cape Girardeau, MO |  | Dec 29 |
 | Saint Luke's Health System | [IR Technologist](https://carejobs.now/jobs/saint-lukes-health-system/ir-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, MO |  | Dec 29 |
 | Saint Luke's Health System | [Radiology Technologist Registered](https://carejobs.now/jobs/saint-lukes-health-system/radiology-technologist-registered?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lee's Summit, MO |  | Dec 29 |
-| SSM Health | [Radiology Technologist](https://carejobs.now/jobs/ssm-health/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Charles, Jefferson City and 7 more, MO |  | Dec 29 |
-| American Family Care | [X-Ray Technologist](https://carejobs.now/jobs/american-family-care/x-ray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cape Girardeau, MO |  | Dec 25 |
+| SSM Health | [Radiology Technologist](https://carejobs.now/jobs/ssm-health/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Charles, St. Louis and 7 more, MO |  | Dec 29 |
 | Saint Luke's Health System | [Radiology Technologist Registered PRN Plus](https://carejobs.now/jobs/saint-lukes-health-system/radiology-technologist-registered-prn-plus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, MO |  | Dec 24 |
 | Advantis Medical | [Travel CT Tech - Bridgeton, MO](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-bridgeton-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bridgeton, MO | $2497/wk | Dec 23 |
-| All-Stat Portable | [Radiologic Technologist](https://carejobs.now/jobs/all-stat-portable/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis and Kansas City, MO |  | Dec 23 |
 | Mercy | [Radiologic Technologist](https://carejobs.now/jobs/mercy/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Joplin and Springfield, MO |  | Dec 23 |
 | TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Bridgeton, MO](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-bridgeton-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bridgeton, MO | $2614.32/wk | Dec 22 |
 | Mercy | [Radiologic Technologist (Non-Exempt)](https://carejobs.now/jobs/mercy/radiologic-technologist-non-exempt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Troy, MO |  | Dec 22 |
 | SSM Health | [Computed Tomography CT Radiology Technologist](https://carejobs.now/jobs/ssm-health/computed-tomography-ct-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, Jefferson City and 2 more, MO |  | Dec 22 |
 | SSM Health | [Computed Tomography CT Technologist](https://carejobs.now/jobs/ssm-health/computed-tomography-ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis and Fenton, MO |  | Dec 22 |
-| Mercy | [CT Technologist-WKND Nights - Mercy St. Francis - Full Time](https://carejobs.now/jobs/mercy/ct-technologist-wknd-nights-mercy-st-francis-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mountain View, MO |  | Dec 21 |
 | CHS (Community Health Systems) | [CT Technologist, PRN](https://carejobs.now/jobs/chs-community-health-systems/ct-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kirksville, MO |  | Dec 18 |
 | CHS (Community Health Systems) | [Radiology Technologist, PRN](https://carejobs.now/jobs/chs-community-health-systems/radiology-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kirksville, MO |  | Dec 18 |
 | Mosaic Life Care | [Registered Radiologic Technologist](https://carejobs.now/jobs/mosaic-life-care/registered-radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Joseph, MO |  | Dec 17 |
@@ -46,28 +61,30 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (256), [MRI techn
 | Prime Healthcare | [CT Technologist](https://carejobs.now/jobs/prime-healthcare/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, MO |  | Dec 17 |
 | Ventura MedStaff | [Travel Radiology Tech - Independence, MO](https://carejobs.now/jobs/ventura-medstaff/travel-radiology-tech-independence-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Independence, MO | $1874/wk | Dec 17 |
 | BJC HealthCare | [CT/Radiology Technologist - PRN](https://carejobs.now/jobs/bjc-healthcare/ct-radiology-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Farmington, MO | $33.73-$50.6/hr | Dec 16 |
-| BJC HealthCare | [Radiology Technologist](https://carejobs.now/jobs/bjc-healthcare/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Farmington and St. Louis, MO | $27.53-$41.3/hr | Dec 16 |
-| Cross Country Healthcare | [Travel Interventional Radiology Technologist - Interventional Radiology CL - Independence, MO](https://carejobs.now/jobs/cross-country-healthcare/travel-interventional-radiology-technologist-interventional-radiology-cl-independence-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Independence, MO | $1873/wk | Dec 16 |
-| TRS Healthcare | [Travel X-ray Tech - Radiology - General X-Ray - Independence, MO](https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-radiology-general-x-ray-independence-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Independence, MO | $1842.42/wk | Dec 16 |
-| North Kansas City Hospital | [Radiographer II](https://carejobs.now/jobs/north-kansas-city-hospital/radiographer-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Kansas City, MO |  | Dec 16 |
-| Cross Country Healthcare | [Travel Xray Technologist - Osage Beach, MO](https://carejobs.now/jobs/cross-country-healthcare/travel-xray-technologist-osage-beach-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Osage Beach, MO | $2372/wk | Dec 15 |
-| Hannibal Regional Hospital | [CT/MR Technologist - $20,000 Sign On Bonus](https://carejobs.now/jobs/hannibal-regional-hospital/ct-mr-technologist-20-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hannibal, MO |  | Dec 15 |
-| Harrison County Community Hospital District | [Radiologic Technologist PRN](https://carejobs.now/jobs/harrison-county-community-hospital-district/radiologic-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bethany, MO |  | Dec 15 |
-| Principle Health Systems | [Radiologic Technologist](https://carejobs.now/jobs/principle-health-systems/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO |  | Dec 14 |
-| The University of Kansas Health System | [Radiologic Technologist - PRN](https://carejobs.now/jobs/the-university-of-kansas-health-system/radiologic-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Liberty, MO |  | Dec 13 |
-| BJC HealthCare | [CT Technologist (Nights)](https://carejobs.now/jobs/bjc-healthcare/ct-technologist-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $33.73-$50.6/hr | Dec 12 |
-| CoxHealth | [Radiology Technologist - Branson Diagnostic Radiology - Weekend Option Night Shift](https://carejobs.now/jobs/coxhealth/radiology-technologist-branson-diagnostic-radiology-weekend-option-night-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Branson, MO |  | Dec 11 |
-| MU Health Care | [Cat Scan Technologist (CT) - Radiation Oncology - PRN](https://carejobs.now/jobs/mu-health-care/cat-scan-technologist-ct-radiation-oncology-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, MO | $41.32 per hour | Dec 10 |
-| Ozarks Healthcare | [CT Technologist](https://carejobs.now/jobs/ozarks-healthcare/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Plains, MO |  | Dec 10 |
-| Cross Country Healthcare | [Travel CT Technologist - Lebanon, MO](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-lebanon-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, MO | $2223/wk | Dec 8 |
-| Western Missouri Medical Center | [Mammographer](https://carejobs.now/jobs/western-missouri-medical-center/mammographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Warrensburg, MO |  | Dec 8 |
 
 ## MRI technologists
 
-**83 open in Missouri. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $42.17 and $45.75, with $42.17 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/missouri?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**111 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $42.17 and $46.44, with $42.17 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/missouri?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Trustaff | [MRI Tech](https://carejobs.now/jobs/trustaff/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, St. Louis and 1 more, MO | $1,459-$3,245/wk | Dec 31 |
+| AHS Staffing | [MRI Tech - MRI - EVENINGS](https://carejobs.now/jobs/ahs-staffing/mri-tech-mri-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, MO | $33.89/hr | Dec 30 |
+| AHS Staffing | [MRI Tech Radiology / Cardiology](https://carejobs.now/jobs/ahs-staffing/mri-tech-radiology-cardiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lee's Summit, Columbia and 2 more, MO |  | Dec 30 |
+| AHS Staffing | [Radiology / Cardiology - MRI Tech @ Barnes-Jewish Hospital Allied](https://carejobs.now/jobs/ahs-staffing/radiology-cardiology-mri-tech-barnes-jewish-hospital-allied?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO |  | Dec 30 |
+| Voca Healthcare | [Travel MRI Tech](https://carejobs.now/jobs/voca-healthcare/travel-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $57.09-$87.31/hr | Dec 30 |
+| Health Advocates Network | [MRI Tech](https://carejobs.now/jobs/health-advocates-network/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Independence, St. Louis and 1 more, MO |  | Dec 30 |
+| Malone Healthcare | [MRI Tech - Fenton, MO](https://carejobs.now/jobs/malone-healthcare/mri-tech-fenton-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fenton, MO | $2,321.88/week | Dec 30 |
+| Clear Choice Resources | [Travel Imaging - MRI](https://carejobs.now/jobs/clear-choice-resources/travel-imaging-mri?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, MO | $1,749-$2,854/wk | Dec 30 |
+| Convergence Medical Staffing | [Travel MRI Tech - MRI](https://carejobs.now/jobs/convergence-medical-staffing/travel-mri-tech-mri?utm_source=github&utm_medium=imaging-lab-jobs-list) | Independence, MO | $1,771-$3,260/wk | Dec 30 |
+| Openwork Health | [Travel MRI Tech](https://carejobs.now/jobs/openwork-health/travel-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Independence, MO | $1,777-$3,393/wk | Dec 30 |
+| TGL MedStaff | [Travel Radiology - MRI](https://carejobs.now/jobs/tgl-medstaff/travel-radiology-mri?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, MO | $1,670-$3,253/wk | Dec 30 |
+| Skyline Med Staff | [Travel MRI Tech](https://carejobs.now/jobs/skyline-med-staff/travel-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $2,017-$3,050/wk | Dec 30 |
+| Anders Group | [Travel MRI Tech](https://carejobs.now/jobs/anders-group/travel-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fenton and Columbia, MO |  | Dec 30 |
+| Advantis Medical | [Travel MRI Tech - Fenton, MO](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-fenton-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fenton, MO | $2542/wk | Dec 30 |
+| Health Carousel Travel Nursing | [Travel MRI Technologist](https://carejobs.now/jobs/health-carousel/travel-mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, Lee's Summit and 1 more, MO | $2,316-$3,130/wk | Dec 29 |
+| Atlas MedStaff | [MRI Tech: MRI Tech](https://carejobs.now/jobs/atlas-medstaff/mri-tech-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia and Fenton, MO |  | Dec 29 |
+| iDEAL Hire | [Tech MRI - Liberty, MO](https://carejobs.now/jobs/ideal-hire/tech-mri-liberty-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Liberty, MO |  | Dec 29 |
 | Ventura MedStaff | [Travel MRI Tech - Saint Louis, MO](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-saint-louis-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $2,394-$2,634/wk | Dec 27 |
 | Saint Francis Healthcare System | [MRI Tech - Weekend Option](https://carejobs.now/jobs/saint-francis-healthcare-system/mri-tech-weekend-option?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cape Girardeau, MO |  | Dec 24 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Columbia, MO](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-columbia-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, MO | $2,539-$2,920/wk | Dec 23 |
@@ -78,9 +95,10 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (256), [MRI techn
 | SSM Health | [Magnetic Resonance Imaging MRI Technologist Weekends](https://carejobs.now/jobs/ssm-health/magnetic-resonance-imaging-mri-technologist-weekends?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO |  | Dec 22 |
 | Advantis Medical | [Travel MRI Tech - St. Louis, MO](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-st-louis-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $2,504-$2,708/wk | Dec 19 |
 | Cross Country Healthcare | [Travel MRI Technologist - Saint Louis, MO](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-saint-louis-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $1973/wk | Dec 17 |
+| GHR Healthcare | [Travel MRI Tech Hospital - Saint Louis, MO](https://carejobs.now/jobs/ghr-healthcare-llc/travel-mri-tech-hospital-saint-louis-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $2,150 - $2,310/week | Dec 17 |
 | Cross Country Healthcare | [Travel MRI Technologist - St. Louis, MO](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-st-louis-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $2518/wk | Dec 17 |
 | Phelps Health | [MRI-CT Technologist](https://carejobs.now/jobs/phelps-health/mri-ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Missouri |  | Dec 17 |
-| Advantis Medical | [Travel MRI Tech - Independence, MO](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-independence-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Independence, MO | $1946/wk | Dec 16 |
+| Revolution Healthcare Services | [Radiology/Imaging: MRI Tech - Independence, MO](https://carejobs.now/jobs/revolution-healthcare-services/radiology-imaging-mri-tech-independence-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Independence, MO |  | Dec 16 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Independence, MO](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-independence-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Independence, MO | $1864.44/wk | Dec 16 |
 | Prime Healthcare | [MRI Technologist](https://carejobs.now/jobs/prime-healthcare/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, MO |  | Dec 16 |
 | Ventura MedStaff | [Travel MRI Tech - Independence, MO](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-independence-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Independence, MO | $1814/wk | Dec 16 |
@@ -88,42 +106,37 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (256), [MRI techn
 | Ventura MedStaff | [Travel MRI Tech - Springfield, MO](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-springfield-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, MO | $2607/wk | Dec 15 |
 | Mercy | [Advanced MRI Technologist, FT, SOB, OP Tesson](https://carejobs.now/jobs/mercy/advanced-mri-technologist-ft-sob-op-tesson?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO |  | Dec 11 |
 | Mercy | [Advanced MRI Technologist Full Time, Sign on bonus, OP Southfork](https://carejobs.now/jobs/mercy/advanced-mri-technologist-full-time-sign-on-bonus-op-southfork?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO |  | Dec 11 |
-| Mercy | [Advanced MRI Technologist-Part time/PRN](https://carejobs.now/jobs/mercy/advanced-mri-technologist-part-time-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, MO |  | Dec 10 |
+| Mercy | [MRI Technologist-Part time/PRN](https://carejobs.now/jobs/mercy/mri-technologist-part-time-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, MO |  | Dec 10 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Bridgeton, MO](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-bridgeton-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bridgeton, MO | $2545.5/wk | Dec 9 |
-| St. Luke's Hospital (St. Louis) | [MRI Technologist - Weekend Option](https://carejobs.now/jobs/st-lukes-hospital-st-louis/mri-technologist-weekend-option?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chesterfield, MO |  | Dec 9 |
-| Freeman Health System | [MRI Technologist / Freeman West / Full-Time](https://carejobs.now/jobs/freeman-health-system/mri-technologist-freeman-west-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Joplin, MO |  | Dec 9 |
-| BJC HealthCare | [MRI Technologist - Outpatient](https://carejobs.now/jobs/bjc-healthcare/mri-technologist-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $33.73-$50.6/hr | Dec 8 |
-| BJC HealthCare | [Charge MRI Technologist](https://carejobs.now/jobs/bjc-healthcare/charge-mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | O'Fallon, MO | $38.62-$57.93/hr | Dec 2 |
-| Children's Mercy KC | [MRI Technologist - PRN](https://carejobs.now/jobs/childrens-mercy-kc/mri-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, MO | $36.64/hr | Dec 2 |
-| Saint Francis Healthcare System | [MRI Tech](https://carejobs.now/jobs/saint-francis-healthcare-system/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cape Girardeau, MO |  | Dec 1 |
-| SSM Health | [MRI Technologist Lead](https://carejobs.now/jobs/ssm-health/mri-technologist-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fenton, MO |  | Nov 30 |
-| BJC HealthCare | [MRI Technologist (3x12s)](https://carejobs.now/jobs/bjc-healthcare/mri-technologist-3x12s?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $33.73-$50.6/hr | Nov 25 |
-| CoxHealth | [MRI Technologist - Martin Center MRI - PRN Evening Shift](https://carejobs.now/jobs/coxhealth/mri-technologist-martin-center-mri-prn-evening-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, MO |  | Nov 25 |
-| Ozarks Healthcare | [MRI Technologist](https://carejobs.now/jobs/ozarks-healthcare/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Plains, MO |  | Nov 19 |
-| St. Luke's Hospital (St. Louis) | [MRI Technologist - Rayus Chesterfield](https://carejobs.now/jobs/st-lukes-hospital-st-louis/mri-technologist-rayus-chesterfield?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chesterfield, MO |  | Nov 17 |
-| CoxHealth | [MRI Technologist - Martin Center MRI - Full Time Evening Shift](https://carejobs.now/jobs/coxhealth/mri-technologist-martin-center-mri-full-time-evening-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, MO |  | Nov 2 |
-| St. Luke's Hospital (St. Louis) | [MRI Technologist - Rayus Chesterfield - Weekends](https://carejobs.now/jobs/st-lukes-hospital-st-louis/mri-technologist-rayus-chesterfield-weekends?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chesterfield, MO |  | Oct 30 |
-| CoxHealth | [Internal Agency MRI-XR Tech - Internal Agency - Evening/Night Shift](https://carejobs.now/jobs/coxhealth/internal-agency-mri-xr-tech-internal-agency-evening-night-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, MO | $25/hr | Oct 22 |
-| MU Health Care | [MRI Technologist, Acute – MRI Department – Full Time](https://carejobs.now/jobs/mu-health-care/mri-technologist-acute-mri-department-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, MO | $35.28 - $57.60 per hour | Oct 21 |
-| The University of Kansas Health System | [MRI Technologist - Days](https://carejobs.now/jobs/the-university-of-kansas-health-system/mri-technologist-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Liberty, MO |  | Oct 19 |
-| The University of Kansas Health System | [MRI Technologist PRN II](https://carejobs.now/jobs/the-university-of-kansas-health-system/mri-technologist-prn-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Liberty, MO |  | Oct 19 |
-| Ascension | [MRI Tech Travel](https://carejobs.now/jobs/ascension/mri-tech-travel?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $45.5-$89.28/hr | Oct 16 |
 
 ## Sonographers
 
-**131 open in Missouri. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $43.00 and $46.73, with $45.12 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/missouri?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**146 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $41.33 and $46.13, with $45.12 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/missouri?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Trustaff | [Ultrasound Tech](https://carejobs.now/jobs/trustaff/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Monett and Columbia, MO | $1,704-$2,973/wk | Dec 31 |
+| AHS Staffing | [Travel: Ultrasound Tech - Evenings](https://carejobs.now/jobs/ahs-staffing/travel-ultrasound-tech-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, MO | $25.49/hr | Dec 30 |
+| AHS Staffing | [Ultrasound Tech Maternal Fetal Radiology / Cardiology](https://carejobs.now/jobs/ahs-staffing/ultrasound-tech-maternal-fetal-radiology-cardiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, MO | $24.80-$36.54/hr | Dec 30 |
+| Health Advocates Network | [ABD/OB Sonographer](https://carejobs.now/jobs/health-advocates-network/abd-ob-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield and Monett, MO |  | Dec 30 |
+| Gifted Healthcare | [Travel Ultrasound Tech - Springfield, MO](https://carejobs.now/jobs/gifted-healthcare/travel-ultrasound-tech-springfield-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, MO |  | Dec 30 |
+| Gifted Healthcare | [Local Ultrasound Tech - Springfield, MO](https://carejobs.now/jobs/gifted-healthcare/local-ultrasound-tech-springfield-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, MO |  | Dec 30 |
+| Openwork Health | [Travel Echo Tech/Cardiac Sonographer](https://carejobs.now/jobs/openwork-health/travel-echo-tech-cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Poplar Bluff, MO | $2,247-$2,922/wk | Dec 30 |
+| THP Healthcare Staffing | [Travel Radiology/Cardiology - Echo Tech/Cardiac Sonographer](https://carejobs.now/jobs/thp-healthcare-staffing/travel-radiology-cardiology-echo-tech-cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Poplar Bluff, MO | $1,985-$2,685/wk | Dec 30 |
+| Skyline Med Staff | [Travel Echo Tech](https://carejobs.now/jobs/skyline-med-staff/travel-echo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Poplar Bluff, MO | $1,951-$2,747/wk | Dec 30 |
+| Anders Group | [Travel Echo Tech](https://carejobs.now/jobs/anders-group/travel-echo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Poplar Bluff, MO |  | Dec 29 |
 | The University of Kansas Health System | [Diagnostic Medical Sonographer](https://carejobs.now/jobs/the-university-of-kansas-health-system/diagnostic-medical-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Liberty, MO |  | Dec 29 |
+| Atlas MedStaff | [Ultrasound/Sonographer: Ultrasound](https://carejobs.now/jobs/atlas-medstaff/ultrasound-sonographer-ultrasound?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO |  | Dec 29 |
 | SSM Health | [Echo Sonographer](https://carejobs.now/jobs/ssm-health/echo-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, Fenton and 3 more, MO |  | Dec 29 |
 | Cross Country Healthcare | [Travel Ultrasonographer Echo - St. Louis, MO](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-echo-st-louis-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $2187/wk | Dec 28 |
 | Advantis Medical | [Travel Echo Tech - Poplar Bluff, MO](https://carejobs.now/jobs/advantis-medical/travel-echo-tech-poplar-bluff-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Poplar Bluff, MO | $2449/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Ultrasonographer Echo - Poplar Bluff, MO](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-echo-poplar-bluff-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Poplar Bluff, MO | $2423/wk | Dec 28 |
 | TRS Healthcare | [Travel Echo/Cardiac Sono Tech - Radiology - Sono/Echo - Saint Louis, MO](https://carejobs.now/jobs/trs-healthcare/travel-echo-cardiac-sono-tech-radiology-sono-echo-saint-louis-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $2297.52/wk | Dec 28 |
 | TRS Healthcare | [Travel Echo/Cardiac Sono Tech - Rehab Inpatient - Poplar Bluff, MO](https://carejobs.now/jobs/trs-healthcare/travel-echo-cardiac-sono-tech-rehab-inpatient-poplar-bluff-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Poplar Bluff, MO | $2373.42/wk | Dec 28 |
+| Atlas MedStaff | [Ultrasound/Sonographer: Sonographer](https://carejobs.now/jobs/atlas-medstaff/ultrasound-sonographer-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Poplar Bluff, MO |  | Dec 28 |
 | CoxHealth | [Ultrasonographer - South Ultrasound - Part Time Day Shift](https://carejobs.now/jobs/coxhealth/ultrasonographer-south-ultrasound-part-time-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, MO |  | Dec 28 |
 | Mercy | [Advanced Sonographer (Non-Exempt)](https://carejobs.now/jobs/mercy/advanced-sonographer-non-exempt?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO |  | Dec 28 |
+| ProCare USA | [Travel Echo-Vascular Tech - Poplar Bluff, MO](https://carejobs.now/jobs/procare-usa/travel-echo-vascular-tech-poplar-bluff-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Poplar Bluff, MO | $2123.28/wk | Dec 28 |
 | Saint Luke's Health System | [Ultrasound Technologist PRN](https://carejobs.now/jobs/saint-lukes-health-system/ultrasound-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City and Lee's Summit, MO |  | Dec 24 |
 | CoxHealth | [Ultrasonographer - South Ultrasound - Full Time Evening Shift](https://carejobs.now/jobs/coxhealth/ultrasonographer-south-ultrasound-full-time-evening-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, MO |  | Dec 23 |
 | Freeman Health System | [Echo Technician Certified / FOP Freeman Heart and Vascular Institute - Cardiology / Freeman Joplin / Full-Time / Day Shift / No Weekends or Call Required](https://carejobs.now/jobs/freeman-health-system/echo-technician-certified-fop-freeman-heart-and-vascular-institute-cardiology-freeman?utm_source=github&utm_medium=imaging-lab-jobs-list) | Joplin, MO |  | Dec 22 |
@@ -142,38 +155,29 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (256), [MRI techn
 | Hannibal Regional Hospital | [Sonographer - $20,000 Sign on Bonus](https://carejobs.now/jobs/hannibal-regional-hospital/sonographer-20-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hannibal, MO |  | Dec 15 |
 | Life Line Screening | [Sonographer (Ultrasound Technologist)](https://carejobs.now/jobs/life-line-screening/sonographer-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO |  | Dec 14 |
 | Phelps Health | [Ultrasound Technologist W/E](https://carejobs.now/jobs/phelps-health/ultrasound-technologist-w-e?utm_source=github&utm_medium=imaging-lab-jobs-list) | Missouri |  | Dec 14 |
-| Ventura MedStaff | [Travel Ultrasound - Springfield, MO](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-springfield-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, MO | $2307/wk | Dec 13 |
-| SSM Health | [Echo Sonographer - Pediatric](https://carejobs.now/jobs/ssm-health/echo-sonographer-pediatric?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO |  | Dec 11 |
-| BJC HealthCare | [Sonographer (RDMS & RVT)](https://carejobs.now/jobs/bjc-healthcare/sonographer-rdms-rvt?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $36.09-$54.14/hr | Dec 10 |
-| Hannibal Regional Hospital | [Sonographer](https://carejobs.now/jobs/hannibal-regional-hospital/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hannibal, MO |  | Dec 9 |
-| BJC HealthCare | [Sonographer (RDMS) - Days](https://carejobs.now/jobs/bjc-healthcare/sonographer-rdms-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $36.09-$54.14/hr | Dec 8 |
-| BJC HealthCare | [Vascular Sonographer (Part-Time)](https://carejobs.now/jobs/bjc-healthcare/vascular-sonographer-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Farmington, MO | $38.62-$57.93/hr | Dec 7 |
-| Children's Mercy KC | [Ultrasonographer - PRN](https://carejobs.now/jobs/childrens-mercy-kc/ultrasonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, MO | $38.47/hr | Dec 2 |
-| CoxHealth | [Ultrasonographer - Springfield Vein Center - Full Time Day Shift](https://carejobs.now/jobs/coxhealth/ultrasonographer-springfield-vein-center-full-time-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, MO |  | Dec 2 |
-| Ventura MedStaff | [Travel Ultrasound - Kansas City, MO](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-kansas-city-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, MO | $2638/wk | Nov 28 |
-| MU Health Care | [Sonographer I – Maternal Fetal Care Center - Days](https://carejobs.now/jobs/mu-health-care/sonographer-i-maternal-fetal-care-center-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, MO | $32.82 - $53.57 per hour | Nov 25 |
-| Saint Francis Healthcare System | [Sonographer - Vascular](https://carejobs.now/jobs/saint-francis-healthcare-system/sonographer-vascular?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cape Girardeau, MO |  | Nov 25 |
-| Saint Luke's Health System | [Ultrasound Technologist OBGYN](https://carejobs.now/jobs/saint-lukes-health-system/ultrasound-technologist-obgyn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, MO |  | Nov 25 |
-| Children's Mercy KC | [Perinatal Ultrasonographer II](https://carejobs.now/jobs/childrens-mercy-kc/perinatal-ultrasonographer-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, MO | $42.42/hr | Nov 22 |
 
 ## Medical laboratory scientists
 
-**60 open in Missouri. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $33.45 and $37.67, with $37.67 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/missouri?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**64 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $33.45 and $37.67, with $37.67 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/missouri?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Cross Country Healthcare | [Travel Medical Laboratory Technologist - Festus, MO](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-festus-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Festus, MO | $1693/wk | Dec 30 |
+| CHS (Community Health Systems) | [Medical Technologist](https://carejobs.now/jobs/chs-community-health-systems/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Moberly, MO |  | Dec 30 |
+| Quest Diagnostics | [Medical Laboratory Scientist I](https://carejobs.now/jobs/quest-diagnostics/medical-laboratory-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO |  | Dec 30 |
+| Saint Luke's Health System | [Medical Lab Scientist I](https://carejobs.now/jobs/saint-lukes-health-system/medical-lab-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lee's Summit, MO |  | Dec 30 |
 | CHS (Community Health Systems) | [Medical Technologist $20k Sign On Bonus](https://carejobs.now/jobs/chs-community-health-systems/medical-technologist-20k-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Poplar Bluff, MO |  | Dec 29 |
 | Mercy | [Medical Technologist I - Days Part-time - Mercy Springfield, MO](https://carejobs.now/jobs/mercy/medical-technologist-i-days-part-time-mercy-springfield-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, MO |  | Dec 29 |
 | Mercy | [Medical Technologist I (Part -Time)](https://carejobs.now/jobs/mercy/medical-technologist-i-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Joplin and Springfield, MO |  | Dec 28 |
-| Quest Diagnostics | [Medical Laboratory Scientist I](https://carejobs.now/jobs/quest-diagnostics/medical-laboratory-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO |  | Dec 28 |
 | SSM Health | [Clinical Laboratory Scientist](https://carejobs.now/jobs/ssm-health/clinical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Charles, Bridgeton and 2 more, MO |  | Dec 28 |
 | Cross Country Healthcare | [Travel Medical Laboratory Technologist - Cassviille, MO](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-cassviille-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cassviille, MO | $1703/wk | Dec 17 |
 | BJC HealthCare | [Medical Laboratory Scientist-Night Shift](https://carejobs.now/jobs/bjc-healthcare/medical-laboratory-scientist-night-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Peters, MO | $28.3-$47.03/hr | Dec 16 |
 | University Health (Kansas City) | [Medical Lab Scientist (MLS) - Microbiology - UH Truman Medical Center (5 days per week, 7:30a-4:00p)](https://carejobs.now/jobs/university-health-kansas-city/medical-lab-scientist-mls-microbiology-uh-truman-medical-center-5-days-per-week-7-30a-4?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, MO |  | Dec 15 |
 | BJC HealthCare | [Medical Lab Scientist II – Microbiology](https://carejobs.now/jobs/bjc-healthcare/medical-lab-scientist-ii-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $28.3-$47.03/hr | Dec 14 |
 | BJC HealthCare | [MT/MLS II - Core Lab](https://carejobs.now/jobs/bjc-healthcare/mt-mls-ii-core-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $28.3-$47.03/hr | Dec 14 |
+| CoxHealth | [Lead Laboratory Scientist/Technician](https://carejobs.now/jobs/coxhealth/lead-laboratory-scientist-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Branson, MO |  | Dec 12 |
 | Mercy | [Medical Technologist - PRN - Mercy Lebanon](https://carejobs.now/jobs/mercy/medical-technologist-prn-mercy-lebanon?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, MO |  | Dec 11 |
-| CoxHealth | [Lead Laboratory Scientist/Technician](https://carejobs.now/jobs/coxhealth/lead-laboratory-scientist-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Branson, MO |  | Dec 10 |
+| CrossMed | [Allied Medical Technologist/Medical Lab Technologist](https://carejobs.now/jobs/crossmed/allied-medical-technologist-medical-lab-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO | $1,045-$2,717/wk | Dec 10 |
 | St. Luke's Hospital (St. Louis) | [Medical Technologist II](https://carejobs.now/jobs/st-lukes-hospital-st-louis/medical-technologist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chesterfield, MO |  | Dec 8 |
 | Cross Country Healthcare | [Travel Medical Laboratory Technologist - Troy, MO](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-troy-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Troy, MO | $1693/wk | Dec 7 |
 | Saint Francis Healthcare System | [Microbiology MLS/MLT/MT](https://carejobs.now/jobs/saint-francis-healthcare-system/microbiology-mls-mlt-mt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cape Girardeau, MO |  | Dec 7 |
@@ -198,14 +202,15 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (256), [MRI techn
 | SSM Health | [Clinical Laboratory Scientist Lead](https://carejobs.now/jobs/ssm-health/clinical-laboratory-scientist-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO |  | Oct 6 |
 | Freeman Health System | [Medical Technologist I / Freeman Springdale / Full-Time Nights](https://carejobs.now/jobs/freeman-health-system/medical-technologist-i-freeman-springdale-full-time-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Missouri |  | Sep 24 |
 | Cedar County Memorial Hospital | [PRN Medical Laboratory Technician (MLT) - Medical Technologist (MT) - El Dorado Springs, MO](https://carejobs.now/jobs/cedar-county-memorial-hospital/prn-medical-laboratory-technician-mlt-medical-technologist-mt-el-dorado-springs-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | El Dorado Springs, MO |  | Sep 8 |
-| North Kansas City Hospital | [Medical Laboratory Scientist](https://carejobs.now/jobs/north-kansas-city-hospital/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Kansas City, MO |  | Feb 26, 2026 |
 
 ## Medical laboratory technicians
 
-**23 open in Missouri. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $21.48 and $31.05, with $24.56 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-laboratory-technician/missouri?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**25 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $21.48 and $31.05, with $24.56 in the middle. [The same jobs, with filters](https://carejobs.now/occupations/medical-laboratory-technician/missouri?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Trustaff | [Medical Laboratory Technician (MLT)](https://carejobs.now/jobs/trustaff/medical-laboratory-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Festus, MO | $1,235-$3,169/wk | Dec 30 |
+| Atlas MedStaff | [Med Lab Tech: Med Lab Tech](https://carejobs.now/jobs/atlas-medstaff/med-lab-tech-med-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, MO |  | Dec 30 |
 | Harrison County Community Hospital District | [Medical Laboratory Technician (MLT)-PRN](https://carejobs.now/jobs/harrison-county-community-hospital-district/medical-laboratory-technician-mlt-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bethany, MO |  | Dec 28 |
 | Mercy | [Medical Lab Technician II - Onsite- Mercy Cassville](https://carejobs.now/jobs/mercy/medical-lab-technician-ii-onsite-mercy-cassville?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cassville, MO |  | Dec 21 |
 | Saving-Sight | [ASED Laboratory Technician](https://carejobs.now/jobs/saving-sight/ased-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kcmo, MO | $19.43/hr | Dec 13 |
@@ -219,7 +224,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (256), [MRI techn
 | Phelps Health | [Medical Lab Technician-Lab / 0.9 FT/All Shifts](https://carejobs.now/jobs/phelps-health/medical-lab-technician-lab-0-9-ft-all-shifts?utm_source=github&utm_medium=imaging-lab-jobs-list) | Missouri |  | Dec 1 |
 | SSM Health | [Medical Laboratory Technician - Non-Certified](https://carejobs.now/jobs/ssm-health/medical-laboratory-technician-non-certified?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO |  | Dec 1 |
 | Washington University in St. Louis | [Clinical Laboratory Technician Phlebotomist - WUCA Grant Medical & Diabetes Associates](https://carejobs.now/jobs/washington-university-in-st-louis/clinical-laboratory-technician-phlebotomist-wuca-grant-medical-diabetes-associates?utm_source=github&utm_medium=imaging-lab-jobs-list) | Missouri | $19.93 - $29.93 / Hourly | Dec 1 |
-| Freeman Health System | [Radiology/Lab Tech - Urgent Care - PRN](https://carejobs.now/jobs/freeman-health-system/radiology-lab-tech-urgent-care-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Webb City, MO |  | Nov 24 |
+| Freeman Health System | [Radiology/Lab Tech - Urgent Care - PRN](https://carejobs.now/jobs/freeman-health-system/radiology-lab-tech-urgent-care-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Webb City, MO |  | Nov 25 |
 | Ray County Memorial Hospital | [Medical Laboratory Technician - NIGHT (Full-Time)](https://carejobs.now/jobs/ray-county-memorial-hospital/medical-laboratory-technician-night-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richmond, MO |  | Nov 17 |
 | Washington University in St. Louis | [Research/Lab Technician II - Chemistry](https://carejobs.now/jobs/washington-university-in-st-louis/research-lab-technician-ii-chemistry?utm_source=github&utm_medium=imaging-lab-jobs-list) | Missouri | $16.92 - $26.44 / Hourly | Nov 17 |
 | Lake Regional Health System | [Medical Lab Technician](https://carejobs.now/jobs/lake-regional-health-system/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Osage Beach, MO |  | Nov 3 |
@@ -232,20 +237,20 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (256), [MRI techn
 
 ## Phlebotomists
 
-**57 open in Missouri. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $18.13 and $22.88, with $19.73 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/missouri?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**57 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $17.81 and $22.94, with $19.73 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/missouri?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Independence, Gladstone and 1 more, MO |  | Dec 29 |
-| PathGroup | [Patient Services Technician/Phlebotomist](https://carejobs.now/jobs/pathgroup/patient-services-technician-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, MO |  | Dec 29 |
+| Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Independence, Gladstone and 1 more, MO |  | Dec 31 |
+| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, Jefferson City and 1 more, MO |  | Dec 30 |
+| CoxHealth | [Phlebotomy Support Tech I/Phlebotomy Support Tech II](https://carejobs.now/jobs/coxhealth/phlebotomy-support-tech-i-phlebotomy-support-tech-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Branson, Springfield and 1 more, MO |  | Dec 30 |
+| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, St. Peters and 9 more, MO |  | Dec 30 |
 | American Health Associates | [Phlebotomist](https://carejobs.now/jobs/american-health-associates/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, Columbia and 1 more, MO |  | Dec 29 |
-| American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, Jefferson City and 1 more, MO |  | Dec 29 |
 | Harrison County Community Hospital District | [Phlebotomist PRN](https://carejobs.now/jobs/harrison-county-community-hospital-district/phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bethany, MO |  | Dec 28 |
 | Northwestern Medicine | [Client Office Phlebotomist-Part-time Days KA](https://carejobs.now/jobs/northwestern-medicine/client-office-phlebotomist-part-time-days-ka?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, O'Fallon and 2 more, MO |  | Dec 28 |
-| Octapharma Plasma | [Phlebotomist 2](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-2?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gladstone and Independence, MO |  | Dec 24 |
+| Octapharma Plasma | [Phlebotomist 2](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-2?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gladstone, MO |  | Dec 24 |
 | Labcorp | [Phlebotomist - Lees Summit, MO](https://carejobs.now/jobs/labcorp/phlebotomist-lees-summit-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lee's Summit, MO |  | Dec 24 |
-| Principle Health Systems | [Mobile Phlebotomist](https://carejobs.now/jobs/principle-health-systems/mobile-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis and Columbia, MO | $18-$23/hr | Dec 23 |
-| CoxHealth | [Phlebotomy Support Tech I/Phlebotomy Support Tech II](https://carejobs.now/jobs/coxhealth/phlebotomy-support-tech-i-phlebotomy-support-tech-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Branson, Springfield and 1 more, MO |  | Dec 21 |
+| Principle Health Systems | [Mobile Phlebotomist](https://carejobs.now/jobs/principle-health-systems/mobile-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis and Columbia, MO |  | Dec 23 |
 | Saint Luke's Health System | [Medical Assistant Phlebotomist - Primary Care](https://carejobs.now/jobs/saint-lukes-health-system/medical-assistant-phlebotomist-primary-care?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City and Platte City, MO |  | Dec 21 |
 | CSL Plasma | [Sr Phlebotomist - Kansas City, MO](https://carejobs.now/jobs/csl-plasma/sr-phlebotomist-kansas-city-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, MO |  | Dec 20 |
 | The University of Kansas Health System | [PRN Phlebotomist](https://carejobs.now/jobs/the-university-of-kansas-health-system/prn-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Liberty, MO |  | Dec 18 |
@@ -254,6 +259,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (256), [MRI techn
 | Mercy | [Phlebotomist III-Lab Support (Full Time) Days](https://carejobs.now/jobs/mercy/phlebotomist-iii-lab-support-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO |  | Dec 17 |
 | Labcorp | [Phlebotomist - O Fallon, MO](https://carejobs.now/jobs/labcorp/phlebotomist-o-fallon-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | O'Fallon, MO |  | Dec 16 |
 | BioLife Plasma Services | [Entry Level Phlebotomist](https://carejobs.now/jobs/biolife-plasma-services/entry-level-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Ann, Belton and 1 more, MO | $16-$19/hr | Dec 16 |
+| PathGroup | [Patient Services Technician/Phlebotomist](https://carejobs.now/jobs/pathgroup/patient-services-technician-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, MO |  | Dec 15 |
 | BioLife Plasma Services | [Phlebotomist](https://carejobs.now/jobs/biolife-plasma-services/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Joplin, MO |  | Dec 15 |
 | ImpactLife | [Mobile Phlebotomist](https://carejobs.now/jobs/impactlife/mobile-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Earth City, MO | $19.25/hr | Dec 14 |
 | ImpactLife | [Phlebotomist Charge](https://carejobs.now/jobs/impactlife/phlebotomist-charge?utm_source=github&utm_medium=imaging-lab-jobs-list) | Arnold, Earth City and 1 more, MO | $21-$21.50/hr | Dec 14 |
@@ -275,5 +281,4 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (256), [MRI techn
 | Freeman Health System | [Phlebotomist / Freeman Bentonville / Full-Time Nights](https://carejobs.now/jobs/freeman-health-system/phlebotomist-freeman-bentonville-full-time-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Missouri |  | Nov 20 |
 | CSL Plasma | [Sr Phlebotomist - Concept Center \#1 - Kansas City, MO](https://carejobs.now/jobs/csl-plasma/sr-phlebotomist-concept-center-1-kansas-city-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, MO |  | Nov 10 |
 | Freeman Health System | [Phlebotomist / Freeman Springdale / PRN](https://carejobs.now/jobs/freeman-health-system/phlebotomist-freeman-springdale-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Missouri |  | Nov 10 |
-| Western Missouri Medical Center | [Phlebotomist (Weekend, Days)](https://carejobs.now/jobs/western-missouri-medical-center/phlebotomist-weekend-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Warrensburg, MO |  | Nov 5 |
 
