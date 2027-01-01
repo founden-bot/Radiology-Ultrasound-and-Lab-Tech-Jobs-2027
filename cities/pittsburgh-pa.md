@@ -1,26 +1,25 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Pittsburgh, PA (2027)"
-description: "23 open imaging and laboratory jobs in Pittsburgh, Pennsylvania, with the pay each posting states. Updated every day."
+description: "22 open imaging and laboratory jobs in Pittsburgh, Pennsylvania, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Pittsburgh, PA (2027)
 
-**23 open imaging and laboratory jobs in Pittsburgh, PA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Pennsylvania: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**22 open imaging and laboratory jobs in Pittsburgh, PA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Pennsylvania: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Pennsylvania](../states/pennsylvania.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Trustaff | [CT Technologist](https://carejobs.now/jobs/trustaff/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,367-$3,701/wk | Dec 31 |
-| Quest Diagnostics | [Medical Laboratory Scientist I](https://carejobs.now/jobs/quest-diagnostics/medical-laboratory-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
-| UPMC | [Interventional Technologist (IR)](https://carejobs.now/jobs/upmc/interventional-technologist-ir?utm_source=github&utm_medium=imaging-lab-jobs-list) | $32.59-$46.39/hr | Dec 30 |
-| UPMC | [Radiology Technologist (Outpatient)](https://carejobs.now/jobs/upmc/radiology-technologist-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | $27.76-$41.76/hr | Dec 30 |
-| Vitalant | [Phlebotomist](https://carejobs.now/jobs/vitalant/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
+| Life Line Screening | [Phlebotomist/Medical Assistant](https://carejobs.now/jobs/life-line-screening/phlebotomist-medical-assistant?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
+| Quest Diagnostics | [Medical Laboratory Scientist I](https://carejobs.now/jobs/quest-diagnostics/medical-laboratory-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
+| Trustaff | [CT Technologist](https://carejobs.now/jobs/trustaff/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,367-$4,014/wk | Dec 31 |
+| Vitalant | [Phlebotomist](https://carejobs.now/jobs/vitalant/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
+| Quest Diagnostics | [Phlebotomist II Territory](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-territory?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
 | Allegheny Health Network | [Medical Technologist - Casual - Evening Hours - Pittsburgh - Pittsburgh, PA](https://carejobs.now/jobs/allegheny-health-network/medical-technologist-casual-evening-hours-pittsburgh-pittsburgh-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | UPMC | [Part-Time Sonographer - OB/GYN](https://carejobs.now/jobs/upmc/part-time-sonographer-ob-gyn?utm_source=github&utm_medium=imaging-lab-jobs-list) | $34.4-$49.66/hr | Dec 29 |
-| Quest Diagnostics | [Phlebotomist II Territory](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-territory?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | UPMC | [Medical Laboratory Scientist](https://carejobs.now/jobs/upmc/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | UPMC | [Sonographer](https://carejobs.now/jobs/upmc/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | $33.81-$50.68/hr | Dec 28 |
 | BioLife Plasma Services | [Plasma Center Technician / Medical Screener](https://carejobs.now/jobs/biolife-plasma-services/plasma-center-technician-medical-screener?utm_source=github&utm_medium=imaging-lab-jobs-list) | $16.00/hour | Dec 25 |

@@ -1,36 +1,39 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Mississippi (2027)"
-description: "246 open imaging and laboratory jobs in Mississippi, at Baptist Memorial Health Care, University of Mississippi Medical Center, Healthier Mississippi People and others, with the pay each posting states. Updated every day."
+description: "250 open imaging and laboratory jobs in Mississippi, at Baptist Memorial Health Care, University of Mississippi Medical Center, CHS (Community Health Systems) and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Mississippi (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Jackson](../cities/jackson-ms.md) (44), [Vicksburg](../cities/vicksburg-ms.md) (15), [Hattiesburg](../cities/hattiesburg-ms.md) (11), [McComb](../cities/mccomb-ms.md) (7), [Canton](../cities/canton-ms.md) (6), [Flowood](../cities/flowood-ms.md) (6), [Meridian](../cities/meridian-ms.md) (6), [Laurel](../cities/laurel-ms.md) (5), [Ocean Springs](../cities/ocean-springs-ms.md) (5), [Pascagoula](../cities/pascagoula-ms.md) (5), [Southaven](../cities/southaven-ms.md) (5), [Starkville](../cities/starkville-ms.md) (5)
+By city: [Jackson](../cities/jackson-ms.md) (45), [Vicksburg](../cities/vicksburg-ms.md) (14), [Hattiesburg](../cities/hattiesburg-ms.md) (11), [Flowood](../cities/flowood-ms.md) (7), [McComb](../cities/mccomb-ms.md) (7), [Southaven](../cities/southaven-ms.md) (7), [Meridian](../cities/meridian-ms.md) (6), [Starkville](../cities/starkville-ms.md) (6), [Laurel](../cities/laurel-ms.md) (5), [Ocean Springs](../cities/ocean-springs-ms.md) (5), [Pascagoula](../cities/pascagoula-ms.md) (5)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (95), [MRI technologists](#mri-technologists) (15), [Sonographers](#sonographers) (45), [Medical laboratory scientists](#medical-laboratory-scientists) (48), [Medical laboratory technicians](#medical-laboratory-technicians) (23), [Phlebotomists](#phlebotomists) (20)
+Jump to: [Radiologic technologists](#radiologic-technologists) (98), [MRI technologists](#mri-technologists) (16), [Sonographers](#sonographers) (45), [Medical laboratory scientists](#medical-laboratory-scientists) (47), [Medical laboratory technicians](#medical-laboratory-technicians) (24), [Phlebotomists](#phlebotomists) (20)
 
 ## Radiologic technologists
 
-**95 open in Mississippi. Updated Dec 31, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**98 open in Mississippi. Updated Jan 1, 2027.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Ochsner Health | [CT Technologist - PRN](https://carejobs.now/jobs/ochsner-health/ct-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | De Kalb and Morton, MS |  | Dec 8 |
-| CHS (Community Health Systems) | [Radiology Technologist I, Nights](https://carejobs.now/jobs/chs-community-health-systems/radiology-technologist-i-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vicksburg, MS |  | Dec 30 |
-| Clear Choice Resources | [Travel Imaging - CT](https://carejobs.now/jobs/clear-choice-resources/travel-imaging-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Batesville, MS | $1,803-$3,026/wk | Dec 30 |
-| Convergence Medical Staffing | [Travel Rad Tech - General](https://carejobs.now/jobs/convergence-medical-staffing/travel-rad-tech-general?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vicksburg, MS | $1,327-$3,507/wk | Dec 30 |
 | Baptist Memorial Health Care | [Technologist-CT](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Albany, Starkville and 3 more, MS |  | Dec 30 |
 | Baptist Memorial Health Care | [Technologist-CT Weekender Nights](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-ct-weekender-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Southaven, MS |  | Dec 30 |
+| Baptist Memorial Health Care | [Technologist-CT PRN II](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-ct-prn-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Southaven, MS |  | Dec 18 |
+| Baptist Memorial Health Care | [Technologist-CT Seasonal](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-ct-seasonal?utm_source=github&utm_medium=imaging-lab-jobs-list) | Starkville, MS |  | Dec 1 |
+| Baptist Memorial Health Care | [Technologist-CT- Nights PRN](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-ct-nights-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Booneville, MS |  | Sep 23 |
+| Ochsner Health | [CT Technologist - PRN](https://carejobs.now/jobs/ochsner-health/ct-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | De Kalb and Morton, MS |  | Dec 8 |
+| Clear Choice Resources | [Travel Imaging - CT](https://carejobs.now/jobs/clear-choice-resources/travel-imaging-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Batesville, MS | $1,803-$3,026/wk | Jan 1 |
+| Convergence Medical Staffing | [Travel Rad Tech - General](https://carejobs.now/jobs/convergence-medical-staffing/travel-rad-tech-general?utm_source=github&utm_medium=imaging-lab-jobs-list) | Flowood and Vicksburg, MS | $1,327-$3,507/wk | Jan 1 |
+| iDEAL Hire | [Tech CT - Newburyport, MS](https://carejobs.now/jobs/ideal-hire/tech-ct-newburyport-ms?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newburyport, MS | $3150/wk | Dec 31 |
+| iDEAL Hire | [Tech CT - North Adams, MS](https://carejobs.now/jobs/ideal-hire/tech-ct-north-adams-ms?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Adams, MS | $2,914-$3,108/wk | Dec 31 |
+| iDEAL Hire | [Tech CT - Pittsfield, MS](https://carejobs.now/jobs/ideal-hire/tech-ct-pittsfield-ms?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pittsfield, MS | $1,243-$3,108/wk | Dec 31 |
+| CHS (Community Health Systems) | [Radiology Technologist I, Nights](https://carejobs.now/jobs/chs-community-health-systems/radiology-technologist-i-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vicksburg, MS |  | Dec 30 |
 | Baptist Memorial Health Care | [Technologist-Radiology](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbus, Oxford and 4 more, MS |  | Dec 30 |
-| iDEAL Hire | [Tech CT - Boston, MS](https://carejobs.now/jobs/ideal-hire/tech-ct-boston-ms?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MS | $3,276-$3,500/wk | Dec 30 |
-| iDEAL Hire | [Tech CT - Cambridge, MS](https://carejobs.now/jobs/ideal-hire/tech-ct-cambridge-ms?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cambridge, MS | $3500/wk | Dec 30 |
-| iDEAL Hire | [X-ray/Rad Tech - Boston, MS](https://carejobs.now/jobs/ideal-hire/x-ray-rad-tech-boston-ms?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MS | $1680/wk | Dec 30 |
 | Southwest Mississippi Regional Medical Center | [SMRMC PRN 1204-X-Ray Tech-7041 Radiology](https://carejobs.now/jobs/southwest-mississippi-regional-medical-center/smrmc-prn-1204-x-ray-tech-7041-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | McComb, MS |  | Dec 28 |
 | Singing River Health System | [Mammography Tech / Radiology / Part Time](https://carejobs.now/jobs/singing-river-health-system/mammography-tech-radiology-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pascagoula, MS |  | Dec 28 |
 | Surgery Partners | [PRN Radiology Technologist - Baptist Surgery Center](https://carejobs.now/jobs/surgery-partners/prn-radiology-technologist-baptist-surgery-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madison, MS |  | Dec 22 |
@@ -58,39 +61,41 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (95), [MRI techno
 | Methodist Le Bonheur Healthcare | [Certified Medical Assistant/X-Ray Operator/MM / FT / Days / Olive Branch](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/certified-medical-assistant-x-ray-operator-mm-ft-days-olive-branch?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olive Branch, MS |  | Oct 31 |
 | Methodist Le Bonheur Healthcare | [Interventional Radiology Tech / PRN / Olive Branch](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/interventional-radiology-tech-prn-olive-branch?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olive Branch, MS |  | Oct 29 |
 | Forrest General Hospital | [Mammo Tech](https://carejobs.now/jobs/forrest-general-hospital/mammo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, MS |  | Oct 28 |
-| Healthier Mississippi People | [CT Technologist](https://carejobs.now/jobs/healthier-mississippi-people/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Canton and Jackson, MS |  | Oct 19 |
-| Healthier Mississippi People | [CT Technologist, 7PM-7AM](https://carejobs.now/jobs/healthier-mississippi-people/ct-technologist-7pm-7am?utm_source=github&utm_medium=imaging-lab-jobs-list) | Canton, MS |  | Oct 19 |
-| Healthier Mississippi People | [Radiology Technologist, PRN](https://carejobs.now/jobs/healthier-mississippi-people/radiology-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Canton, MS |  | Sep 17 |
 
 ## MRI technologists
 
-**15 open in Mississippi. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/mri-technologist/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**16 open in Mississippi. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/mri-technologist/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Baptist Memorial Health Care | [Technologist-MRI](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-mri?utm_source=github&utm_medium=imaging-lab-jobs-list) | Saltillo, Starkville and 2 more, MS |  | Dec 9 |
+| Baptist Memorial Health Care | [Technologist-MRI Float Pool](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-mri-float-pool?utm_source=github&utm_medium=imaging-lab-jobs-list) | Southaven, MS |  | Sep 29 |
 | iDEAL Hire | [Tech MRI - Boston, MS](https://carejobs.now/jobs/ideal-hire/tech-mri-boston-ms?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MS | $2772/wk | Dec 31 |
+| iDEAL Hire | [Tech MRI - Pittsfield, MS](https://carejobs.now/jobs/ideal-hire/tech-mri-pittsfield-ms?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pittsfield, MS | $3108/wk | Dec 31 |
 | Baptist Memorial Health Care | [MRI Technologist](https://carejobs.now/jobs/baptist-memorial-health-care/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brandon and Jackson, MS |  | Dec 23 |
 | FMOL Health | [MRI Technologist 2 (Day Shift w/Weekend Rotation)](https://carejobs.now/jobs/fmol-health/mri-technologist-2-day-shift-w-weekend-rotation?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 21 |
 | CHS (Community Health Systems) | [MRI Technologist, PRN](https://carejobs.now/jobs/chs-community-health-systems/mri-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vicksburg, MS |  | Dec 18 |
 | University of Mississippi Medical Center | [MRI Technologist - Colony Park North - Full-Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/mri-technologist-colony-park-north-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ridgeland, MS |  | Dec 18 |
-| Baptist Memorial Health Care | [Technologist-MRI](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-mri?utm_source=github&utm_medium=imaging-lab-jobs-list) | Saltillo, Starkville and 2 more, MS |  | Dec 9 |
 | University of Mississippi Medical Center | [MRI Technologist - Imaging - Main Campus - Full Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/mri-technologist-imaging-main-campus-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 4 |
 | FMOL Health | [MRI Technologist 2 PRN Premium](https://carejobs.now/jobs/fmol-health/mri-technologist-2-prn-premium?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Nov 25 |
 | Hattiesburg Clinic | [MRI Technologist - Imaging (PRN)](https://carejobs.now/jobs/hattiesburg-clinic/mri-technologist-imaging-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hattiesburg, MS |  | Nov 5 |
 | University of Mississippi Medical Center | [MRI Technologist-PRN](https://carejobs.now/jobs/university-of-mississippi-medical-center/mri-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Nov 4 |
 | Ochsner Health | [MRI Technologist - PRN](https://carejobs.now/jobs/ochsner-health/mri-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bay St. Louis, MS |  | Oct 20 |
-| Baptist Memorial Health Care | [Technologist-MRI Float Pool](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-mri-float-pool?utm_source=github&utm_medium=imaging-lab-jobs-list) | Southaven, MS |  | Sep 29 |
 | Healthier Mississippi People | [MRI Technologist](https://carejobs.now/jobs/healthier-mississippi-people/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson and Canton, MS |  | Sep 14 |
 | Healthier Mississippi People | [MRI Technologist, PRN](https://carejobs.now/jobs/healthier-mississippi-people/mri-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Canton, MS |  | Sep 1 |
 | Forrest General Hospital | [MRI TECH](https://carejobs.now/jobs/forrest-general-hospital/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Picayune, MS |  | Apr 29, 2024 |
 
 ## Sonographers
 
-**45 open in Mississippi. Updated Dec 31, 2026.** The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**45 open in Mississippi. Updated Jan 1, 2027.** The 38 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| CHS (Community Health Systems) | [Ultrasound Technologist - PRN](https://carejobs.now/jobs/chs-community-health-systems/ultrasound-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 30 |
+| Baptist Memorial Health Care | [Technologist-Ultrasound Certified](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-ultrasound-certified?utm_source=github&utm_medium=imaging-lab-jobs-list) | Southaven, Starkville and 2 more, MS |  | Dec 31 |
+| Baptist Memorial Health Care | [Technologist-Ultrasound Certified PRN](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-ultrasound-certified-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Southaven, MS |  | Nov 13 |
+| Baptist Memorial Health Care | [Technologist-Ultrasound Certified 7 On 7 Off](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-ultrasound-certified-7-on-7-off?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbus, MS |  | Nov 11 |
+| Baptist Memorial Health Care | [BMH Rankin: Technologist-Ultrasound Certified](https://carejobs.now/jobs/baptist-memorial-health-care/bmh-rankin-technologist-ultrasound-certified?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Aug 11 |
+| CHS (Community Health Systems) | [Ultrasound Technologist - PRN](https://carejobs.now/jobs/chs-community-health-systems/ultrasound-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 31 |
 | FMOL Health | [Ultrasonographer 2 PRN Premium](https://carejobs.now/jobs/fmol-health/ultrasonographer-2-prn-premium?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 30 |
 | Southwest Mississippi Regional Medical Center | [SMRMC PRN 1207-Ultrasound Tech-7052 Radiology](https://carejobs.now/jobs/southwest-mississippi-regional-medical-center/smrmc-prn-1207-ultrasound-tech-7052-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | McComb, MS |  | Dec 28 |
 | University of Mississippi Medical Center | [Diagnostic Sonographer - ECHO/VASC - Main Campus -PRN Weekend Days](https://carejobs.now/jobs/university-of-mississippi-medical-center/diagnostic-sonographer-echo-vasc-main-campus-prn-weekend-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 24 |
@@ -111,7 +116,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (95), [MRI techno
 | Hattiesburg Clinic | [Ultrasound Technologist - The Breast Center (PRN)](https://carejobs.now/jobs/hattiesburg-clinic/ultrasound-technologist-the-breast-center-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hattiesburg, MS |  | Nov 19 |
 | South Central Regional Medical Center | [Ultrasound Technologist-SCC OBGYN](https://carejobs.now/jobs/south-central-regional-medical-center/ultrasound-technologist-scc-obgyn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Laurel, MS |  | Nov 17 |
 | Baptist Memorial Health Care | [Technologist-Echocardiographer](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-echocardiographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Starkville and Southaven, MS |  | Nov 13 |
-| Baptist Memorial Health Care | [Technologist-Ultrasound Certified](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-ultrasound-certified?utm_source=github&utm_medium=imaging-lab-jobs-list) | Southaven, Starkville and 2 more, MS |  | Nov 13 |
 | South Central Regional Medical Center | [Ultrasound Technologist - SCH Radiology](https://carejobs.now/jobs/south-central-regional-medical-center/ultrasound-technologist-sch-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Laurel, MS |  | Oct 23 |
 | South Sunflower County Hospital | [Ultrasound Technician - PRN](https://carejobs.now/jobs/south-sunflower-county-hospital/ultrasound-technician-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Indianola, MS |  | Oct 15 |
 | Singing River Health System | [Registered Ultrasound Tech Float / Radiology](https://carejobs.now/jobs/singing-river-health-system/registered-ultrasound-tech-float-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ocean Springs, MS |  | Oct 8 |
@@ -128,11 +132,11 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (95), [MRI techno
 
 ## Medical laboratory scientists
 
-**48 open in Mississippi. Updated Dec 31, 2026.** The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**47 open in Mississippi. Updated Jan 1, 2027.** The 35 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Convergence Medical Staffing | [Travel Medical Technologist - Laboratory](https://carejobs.now/jobs/convergence-medical-staffing/travel-medical-technologist-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vicksburg, MS | $1,125-$2,257/wk | Dec 30 |
+| Convergence Medical Staffing | [Travel Medical Technologist - Laboratory](https://carejobs.now/jobs/convergence-medical-staffing/travel-medical-technologist-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vicksburg, MS | $1,125-$2,257/wk | Jan 1 |
 | Baptist Memorial Health Care | [Technologist-Medical](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-medical?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, Starkville and 6 more, MS |  | Dec 30 |
 | Trustaff | [Clinical Lab Scientist](https://carejobs.now/jobs/trustaff/clinical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS | $1,797-$2,222/wk | Dec 29 |
 | Memorial Health System (Gulfport) | [Medical Technologist - Laboratory Clinical - Nights - FT - Biloxi Location](https://carejobs.now/jobs/memorial-health-system-gulfport/medical-technologist-laboratory-clinical-nights-ft-biloxi-location?utm_source=github&utm_medium=imaging-lab-jobs-list) | Biloxi, MS |  | Dec 29 |
@@ -144,7 +148,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (95), [MRI techno
 | FMOL Health | [Medical Technologist -Blood Bank](https://carejobs.now/jobs/fmol-health/medical-technologist-blood-bank?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 21 |
 | GLC Group (GLC On-The-Go) | [Medical Technologist - Laboratory - Vicksburg, MS](https://carejobs.now/jobs/glc-on-the-go/medical-technologist-laboratory-vicksburg-ms?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vicksburg, MS | $55/hour | Dec 18 |
 | Sonic Healthcare USA | [Medical Technologist-Per Diem](https://carejobs.now/jobs/sonic-healthcare-usa/medical-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Choctaw, MS |  | Dec 18 |
-| TRS Healthcare | [Travel Medical Technologist - Lab - General - Vicksburg, MS](https://carejobs.now/jobs/trs-healthcare/travel-medical-technologist-lab-general-vicksburg-ms?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vicksburg, MS | $1324.08/wk | Dec 17 |
 | Cross Country Healthcare | [Travel Medical Laboratory Technologist - Vicksburg, MS](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-vicksburg-ms?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vicksburg, MS | $1211/wk | Dec 17 |
 | CHS (Community Health Systems) | [Medical Technologist I, Nights](https://carejobs.now/jobs/chs-community-health-systems/medical-technologist-i-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vicksburg, MS |  | Dec 16 |
 | CHS (Community Health Systems) | [Medical Technologist PRN](https://carejobs.now/jobs/chs-community-health-systems/medical-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vicksburg, MS |  | Dec 14 |
@@ -171,17 +174,18 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (95), [MRI techno
 
 ## Medical laboratory technicians
 
-**23 open in Mississippi. Updated Dec 31, 2026.** The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**24 open in Mississippi. Updated Jan 1, 2027.** The 21 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Atlas MedStaff | [Med Lab Tech: Med Lab Tech](https://carejobs.now/jobs/atlas-medstaff/med-lab-tech-med-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 30 |
+| Atlas MedStaff | [Med Lab Tech: Med Lab Tech](https://carejobs.now/jobs/atlas-medstaff/med-lab-tech-med-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 31 |
+| Baptist Memorial Health Care | [Technician-Medical Laboratory](https://carejobs.now/jobs/baptist-memorial-health-care/technician-medical-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Meridian, Jackson and 5 more, MS |  | Dec 31 |
 | Favorite Staffing | [Medical Laboratory Technician - Jackson, MS](https://carejobs.now/jobs/favorite-staffing/medical-laboratory-technician-jackson-ms?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS | $1529-$1857/wk | Dec 30 |
-| Baptist Memorial Health Care | [Technician-Medical Laboratory](https://carejobs.now/jobs/baptist-memorial-health-care/technician-medical-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Meridian, Jackson and 5 more, MS |  | Dec 23 |
+| GLC Group (GLC On-The-Go) | [Medical Laboratory Technician - Hematology - Jackson, MS](https://carejobs.now/jobs/glc-on-the-go/medical-laboratory-technician-hematology-jackson-ms?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS | $3,513 - $3,698/week | Dec 21 |
 | Memorial Health System (Gulfport) | [Medical Lab Technician - Laboratory - Nights - FT - Biloxi Location](https://carejobs.now/jobs/memorial-health-system-gulfport/medical-lab-technician-laboratory-nights-ft-biloxi-location?utm_source=github&utm_medium=imaging-lab-jobs-list) | Biloxi, MS |  | Dec 21 |
+| University of Mississippi Medical Center | [Milk Lab Technician - Children's of Mississippi - PRN](https://carejobs.now/jobs/university-of-mississippi-medical-center/milk-lab-technician-children-s-of-mississippi-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 18 |
 | CHS (Community Health Systems) | [Medical Lab Tech - Evenings](https://carejobs.now/jobs/chs-community-health-systems/medical-lab-tech-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vicksburg, MS |  | Dec 17 |
 | Baptist Memorial Health Care | [Technician-Medical Laboratory PRN](https://carejobs.now/jobs/baptist-memorial-health-care/technician-medical-laboratory-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 17 |
-| University of Mississippi Medical Center | [Milk Lab Technician - Children's of Mississippi - PRN](https://carejobs.now/jobs/university-of-mississippi-medical-center/milk-lab-technician-children-s-of-mississippi-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 17 |
 | Memorial Health System (Gulfport) | [Medical Laboratory Technician - Laboratory - Evenings - FT](https://carejobs.now/jobs/memorial-health-system-gulfport/medical-laboratory-technician-laboratory-evenings-ft?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gulfport, MS |  | Dec 16 |
 | Forrest General Hospital | [MED LAB TECH](https://carejobs.now/jobs/forrest-general-hospital/med-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tylertown, Prentiss and 2 more, MS |  | Dec 16 |
 | University of Mississippi Medical Center | [Animal Lab Technician \_ Center for Comparative Research\_ Full Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/animal-lab-technician-center-for-comparative-research-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 2 |
@@ -198,14 +202,14 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (95), [MRI techno
 
 ## Phlebotomists
 
-**20 open in Mississippi. Updated Dec 31, 2026.** [The same jobs, with filters](https://carejobs.now/occupations/phlebotomist/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**20 open in Mississippi. Updated Jan 1, 2027.** [The same jobs, with filters](https://carejobs.now/occupations/phlebotomist/mississippi?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenville, MS |  | Dec 31 |
+| Sonic Healthcare USA | [Phlebotomist Float](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-float?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenville, MS |  | Dec 31 |
 | Baptist Memorial Health Care | [Technician-EKG Phlebotomist I](https://carejobs.now/jobs/baptist-memorial-health-care/technician-ekg-phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 30 |
 | North Mississippi Health Services | [PHLEBOTOMIST](https://carejobs.now/jobs/north-mississippi-health-services/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tupelo, MS | $16.62 - $20.78/hour | Dec 29 |
-| Sonic Healthcare USA | [Phlebotomist - Float](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-float?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenville, MS |  | Dec 29 |
 | Baptist Memorial Health Care | [Phlebotomist](https://carejobs.now/jobs/baptist-memorial-health-care/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Byram and Meridian, MS |  | Dec 28 |
 | Sonic Healthcare USA | [Phlebotomist- Senatobia, MS](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-senatobia-ms?utm_source=github&utm_medium=imaging-lab-jobs-list) | Senatobia, MS |  | Dec 23 |
 | Baptist Memorial Health Care | [Technician-EKG Phlebotomist II](https://carejobs.now/jobs/baptist-memorial-health-care/technician-ekg-phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 22 |

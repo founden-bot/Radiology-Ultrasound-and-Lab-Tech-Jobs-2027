@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at Mercy Health (Ohio and Kentuck
 
 # Mercy Health (Ohio and Kentucky): imaging and laboratory jobs (2027)
 
-**18 open imaging and laboratory jobs at Mercy Health (Ohio and Kentucky) on this list. Updated Dec 31, 2026.** [Mercy Health (Ohio and Kentucky) on CareJobs.Now](https://carejobs.now/employers/mercy-health-ohio-kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**16 open imaging and laboratory jobs at Mercy Health (Ohio and Kentucky) on this list. Updated Jan 1, 2027.** [Mercy Health (Ohio and Kentucky) on CareJobs.Now](https://carejobs.now/employers/mercy-health-ohio-kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -20,10 +20,8 @@ description: "Open imaging and laboratory jobs at Mercy Health (Ohio and Kentuck
 | [Medical Laboratory Technician I (MLT) - Core Laboratory - West Hospital - PRN](https://carejobs.now/jobs/mercy-health-ohio-kentucky/medical-laboratory-technician-i-mlt-core-laboratory-west-hospital-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Green Township, OH |  | Dec 28 |
 | [Cardiac Sonographer Registered - Non-Invasive Cardiology - St. Joseph Warren Hospital](https://carejobs.now/jobs/mercy-health-ohio-kentucky/cardiac-sonographer-registered-non-invasive-cardiology-st-joseph-warren-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Warren, OH |  | Dec 23 |
 | [MRI Technologist - Clermont Hospital - Weekend Only](https://carejobs.now/jobs/mercy-health-ohio-kentucky/mri-technologist-clermont-hospital-weekend-only?utm_source=github&utm_medium=imaging-lab-jobs-list) | Batavia, OH |  | Dec 22 |
-| [MRI Technologist - Diagnostic Imaging - St. Elizabeth Youngstown Hospital - PRN](https://carejobs.now/jobs/mercy-health-ohio-kentucky/mri-technologist-diagnostic-imaging-st-elizabeth-youngstown-hospital-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Youngstown, OH |  | Dec 22 |
 | [Medical Lab Scientist (MLS) - Microbiology - Springfield Regional Medical Center - PRN](https://carejobs.now/jobs/mercy-health-ohio-kentucky/medical-lab-scientist-mls-microbiology-springfield-regional-medical-center-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, OH |  | Dec 22 |
 | [Phlebotomist - Lima Medical Office Building 750 W High](https://carejobs.now/jobs/mercy-health-ohio-kentucky/phlebotomist-lima-medical-office-building-750-w-high?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lima, OH |  | Dec 22 |
-| [Ultrasound Technologist - Radiology - St. Rita's Medical Center](https://carejobs.now/jobs/mercy-health-ohio-kentucky/ultrasound-technologist-radiology-st-rita-s-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lima, OH |  | Dec 22 |
 | [Medical Lab Technician (MLT) - Springfield Regional Medical Center - PRN](https://carejobs.now/jobs/mercy-health-ohio-kentucky/medical-lab-technician-mlt-springfield-regional-medical-center-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, OH |  | Dec 21 |
 | [Phlebotomist - Springfield Regional Medical Center](https://carejobs.now/jobs/mercy-health-ohio-kentucky/phlebotomist-springfield-regional-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, OH |  | Dec 21 |
 | [Phlebotomist - Lourdes Hospital](https://carejobs.now/jobs/mercy-health-ohio-kentucky/phlebotomist-lourdes-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Paducah, KY |  | Dec 10 |

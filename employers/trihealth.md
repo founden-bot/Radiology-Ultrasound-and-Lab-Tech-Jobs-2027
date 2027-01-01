@@ -5,18 +5,20 @@ description: "Open imaging and laboratory jobs at TriHealth, with the pay each p
 
 # TriHealth: imaging and laboratory jobs (2027)
 
-**8 open imaging and laboratory jobs at TriHealth on this list. Updated Dec 31, 2026.** [TriHealth on CareJobs.Now](https://carejobs.now/employers/trihealth?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**10 open imaging and laboratory jobs at TriHealth on this list. Updated Jan 1, 2027.** [TriHealth on CareJobs.Now](https://carejobs.now/employers/trihealth?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [MRI Technologist](https://carejobs.now/jobs/trihealth/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Montgomery, OH |  | Dec 31 |
+| [Perinatal Ultrasonographer - Bethesda North Hospital](https://carejobs.now/jobs/trihealth/perinatal-ultrasonographer-bethesda-north-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Montgomery, OH |  | Dec 31 |
 | [Phlebotomist/Medical Assistant - GE Family Wellness Center](https://carejobs.now/jobs/trihealth/phlebotomist-medical-assistant-ge-family-wellness-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cincinnati, OH |  | Dec 29 |
-| [PHLEBOTOMIST (All Shifts Available)](https://carejobs.now/jobs/trihealth/phlebotomist-all-shifts-available?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cincinnati, OH |  | Dec 24 |
 | [Phlebotomist-Outpatient](https://carejobs.now/jobs/trihealth/phlebotomist-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Montgomery, OH |  | Dec 23 |
 | [Lead Registered Medical Technologist - Blood Bank](https://carejobs.now/jobs/trihealth/lead-registered-medical-technologist-blood-bank?utm_source=github&utm_medium=imaging-lab-jobs-list) | Montgomery, OH |  | Dec 21 |
+| [Phlebotomist - Good Samaritan Lab](https://carejobs.now/jobs/trihealth/phlebotomist-good-samaritan-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cincinnati, OH |  | Dec 21 |
 | [Registered Medical Technologist](https://carejobs.now/jobs/trihealth/registered-medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cincinnati and Montgomery, OH |  | Dec 21 |
 | [Registered Medical Laboratory Technician](https://carejobs.now/jobs/trihealth/registered-medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oxford, OH |  | Dec 16 |
 | [Medical Laboratory Technician – Registered](https://carejobs.now/jobs/trihealth/medical-laboratory-technician-registered?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cincinnati, OH |  | Dec 4 |

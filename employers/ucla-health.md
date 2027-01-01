@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at UCLA Health, with the pay each
 
 # UCLA Health: imaging and laboratory jobs (2027)
 
-**6 open imaging and laboratory jobs at UCLA Health on this list. Updated Dec 31, 2026.** [UCLA Health on CareJobs.Now](https://carejobs.now/employers/ucla-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**5 open imaging and laboratory jobs at UCLA Health on this list. Updated Jan 1, 2027.** [UCLA Health on CareJobs.Now](https://carejobs.now/employers/ucla-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -18,4 +18,3 @@ description: "Open imaging and laboratory jobs at UCLA Health, with the pay each
 | [Senior MRI Technologist](https://carejobs.now/jobs/ucla-health/senior-mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Los Angeles and Encino, CA | $58.11-$76.68/hr | Dec 22 |
 | [Hospital Laboratory Technician II - BURL, Burbank](https://carejobs.now/jobs/ucla-health/hospital-laboratory-technician-ii-burl-burbank?utm_source=github&utm_medium=imaging-lab-jobs-list) | Burbank, CA | $36.49-$48.13/hr | Dec 14 |
 | [Hospital Laboratory Technician I, Per Diem - BURL Woodland Hills](https://carejobs.now/jobs/ucla-health/hospital-laboratory-technician-i-per-diem-burl-woodland-hills?utm_source=github&utm_medium=imaging-lab-jobs-list) | Los Angeles, CA | $48.51/hr | Nov 3 |
-| [Hospital Laboratory Technician III, Pathology Outreach](https://carejobs.now/jobs/ucla-health/hospital-laboratory-technician-iii-pathology-outreach?utm_source=github&utm_medium=imaging-lab-jobs-list) | Los Angeles, CA | $38.89-$51.32/hr | Oct 28 |

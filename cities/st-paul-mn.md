@@ -1,25 +1,24 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in St. Paul, MN (2027)"
-description: "10 open imaging and laboratory jobs in St. Paul, Minnesota, with the pay each posting states. Updated every day."
+description: "9 open imaging and laboratory jobs in St. Paul, Minnesota, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in St. Paul, MN (2027)
 
-**10 open imaging and laboratory jobs in St. Paul, MN, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Minnesota: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**9 open imaging and laboratory jobs in St. Paul, MN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Minnesota: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/minnesota?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Minnesota](../states/minnesota.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| HealthPartners | [Interventional Radiology Technologist](https://carejobs.now/jobs/healthpartners/interventional-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $42.02-$58.52/hr | Dec 31 |
 | Amergis Healthcare Staffing | [Medical Technologist / Clinical Lab Scientist](https://carejobs.now/jobs/amergis/medical-technologist-clinical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
 | HealthPartners | [Medical Laboratory Scientist](https://carejobs.now/jobs/healthpartners/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $33.29-$51.18/hr | Dec 29 |
-| Allina Health | [Radiologic Technologist](https://carejobs.now/jobs/allina-health/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $34.24-$52.44/hr | Dec 23 |
 | Quest Diagnostics | [Phlebotomy Technician](https://carejobs.now/jobs/quest-diagnostics/phlebotomy-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | $24.00 - $27.00 / hour | Dec 17 |
 | Fairview Health Services | [Medical Laboratory Scientist](https://carejobs.now/jobs/fairview-health-services/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $37.37-$52.76/hr | Dec 16 |
 | BioLife Plasma Services | [Phlebotomist](https://carejobs.now/jobs/biolife-plasma-services/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 15 |
 | HealthPartners | [MRI Clinic Technologist](https://carejobs.now/jobs/healthpartners/mri-clinic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $41.51-$59.70/hr | Dec 11 |
-| HealthPartners | [Sonographer On-Call](https://carejobs.now/jobs/healthpartners/sonographer-on-call?utm_source=github&utm_medium=imaging-lab-jobs-list) | $43.79-$54.07/hr | Dec 8 |
 | Biodesix | [Mobile Phlebotomy (Contract)](https://carejobs.now/jobs/biodesix/mobile-phlebotomy-contract?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 19 |
 | HealthPartners | [Radiology MRI Per Diem Technologist](https://carejobs.now/jobs/healthpartners/radiology-mri-per-diem-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $42.86-$59.7/hr | Nov 12 |

@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at Hennepin Healthcare, with the 
 
 # Hennepin Healthcare: imaging and laboratory jobs (2027)
 
-**10 open imaging and laboratory jobs at Hennepin Healthcare on this list. Updated Dec 31, 2026.** [Hennepin Healthcare on CareJobs.Now](https://carejobs.now/employers/hennepin-healthcare?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**8 open imaging and laboratory jobs at Hennepin Healthcare on this list. Updated Jan 1, 2027.** [Hennepin Healthcare on CareJobs.Now](https://carejobs.now/employers/hennepin-healthcare?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -16,9 +16,7 @@ description: "Open imaging and laboratory jobs at Hennepin Healthcare, with the 
 | [Computed Tomography (CT) Technologist II (Days)](https://carejobs.now/jobs/hennepin-healthcare/computed-tomography-ct-technologist-ii-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $37.43-$56.15/hr | Dec 29 |
 | [Medical Technologist - Micro](https://carejobs.now/jobs/hennepin-healthcare/medical-technologist-micro?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $33.17-$49.75/hr | Dec 18 |
 | [MRI Technologist I or II (Days)](https://carejobs.now/jobs/hennepin-healthcare/mri-technologist-i-or-ii-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $41.95-$56.5/hr | Dec 16 |
-| [Cardiac Sonographer (Echo Tech)](https://carejobs.now/jobs/hennepin-healthcare/cardiac-sonographer-echo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $41.84-$55.78/hr | Dec 9 |
 | [Medical Technologist - Toxicology](https://carejobs.now/jobs/hennepin-healthcare/medical-technologist-toxicology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $33.17-$49.75/hr | Dec 2 |
-| [Maternal-Fetal Medicine (MFM) Sonographer](https://carejobs.now/jobs/hennepin-healthcare/maternal-fetal-medicine-mfm-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $40.18-$60.28/hr | Nov 28 |
 | [Medical Lab Technician](https://carejobs.now/jobs/hennepin-healthcare/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $24.12-$33.41/hr | Nov 3 |
 | [Medical Lab Technician - Community Clinics](https://carejobs.now/jobs/hennepin-healthcare/medical-lab-technician-community-clinics?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $24.12-$33.41/hr | Oct 21 |
 | [Medical Technologist - Core Lab](https://carejobs.now/jobs/hennepin-healthcare/medical-technologist-core-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Minneapolis, MN | $33.17-$49.75/hr | Oct 21 |

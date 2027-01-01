@@ -5,15 +5,15 @@ description: "8 open imaging and laboratory jobs in Waterloo, Iowa, with the pay
 
 # Radiology, Ultrasound and Lab Tech Jobs in Waterloo, IA (2027)
 
-**8 open imaging and laboratory jobs in Waterloo, IA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Iowa: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**8 open imaging and laboratory jobs in Waterloo, IA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Iowa: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/iowa?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Iowa](../states/iowa.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Modern Healthcare Solutions | [Travel X-Ray Tech](https://carejobs.now/jobs/modern-healthcare-solutions/travel-x-ray-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,975-$2,426/wk | Dec 30 |
+| Modern Healthcare Solutions | [Travel X-Ray Tech](https://carejobs.now/jobs/modern-healthcare-solutions/travel-x-ray-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,975-$2,426/wk | Jan 1 |
 | BioLife Plasma Services | [Plasma Center Technician](https://carejobs.now/jobs/biolife-plasma-services/plasma-center-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 18 |
 | Trinity Health | [Sonographer PRN](https://carejobs.now/jobs/trinity-health/sonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 17 |
 | UnityPoint Health | [MRI Technologist](https://carejobs.now/jobs/unitypoint-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 17 |

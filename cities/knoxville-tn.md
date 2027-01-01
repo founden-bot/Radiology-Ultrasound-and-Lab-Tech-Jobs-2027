@@ -1,21 +1,20 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Knoxville, TN (2027)"
-description: "16 open imaging and laboratory jobs in Knoxville, Tennessee, with the pay each posting states. Updated every day."
+description: "15 open imaging and laboratory jobs in Knoxville, Tennessee, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Knoxville, TN (2027)
 
-**16 open imaging and laboratory jobs in Knoxville, TN, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Tennessee: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**15 open imaging and laboratory jobs in Knoxville, TN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Tennessee: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/tennessee?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Tennessee](../states/tennessee.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Solis Mammography | [Mammography Technologist](https://carejobs.now/jobs/solis-mammography/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
+| Solis Mammography | [Mammography Technologist](https://carejobs.now/jobs/solis-mammography/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
 | Sonic Healthcare USA | [Medical Technologist](https://carejobs.now/jobs/sonic-healthcare-usa/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
-| Quest Diagnostics | [Mobile Phlebotomist (Part-Time/PRN)](https://carejobs.now/jobs/quest-diagnostics/mobile-phlebotomist-part-time-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | University Physicians' Association | [Ultrasound Tech - Women's Care Group](https://carejobs.now/jobs/university-physicians-association/ultrasound-tech-women-s-care-group?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 17 |
 | Covenant Health | [Lab Technologist](https://carejobs.now/jobs/covenant-health/lab-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 16 |
 | Labcorp | [Clinical Laboratory Technologist - Core Lab - Knoxville, TN](https://carejobs.now/jobs/labcorp/clinical-laboratory-technologist-core-lab-knoxville-tn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 13 |

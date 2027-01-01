@@ -5,14 +5,15 @@ description: "Open imaging and laboratory jobs at Williamson Health, with the pa
 
 # Williamson Health: imaging and laboratory jobs (2027)
 
-**6 open imaging and laboratory jobs at Williamson Health on this list. Updated Dec 31, 2026.** [Williamson Health on CareJobs.Now](https://carejobs.now/employers/williamson-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**7 open imaging and laboratory jobs at Williamson Health on this list. Updated Jan 1, 2027.** [Williamson Health on CareJobs.Now](https://carejobs.now/employers/williamson-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Phlebotomist Outpatient - Lab - Part Time](https://carejobs.now/jobs/williamson-health/phlebotomist-outpatient-lab-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Franklin, TN |  | Jan 1 |
 | [Phlebotomist - IP - Full Time Thurs.-Sat. 1830-0700, occasional on-call](https://carejobs.now/jobs/williamson-health/phlebotomist-ip-full-time-thurs-sat-1830-0700-occasional-on-call?utm_source=github&utm_medium=imaging-lab-jobs-list) | Franklin, TN |  | Dec 16 |
 | [Phlebotomist - IP - PRN w/ occasional on-call](https://carejobs.now/jobs/williamson-health/phlebotomist-ip-prn-w-occasional-on-call?utm_source=github&utm_medium=imaging-lab-jobs-list) | Franklin, TN |  | Dec 16 |
 | [Lab Technologist/Technician - Part Time Weekends 630a-3p](https://carejobs.now/jobs/williamson-health/lab-technologist-technician-part-time-weekends-630a-3p?utm_source=github&utm_medium=imaging-lab-jobs-list) | Franklin, TN |  | Nov 5 |

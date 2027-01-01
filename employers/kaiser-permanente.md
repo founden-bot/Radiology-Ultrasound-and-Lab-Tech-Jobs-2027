@@ -5,29 +5,28 @@ description: "Open imaging and laboratory jobs at Kaiser Permanente, with the pa
 
 # Kaiser Permanente: imaging and laboratory jobs (2027)
 
-**26 open imaging and laboratory jobs at Kaiser Permanente on this list. Updated Dec 31, 2026.** [Kaiser Permanente on CareJobs.Now](https://carejobs.now/employers/kaiser-permanente?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**25 open imaging and laboratory jobs at Kaiser Permanente on this list. Updated Jan 1, 2027.** [Kaiser Permanente on CareJobs.Now](https://carejobs.now/employers/kaiser-permanente?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Technician II, Medical Laboratory Scientist](https://carejobs.now/jobs/kaiser-permanente/technician-ii-medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Duluth, GA | $40.91-$52.4/hr | Jan 1 |
+| [MRI Technologist](https://carejobs.now/jobs/kaiser-permanente/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Riverside, CA | $47.43-$71.28/hr | Dec 30 |
 | [Medical Laboratory Technician](https://carejobs.now/jobs/kaiser-permanente/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Los Angeles, CA | $30.29-$48.27/hr | Dec 30 |
-| [Clinical Laboratory Scientist](https://carejobs.now/jobs/kaiser-permanente/clinical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oakland, Los Angeles and 2 more, CA | $69.64-$79.51/hr | Dec 29 |
+| [Per Diem Clinical Laboratory Scientist - Evening Shift](https://carejobs.now/jobs/kaiser-permanente/per-diem-clinical-laboratory-scientist-evening-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Marcos, CA | $73.49-$79.51/hr | Dec 30 |
+| [Clinical Laboratory Scientist](https://carejobs.now/jobs/kaiser-permanente/clinical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Los Angeles, Modesto and 1 more, CA | $69.64-$79.51/hr | Dec 29 |
 | [Clinical Laboratory Scientist - Night Shift](https://carejobs.now/jobs/kaiser-permanente/clinical-laboratory-scientist-night-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Marcos, CA | $61.24-$66.25/hr | Dec 29 |
 | [Medical Technologist](https://carejobs.now/jobs/kaiser-permanente/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Honolulu, HI | $48.05/hr | Dec 29 |
 | [Medical Technologist Senior](https://carejobs.now/jobs/kaiser-permanente/medical-technologist-senior?utm_source=github&utm_medium=imaging-lab-jobs-list) | Honolulu, HI | $54.3/hr | Dec 29 |
-| [Per Diem Clinical Laboratory Scientist](https://carejobs.now/jobs/kaiser-permanente/per-diem-clinical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Los Angeles, Santa Clarita and 1 more, CA | $73.49-$79.51/hr | Dec 29 |
-| [Sonographer BR, OB, RVT- 28 hours](https://carejobs.now/jobs/kaiser-permanente/sonographer-br-ob-rvt-28-hours?utm_source=github&utm_medium=imaging-lab-jobs-list) | Redwood City, CA | $83.94-$94.51/hr | Dec 29 |
 | [CT Technologist](https://carejobs.now/jobs/kaiser-permanente/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Washington, DC | $43.43-$70.15/hr | Dec 28 |
 | [MRI Technologist II - 28 hours](https://carejobs.now/jobs/kaiser-permanente/mri-technologist-ii-28-hours?utm_source=github&utm_medium=imaging-lab-jobs-list) | Walnut Creek, CA | $81.99-$87.01/hr | Dec 28 |
-| [Radiologic Technologist II](https://carejobs.now/jobs/kaiser-permanente/radiologic-technologist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Honolulu, HI | $48.59-$79.19/hr | Dec 24 |
 | [Echo Technologist](https://carejobs.now/jobs/kaiser-permanente/echo-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Clackamas, OR | $59.23-$77.76/hr | Dec 23 |
 | [Laboratory Technician - Float](https://carejobs.now/jobs/kaiser-permanente/laboratory-technician-float?utm_source=github&utm_medium=imaging-lab-jobs-list) | Denver, CO | $33.54-$45.59/hr | Dec 23 |
 | [MRI Technologist II - On Call](https://carejobs.now/jobs/kaiser-permanente/mri-technologist-ii-on-call?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vacaville, Vallejo and 3 more, CA | $81.99-$87.01/hr | Dec 18 |
 | [Medical Laboratory Scientist II](https://carejobs.now/jobs/kaiser-permanente/medical-laboratory-scientist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Honolulu, HI | $33.89-$44.74/hr | Dec 18 |
-| [MRI Technologist II - 32 hours](https://carejobs.now/jobs/kaiser-permanente/mri-technologist-ii-32-hours?utm_source=github&utm_medium=imaging-lab-jobs-list) | South San Francisco, CA | $81.99-$87.01/hr | Dec 17 |
 | [Laboratory Specialist II, Phlebotomy - River Front Medical Clinic (32 hrs)](https://carejobs.now/jobs/kaiser-permanente/laboratory-specialist-ii-phlebotomy-river-front-medical-clinic-32-hrs?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spokane, WA | $21.77-$28.13/hr | Dec 15 |
 | [Phlebotomist](https://carejobs.now/jobs/kaiser-permanente/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Salem, OR | $28.48-$34.2/hr | Dec 13 |
 | [Diagnostic Medical Sonographer](https://carejobs.now/jobs/kaiser-permanente/diagnostic-medical-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Washington, DC | $53.58-$80.90/hr | Oct 29 |

@@ -5,16 +5,17 @@ description: "Open imaging and laboratory jobs at Virtua Health, with the pay ea
 
 # Virtua Health: imaging and laboratory jobs (2027)
 
-**16 open imaging and laboratory jobs at Virtua Health on this list. Updated Dec 31, 2026.** [Virtua Health on CareJobs.Now](https://carejobs.now/employers/virtua-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**17 open imaging and laboratory jobs at Virtua Health on this list. Updated Jan 1, 2027.** [Virtua Health on CareJobs.Now](https://carejobs.now/employers/virtua-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Radiologic Technologist (OR experience) Full-time Days / VOLOL Camden](https://carejobs.now/jobs/virtua-health/radiologic-technologist-or-experience-full-time-days-volol-camden?utm_source=github&utm_medium=imaging-lab-jobs-list) | Camden, NJ |  | Dec 31 |
+| [Radiology Tech Per Diem / Urgent Care - Mount Holly](https://carejobs.now/jobs/virtua-health/radiology-tech-per-diem-urgent-care-mount-holly?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Holly Township, NJ |  | Dec 31 |
 | [CT Technologist Per Diem / Voorhees](https://carejobs.now/jobs/virtua-health/ct-technologist-per-diem-voorhees?utm_source=github&utm_medium=imaging-lab-jobs-list) | Voorhees Township, NJ |  | Dec 30 |
-| [Radiologic Technologist Part-time, Benefits, Evenings / Voorhees](https://carejobs.now/jobs/virtua-health/radiologic-technologist-part-time-benefits-evenings-voorhees?utm_source=github&utm_medium=imaging-lab-jobs-list) | Voorhees Township, NJ |  | Dec 30 |
 | [Phlebotomist Part-time, Benefits, Days / Willingboro](https://carejobs.now/jobs/virtua-health/phlebotomist-part-time-benefits-days-willingboro?utm_source=github&utm_medium=imaging-lab-jobs-list) | Willingboro Township, NJ |  | Dec 24 |
 | [Ultrasound Tech Per Diem / Voorhees](https://carejobs.now/jobs/virtua-health/ultrasound-tech-per-diem-voorhees?utm_source=github&utm_medium=imaging-lab-jobs-list) | Voorhees Township, NJ |  | Dec 23 |
 | [Medical Technologist MT Part-time, Benefits, Nights - Generalist / Voorhees](https://carejobs.now/jobs/virtua-health/medical-technologist-mt-part-time-benefits-nights-generalist-voorhees?utm_source=github&utm_medium=imaging-lab-jobs-list) | Voorhees Township, NJ |  | Dec 22 |

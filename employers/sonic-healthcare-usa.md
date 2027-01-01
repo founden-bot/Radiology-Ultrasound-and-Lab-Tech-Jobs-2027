@@ -5,24 +5,25 @@ description: "Open imaging and laboratory jobs at Sonic Healthcare USA, with the
 
 # Sonic Healthcare USA: imaging and laboratory jobs (2027)
 
-**34 open imaging and laboratory jobs at Sonic Healthcare USA on this list. Updated Dec 31, 2026.** [Sonic Healthcare USA on CareJobs.Now](https://carejobs.now/employers/sonic-healthcare-usa?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**35 open imaging and laboratory jobs at Sonic Healthcare USA on this list. Updated Jan 1, 2027.** [Sonic Healthcare USA on CareJobs.Now](https://carejobs.now/employers/sonic-healthcare-usa?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Phlebotomist - Dallas, Texas](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-dallas-texas?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX |  | Dec 31 |
+| [Phlebotomist - Float - San Antonio, Texas](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-float-san-antonio-texas?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio and San Marcos, TX |  | Dec 31 |
+| [Phlebotomist Float](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-float?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA |  | Dec 31 |
 | [Medical Technologist](https://carejobs.now/jobs/sonic-healthcare-usa/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Knoxville, TN |  | Dec 30 |
 | [Medical Laboratory Technician - Microbiology](https://carejobs.now/jobs/sonic-healthcare-usa/medical-laboratory-technician-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tyler, TX |  | Dec 29 |
-| [Phlebotomist - Float](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-float?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA |  | Dec 29 |
 | [Phlebotomist (Full Time - Float) Greenwood, IN](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-full-time-float-greenwood-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenwood, IN |  | Dec 28 |
 | [Phlebotomist- Springfield Endo](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-springfield-endo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, OH |  | Dec 28 |
 | [Clinical Laboratory Technologist I - 3rd Shift](https://carejobs.now/jobs/sonic-healthcare-usa/clinical-laboratory-technologist-i-3rd-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX |  | Dec 23 |
 | [Lab Technician I](https://carejobs.now/jobs/sonic-healthcare-usa/lab-technician-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX |  | Dec 23 |
 | [Medical Laboratory Technician/Technologist](https://carejobs.now/jobs/sonic-healthcare-usa/medical-laboratory-technician-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Antonio, TX |  | Dec 23 |
 | [Phlebotomist](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Little Rock and Lockesburg, AR |  | Dec 23 |
-| [Phlebotomist - Fort Worth, Texas](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-fort-worth-texas?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Worth, TX |  | Dec 23 |
 | [Phlebotomist - Hauppauge PSC](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-hauppauge-psc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hauppauge, NY | $20.00-$24.00/hr | Dec 23 |
 | [Phlebotomist - Marietta, Georgia](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-marietta-georgia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marietta, GA |  | Dec 23 |
 | [Phlebotomist Float - Columbus Market](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-float-columbus-market?utm_source=github&utm_medium=imaging-lab-jobs-list) | Worthington, OH |  | Dec 23 |

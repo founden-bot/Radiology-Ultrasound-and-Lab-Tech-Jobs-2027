@@ -5,14 +5,15 @@ description: "Open imaging and laboratory jobs at Cincinnati Children's Hospital
 
 # Cincinnati Children's Hospital Medical Center: imaging and laboratory jobs (2027)
 
-**5 open imaging and laboratory jobs at Cincinnati Children's Hospital Medical Center on this list. Updated Dec 31, 2026.** [Cincinnati Children's Hospital Medical Center on CareJobs.Now](https://carejobs.now/employers/cincinnati-childrens?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**6 open imaging and laboratory jobs at Cincinnati Children's Hospital Medical Center on this list. Updated Jan 1, 2027.** [Cincinnati Children's Hospital Medical Center on CareJobs.Now](https://carejobs.now/employers/cincinnati-childrens?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [FT Phlebotomist - Rotating Shift](https://carejobs.now/jobs/cincinnati-childrens/ft-phlebotomist-rotating-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mason, OH | $20.50 - $24.62/hour | Dec 31 |
 | [FT Phlebotomist 7a-330p](https://carejobs.now/jobs/cincinnati-childrens/ft-phlebotomist-7a-330p?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cincinnati, OH | $20.50 - $24.62/hour | Dec 19 |
 | [Phlebotomist FT 1st Shift (7a-330p)](https://carejobs.now/jobs/cincinnati-childrens/phlebotomist-ft-1st-shift-7a-330p?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cincinnati, OH | $20.50 - $24.62/hour | Dec 19 |
 | [Clinical Laboratory Technologist I/II](https://carejobs.now/jobs/cincinnati-childrens/clinical-laboratory-technologist-i-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Liberty Township, OH |  | Dec 16 |

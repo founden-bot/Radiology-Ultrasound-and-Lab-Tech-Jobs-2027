@@ -5,19 +5,19 @@ description: "18 open imaging and laboratory jobs in Montgomery, Alabama, with t
 
 # Radiology, Ultrasound and Lab Tech Jobs in Montgomery, AL (2027)
 
-**18 open imaging and laboratory jobs in Montgomery, AL, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Alabama: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**18 open imaging and laboratory jobs in Montgomery, AL, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Alabama: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Alabama](../states/alabama.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Jackson Hospital and Clinic | [Phlebotomist ED (9pm - 7:30am) 7on 7off](https://carejobs.now/jobs/jackson-hospital-and-clinic/phlebotomist-ed-9pm-7-30am-7on-7off?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
-| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
 | Baptist Health Montgomery | [Medical Laboratory Technologist](https://carejobs.now/jobs/baptist-health-montgomery/medical-laboratory-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | CSL Plasma | [Phlebotomist - Montgomery, AL](https://carejobs.now/jobs/csl-plasma/phlebotomist-montgomery-al?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | Baptist Health Montgomery | [Radiologic Technologist I - Inpatient Registered](https://carejobs.now/jobs/baptist-health-montgomery/radiologic-technologist-i-inpatient-registered?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 22 |
+| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 15 |
 | Jackson Hospital and Clinic | [Chemistry Specialist (MLS)$10k Sign-On Bonus](https://carejobs.now/jobs/jackson-hospital-and-clinic/chemistry-specialist-mls-10k-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 12 |
 | Jackson Hospital and Clinic | [Phlebotomist ED (11am-9:30pm) 7on 7off](https://carejobs.now/jobs/jackson-hospital-and-clinic/phlebotomist-ed-11am-9-30pm-7on-7off?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 12 |
 | Jackson Hospital and Clinic | [Phlebotomist Team Leader - Nights](https://carejobs.now/jobs/jackson-hospital-and-clinic/phlebotomist-team-leader-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 12 |

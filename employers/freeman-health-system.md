@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at Freeman Health System, with th
 
 # Freeman Health System: imaging and laboratory jobs (2027)
 
-**9 open imaging and laboratory jobs at Freeman Health System on this list. Updated Dec 31, 2026.** [Freeman Health System on CareJobs.Now](https://carejobs.now/employers/freeman-health-system?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**8 open imaging and laboratory jobs at Freeman Health System on this list. Updated Jan 1, 2027.** [Freeman Health System on CareJobs.Now](https://carejobs.now/employers/freeman-health-system?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -17,7 +17,6 @@ description: "Open imaging and laboratory jobs at Freeman Health System, with th
 | [Radiology/Lab Tech - Urgent Care - PRN](https://carejobs.now/jobs/freeman-health-system/radiology-lab-tech-urgent-care-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Webb City, MO |  | Nov 25 |
 | [Phlebotomist / Freeman Bentonville / Full-Time Nights](https://carejobs.now/jobs/freeman-health-system/phlebotomist-freeman-bentonville-full-time-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Missouri |  | Nov 20 |
 | [Medical Technologist / Freeman Bentonville/ PRN](https://carejobs.now/jobs/freeman-health-system/medical-technologist-freeman-bentonville-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Missouri |  | Nov 13 |
-| [Phlebotomist / Freeman Springdale / PRN](https://carejobs.now/jobs/freeman-health-system/phlebotomist-freeman-springdale-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Missouri |  | Nov 10 |
 | [Medical Technologist Lead - Microbiology / Freeman Springdale / Full-Time $10,000 Sign-on Bonus](https://carejobs.now/jobs/freeman-health-system/medical-technologist-lead-microbiology-freeman-springdale-full-time-10-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Missouri |  | Oct 19 |
 | [Medical Lab Technician / Freeman Springdale / Full-Time](https://carejobs.now/jobs/freeman-health-system/medical-lab-technician-freeman-springdale-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Missouri |  | Sep 24 |
 | [Medical Technologist I / Freeman Springdale / Full-Time Nights](https://carejobs.now/jobs/freeman-health-system/medical-technologist-i-freeman-springdale-full-time-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Missouri |  | Sep 24 |

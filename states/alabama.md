@@ -1,43 +1,45 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Alabama (2027)"
-description: "581 open imaging and laboratory jobs in Alabama, at CHS (Community Health Systems), Huntsville Hospital Health System, Baptist Health Montgomery and others, with the pay each posting states. Updated every day."
+description: "583 open imaging and laboratory jobs in Alabama, at CHS (Community Health Systems), Huntsville Hospital Health System, Baptist Health Montgomery and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Alabama (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Birmingham](../cities/birmingham-al.md) (44), [Gadsden](../cities/gadsden-al.md) (22), [Mobile](../cities/mobile-al.md) (21), [Huntsville](../cities/huntsville-al.md) (18), [Montgomery](../cities/montgomery-al.md) (18), [Anniston](../cities/anniston-al.md) (9), [Dothan](../cities/dothan-al.md) (9), [Tuscaloosa](../cities/tuscaloosa-al.md) (9), [Selma](../cities/selma-al.md) (8), [Madison](../cities/madison-al.md) (5)
+By city: [Birmingham](../cities/birmingham-al.md) (45), [Gadsden](../cities/gadsden-al.md) (21), [Mobile](../cities/mobile-al.md) (21), [Huntsville](../cities/huntsville-al.md) (18), [Montgomery](../cities/montgomery-al.md) (18), [Anniston](../cities/anniston-al.md) (9), [Dothan](../cities/dothan-al.md) (9), [Tuscaloosa](../cities/tuscaloosa-al.md) (9), [Selma](../cities/selma-al.md) (8), [Madison](../cities/madison-al.md) (5)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (235), [MRI technologists](#mri-technologists) (40), [Sonographers](#sonographers) (90), [Medical laboratory scientists](#medical-laboratory-scientists) (77), [Medical laboratory technicians](#medical-laboratory-technicians) (56), [Phlebotomists](#phlebotomists) (83)
+Jump to: [Radiologic technologists](#radiologic-technologists) (237), [MRI technologists](#mri-technologists) (40), [Sonographers](#sonographers) (91), [Medical laboratory scientists](#medical-laboratory-scientists) (77), [Medical laboratory technicians](#medical-laboratory-technicians) (55), [Phlebotomists](#phlebotomists) (83)
 
 ## Radiologic technologists
 
-**235 open in Alabama. Updated Dec 31, 2026.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**237 open in Alabama. Updated Jan 1, 2027.** The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Gifted Healthcare | [Travel Mammography Rad Tech - Birmingham, AL](https://carejobs.now/jobs/gifted-healthcare/travel-mammography-rad-tech-birmingham-al?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL |  | Jan 1 |
+| Health Advocates Network | [Interventional Radiographer](https://carejobs.now/jobs/health-advocates-network/interventional-radiographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL |  | Jan 1 |
+| Amergis Healthcare Staffing | [CAT Scan Technologist (CT Tech)](https://carejobs.now/jobs/amergis/cat-scan-technologist-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL |  | Jan 1 |
+| Convergence Medical Staffing | [Travel Rad Tech - General](https://carejobs.now/jobs/convergence-medical-staffing/travel-rad-tech-general?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL | $1,327-$3,507/wk | Jan 1 |
+| Openwork Health | [Travel Radiologic Technologist](https://carejobs.now/jobs/openwork-health/travel-radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL | $1,280-$3,667/wk | Jan 1 |
+| Prime Healthcare Staffing | [Travel Rad Tech/X-Ray Tech](https://carejobs.now/jobs/prime-healthcare-staffing/travel-rad-tech-x-ray-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL | $1,236-$2,553/wk | Jan 1 |
+| THP Healthcare Staffing | [Travel Radiology/Cardiology - X-Ray Tech](https://carejobs.now/jobs/thp-healthcare-staffing/travel-radiology-cardiology-x-ray-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL | $1,328-$2,727/wk | Jan 1 |
 | Trustaff | [Radiology Tech](https://carejobs.now/jobs/trustaff/radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL | $1,151-$3,056/wk | Dec 31 |
+| Anders Group | [Travel Rad Tech](https://carejobs.now/jobs/anders-group/travel-rad-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL |  | Dec 31 |
+| LifePoint Health | [Cat Scan (CT) Technician, Acute](https://carejobs.now/jobs/lifepoint-health/cat-scan-ct-technician-acute?utm_source=github&utm_medium=imaging-lab-jobs-list) | Florence, AL |  | Dec 31 |
+| Atlas MedStaff | [CT Tech: CT Tech](https://carejobs.now/jobs/atlas-medstaff/ct-tech-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL |  | Dec 31 |
 | Fastaff Travel Nursing | [CT Tech](https://carejobs.now/jobs/fastaff/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL | $2,189-$3,364/wk | Dec 30 |
-| Health Advocates Network | [Interventional Radiographer](https://carejobs.now/jobs/health-advocates-network/interventional-radiographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL |  | Dec 30 |
-| Amergis Healthcare Staffing | [CAT Scan Technologist (CT Tech)](https://carejobs.now/jobs/amergis/cat-scan-technologist-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL |  | Dec 30 |
 | Mizell Memorial Hospital | [MAMMOGRAPHY TECH - Full time](https://carejobs.now/jobs/mizell-memorial-hospital/mammography-tech-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Opp, AL |  | Dec 30 |
 | Fastaff Travel Nursing | [Radiology Tech](https://carejobs.now/jobs/fastaff/radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL | $2,361-$2,641/wk | Dec 30 |
 | Malone Healthcare | [CT Tech - Selma, AL](https://carejobs.now/jobs/malone-healthcare/ct-tech-selma-al?utm_source=github&utm_medium=imaging-lab-jobs-list) | Selma, AL | $2,090.22/week | Dec 30 |
-| Convergence Medical Staffing | [Travel Rad Tech - General](https://carejobs.now/jobs/convergence-medical-staffing/travel-rad-tech-general?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL | $1,327-$3,507/wk | Dec 30 |
-| Openwork Health | [Travel Radiologic Technologist](https://carejobs.now/jobs/openwork-health/travel-radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL | $1,280-$3,667/wk | Dec 30 |
-| Prime Healthcare Staffing | [Travel Rad Tech/X-Ray Tech](https://carejobs.now/jobs/prime-healthcare-staffing/travel-rad-tech-x-ray-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL | $1,236-$2,553/wk | Dec 30 |
-| THP Healthcare Staffing | [Travel Radiology/Cardiology - X-Ray Tech](https://carejobs.now/jobs/thp-healthcare-staffing/travel-radiology-cardiology-x-ray-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL | $1,270-$2,727/wk | Dec 30 |
 | Baptist Health Montgomery | [Radiologic Technologist - Outpatient](https://carejobs.now/jobs/baptist-health-montgomery/radiologic-technologist-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alabama |  | Dec 30 |
 | Southeast Health | [PRN rad tech](https://carejobs.now/jobs/southeast-health/prn-rad-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alabama |  | Dec 30 |
 | CHS (Community Health Systems) | [Radiologic Technologist](https://carejobs.now/jobs/chs-community-health-systems/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dothan, AL |  | Dec 29 |
 | CHS (Community Health Systems) | [Mammography Technologist PRN](https://carejobs.now/jobs/chs-community-health-systems/mammography-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dothan, AL |  | Dec 29 |
-| Anders Group | [Travel Rad Tech](https://carejobs.now/jobs/anders-group/travel-rad-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL |  | Dec 29 |
-| Atlas MedStaff | [CT Tech: CT Tech](https://carejobs.now/jobs/atlas-medstaff/ct-tech-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL |  | Dec 29 |
 | Northeast Alabama Regional Medical Center | [X-Ray Biomedical Technician](https://carejobs.now/jobs/northeast-alabama-regional-medical-center/x-ray-biomedical-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anniston, AL |  | Dec 29 |
 | CHS (Community Health Systems) | [X-ray Tech](https://carejobs.now/jobs/chs-community-health-systems/x-ray-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dothan, AL |  | Dec 28 |
 | ARMStaffing | [Travel Radiology X-Ray - Gadsden, AL - $1283 Est. Wkly - Gadsden, AL](https://carejobs.now/jobs/armstaffing/travel-radiology-x-ray-gadsden-al-1283-est-wkly-gadsden-al?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL | $1283.3/wk | Dec 25 |
@@ -59,12 +61,10 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (235), [MRI techn
 | GLC Group (GLC On-The-Go) | [Radiology Technician - Gadsden, AL](https://carejobs.now/jobs/glc-on-the-go/radiology-technician-gadsden-al?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL |  | Dec 16 |
 | Advantis Medical | [Travel X-Ray Tech - Gadsden, AL](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-gadsden-al?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL | $1358/wk | Dec 15 |
 | ScionHealth | [Rad Tech CT Registered M-F 7A-330P](https://carejobs.now/jobs/scionhealth/rad-tech-ct-registered-m-f-7a-330p?utm_source=github&utm_medium=imaging-lab-jobs-list) | Andalusia, AL |  | Dec 15 |
-| Advantis Medical | [Travel X-Ray Tech - Birmingham, AL](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-birmingham-al?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL | $2,322-$2,345/wk | Dec 14 |
-| LifePoint Health | [Radiology Technician, PRN](https://carejobs.now/jobs/lifepoint-health/radiology-technician-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Florence, AL |  | Dec 14 |
 
 ## MRI technologists
 
-**40 open in Alabama. Updated Dec 31, 2026.** The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**40 open in Alabama. Updated Jan 1, 2027.** The 29 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -100,14 +100,15 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (235), [MRI techn
 
 ## Sonographers
 
-**90 open in Alabama. Updated Dec 31, 2026.** The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**91 open in Alabama. Updated Jan 1, 2027.** The 38 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Health Advocates Network | [ABD/OB Sonographer](https://carejobs.now/jobs/health-advocates-network/abd-ob-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Foley, AL |  | Jan 1 |
+| CHS (Community Health Systems) | [Ultrasound Technologist - PRN](https://carejobs.now/jobs/chs-community-health-systems/ultrasound-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dothan, AL |  | Dec 31 |
 | Malone Healthcare | [Sonographer/Ultrasound - Tech - Huntsville, AL](https://carejobs.now/jobs/malone-healthcare/sonographer-ultrasound-tech-huntsville-al?utm_source=github&utm_medium=imaging-lab-jobs-list) | Huntsville, AL |  | Dec 31 |
-| CHS (Community Health Systems) | [Ultrasound Technologist - PRN](https://carejobs.now/jobs/chs-community-health-systems/ultrasound-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dothan, AL |  | Dec 30 |
-| Health Advocates Network | [ABD/OB Sonographer](https://carejobs.now/jobs/health-advocates-network/abd-ob-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Foley, AL |  | Dec 30 |
 | Modern Healthcare Solutions | [Sonographer](https://carejobs.now/jobs/modern-healthcare-solutions/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mobile, AL |  | Dec 30 |
+| Southeast Health | [Ultrasound Technologist](https://carejobs.now/jobs/southeast-health/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alabama |  | Dec 30 |
 | UAB Medicine | [Cardiac Sonographer - Travel Alternative Program (TAP)](https://carejobs.now/jobs/uab-medicine/cardiac-sonographer-travel-alternative-program-tap?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL | $70.00 / hour | Dec 22 |
 | CHS (Community Health Systems) | [Ultrasound Technologist](https://carejobs.now/jobs/chs-community-health-systems/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham and Dothan, AL |  | Dec 17 |
 | UAB Medicine | [Cardiac Sonographer - Echo Hospital - Flexi (887)](https://carejobs.now/jobs/uab-medicine/cardiac-sonographer-echo-hospital-flexi-887?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL | $29.25 - $47.55 / hour | Dec 17 |
@@ -144,7 +145,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (235), [MRI techn
 
 ## Medical laboratory scientists
 
-**77 open in Alabama. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $34.83 and $36.55, with $34.83 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**77 open in Alabama. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $34.83 and $36.55, with $34.83 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -191,7 +192,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (235), [MRI techn
 
 ## Medical laboratory technicians
 
-**56 open in Alabama. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.88 and $28.63, with $21.84 in the middle. The 33 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**55 open in Alabama. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.88 and $28.63, with $21.84 in the middle. The 33 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -199,12 +200,12 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (235), [MRI techn
 | CHS (Community Health Systems) | [Medical Lab Technician](https://carejobs.now/jobs/chs-community-health-systems/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham and Enterprise, AL |  | Dec 30 |
 | Trustaff | [Medical Laboratory Technician (MLT)](https://carejobs.now/jobs/trustaff/medical-laboratory-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brewton, AL | $1,235-$3,169/wk | Dec 30 |
 | CHS (Community Health Systems) | [Medical Lab Tech PRN](https://carejobs.now/jobs/chs-community-health-systems/medical-lab-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL |  | Dec 29 |
-| CHS (Community Health Systems) | [Medical Lab Tech Part-Time](https://carejobs.now/jobs/chs-community-health-systems/medical-lab-tech-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL |  | Dec 28 |
 | UAB Medicine | [Medical Lab Technician Certified - Core Lab - Evening (047)](https://carejobs.now/jobs/uab-medicine/medical-lab-technician-certified-core-lab-evening-047?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL | $21.80 - $35.45 / hour | Dec 28 |
 | UAB Medicine | [Laboratory Technician - Cytology Lab - AM (012)](https://carejobs.now/jobs/uab-medicine/laboratory-technician-cytology-lab-am-012?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL | $15.00 - $22.75 / hour | Dec 23 |
 | UAB Medicine | [Laboratory Technician - Surgical Pathology Lab - AM (025)](https://carejobs.now/jobs/uab-medicine/laboratory-technician-surgical-pathology-lab-am-025?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL | $15.00 - $22.75 / hour | Dec 21 |
 | Children's of Alabama | [Lead Medical Lab Technician (MLT) - Trussville, AL](https://carejobs.now/jobs/childrens-of-alabama/lead-medical-lab-technician-mlt-trussville-al?utm_source=github&utm_medium=imaging-lab-jobs-list) | Trussville, AL |  | Dec 17 |
 | Children's of Alabama | [Medical Lab Technician Hematology](https://carejobs.now/jobs/childrens-of-alabama/medical-lab-technician-hematology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL |  | Dec 16 |
+| CHS (Community Health Systems) | [Medical Lab Tech - Trussville](https://carejobs.now/jobs/chs-community-health-systems/medical-lab-tech-trussville?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL |  | Dec 14 |
 | TRS Healthcare | [Travel Medical Lab Tech - General - Brewton, AL](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-brewton-al?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brewton, AL | $1323.36/wk | Dec 9 |
 | DCH Health Care Authority | [Medical Laboratory Technician (MLT) - Fayette, AL](https://carejobs.now/jobs/dch-health-care-authority/medical-laboratory-technician-mlt-fayette-al?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fayette, AL |  | Dec 9 |
 | Labcorp | [Clinical Laboratory Technician - Physician's Office Lab - Birmingham, AL](https://carejobs.now/jobs/labcorp/clinical-laboratory-technician-physician-s-office-lab-birmingham-al?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL |  | Dec 8 |
@@ -231,7 +232,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (235), [MRI techn
 
 ## Phlebotomists
 
-**83 open in Alabama. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $20.00 and $20.00, with $20.00 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**83 open in Alabama. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $20.00 and $20.00, with $20.00 in the middle. The 36 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/alabama?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -241,12 +242,12 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (235), [MRI techn
 | Mizell Memorial Hospital | [PHLEBOTOMIST Full Time (11AM - 7PM)](https://carejobs.now/jobs/mizell-memorial-hospital/phlebotomist-full-time-11am-7pm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Opp, AL |  | Dec 30 |
 | CHS (Community Health Systems) | [Phlebotomist PRN](https://carejobs.now/jobs/chs-community-health-systems/phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Foley, AL |  | Dec 30 |
 | Jackson Hospital and Clinic | [Phlebotomist ED (9pm - 7:30am) 7on 7off](https://carejobs.now/jobs/jackson-hospital-and-clinic/phlebotomist-ed-9pm-7-30am-7on-7off?utm_source=github&utm_medium=imaging-lab-jobs-list) | Montgomery, AL |  | Dec 30 |
-| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Montgomery and Anniston, AL |  | Dec 30 |
 | CSL Plasma | [Phlebotomist - Montgomery, AL](https://carejobs.now/jobs/csl-plasma/phlebotomist-montgomery-al?utm_source=github&utm_medium=imaging-lab-jobs-list) | Montgomery, AL |  | Dec 28 |
 | Labcorp | [PSC Phlebotomist - Madison, AL](https://carejobs.now/jobs/labcorp/psc-phlebotomist-madison-al?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madison, AL |  | Dec 23 |
 | Labcorp | [IOP Phlebotomist - Huntsville, AL](https://carejobs.now/jobs/labcorp/iop-phlebotomist-huntsville-al?utm_source=github&utm_medium=imaging-lab-jobs-list) | Huntsville, AL |  | Dec 19 |
 | Labcorp | [PSC Phlebotomist - Birmingham, AL](https://carejobs.now/jobs/labcorp/psc-phlebotomist-birmingham-al?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL |  | Dec 19 |
 | Natera | [Sr Phlebotomist - Florence, AL](https://carejobs.now/jobs/natera/sr-phlebotomist-florence-al?utm_source=github&utm_medium=imaging-lab-jobs-list) | Birmingham, AL |  | Dec 16 |
+| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Montgomery and Anniston, AL |  | Dec 15 |
 | Jackson Hospital and Clinic | [Phlebotomist ED (11am-9:30pm) 7on 7off](https://carejobs.now/jobs/jackson-hospital-and-clinic/phlebotomist-ed-11am-9-30pm-7on-7off?utm_source=github&utm_medium=imaging-lab-jobs-list) | Montgomery, AL |  | Dec 12 |
 | Jackson Hospital and Clinic | [Phlebotomist Team Leader - Nights](https://carejobs.now/jobs/jackson-hospital-and-clinic/phlebotomist-team-leader-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Montgomery, AL |  | Dec 12 |
 | Prime Healthcare | [Phlebotomy Tech I](https://carejobs.now/jobs/prime-healthcare/phlebotomy-tech-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL |  | Dec 12 |

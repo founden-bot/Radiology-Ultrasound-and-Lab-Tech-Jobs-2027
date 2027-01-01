@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at Piedmont Healthcare, with the 
 
 # Piedmont Healthcare: imaging and laboratory jobs (2027)
 
-**10 open imaging and laboratory jobs at Piedmont Healthcare on this list. Updated Dec 31, 2026.** [Piedmont Healthcare on CareJobs.Now](https://carejobs.now/employers/piedmont-healthcare?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**8 open imaging and laboratory jobs at Piedmont Healthcare on this list. Updated Jan 1, 2027.** [Piedmont Healthcare on CareJobs.Now](https://carejobs.now/employers/piedmont-healthcare?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -19,7 +19,5 @@ description: "Open imaging and laboratory jobs at Piedmont Healthcare, with the 
 | [Medical Lab Tech, Nights, PRN](https://carejobs.now/jobs/piedmont-healthcare/medical-lab-tech-nights-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbus, GA |  | Dec 16 |
 | [Phlebotomist - Inpatient, Days](https://carejobs.now/jobs/piedmont-healthcare/phlebotomist-inpatient-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Augusta, GA |  | Dec 16 |
 | [Med Lab Scientist - PRN, South Campus](https://carejobs.now/jobs/piedmont-healthcare/med-lab-scientist-prn-south-campus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Snellville, GA |  | Dec 15 |
-| [Medical Lab Scientist, PRN](https://carejobs.now/jobs/piedmont-healthcare/medical-lab-scientist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Macon and Jasper, GA |  | Dec 10 |
 | [Medical Lab Tech, Days](https://carejobs.now/jobs/piedmont-healthcare/medical-lab-tech-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Macon and Stockbridge, GA |  | Dec 10 |
 | [Medical Lab Tech - PAH](https://carejobs.now/jobs/piedmont-healthcare/medical-lab-tech-pah?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA |  | Dec 8 |
-| [Phlebotomist](https://carejobs.now/jobs/piedmont-healthcare/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbus, GA |  | Nov 20 |

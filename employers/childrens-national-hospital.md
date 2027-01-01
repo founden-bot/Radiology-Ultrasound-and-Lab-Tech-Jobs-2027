@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at Children's National Hospital, 
 
 # Children's National Hospital: imaging and laboratory jobs (2027)
 
-**5 open imaging and laboratory jobs at Children's National Hospital on this list. Updated Dec 31, 2026.** [Children's National Hospital on CareJobs.Now](https://carejobs.now/employers/childrens-national-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**5 open imaging and laboratory jobs at Children's National Hospital on this list. Updated Jan 1, 2027.** [Children's National Hospital on CareJobs.Now](https://carejobs.now/employers/childrens-national-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 

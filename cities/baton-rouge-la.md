@@ -1,21 +1,21 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Baton Rouge, LA (2027)"
-description: "14 open imaging and laboratory jobs in Baton Rouge, Louisiana, with the pay each posting states. Updated every day."
+description: "15 open imaging and laboratory jobs in Baton Rouge, Louisiana, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Baton Rouge, LA (2027)
 
-**14 open imaging and laboratory jobs in Baton Rouge, LA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Louisiana: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**15 open imaging and laboratory jobs in Baton Rouge, LA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Louisiana: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Louisiana](../states/louisiana.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
+| Sonic Healthcare USA | [Phlebotomist Float](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-float?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
 | Amare Medical Network | [Travel Radiology/Imaging - Interventional Radiology](https://carejobs.now/jobs/amare-medical-network/travel-radiology-imaging-interventional-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | $71.65-$85.96/hr | Dec 30 |
-| Sonic Healthcare USA | [Phlebotomist - Float](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist-float?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | Sonic Healthcare USA | [Phlebotomist](https://carejobs.now/jobs/sonic-healthcare-usa/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 23 |
 | Ochsner Health | [Phlebotomist Specimen Processor - Evenings-FT](https://carejobs.now/jobs/ochsner-health/phlebotomist-specimen-processor-evenings-ft?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 22 |
 | Ochsner Health | [Sonographer- PRN](https://carejobs.now/jobs/ochsner-health/sonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 22 |
@@ -26,4 +26,5 @@ description: "14 open imaging and laboratory jobs in Baton Rouge, Louisiana, wit
 | FMOL Health | [Medical Laboratory Technician - Lake Main Campus Referrals](https://carejobs.now/jobs/fmol-health/medical-laboratory-technician-lake-main-campus-referrals?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 28 |
 | FMOL Health | [Medical Technologist - Lake Blood Bank Days](https://carejobs.now/jobs/fmol-health/medical-technologist-lake-blood-bank-days?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 13 |
 | Ochsner Health | [MRI Technologist - Weekend Program](https://carejobs.now/jobs/ochsner-health/mri-technologist-weekend-program?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 8 |
+| FMOL Health | [Medical Technologist - Lake Blood Bank Evenings (1:00pm to 9:30pm)](https://carejobs.now/jobs/fmol-health/medical-technologist-lake-blood-bank-evenings-1-00pm-to-9-30pm?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 2 |
 | FMOL Health | [MRI Technologist 1 PRN Premium](https://carejobs.now/jobs/fmol-health/mri-technologist-1-prn-premium?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Sep 8 |

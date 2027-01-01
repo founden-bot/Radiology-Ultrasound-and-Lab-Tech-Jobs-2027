@@ -5,9 +5,9 @@ description: "5 open imaging and laboratory jobs in Kellogg, Idaho, with the pay
 
 # Radiology, Ultrasound and Lab Tech Jobs in Kellogg, ID (2027)
 
-**5 open imaging and laboratory jobs in Kellogg, ID, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Idaho: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/idaho?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/idaho?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/idaho?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/idaho?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/idaho?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**5 open imaging and laboratory jobs in Kellogg, ID, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Idaho: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/idaho?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/idaho?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/idaho?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/idaho?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/idaho?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Idaho](../states/idaho.md) · [All imaging and laboratory jobs](../README.md)
 

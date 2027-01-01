@@ -1,28 +1,27 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Delaware (2027)"
-description: "101 open imaging and laboratory jobs in Delaware, at ChristianaCare, Bayhealth, Nemours Children's Health and others, with the pay each posting states. Updated every day."
+description: "105 open imaging and laboratory jobs in Delaware, at ChristianaCare, Bayhealth, Nemours Children's Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Delaware (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Wilmington](../cities/wilmington-de.md) (29), [Newark](../cities/newark-de.md) (18), [Dover](../cities/dover-de.md) (15), [New Castle](../cities/new-castle-de.md) (8), [Milford](../cities/milford-de.md) (6)
+By city: [Wilmington](../cities/wilmington-de.md) (30), [Newark](../cities/newark-de.md) (18), [Dover](../cities/dover-de.md) (16), [Lewes](../cities/lewes-de.md) (8), [New Castle](../cities/new-castle-de.md) (8), [Milford](../cities/milford-de.md) (6)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (45), [MRI technologists](#mri-technologists) (11), [Sonographers](#sonographers) (17), [Medical laboratory scientists](#medical-laboratory-scientists) (11), [Phlebotomists](#phlebotomists) (17)
+Jump to: [Radiologic technologists](#radiologic-technologists) (45), [MRI technologists](#mri-technologists) (11), [Sonographers](#sonographers) (21), [Medical laboratory scientists](#medical-laboratory-scientists) (11), [Phlebotomists](#phlebotomists) (17)
 
 ## Radiologic technologists
 
-**45 open in Delaware. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $34.19 and $50.51, with $43.46 in the middle. The 28 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**45 open in Delaware. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $34.19 and $50.51, with $43.46 in the middle. The 27 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| ADN Healthcare | [Travel CT Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rehoboth Beach, DE |  | Dec 30 |
-| Malone Healthcare | [CT Tech - Rehoboth Beach, DE](https://carejobs.now/jobs/malone-healthcare/ct-tech-rehoboth-beach-de?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rehoboth Beach, DE |  | Dec 30 |
+| ChristianaCare | [CT Scan Technologist I - Outpatient - FT - Day - Helen Graham Center](https://carejobs.now/jobs/christianacare/ct-scan-technologist-i-outpatient-ft-day-helen-graham-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newark, Wilmington and 2 more, DE |  | Dec 31 |
 | GoHealth Urgent Care | [Radiologic Technologist](https://carejobs.now/jobs/gohealth-urgent-care/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newark, Dover and 6 more, DE |  | Dec 30 |
 | iDEAL Hire | [X-ray/Rad Tech - Dover, DE](https://carejobs.now/jobs/ideal-hire/x-ray-rad-tech-dover-de?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dover, DE |  | Dec 30 |
 | Nemours Children's Health | [CT Technologist (Casual/PRN)](https://carejobs.now/jobs/nemours/ct-technologist-casual-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilmington, DE | $50.00/hr | Dec 29 |
@@ -32,7 +31,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (45), [MRI techno
 | RadNet | [Mammography Technologist](https://carejobs.now/jobs/radnet/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newark and Wilmington, DE | $26-$80/hr | Dec 16 |
 | RadNet | [CT Technologist](https://carejobs.now/jobs/radnet/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dover, Newark and 1 more, DE | $31.70-$75/hr | Dec 16 |
 | RadNet | [Radiology Technologist](https://carejobs.now/jobs/radnet/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newark and Wilmington, DE | $25-$55/hr | Dec 15 |
-| ChristianaCare | [Radiologic Technologist / Full-Time Days I Newark Campus](https://carejobs.now/jobs/christianacare/radiologic-technologist-full-time-days-i-newark-campus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newark, DE | $33.43 - $53.48/hour | Dec 11 |
 | Concentra | [Radiologic Technologist PRN](https://carejobs.now/jobs/concentra/radiologic-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilmington, DE |  | Dec 3 |
 | Concentra | [X Ray Technician Limited Scope PRN](https://carejobs.now/jobs/concentra/x-ray-technician-limited-scope-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilmington, DE | $24.75 to $32.16 hourly | Dec 3 |
 | GoHealth Urgent Care | [Radiologic Technologist - $7500 Sign On Bonus](https://carejobs.now/jobs/gohealth-urgent-care/radiologic-technologist-7500-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Smyrna, DE | $29.50-$44/hr | Nov 30 |
@@ -40,6 +38,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (45), [MRI techno
 | Nemours Children's Health | [Interventional RAD Tech Sr](https://carejobs.now/jobs/nemours/interventional-rad-tech-sr?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilmington, DE |  | Nov 20 |
 | PM Pediatric Care | [Radiologic Technologist (X-Ray/Rad Tech) - Per Diem (Newark, DE)](https://carejobs.now/jobs/pm-pediatric-care/radiologic-technologist-x-ray-rad-tech-per-diem-newark-de?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newark, DE | $31 - $37/hour | Nov 18 |
 | Cross Country Healthcare | [Travel CT Technologist - Rehoboth Beach, DE](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-rehoboth-beach-de?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rehoboth Beach, DE | $2760/wk | Nov 10 |
+| Medical Edge Recruitment | [Radiologic Technologist – $15,000 Sign-On Bonus! - Dover, DE](https://carejobs.now/jobs/medical-edge-recruitment/radiologic-technologist-15-000-sign-on-bonus-dover-de?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dover, DE | $77000-$118000/yr | Nov 5 |
 | Bayhealth | [Registered Radiology, CT Technologist - 15K Signing Bonus](https://carejobs.now/jobs/bayhealth/registered-radiology-ct-technologist-15k-signing-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milton, DE |  | Oct 27 |
 | GLC Group (GLC On-The-Go) | [Interventional Radiology Tech - Dover, DE](https://carejobs.now/jobs/glc-on-the-go/interventional-radiology-tech-dover-de?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dover, DE | $37.07 - $57.47/hour | Oct 26 |
 | Cross Country Healthcare | [Travel CT Technologist - Lewes, DE](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-lewes-de?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lewes, DE | $2928/wk | Oct 22 |
@@ -52,7 +51,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (45), [MRI techno
 
 ## MRI technologists
 
-**11 open in Delaware. Updated Dec 31, 2026.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**11 open in Delaware. Updated Jan 1, 2027.** The 8 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -67,11 +66,15 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (45), [MRI techno
 
 ## Sonographers
 
-**17 open in Delaware. Updated Dec 31, 2026.** The 16 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**21 open in Delaware. Updated Jan 1, 2027.** The 20 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| ADN Healthcare | [Travel Echo Tech - Echo Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-echo-tech-echo-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lewes, DE | $1,707-$3,327/wk | Dec 30 |
+| ADN Healthcare | [Travel Echo Tech - Echo Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-echo-tech-echo-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lewes, DE | $1,707-$3,327/wk | Jan 1 |
+| Prime Healthcare Staffing | [Travel Echo Tech](https://carejobs.now/jobs/prime-healthcare-staffing/travel-echo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lewes, DE | $1,940-$2,707/wk | Jan 1 |
+| THP Healthcare Staffing | [Travel Radiology/Cardiology - Echo Tech/Cardiac Sonographer](https://carejobs.now/jobs/thp-healthcare-staffing/travel-radiology-cardiology-echo-tech-cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lewes, DE | $1,985-$2,685/wk | Jan 1 |
+| Malone Healthcare | [Sonographer/Ultrasound - Tech - Lewes, DE](https://carejobs.now/jobs/malone-healthcare/sonographer-ultrasound-tech-lewes-de?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lewes, DE | $2,415.09/week | Dec 31 |
+| Atlas MedStaff | [Echo Tech: Echo Tech](https://carejobs.now/jobs/atlas-medstaff/echo-tech-echo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lewes, DE |  | Dec 31 |
 | Concentric Healthcare Solutions | [Radiology - Echo/Ultrasound/Sonographer](https://carejobs.now/jobs/concentric-healthcare-solutions/radiology-echo-ultrasound-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dover, DE |  | Dec 30 |
 | ChristianaCare | [Vascular Technologist I - Outpatient - Casual - Smyrna](https://carejobs.now/jobs/christianacare/vascular-technologist-i-outpatient-casual-smyrna?utm_source=github&utm_medium=imaging-lab-jobs-list) | Smyrna, New Castle and 4 more, DE |  | Dec 23 |
 | ChristianaCare | [Cardiac Sonographer I - Day/Evening - Wilmington Outpatient- $10K Sign On](https://carejobs.now/jobs/christianacare/cardiac-sonographer-i-day-evening-wilmington-outpatient-10k-sign-on?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilmington and Newark, DE | $41.97 to $57.71 per hour | Dec 21 |
@@ -90,7 +93,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (45), [MRI techno
 
 ## Medical laboratory scientists
 
-**11 open in Delaware. Updated Dec 31, 2026.** The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**11 open in Delaware. Updated Jan 1, 2027.** The 10 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -107,18 +110,18 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (45), [MRI techno
 
 ## Phlebotomists
 
-**17 open in Delaware. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.28 and $23.44, with $20.06 in the middle. The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**17 open in Delaware. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.28 and $23.44, with $20.06 in the middle. The 14 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Labcorp | [Phlebotomist Team Lead - New Castle, DE](https://carejobs.now/jobs/labcorp/phlebotomist-team-lead-new-castle-de?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Castle, DE |  | Dec 30 |
-| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilmington, DE |  | Dec 30 |
+| Quest Diagnostics | [Phlebotomist II Territory](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-territory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newark, DE |  | Dec 30 |
 | Aculabs | [Mobile Phlebotomist](https://carejobs.now/jobs/aculabs/mobile-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilmington, DE | $16.13-$24/hr | Dec 28 |
-| Quest Diagnostics | [Phlebotomist II Territory](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-territory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newark, DE |  | Dec 28 |
 | B Positive National Blood Services | [Plasma Center Specialist/Phlebotomist](https://carejobs.now/jobs/b-positive-national-blood-services/plasma-center-specialist-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilmington, DE |  | Dec 24 |
 | ChristianaCare | [Phlebotomist - Helen F. Graham Cancer Center l Day Shift l 8:00AM - 4:30PM](https://carejobs.now/jobs/christianacare/phlebotomist-helen-f-graham-cancer-center-l-day-shift-l-8-00am-4-30pm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newark, DE | $21.45 - $32.17/hour | Dec 21 |
 | Labcorp | [Phlebotomist - IOP - Newark, DE](https://carejobs.now/jobs/labcorp/phlebotomist-iop-newark-de?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newark, DE |  | Dec 19 |
 | BioLife Plasma Services | [Entry Level Phlebotomist/Medical Screener](https://carejobs.now/jobs/biolife-plasma-services/entry-level-phlebotomist-medical-screener?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newark, DE | $16-$17/hr | Dec 17 |
+| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilmington, DE |  | Dec 15 |
 | Labcorp | [Phlebotomist - Float - New Castle, DE](https://carejobs.now/jobs/labcorp/phlebotomist-float-new-castle-de?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Castle, DE |  | Dec 8 |
 | CSL Plasma | [Phlebotomist - Dover, DE](https://carejobs.now/jobs/csl-plasma/phlebotomist-dover-de?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dover, DE |  | Dec 8 |
 | Biodesix | [Mobile Phlebotomy (Contract)](https://carejobs.now/jobs/biodesix/mobile-phlebotomy-contract?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilmington, DE |  | Nov 19 |

@@ -5,15 +5,16 @@ description: "Open imaging and laboratory jobs at Adventist Health, with the pay
 
 # Adventist Health: imaging and laboratory jobs (2027)
 
-**15 open imaging and laboratory jobs at Adventist Health on this list. Updated Dec 31, 2026.** [Adventist Health on CareJobs.Now](https://carejobs.now/employers/adventist-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**16 open imaging and laboratory jobs at Adventist Health on this list. Updated Jan 1, 2027.** [Adventist Health on CareJobs.Now](https://carejobs.now/employers/adventist-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [CT Technologist (Part-Time, Night Shift)](https://carejobs.now/jobs/adventist-health/ct-technologist-part-time-night-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reedley, CA | $45.39-$62.26/hr | Dec 30 |
+| [Phlebotomist, Per Diem, Day Shift](https://carejobs.now/jobs/adventist-health/phlebotomist-per-diem-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glendale, CA | $25-$29.56/hr | Dec 31 |
+| [Radiologic Technologist (Per Diem, Variable Shift)](https://carejobs.now/jobs/adventist-health/radiologic-technologist-per-diem-variable-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kailua, HI | $38.02-$64.62/hr | Dec 31 |
 | [Clinical Laboratory Scientist (Per Diem, Day Shift)](https://carejobs.now/jobs/adventist-health/clinical-laboratory-scientist-per-diem-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Selma, Los Angeles and 1 more, CA | $49.60-$70.07/hr | Dec 30 |
 | [Echocardiographic Technician (Outpatient), FT and Day shift](https://carejobs.now/jobs/adventist-health/echocardiographic-technician-outpatient-ft-and-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR | $46.67-$69.94/hr | Dec 29 |
 | [Medical Technologist, Per Diem and Variable shift](https://carejobs.now/jobs/adventist-health/medical-technologist-per-diem-and-variable-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR | $36.08-$54.07/hr | Dec 29 |

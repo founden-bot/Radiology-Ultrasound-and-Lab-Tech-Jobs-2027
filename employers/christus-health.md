@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at CHRISTUS Health, with the pay 
 
 # CHRISTUS Health: imaging and laboratory jobs (2027)
 
-**29 open imaging and laboratory jobs at CHRISTUS Health on this list. Updated Dec 31, 2026.** [CHRISTUS Health on CareJobs.Now](https://carejobs.now/employers/christus-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**28 open imaging and laboratory jobs at CHRISTUS Health on this list. Updated Jan 1, 2027.** [CHRISTUS Health on CareJobs.Now](https://carejobs.now/employers/christus-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -25,7 +25,6 @@ description: "Open imaging and laboratory jobs at CHRISTUS Health, with the pay 
 | [Radiology Technologist - Radiology Interventional - Alamogordo, NM](https://carejobs.now/jobs/christus-health/radiology-technologist-radiology-interventional-alamogordo-nm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alamogordo, NM |  | Dec 22 |
 | [Cardiac Sonographer - Cardiology Non Invasive - PRN - Santa Fe, NM](https://carejobs.now/jobs/christus-health/cardiac-sonographer-cardiology-non-invasive-prn-santa-fe-nm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Fe, NM |  | Dec 21 |
 | [Clinical Laboratory Scientist II - Santa Fe, NM](https://carejobs.now/jobs/christus-health/clinical-laboratory-scientist-ii-santa-fe-nm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Fe, NM |  | Dec 21 |
-| [Medical Laboratory Technician I - Lab AdminGeneral - Longview, TX](https://carejobs.now/jobs/christus-health/medical-laboratory-technician-i-lab-admingeneral-longview-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Longview, TX |  | Dec 15 |
 | [Phlebotomist - Lab AdminGeneral - Alexandria, LA](https://carejobs.now/jobs/christus-health/phlebotomist-lab-admingeneral-alexandria-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alexandria, LA |  | Dec 11 |
 | [Phlebotomist - Lab AdminGeneral - Santa Fe, NM](https://carejobs.now/jobs/christus-health/phlebotomist-lab-admingeneral-santa-fe-nm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Fe, NM |  | Dec 1 |
 | [Clinical Laboratory Scientist II - Lab AdminGeneral - Santa Fe, NM](https://carejobs.now/jobs/christus-health/clinical-laboratory-scientist-ii-lab-admingeneral-santa-fe-nm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Fe, NM |  | Nov 20 |

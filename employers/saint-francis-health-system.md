@@ -5,14 +5,15 @@ description: "Open imaging and laboratory jobs at Saint Francis Health System, w
 
 # Saint Francis Health System: imaging and laboratory jobs (2027)
 
-**12 open imaging and laboratory jobs at Saint Francis Health System on this list. Updated Dec 31, 2026.** [Saint Francis Health System on CareJobs.Now](https://carejobs.now/employers/saint-francis-health-system?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**12 open imaging and laboratory jobs at Saint Francis Health System on this list. Updated Jan 1, 2027.** [Saint Francis Health System on CareJobs.Now](https://carejobs.now/employers/saint-francis-health-system?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Radiology Technologist](https://carejobs.now/jobs/saint-francis-health-system/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa and Muskogee, OK |  | Dec 31 |
 | [Radiology Technologist Multi-Modality](https://carejobs.now/jobs/saint-francis-health-system/radiology-technologist-multi-modality?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, Eufaula and 1 more, OK |  | Dec 30 |
 | [Registered Ultrasound Technologist](https://carejobs.now/jobs/saint-francis-health-system/registered-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Muskogee and Tulsa, OK |  | Dec 30 |
 | [MRI Technologist](https://carejobs.now/jobs/saint-francis-health-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa and Muskogee, OK |  | Dec 28 |
@@ -20,7 +21,6 @@ description: "Open imaging and laboratory jobs at Saint Francis Health System, w
 | [Medical Technologist, MLS](https://carejobs.now/jobs/saint-francis-health-system/medical-technologist-mls?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa and Muskogee, OK |  | Dec 8 |
 | [Phlebotomist](https://carejobs.now/jobs/saint-francis-health-system/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa and Eufaula, OK |  | Dec 8 |
 | [Medical Technologist I](https://carejobs.now/jobs/saint-francis-health-system/medical-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Muskogee, OK |  | Dec 1 |
-| [Phlebotomist I](https://carejobs.now/jobs/saint-francis-health-system/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Muskogee, OK |  | Dec 1 |
 | [Medical Laboratory Technician, MLT](https://carejobs.now/jobs/saint-francis-health-system/medical-laboratory-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Eufaula and Muskogee, OK |  | Oct 7 |
 | [MRI Technologist - Warren Clinic](https://carejobs.now/jobs/saint-francis-health-system/mri-technologist-warren-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma |  | Oct 6 |
 | [Medical Technologist, MLS - Blood Bank](https://carejobs.now/jobs/saint-francis-health-system/medical-technologist-mls-blood-bank?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK |  | Oct 6 |

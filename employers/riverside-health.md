@@ -5,15 +5,15 @@ description: "Open imaging and laboratory jobs at Riverside Health, with the pay
 
 # Riverside Health: imaging and laboratory jobs (2027)
 
-**6 open imaging and laboratory jobs at Riverside Health on this list. Updated Dec 31, 2026.** [Riverside Health on CareJobs.Now](https://carejobs.now/employers/riverside-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**6 open imaging and laboratory jobs at Riverside Health on this list. Updated Jan 1, 2027.** [Riverside Health on CareJobs.Now](https://carejobs.now/employers/riverside-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [OB/GYN Ultrasonographer](https://carejobs.now/jobs/riverside-health/ob-gyn-ultrasonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newport News, VA | $38.60 - $53.08/Hourly | Dec 30 |
+| [OB/GYN Ultrasonographer](https://carejobs.now/jobs/riverside-health/ob-gyn-ultrasonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newport News, VA | $38.60 - $53.08/Hourly | Dec 31 |
 | [Ultrasonographer III](https://carejobs.now/jobs/riverside-health/ultrasonographer-iii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newport News, VA | $43.40 - $59.68/Hourly | Dec 17 |
 | [Ultrasonographer](https://carejobs.now/jobs/riverside-health/ultrasonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Onancock, Smithfield and 1 more, VA | $36.50 - $50.23/Hourly | Dec 11 |
 | [Medical Technologist](https://carejobs.now/jobs/riverside-health/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Williamsburg and Newport News, VA | $30.60 - $42.08/Hourly | Oct 15 |

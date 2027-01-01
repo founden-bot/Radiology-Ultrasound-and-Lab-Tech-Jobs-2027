@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at CommonSpirit Health, with the 
 
 # CommonSpirit Health: imaging and laboratory jobs (2027)
 
-**37 open imaging and laboratory jobs at CommonSpirit Health on this list. Updated Dec 31, 2026.** [CommonSpirit Health on CareJobs.Now](https://carejobs.now/employers/commonspirit-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**36 open imaging and laboratory jobs at CommonSpirit Health on this list. Updated Jan 1, 2027.** [CommonSpirit Health on CareJobs.Now](https://carejobs.now/employers/commonspirit-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -47,6 +47,5 @@ description: "Open imaging and laboratory jobs at CommonSpirit Health, with the 
 | [CT Tech](https://carejobs.now/jobs/commonspirit-health/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Layton, Salt Lake City and 1 more, UT | $31.68-$69.07/hr | Nov 4 |
 | [Phlebotomist WCP](https://carejobs.now/jobs/commonspirit-health/phlebotomist-wcp?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gilbert, AZ | $19.01-$24.24/hr | Oct 28 |
 | [Ultrasound Tech](https://carejobs.now/jobs/commonspirit-health/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Valley City, UT | $30.10-$51.59/hr | Oct 22 |
-| [Medical Lab Technician](https://carejobs.now/jobs/commonspirit-health/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Los Angeles, CA | $33.85-$50.36/hr | Oct 8 |
 | [Medical Laboratory Technician (MLT)](https://carejobs.now/jobs/commonspirit-health/medical-laboratory-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Frisco, CO | $26.06-$40.4/hr | Sep 4 |
 | [MRI Tech Weekend Option](https://carejobs.now/jobs/commonspirit-health/mri-tech-weekend-option?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lakewood, CO | $37.4-$61.71/hr | Jul 10 |

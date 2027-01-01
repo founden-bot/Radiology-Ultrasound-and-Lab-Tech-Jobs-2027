@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at University of Mississippi Medi
 
 # University of Mississippi Medical Center: imaging and laboratory jobs (2027)
 
-**16 open imaging and laboratory jobs at University of Mississippi Medical Center on this list. Updated Dec 31, 2026.** [University of Mississippi Medical Center on CareJobs.Now](https://carejobs.now/employers/university-of-mississippi-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**16 open imaging and laboratory jobs at University of Mississippi Medical Center on this list. Updated Jan 1, 2027.** [University of Mississippi Medical Center on CareJobs.Now](https://carejobs.now/employers/university-of-mississippi-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -15,7 +15,7 @@ description: "Open imaging and laboratory jobs at University of Mississippi Medi
 |---|---|---|---|
 | [Diagnostic Sonographer - ECHO/VASC - Main Campus -PRN Weekend Days](https://carejobs.now/jobs/university-of-mississippi-medical-center/diagnostic-sonographer-echo-vasc-main-campus-prn-weekend-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 24 |
 | [MRI Technologist - Colony Park North - Full-Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/mri-technologist-colony-park-north-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ridgeland, MS |  | Dec 18 |
-| [Milk Lab Technician - Children's of Mississippi - PRN](https://carejobs.now/jobs/university-of-mississippi-medical-center/milk-lab-technician-children-s-of-mississippi-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 17 |
+| [Milk Lab Technician - Children's of Mississippi - PRN](https://carejobs.now/jobs/university-of-mississippi-medical-center/milk-lab-technician-children-s-of-mississippi-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 18 |
 | [Diagnostic Sonographer - Echo/Vascular - Main Campus - Full Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/diagnostic-sonographer-echo-vascular-main-campus-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 9 |
 | [MRI Technologist - Imaging - Main Campus - Full Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/mri-technologist-imaging-main-campus-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 4 |
 | [Animal Lab Technician \_ Center for Comparative Research\_ Full Time](https://carejobs.now/jobs/university-of-mississippi-medical-center/animal-lab-technician-center-for-comparative-research-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, MS |  | Dec 2 |

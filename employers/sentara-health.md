@@ -5,16 +5,16 @@ description: "Open imaging and laboratory jobs at Sentara Health, with the pay e
 
 # Sentara Health: imaging and laboratory jobs (2027)
 
-**13 open imaging and laboratory jobs at Sentara Health on this list. Updated Dec 31, 2026.** [Sentara Health on CareJobs.Now](https://carejobs.now/employers/sentara-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**13 open imaging and laboratory jobs at Sentara Health on this list. Updated Jan 1, 2027.** [Sentara Health on CareJobs.Now](https://carejobs.now/employers/sentara-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [MRI Technologist](https://carejobs.now/jobs/sentara-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charlottesville, Woodridge and 5 more, VA | $41.24-$61.82/hr | Dec 18 |
-| [Phlebotomist- Clinical Lab Assistant](https://carejobs.now/jobs/sentara-health/phlebotomist-clinical-lab-assistant?utm_source=github&utm_medium=imaging-lab-jobs-list) | Williamsburg, Virginia Beach and 3 more, VA | $19.88-$29.43/hr | Dec 18 |
+| [Phlebotomist- Clinical Lab Assistant](https://carejobs.now/jobs/sentara-health/phlebotomist-clinical-lab-assistant?utm_source=github&utm_medium=imaging-lab-jobs-list) | Williamsburg, Virginia Beach and 2 more, VA | $19.88-$29.43/hr | Dec 18 |
 | [Phlebotomist-Clinical Lab](https://carejobs.now/jobs/sentara-health/phlebotomist-clinical-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gloucester, VA | $19.88-$29.43/hr | Dec 18 |
 | [Diagnostic Medical Sonographer](https://carejobs.now/jobs/sentara-health/diagnostic-medical-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Suffolk, VA | $40.8-$60.63/hr | Dec 17 |
 | [Medical Laboratory Scientist](https://carejobs.now/jobs/sentara-health/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Woodridge, Norfolk and 2 more, VA | $37.13-$54.39/hr | Dec 17 |

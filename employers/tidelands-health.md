@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at Tidelands Health, with the pay
 
 # Tidelands Health: imaging and laboratory jobs (2027)
 
-**6 open imaging and laboratory jobs at Tidelands Health on this list. Updated Dec 31, 2026.** [Tidelands Health on CareJobs.Now](https://carejobs.now/employers/tidelands-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**5 open imaging and laboratory jobs at Tidelands Health on this list. Updated Jan 1, 2027.** [Tidelands Health on CareJobs.Now](https://carejobs.now/employers/tidelands-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -17,5 +17,4 @@ description: "Open imaging and laboratory jobs at Tidelands Health, with the pay
 | [Medical Laboratory Technician](https://carejobs.now/jobs/tidelands-health/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Murrells Inlet, SC |  | Nov 30 |
 | [MLT/MT](https://carejobs.now/jobs/tidelands-health/mlt-mt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Murrells Inlet, SC |  | Nov 11 |
 | [Medical Laboratory Scientist](https://carejobs.now/jobs/tidelands-health/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Murrells Inlet, SC |  | Oct 28 |
-| [Night shift MLT/MT](https://carejobs.now/jobs/tidelands-health/night-shift-mlt-mt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Murrells Inlet, SC |  | Sep 15 |
 | [Medical Laboratory Scientist (MT)](https://carejobs.now/jobs/tidelands-health/medical-laboratory-scientist-mt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Georgetown, SC |  | Sep 2 |

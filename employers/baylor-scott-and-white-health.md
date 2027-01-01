@@ -5,18 +5,17 @@ description: "Open imaging and laboratory jobs at Baylor Scott & White Health, w
 
 # Baylor Scott & White Health: imaging and laboratory jobs (2027)
 
-**12 open imaging and laboratory jobs at Baylor Scott & White Health on this list. Updated Dec 31, 2026.** [Baylor Scott & White Health on CareJobs.Now](https://carejobs.now/employers/baylor-scott-and-white-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**11 open imaging and laboratory jobs at Baylor Scott & White Health on this list. Updated Jan 1, 2027.** [Baylor Scott & White Health on CareJobs.Now](https://carejobs.now/employers/baylor-scott-and-white-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Multispecialty Sonographer PRN](https://carejobs.now/jobs/baylor-scott-and-white-health/multispecialty-sonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Round Rock and Irving, TX |  | Dec 31 |
 | [MRI Tech FT Nights](https://carejobs.now/jobs/baylor-scott-and-white-health/mri-tech-ft-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, TX |  | Dec 30 |
 | [Multispecialty Sonographer](https://carejobs.now/jobs/baylor-scott-and-white-health/multispecialty-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Forney, College Station and 1 more, TX |  | Dec 30 |
-| [Multispecialty Sonographer FT Nights](https://carejobs.now/jobs/baylor-scott-and-white-health/multispecialty-sonographer-ft-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Waxahachie, TX |  | Dec 30 |
-| [Radiologic Tech FT Nights](https://carejobs.now/jobs/baylor-scott-and-white-health/radiologic-tech-ft-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dallas, Irving and 1 more, TX |  | Dec 30 |
 | [Lab Tech 2](https://carejobs.now/jobs/baylor-scott-and-white-health/lab-tech-2?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Worth, Bee Cave and 3 more, TX |  | Dec 29 |
 | [Lab Tech 3](https://carejobs.now/jobs/baylor-scott-and-white-health/lab-tech-3?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grapevine, TX |  | Dec 29 |
 | [MRI Tech](https://carejobs.now/jobs/baylor-scott-and-white-health/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | College Station and Austin, TX |  | Dec 29 |

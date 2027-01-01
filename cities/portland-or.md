@@ -1,34 +1,37 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Portland, OR (2027)"
-description: "42 open imaging and laboratory jobs in Portland, Oregon, with the pay each posting states. Updated every day."
+description: "45 open imaging and laboratory jobs in Portland, Oregon, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Portland, OR (2027)
 
-**42 open imaging and laboratory jobs in Portland, OR, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Oregon: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**45 open imaging and laboratory jobs in Portland, OR, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Oregon: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/oregon?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Oregon](../states/oregon.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Converdia Health Staffing | [Travel Mammography Tech](https://carejobs.now/jobs/converdia-health-staffing/travel-mammography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,147-$2,434/wk | Jan 1 |
+| Health Advocates Network | [Ultrasound Tech](https://carejobs.now/jobs/health-advocates-network/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Jan 1 |
+| Prime Healthcare Staffing | [Travel CT Tech](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,660-$3,198/wk | Jan 1 |
+| Providence | [CT Technologist](https://carejobs.now/jobs/providence/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $40.65-$81.91/hr | Jan 1 |
+| Skyline Med Staff | [Travel Mammo Tech](https://carejobs.now/jobs/skyline-med-staff/travel-mammo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,331-$2,520/wk | Jan 1 |
+| TGL MedStaff | [Travel Radiology - Mammography](https://carejobs.now/jobs/tgl-medstaff/travel-radiology-mammography?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,763-$2,923/wk | Jan 1 |
+| THP Healthcare Staffing | [Travel Radiology/Cardiology - Interventional Radiology Tech](https://carejobs.now/jobs/thp-healthcare-staffing/travel-radiology-cardiology-interventional-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,259-$3,506/wk | Jan 1 |
+| Talent4Health | [Travel Mammography Technologist](https://carejobs.now/jobs/talent4health/travel-mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,199-$3,813/wk | Jan 1 |
+| Trustaff | [Mammography Tech](https://carejobs.now/jobs/trustaff/mammography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,985-$3,033/wk | Jan 1 |
+| Anders Group | [Travel Mammography Tech](https://carejobs.now/jobs/anders-group/travel-mammography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
+| Coast Medical Service | [Allied: Mammogram Tech](https://carejobs.now/jobs/coast-medical-service/allied-mammogram-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
+| Providence | [Ultrasound Technologist - Ultrasound](https://carejobs.now/jobs/providence/ultrasound-technologist-ultrasound?utm_source=github&utm_medium=imaging-lab-jobs-list) | $43.64-$72.66/hr | Dec 31 |
 | American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
-| Converdia Health Staffing | [Travel Mammography Tech](https://carejobs.now/jobs/converdia-health-staffing/travel-mammography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,147-$2,434/wk | Dec 30 |
-| Health Advocates Network | [Ultrasound Tech](https://carejobs.now/jobs/health-advocates-network/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
 | Kaiser Permanente | [Medical Laboratory Technician](https://carejobs.now/jobs/kaiser-permanente/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | $30.29-$48.27/hr | Dec 30 |
 | Labcorp | [Medical Lab Technician - Portland, OR](https://carejobs.now/jobs/labcorp/medical-lab-technician-portland-or?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
-| Modern Healthcare Solutions | [Travel Mammo Tech](https://carejobs.now/jobs/modern-healthcare-solutions/travel-mammo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,518-$2,815/wk | Dec 30 |
-| Prime Healthcare Staffing | [Travel CT Tech](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,669-$3,136/wk | Dec 30 |
-| Skyline Med Staff | [Travel Mammo Tech](https://carejobs.now/jobs/skyline-med-staff/travel-mammo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,331-$2,520/wk | Dec 30 |
-| TGL MedStaff | [Travel Radiology - Mammography](https://carejobs.now/jobs/tgl-medstaff/travel-radiology-mammography?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,763-$2,923/wk | Dec 30 |
-| Talent4Health | [Travel Mammography Technologist](https://carejobs.now/jobs/talent4health/travel-mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,199-$3,813/wk | Dec 30 |
-| Voca Healthcare | [Travel Mammography Technician](https://carejobs.now/jobs/voca-healthcare/travel-mammography-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | $63.95-$71.10/hr | Dec 30 |
+| Quest Diagnostics | [Phlebotomist II Territory](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-territory?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
 | Adventist Health | [Echocardiographic Technician (Outpatient), FT and Day shift](https://carejobs.now/jobs/adventist-health/echocardiographic-technician-outpatient-ft-and-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | $46.67-$69.94/hr | Dec 29 |
 | Adventist Health | [Medical Technologist, Per Diem and Variable shift](https://carejobs.now/jobs/adventist-health/medical-technologist-per-diem-and-variable-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | $36.08-$54.07/hr | Dec 29 |
 | Providence | [MRI Technologist](https://carejobs.now/jobs/providence/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $46.60-$86.54/hr | Dec 29 |
-| Quest Diagnostics | [Phlebotomist II Territory](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii-territory?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
-| Providence | [Ultrasound Technologist - Ultrasound](https://carejobs.now/jobs/providence/ultrasound-technologist-ultrasound?utm_source=github&utm_medium=imaging-lab-jobs-list) | $43.64-$72.66/hr | Dec 24 |
 | Adventist Health | [Medical Technologist, Part-time, Day Shift](https://carejobs.now/jobs/adventist-health/medical-technologist-part-time-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | $36.08-$54.07/hr | Dec 23 |
 | Advantis Medical | [Travel Ultrasound Tech - Portland, OR](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-portland-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2184/wk | Dec 18 |
 | Cross Country Healthcare | [Travel Ultrasonographer General - Portland, OR](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-portland-or?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2324/wk | Dec 18 |

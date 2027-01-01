@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at HonorHealth, with the pay each
 
 # HonorHealth: imaging and laboratory jobs (2027)
 
-**10 open imaging and laboratory jobs at HonorHealth on this list. Updated Dec 31, 2026.** [HonorHealth on CareJobs.Now](https://carejobs.now/employers/honorhealth?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**10 open imaging and laboratory jobs at HonorHealth on this list. Updated Jan 1, 2027.** [HonorHealth on CareJobs.Now](https://carejobs.now/employers/honorhealth?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -21,5 +21,5 @@ description: "Open imaging and laboratory jobs at HonorHealth, with the pay each
 | [Ultrasound Tech On-Call/PRN Free Standing ER Prasada](https://carejobs.now/jobs/honorhealth/ultrasound-tech-on-call-prn-free-standing-er-prasada?utm_source=github&utm_medium=imaging-lab-jobs-list) | Surprise, AZ |  | Dec 16 |
 | [Ultrasound Tech PRN/On-Call Free Standing ER Paradise Valley](https://carejobs.now/jobs/honorhealth/ultrasound-tech-prn-on-call-free-standing-er-paradise-valley?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fsed, AZ |  | Dec 16 |
 | [Lead Laboratory Tech](https://carejobs.now/jobs/honorhealth/lead-laboratory-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ |  | Dec 9 |
-| [Ultrasound Tech](https://carejobs.now/jobs/honorhealth/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix and Scottsdale, AZ |  | Dec 2 |
+| [Ultrasound Tech](https://carejobs.now/jobs/honorhealth/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Scottsdale, AZ |  | Dec 1 |
 | [MRI Tech Float Pool](https://carejobs.now/jobs/honorhealth/mri-tech-float-pool?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ |  | Oct 7 |

@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at BioLife Plasma Services, with 
 
 # BioLife Plasma Services: imaging and laboratory jobs (2027)
 
-**25 open imaging and laboratory jobs at BioLife Plasma Services on this list. Updated Dec 31, 2026.** [BioLife Plasma Services on CareJobs.Now](https://carejobs.now/employers/biolife-plasma-services?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**24 open imaging and laboratory jobs at BioLife Plasma Services on this list. Updated Jan 1, 2027.** [BioLife Plasma Services on CareJobs.Now](https://carejobs.now/employers/biolife-plasma-services?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -21,7 +21,6 @@ description: "Open imaging and laboratory jobs at BioLife Plasma Services, with 
 | [Medical Screener/Phlebotomist](https://carejobs.now/jobs/biolife-plasma-services/medical-screener-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fresno, CA | $16-$19/hr | Dec 22 |
 | [Part Time, Entry Level Phlebotomist](https://carejobs.now/jobs/biolife-plasma-services/part-time-entry-level-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Thornton, CO | $19.00/hour | Dec 22 |
 | [Phlebotomist (On the Job Training plus Benefits Starting Day 1)](https://carejobs.now/jobs/biolife-plasma-services/phlebotomist-on-the-job-training-plus-benefits-starting-day-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Findlay, OH | $16.00/hour | Dec 22 |
-| [Plasma Center Phlebotomist - Day 1 Benefits!](https://carejobs.now/jobs/biolife-plasma-services/plasma-center-phlebotomist-day-1-benefits?utm_source=github&utm_medium=imaging-lab-jobs-list) | Toledo, OH | $16.00/hour | Dec 18 |
 | [Plasma Center Technician](https://carejobs.now/jobs/biolife-plasma-services/plasma-center-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gainesville, FL |  | Dec 18 |
 | [Entry Level Phlebotomist/Medical Screener](https://carejobs.now/jobs/biolife-plasma-services/entry-level-phlebotomist-medical-screener?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newark, DE | $16-$17/hr | Dec 17 |
 | [Part Time Phlebotomist / Medical Screener](https://carejobs.now/jobs/biolife-plasma-services/part-time-phlebotomist-medical-screener?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cheyenne, WY | $16.00/hour | Dec 17 |

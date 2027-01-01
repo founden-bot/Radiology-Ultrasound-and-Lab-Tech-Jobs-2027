@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at Ochsner Health, with the pay e
 
 # Ochsner Health: imaging and laboratory jobs (2027)
 
-**32 open imaging and laboratory jobs at Ochsner Health on this list. Updated Dec 31, 2026.** [Ochsner Health on CareJobs.Now](https://carejobs.now/employers/ochsner-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**31 open imaging and laboratory jobs at Ochsner Health on this list. Updated Jan 1, 2027.** [Ochsner Health on CareJobs.Now](https://carejobs.now/employers/ochsner-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -16,7 +16,6 @@ description: "Open imaging and laboratory jobs at Ochsner Health, with the pay e
 | [CT Technologist - PRN](https://carejobs.now/jobs/ochsner-health/ct-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Slidell, LA |  | Dec 8 |
 | [CT Technologist- Evenings](https://carejobs.now/jobs/ochsner-health/ct-technologist-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Slidell, LA |  | Dec 2 |
 | [CT Technologist WOW (Work on Weekend) - FT - Main Campus](https://carejobs.now/jobs/ochsner-health/ct-technologist-wow-work-on-weekend-ft-main-campus?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA |  | Nov 25 |
-| [CT Technologist- Nights](https://carejobs.now/jobs/ochsner-health/ct-technologist-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, LA |  | Nov 24 |
 | [CT Technologist- PRN - Clinic](https://carejobs.now/jobs/ochsner-health/ct-technologist-prn-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Covington, LA |  | Oct 20 |
 | [CT Technologist - FT - West Bank](https://carejobs.now/jobs/ochsner-health/ct-technologist-ft-west-bank?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gretna, LA |  | Oct 8 |
 | [CT Technologist – Interventional Radiology Department - OMC New Orleans - Full Time (Days)](https://carejobs.now/jobs/ochsner-health/ct-technologist-interventional-radiology-department-omc-new-orleans-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA |  | Jun 23 |

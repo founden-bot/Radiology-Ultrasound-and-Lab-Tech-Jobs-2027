@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at One Medical, with the pay each
 
 # One Medical: imaging and laboratory jobs (2027)
 
-**9 open imaging and laboratory jobs at One Medical on this list. Updated Dec 31, 2026.** [One Medical on CareJobs.Now](https://carejobs.now/employers/one-medical?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**9 open imaging and laboratory jobs at One Medical on this list. Updated Jan 1, 2027.** [One Medical on CareJobs.Now](https://carejobs.now/employers/one-medical?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 

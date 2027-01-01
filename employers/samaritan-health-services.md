@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at Samaritan Health Services, wit
 
 # Samaritan Health Services: imaging and laboratory jobs (2027)
 
-**7 open imaging and laboratory jobs at Samaritan Health Services on this list. Updated Dec 31, 2026.** [Samaritan Health Services on CareJobs.Now](https://carejobs.now/employers/samaritan-health-services?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**7 open imaging and laboratory jobs at Samaritan Health Services on this list. Updated Jan 1, 2027.** [Samaritan Health Services on CareJobs.Now](https://carejobs.now/employers/samaritan-health-services?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 

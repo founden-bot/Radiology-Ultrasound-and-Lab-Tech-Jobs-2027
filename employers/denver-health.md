@@ -5,14 +5,15 @@ description: "Open imaging and laboratory jobs at Denver Health, with the pay ea
 
 # Denver Health: imaging and laboratory jobs (2027)
 
-**11 open imaging and laboratory jobs at Denver Health on this list. Updated Dec 31, 2026.** [Denver Health on CareJobs.Now](https://carejobs.now/employers/denver-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**12 open imaging and laboratory jobs at Denver Health on this list. Updated Jan 1, 2027.** [Denver Health on CareJobs.Now](https://carejobs.now/employers/denver-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Technologist I, Mammography](https://carejobs.now/jobs/denver-health/technologist-i-mammography?utm_source=github&utm_medium=imaging-lab-jobs-list) | Denver, CO | $35.47 - $53.21 / hr | Dec 31 |
 | [Magnetic Resonance Imaging Technologist - .5 FTE](https://carejobs.now/jobs/denver-health/magnetic-resonance-imaging-technologist-5-fte?utm_source=github&utm_medium=imaging-lab-jobs-list) | Denver, CO | $35.31 - $52.97 / hr | Dec 24 |
 | [Magnetic Resonance Imaging Technologist II](https://carejobs.now/jobs/denver-health/magnetic-resonance-imaging-technologist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Denver, CO | $37.30 - $55.95 / hr | Dec 22 |
 | [Magnetic Resonance Imaging Technologist II - Weekends](https://carejobs.now/jobs/denver-health/magnetic-resonance-imaging-technologist-ii-weekends?utm_source=github&utm_medium=imaging-lab-jobs-list) | Denver, CO | $37.30 - $55.95 / hr | Dec 22 |

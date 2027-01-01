@@ -1,25 +1,23 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Fort Wayne, IN (2027)"
-description: "22 open imaging and laboratory jobs in Fort Wayne, Indiana, with the pay each posting states. Updated every day."
+description: "19 open imaging and laboratory jobs in Fort Wayne, Indiana, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Fort Wayne, IN (2027)
 
-**22 open imaging and laboratory jobs in Fort Wayne, IN, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Indiana: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**19 open imaging and laboratory jobs in Fort Wayne, IN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Indiana: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/indiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Indiana](../states/indiana.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| ADN Healthcare | [Travel CT Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
+| ADN Healthcare | [Travel CT Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Jan 1 |
 | All-Stat Portable | [Ultrasound Sonographer](https://carejobs.now/jobs/all-stat-portable/ultrasound-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
 | American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
 | Labcorp | [Phlebotomist - Part-Time - Fort Wayne, IN](https://carejobs.now/jobs/labcorp/phlebotomist-part-time-fort-wayne-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | $17.75 - $22.00 per hour | Dec 30 |
-| American Health Associates | [Phlebotomist](https://carejobs.now/jobs/american-health-associates/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | CHS (Community Health Systems) | [Phlebotomist - PRN - Evenings/Nights](https://carejobs.now/jobs/chs-community-health-systems/phlebotomist-prn-evenings-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
-| Parkview Health | [CT Scanner Tech](https://carejobs.now/jobs/parkview-health/ct-scanner-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | CHS (Community Health Systems) | [Medical Technologist (MT/MLT) - Chemistry](https://carejobs.now/jobs/chs-community-health-systems/medical-technologist-mt-mlt-chemistry?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 26 |
 | CHS (Community Health Systems) | [Medical Technologist (MT/MLT) - Evenings](https://carejobs.now/jobs/chs-community-health-systems/medical-technologist-mt-mlt-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 26 |
 | CHS (Community Health Systems) | [Medical Technologist (MT/MLT) - Hematology](https://carejobs.now/jobs/chs-community-health-systems/medical-technologist-mt-mlt-hematology?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 26 |
@@ -34,4 +32,3 @@ description: "22 open imaging and laboratory jobs in Fort Wayne, Indiana, with t
 | CHS (Community Health Systems) | [MRI Technologist (PRN) - NEW PAY RATES](https://carejobs.now/jobs/chs-community-health-systems/mri-technologist-prn-new-pay-rates?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 24 |
 | Parkview Health | [MRI Technologist](https://carejobs.now/jobs/parkview-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 23 |
 | Vibra Healthcare | [MRI Technician Traveler](https://carejobs.now/jobs/vibra-healthcare/mri-technician-traveler?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 14 |
-| Parkview Health | [MRI Technologist - Flex Team](https://carejobs.now/jobs/parkview-health/mri-technologist-flex-team?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Sep 22 |

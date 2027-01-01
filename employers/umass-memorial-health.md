@@ -5,15 +5,14 @@ description: "Open imaging and laboratory jobs at UMass Memorial Health, with th
 
 # UMass Memorial Health: imaging and laboratory jobs (2027)
 
-**10 open imaging and laboratory jobs at UMass Memorial Health on this list. Updated Dec 31, 2026.** [UMass Memorial Health on CareJobs.Now](https://carejobs.now/employers/umass-memorial-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**9 open imaging and laboratory jobs at UMass Memorial Health on this list. Updated Jan 1, 2027.** [UMass Memorial Health on CareJobs.Now](https://carejobs.now/employers/umass-memorial-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Ultrasound Tech MRMC - 26 hr Days](https://carejobs.now/jobs/umass-memorial-health/ultrasound-tech-mrmc-26-hr-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milford, MA | $33.66 - $60.58/hour | Dec 30 |
 | [Phlebotomist/Lab Support Tech - Milford Regional Outpatient Sites - Per Diem](https://carejobs.now/jobs/umass-memorial-health/phlebotomist-lab-support-tech-milford-regional-outpatient-sites-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milford, Medway and 4 more, MA | $16.18 - $29.13/hour | Dec 28 |
 | [Phlebotomist/Lab Support Tech I - Milford Regional Inpatient - 24 hours, Evenings](https://carejobs.now/jobs/umass-memorial-health/phlebotomist-lab-support-tech-i-milford-regional-inpatient-24-hours-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milford, MA | $16.18 - $29.13/hour | Dec 28 |
 | [Phlebotomist/Lab Support Tech I - Outpatient Sites, Per Diem](https://carejobs.now/jobs/umass-memorial-health/phlebotomist-lab-support-tech-i-outpatient-sites-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milford, MA | $15.00 - $27.74/hour | Dec 28 |

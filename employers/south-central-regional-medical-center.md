@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at South Central Regional Medical
 
 # South Central Regional Medical Center: imaging and laboratory jobs (2027)
 
-**6 open imaging and laboratory jobs at South Central Regional Medical Center on this list. Updated Dec 31, 2026.** [South Central Regional Medical Center on CareJobs.Now](https://carejobs.now/employers/south-central-regional-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**6 open imaging and laboratory jobs at South Central Regional Medical Center on this list. Updated Jan 1, 2027.** [South Central Regional Medical Center on CareJobs.Now](https://carejobs.now/employers/south-central-regional-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 

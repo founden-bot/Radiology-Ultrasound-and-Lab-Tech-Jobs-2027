@@ -5,18 +5,18 @@ description: "22 open imaging and laboratory jobs in Fargo, North Dakota, with t
 
 # Radiology, Ultrasound and Lab Tech Jobs in Fargo, ND (2027)
 
-**22 open imaging and laboratory jobs in Fargo, ND, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in North Dakota: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/north-dakota?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/north-dakota?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/north-dakota?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/north-dakota?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/north-dakota?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**22 open imaging and laboratory jobs in Fargo, ND, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in North Dakota: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/north-dakota?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/north-dakota?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/north-dakota?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/north-dakota?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/north-dakota?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in North Dakota](../states/north-dakota.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Vitalant | [Phlebotomist](https://carejobs.now/jobs/vitalant/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
+| Avera Health | [Sonographer](https://carejobs.now/jobs/avera-health/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | $32.25-$56.02/hr | Dec 16 |
+| Vitalant | [Phlebotomist](https://carejobs.now/jobs/vitalant/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
 | Sanford Health | [Radiology Technologist](https://carejobs.now/jobs/sanford-health/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 23 |
 | Avera Health | [Radiology Technologist](https://carejobs.now/jobs/avera-health/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 16 |
-| Avera Health | [Sonographer](https://carejobs.now/jobs/avera-health/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | $32.25-$56.02/hr | Dec 16 |
 | Sanford Health | [Vascular Sonographer](https://carejobs.now/jobs/sanford-health/vascular-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | $32.50-$52/hr | Dec 14 |
 | Sanford Health | [Medical Laboratory Scientist / Technician - Days](https://carejobs.now/jobs/sanford-health/medical-laboratory-scientist-technician-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | $22.00 - $44.00/hour | Dec 9 |
 | Avera Health | [Sonographer / PRN](https://carejobs.now/jobs/avera-health/sonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | $32.25-$49/hr | Dec 8 |

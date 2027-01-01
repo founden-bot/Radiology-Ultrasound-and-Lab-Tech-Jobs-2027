@@ -1,20 +1,19 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Plymouth, MA (2027)"
-description: "6 open imaging and laboratory jobs in Plymouth, Massachusetts, with the pay each posting states. Updated every day."
+description: "5 open imaging and laboratory jobs in Plymouth, Massachusetts, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Plymouth, MA (2027)
 
-**6 open imaging and laboratory jobs in Plymouth, MA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Massachusetts: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**5 open imaging and laboratory jobs in Plymouth, MA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Massachusetts: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/massachusetts?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Massachusetts](../states/massachusetts.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Concentric Healthcare Solutions | [Phlebotomist](https://carejobs.now/jobs/concentric-healthcare-solutions/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
-| Quest Diagnostics | [Phlebotomy Representative - Site Lead](https://carejobs.now/jobs/quest-diagnostics/phlebotomy-representative-site-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | $20.80-$28.87/hr | Dec 30 |
 | Beth Israel Lahey Health | [Medical Laboratory Scientist II/FT/Ambulatory Lab site](https://carejobs.now/jobs/beth-israel-lahey-health/medical-laboratory-scientist-ii-ft-ambulatory-lab-site?utm_source=github&utm_medium=imaging-lab-jobs-list) | $39.59 - $53.28/hour | Dec 23 |
 | Beth Israel Lahey Health | [MLT](https://carejobs.now/jobs/beth-israel-lahey-health/mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | $33.67 - $52.12/hour | Dec 16 |
 | Beth Israel Lahey Health | [Medical Lab Tech (ACSP OR HEW Certified) 36/N](https://carejobs.now/jobs/beth-israel-lahey-health/medical-lab-tech-acsp-or-hew-certified-36-n?utm_source=github&utm_medium=imaging-lab-jobs-list) | $32.35 - $50.07/hour | Dec 16 |

@@ -5,16 +5,15 @@ description: "Open imaging and laboratory jobs at UPMC, with the pay each postin
 
 # UPMC: imaging and laboratory jobs (2027)
 
-**20 open imaging and laboratory jobs at UPMC on this list. Updated Dec 31, 2026.** [UPMC on CareJobs.Now](https://carejobs.now/employers/upmc?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**19 open imaging and laboratory jobs at UPMC on this list. Updated Jan 1, 2027.** [UPMC on CareJobs.Now](https://carejobs.now/employers/upmc?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Interventional Technologist (IR)](https://carejobs.now/jobs/upmc/interventional-technologist-ir?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pittsburgh, PA | $32.59-$46.39/hr | Dec 30 |
-| [Radiology Technologist (Outpatient)](https://carejobs.now/jobs/upmc/radiology-technologist-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pittsburgh, PA | $27.76-$41.76/hr | Dec 30 |
+| [CT Technologist](https://carejobs.now/jobs/upmc/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Harrisburg, New Castle and 5 more, PA |  | Dec 31 |
 | [Part-Time Sonographer - OB/GYN](https://carejobs.now/jobs/upmc/part-time-sonographer-ob-gyn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pittsburgh, PA | $34.4-$49.66/hr | Dec 29 |
 | [Medical Laboratory Scientist](https://carejobs.now/jobs/upmc/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jamestown, NY |  | Dec 28 |
 | [OB Sonographer - Maternal Fetal Medicine](https://carejobs.now/jobs/upmc/ob-sonographer-maternal-fetal-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) | Harrisburg, PA | $35.94-$50.68/hr | Dec 28 |

@@ -1,13 +1,13 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Gilbert, AZ (2027)"
-description: "14 open imaging and laboratory jobs in Gilbert, Arizona, with the pay each posting states. Updated every day."
+description: "13 open imaging and laboratory jobs in Gilbert, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Gilbert, AZ (2027)
 
-**14 open imaging and laboratory jobs in Gilbert, AZ, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Arizona: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**13 open imaging and laboratory jobs in Gilbert, AZ, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Arizona: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Arizona](../states/arizona.md) · [All imaging and laboratory jobs](../README.md)
 
@@ -17,7 +17,6 @@ description: "14 open imaging and laboratory jobs in Gilbert, Arizona, with the 
 | Sonora Quest Laboratories | [Hospital Phlebotomy Tech I - Banner Gateway (Day Shift)](https://carejobs.now/jobs/sonora-quest-laboratories/hospital-phlebotomy-tech-i-banner-gateway-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | $19 per hour | Dec 30 |
 | Sonora Quest Laboratories | [Hospital Phlebotomy Tech I - Banner Gateway (Evening Shift)](https://carejobs.now/jobs/sonora-quest-laboratories/hospital-phlebotomy-tech-i-banner-gateway-evening-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | $19 per hour | Dec 30 |
 | Sonora Quest Laboratories | [Hospital Phlebotomy Tech I - Banner Gateway (Night Shift)](https://carejobs.now/jobs/sonora-quest-laboratories/hospital-phlebotomy-tech-i-banner-gateway-night-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | $19 per hour | Dec 30 |
-| Malone Healthcare | [CT Tech - Gilbert, AZ](https://carejobs.now/jobs/malone-healthcare/ct-tech-gilbert-az?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,710.33/week | Dec 29 |
 | Nutex Health | [Ultrasound Technician](https://carejobs.now/jobs/nutex-health/ultrasound-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 22 |
 | Nutex Health | [Ultrasound Technologist](https://carejobs.now/jobs/nutex-health/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 21 |
 | CommonSpirit Health | [Medical Laboratory Scientist](https://carejobs.now/jobs/commonspirit-health/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $26.70-$64.70/hr | Dec 16 |

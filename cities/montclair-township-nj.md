@@ -5,16 +5,16 @@ description: "9 open imaging and laboratory jobs in Montclair Township, New Jers
 
 # Radiology, Ultrasound and Lab Tech Jobs in Montclair Township, NJ (2027)
 
-**9 open imaging and laboratory jobs in Montclair Township, NJ, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in New Jersey: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**9 open imaging and laboratory jobs in Montclair Township, NJ, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in New Jersey: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/new-jersey?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in New Jersey](../states/new-jersey.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Trustaff | [CT Technologist](https://carejobs.now/jobs/trustaff/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,367-$3,701/wk | Dec 31 |
-| Modern Healthcare Solutions | [Travel CT Tech](https://carejobs.now/jobs/modern-healthcare-solutions/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,029-$3,642/wk | Dec 30 |
+| Modern Healthcare Solutions | [Travel CT Tech](https://carejobs.now/jobs/modern-healthcare-solutions/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,917-$3,642/wk | Jan 1 |
+| Trustaff | [CT Technologist](https://carejobs.now/jobs/trustaff/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,367-$4,014/wk | Dec 31 |
 | Montclair Breast Center | [Ultrasound Technician - Montclair](https://carejobs.now/jobs/montclair-breast-center/ultrasound-technician-montclair?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 19 |
 | Montclair Breast Center | [MRI Technician - Montclair](https://carejobs.now/jobs/montclair-breast-center/mri-technician-montclair?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 15 |
 | Ardent Health | [Medical Lab Scientist / MLS Generalist](https://carejobs.now/jobs/ardent-health/medical-lab-scientist-mls-generalist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $26.8-$34.84/hr | Dec 11 |

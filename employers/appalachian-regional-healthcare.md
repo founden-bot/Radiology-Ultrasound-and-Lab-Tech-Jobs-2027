@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at Appalachian Regional Healthcar
 
 # Appalachian Regional Healthcare: imaging and laboratory jobs (2027)
 
-**6 open imaging and laboratory jobs at Appalachian Regional Healthcare on this list. Updated Dec 31, 2026.** [Appalachian Regional Healthcare on CareJobs.Now](https://carejobs.now/employers/appalachian-regional-healthcare?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**7 open imaging and laboratory jobs at Appalachian Regional Healthcare on this list. Updated Jan 1, 2027.** [Appalachian Regional Healthcare on CareJobs.Now](https://carejobs.now/employers/appalachian-regional-healthcare?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -19,3 +19,4 @@ description: "Open imaging and laboratory jobs at Appalachian Regional Healthcar
 | [Registered Nuclear Medical Technologist](https://carejobs.now/jobs/appalachian-regional-healthcare/registered-nuclear-medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Beckley, WV |  | Dec 15 |
 | [Phlebotomist](https://carejobs.now/jobs/appalachian-regional-healthcare/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Paintsville, Barbourville and 1 more, KY |  | Nov 24 |
 | [Medical Laboratory Technologist](https://carejobs.now/jobs/appalachian-regional-healthcare/medical-laboratory-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Beckley, WV |  | Oct 19 |
+| [Registered Ultrasound Technologist](https://carejobs.now/jobs/appalachian-regional-healthcare/registered-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Harlan, KY |  | Oct 19 |

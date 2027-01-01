@@ -1,19 +1,19 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Wilmington, DE (2027)"
-description: "29 open imaging and laboratory jobs in Wilmington, Delaware, with the pay each posting states. Updated every day."
+description: "30 open imaging and laboratory jobs in Wilmington, Delaware, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Wilmington, DE (2027)
 
-**29 open imaging and laboratory jobs in Wilmington, DE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Delaware: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**30 open imaging and laboratory jobs in Wilmington, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Delaware: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Delaware](../states/delaware.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
+| ChristianaCare | [CT Scan Technologist I - Outpatient - FT - Day - Helen Graham Center](https://carejobs.now/jobs/christianacare/ct-scan-technologist-i-outpatient-ft-day-helen-graham-center?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
 | Nemours Children's Health | [CT Technologist (Casual/PRN)](https://carejobs.now/jobs/nemours/ct-technologist-casual-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | $50.00/hr | Dec 29 |
 | Aculabs | [Mobile Phlebotomist](https://carejobs.now/jobs/aculabs/mobile-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $16.13-$24/hr | Dec 28 |
 | B Positive National Blood Services | [Plasma Center Specialist/Phlebotomist](https://carejobs.now/jobs/b-positive-national-blood-services/plasma-center-specialist-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 24 |
@@ -25,6 +25,7 @@ description: "29 open imaging and laboratory jobs in Wilmington, Delaware, with 
 | ChristianaCare | [Ultrasound Technologist - Part Time - Day- Broomall](https://carejobs.now/jobs/christianacare/ultrasound-technologist-part-time-day-broomall?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 21 |
 | RadNet | [MRI Technologist](https://carejobs.now/jobs/radnet/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $25-$60/hr | Dec 16 |
 | RadNet | [Mammography Technologist](https://carejobs.now/jobs/radnet/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $26-$80/hr | Dec 16 |
+| Quest Diagnostics | [Phlebotomist II](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 15 |
 | RadNet | [Radiology Technologist](https://carejobs.now/jobs/radnet/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $25-$55/hr | Dec 15 |
 | Nemours Children's Health | [MRI Technologist (Evening & Weekends)](https://carejobs.now/jobs/nemours/mri-technologist-evening-weekends?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 14 |
 | Trinity Health | [Medical Technologist - PRN](https://carejobs.now/jobs/trinity-health/medical-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 11 |

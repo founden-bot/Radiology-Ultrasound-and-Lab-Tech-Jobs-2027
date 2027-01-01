@@ -1,19 +1,21 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Falls Church, VA (2027)"
-description: "12 open imaging and laboratory jobs in Falls Church, Virginia, with the pay each posting states. Updated every day."
+description: "14 open imaging and laboratory jobs in Falls Church, Virginia, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Falls Church, VA (2027)
 
-**12 open imaging and laboratory jobs in Falls Church, VA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Virginia: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**14 open imaging and laboratory jobs in Falls Church, VA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Virginia: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/virginia?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Virginia](../states/virginia.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| ADN Healthcare | [Travel Radiologic Technologist - Interventional Radiology Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-radiologic-technologist-interventional-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,400-$3,927/wk | Dec 30 |
+| ADN Healthcare | [Travel Radiologic Technologist - Interventional Radiology Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-radiologic-technologist-interventional-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,301-$3,927/wk | Jan 1 |
+| Concentric Healthcare Solutions | [Radiology - CT Tech](https://carejobs.now/jobs/concentric-healthcare-solutions/radiology-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Jan 1 |
+| Wellspring One | [Travel Allied: Interventional Radiology Technologist - Falls Church, VA](https://carejobs.now/jobs/wellspring-one/travel-allied-interventional-radiology-technologist-falls-church-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2846/wk | Jan 1 |
 | CompHealth | [A VA Facility Needs a Traveling Medical Technologist - Falls Church, VA](https://carejobs.now/jobs/comphealth/a-va-facility-needs-a-traveling-medical-technologist-falls-church-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1648-$2323/wk | Dec 23 |
 | Inova | [Cardiovascular Sonographer 1](https://carejobs.now/jobs/inova/cardiovascular-sonographer-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | $40.79-$66.49/hr | Dec 22 |
 | Pediatric Specialists of Virginia | [Phlebotomist](https://carejobs.now/jobs/pediatric-specialists-of-virginia/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $24.00 -$27.00 per hour | Dec 21 |

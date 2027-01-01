@@ -1,23 +1,25 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Tulsa, OK (2027)"
-description: "34 open imaging and laboratory jobs in Tulsa, Oklahoma, with the pay each posting states. Updated every day."
+description: "36 open imaging and laboratory jobs in Tulsa, Oklahoma, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Tulsa, OK (2027)
 
-**34 open imaging and laboratory jobs in Tulsa, OK, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Oklahoma: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**36 open imaging and laboratory jobs in Tulsa, OK, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Oklahoma: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Oklahoma](../states/oklahoma.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| AHS Staffing | [CT Tech Radiology / Cardiology](https://carejobs.now/jobs/ahs-staffing/ct-tech-radiology-cardiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | $16-$44.32/hr | Jan 1 |
+| Modern Healthcare Solutions | [Travel CT Tech](https://carejobs.now/jobs/modern-healthcare-solutions/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,917-$3,642/wk | Jan 1 |
+| Malone Healthcare | [X-Ray Tech - Tulsa, OK](https://carejobs.now/jobs/malone-healthcare/x-ray-tech-tulsa-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,911.7/week | Dec 31 |
 | Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
 | Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
-| AHS Staffing | [CT Tech Radiology / Cardiology](https://carejobs.now/jobs/ahs-staffing/ct-tech-radiology-cardiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | $22.21-$44.32/hr | Dec 30 |
+| Saint Francis Health System | [Radiology Technologist](https://carejobs.now/jobs/saint-francis-health-system/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
 | Ascension | [MRI Tech](https://carejobs.now/jobs/ascension/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $33.45-$56.45/hr | Dec 30 |
-| Modern Healthcare Solutions | [Travel CT Tech](https://carejobs.now/jobs/modern-healthcare-solutions/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,029-$3,642/wk | Dec 30 |
 | OSU Medical Center | [Phlebotomist (Nights)](https://carejobs.now/jobs/osu-medical-center/phlebotomist-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
 | Saint Francis Health System | [Radiology Technologist Multi-Modality](https://carejobs.now/jobs/saint-francis-health-system/radiology-technologist-multi-modality?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
 | Saint Francis Health System | [Registered Ultrasound Technologist](https://carejobs.now/jobs/saint-francis-health-system/registered-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |

@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at SSM Health, with the pay each 
 
 # SSM Health: imaging and laboratory jobs (2027)
 
-**19 open imaging and laboratory jobs at SSM Health on this list. Updated Dec 31, 2026.** [SSM Health on CareJobs.Now](https://carejobs.now/employers/ssm-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**18 open imaging and laboratory jobs at SSM Health on this list. Updated Jan 1, 2027.** [SSM Health on CareJobs.Now](https://carejobs.now/employers/ssm-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -24,7 +24,6 @@ description: "Open imaging and laboratory jobs at SSM Health, with the pay each 
 | [Medical Laboratory Technician](https://carejobs.now/jobs/ssm-health/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Centralia, IL |  | Dec 16 |
 | [Clinical Laboratory Technician](https://carejobs.now/jobs/ssm-health/clinical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madison, WI |  | Dec 10 |
 | [Medical Laboratory Scientist Lead](https://carejobs.now/jobs/ssm-health/medical-laboratory-scientist-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 10 |
-| [Magnetic Resonance Imaging MRI Technologist - Float](https://carejobs.now/jobs/ssm-health/magnetic-resonance-imaging-mri-technologist-float?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madison, WI |  | Dec 8 |
 | [Clinical Lab Scientist](https://carejobs.now/jobs/ssm-health/clinical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madison, WI |  | Dec 1 |
 | [Medical Laboratory Scientist (MLS)](https://carejobs.now/jobs/ssm-health/medical-laboratory-scientist-mls?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 1 |
 | [Medical Laboratory Technician - Non-Certified](https://carejobs.now/jobs/ssm-health/medical-laboratory-technician-non-certified?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Louis, MO |  | Dec 1 |

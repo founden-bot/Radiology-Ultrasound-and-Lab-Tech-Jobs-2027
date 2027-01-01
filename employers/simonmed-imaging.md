@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at SimonMed Imaging, with the pay
 
 # SimonMed Imaging: imaging and laboratory jobs (2027)
 
-**8 open imaging and laboratory jobs at SimonMed Imaging on this list. Updated Dec 31, 2026.** [SimonMed Imaging on CareJobs.Now](https://carejobs.now/employers/simonmed-imaging?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**7 open imaging and laboratory jobs at SimonMed Imaging on this list. Updated Jan 1, 2027.** [SimonMed Imaging on CareJobs.Now](https://carejobs.now/employers/simonmed-imaging?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -18,6 +18,5 @@ description: "Open imaging and laboratory jobs at SimonMed Imaging, with the pay
 | [Ultrasound Technologist](https://carejobs.now/jobs/simonmed-imaging/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, Scottsdale and 3 more, AZ |  | Dec 30 |
 | [Ultrasound Technologist - Non ARDMS](https://carejobs.now/jobs/simonmed-imaging/ultrasound-technologist-non-ardms?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tucson, AZ |  | Dec 30 |
 | [X-Ray Technologist](https://carejobs.now/jobs/simonmed-imaging/x-ray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Apache Junction, Phoenix and 12 more, AZ |  | Dec 30 |
-| [CT Technologist](https://carejobs.now/jobs/simonmed-imaging/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tucson, Flagstaff and 4 more, AZ |  | Dec 29 |
 | [Echo Ultrasound Technologist](https://carejobs.now/jobs/simonmed-imaging/echo-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Arizona |  | Dec 29 |
 | [Mammography Technologist, $5,000 sign-on Bonus](https://carejobs.now/jobs/simonmed-imaging/mammography-technologist-5-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reno, NV |  | Dec 29 |

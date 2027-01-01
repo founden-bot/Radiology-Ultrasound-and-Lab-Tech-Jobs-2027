@@ -5,14 +5,16 @@ description: "Open imaging and laboratory jobs at Avera Health, with the pay eac
 
 # Avera Health: imaging and laboratory jobs (2027)
 
-**23 open imaging and laboratory jobs at Avera Health on this list. Updated Dec 31, 2026.** [Avera Health on CareJobs.Now](https://carejobs.now/employers/avera-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**23 open imaging and laboratory jobs at Avera Health on this list. Updated Jan 1, 2027.** [Avera Health on CareJobs.Now](https://carejobs.now/employers/avera-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Sonographer](https://carejobs.now/jobs/avera-health/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Des Moines and Sioux City, IA | $32.25-$56.02/hr | Dec 16 |
+| [Client Services Representative - MLT](https://carejobs.now/jobs/avera-health/client-services-representative-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sioux Falls, SD | $24.25 - $35.25/hour | Dec 31 |
 | [Radiology Technologist / PRN](https://carejobs.now/jobs/avera-health/radiology-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | O'Neill, NE |  | Dec 30 |
 | [Job Posting Title Medical Laboratory Scientist (MLS) or Medical Laboratory Technician (MLT)](https://carejobs.now/jobs/avera-health/job-posting-title-medical-laboratory-scientist-mls-or-medical-laboratory-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Aberdeen, SD | $24.25 - $44.50/hour | Dec 29 |
 | [Medical Laboratory Scientist (ASCP)](https://carejobs.now/jobs/avera-health/medical-laboratory-scientist-ascp?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spirit Lake, IA |  | Dec 24 |
@@ -21,8 +23,7 @@ description: "Open imaging and laboratory jobs at Avera Health, with the pay eac
 | [Radiologic Technologist](https://carejobs.now/jobs/avera-health/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Flandreau, SD | $28.25 - $42.50/hour | Dec 18 |
 | [Medical Laboratory Technician (MLT) or Medical Laboratory Scientist (MLS)](https://carejobs.now/jobs/avera-health/medical-laboratory-technician-mlt-or-medical-laboratory-scientist-mls?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tyndall, SD |  | Dec 17 |
 | [Radiology Technologist](https://carejobs.now/jobs/avera-health/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Creighton, NE |  | Dec 16 |
-| [Sonographer](https://carejobs.now/jobs/avera-health/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Des Moines and Sioux City, IA | $32.25-$56.02/hr | Dec 16 |
-| [Sonographer / PRN](https://carejobs.now/jobs/avera-health/sonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marshall, MN | $32.25-$49/hr | Dec 8 |
+| [Sonographer / PRN](https://carejobs.now/jobs/avera-health/sonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fargo, ND | $32.25-$49/hr | Dec 8 |
 | [Medical Technologist (ASCP)](https://carejobs.now/jobs/avera-health/medical-technologist-ascp?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spirit Lake, IA |  | Nov 30 |
 | [Medical Laboratory Scientist (MLS) or Medical Laboratory Technician (MLT)](https://carejobs.now/jobs/avera-health/medical-laboratory-scientist-mls-or-medical-laboratory-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Estherville, IA | $24-$44/hr | Nov 11 |
 | [MRI Technologist- New Grad](https://carejobs.now/jobs/avera-health/mri-technologist-new-grad?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sioux Falls, SD | $34.25 - $51.50/hour | Oct 14 |
@@ -30,7 +31,6 @@ description: "Open imaging and laboratory jobs at Avera Health, with the pay eac
 | [Medical Laboratory Technician](https://carejobs.now/jobs/avera-health/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Redfield, Eureka and 1 more, SD |  | Oct 7 |
 | [Sonographer / Clinic OB/GYN / PRN](https://carejobs.now/jobs/avera-health/sonographer-clinic-ob-gyn-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $31.00 - $46.50/hour | Oct 7 |
 | [Medical Laboratory Technician/Scientist](https://carejobs.now/jobs/avera-health/medical-laboratory-technician-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mitchell, SD | $24.00 - $44.00/hour | Sep 28 |
-| [Lab Tech](https://carejobs.now/jobs/avera-health/lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bowdle, SD |  | Sep 22 |
 | [Flex CT Technologist](https://carejobs.now/jobs/avera-health/flex-ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fargo and Bismarck, ND | $40.00 - $40.00/hour | Sep 10 |
 | [Flex MRI Technologist](https://carejobs.now/jobs/avera-health/flex-mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Denver, CO | $40.00 - $40.00/hour | Sep 10 |
 | [Flex Sonographer](https://carejobs.now/jobs/avera-health/flex-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $40.00 - $40.00/hour | Sep 10 |

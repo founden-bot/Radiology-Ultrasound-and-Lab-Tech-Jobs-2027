@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at Sanford Health, with the pay e
 
 # Sanford Health: imaging and laboratory jobs (2027)
 
-**32 open imaging and laboratory jobs at Sanford Health on this list. Updated Dec 31, 2026.** [Sanford Health on CareJobs.Now](https://carejobs.now/employers/sanford-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**31 open imaging and laboratory jobs at Sanford Health on this list. Updated Jan 1, 2027.** [Sanford Health on CareJobs.Now](https://carejobs.now/employers/sanford-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -16,7 +16,7 @@ description: "Open imaging and laboratory jobs at Sanford Health, with the pay e
 | [Document Imaging Technician](https://carejobs.now/jobs/sanford-health/document-imaging-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sioux Falls, SD | $15.00 - $23.00/hour | Dec 30 |
 | [Phlebotomist](https://carejobs.now/jobs/sanford-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Walker, MN | $15.50-$25.50/hr | Dec 30 |
 | [Radiologic Technologist - FT Overnights](https://carejobs.now/jobs/sanford-health/radiologic-technologist-ft-overnights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sioux Falls, SD | $26.00 - $41.50/hour | Dec 23 |
-| [Radiology Technologist](https://carejobs.now/jobs/sanford-health/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bagley, MN |  | Dec 23 |
+| [Radiology Technologist](https://carejobs.now/jobs/sanford-health/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bismarck and Fargo, ND |  | Dec 23 |
 | [Network Radiology Technologist](https://carejobs.now/jobs/sanford-health/network-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grand Forks, Hillsboro and 2 more, ND | $27.50 - $44.00/hour | Dec 18 |
 | [Radiology Technologist (Straight Weekends)](https://carejobs.now/jobs/sanford-health/radiology-technologist-straight-weekends?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bismarck, ND | $26-$41.50/hr | Dec 18 |
 | [Medical Laboratory Scientist Technician - Fulltime Days](https://carejobs.now/jobs/sanford-health/medical-laboratory-scientist-technician-fulltime-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Valley City and Wahpeton, ND | $22.00 - $44.00/hour | Dec 14 |
@@ -25,7 +25,7 @@ description: "Open imaging and laboratory jobs at Sanford Health, with the pay e
 | [Medical Laboratory Scientist / Technician - Days](https://carejobs.now/jobs/sanford-health/medical-laboratory-scientist-technician-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fargo, ND | $22.00 - $44.00/hour | Dec 9 |
 | [Phlebotomist - AF1851 - Bemidji](https://carejobs.now/jobs/sanford-health/phlebotomist-af1851-bemidji?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bemidji, MN | $19.46 - $25.11/hour | Dec 8 |
 | [Lead Medical Laboratory Technician](https://carejobs.now/jobs/sanford-health/lead-medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Aberdeen, SD | $29.50 - $44/hour | Dec 7 |
-| [Cardiac Sonographer](https://carejobs.now/jobs/sanford-health/cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Thief River Falls, MN |  | Dec 1 |
+| [Cardiac Sonographer](https://carejobs.now/jobs/sanford-health/cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bismarck and Fargo, ND |  | Dec 1 |
 | [Diagnostic Medical Sonographer - PRN](https://carejobs.now/jobs/sanford-health/diagnostic-medical-sonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fargo, ND | $33.00 - $49.50/hour | Dec 1 |
 | [MRI Technologist - Mobile - FT](https://carejobs.now/jobs/sanford-health/mri-technologist-mobile-ft?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sioux Falls, SD | $32.00 - $49.50/hour | Dec 1 |
 | [Medical Laboratory Scientist](https://carejobs.now/jobs/sanford-health/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sioux Falls, SD | $27.50-$44/hr | Dec 1 |
@@ -37,11 +37,10 @@ description: "Open imaging and laboratory jobs at Sanford Health, with the pay e
 | [Diagnostic Medical Sonographer](https://carejobs.now/jobs/sanford-health/diagnostic-medical-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sioux Falls and Chamberlain, SD |  | Nov 9 |
 | [Medical Laboratory Scientist / Technician (Straight Nights)](https://carejobs.now/jobs/sanford-health/medical-laboratory-scientist-technician-straight-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sioux Falls, SD | $25-$44/hr | Nov 4 |
 | [MRI Technologist](https://carejobs.now/jobs/sanford-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Detroit Lakes, MN | $31.50-$49.50/hr | Nov 2 |
-| [Phlebotomist / Bemidji Clinic](https://carejobs.now/jobs/sanford-health/phlebotomist-bemidji-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bemidji, MN | $15.50 - $23.50/hour | Oct 30 |
+| [Phlebotomist / Bemidji Clinic](https://carejobs.now/jobs/sanford-health/phlebotomist-bemidji-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bemidji, MN | $15.50 - $23.50/hour | Oct 31 |
 | [Ultrasound Technologist- Women's Health Reproductive Clinic- FT](https://carejobs.now/jobs/sanford-health/ultrasound-technologist-women-s-health-reproductive-clinic-ft?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sioux Falls, SD | $32.00 - $49.50/hour | Oct 15 |
 | [Medical Laboratory Scientist / Technician](https://carejobs.now/jobs/sanford-health/medical-laboratory-scientist-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Aberdeen, SD | $22.50-$44/hr | Oct 10 |
 | [Medical Laboratory Technician - Vermillion Medical Center - PRN](https://carejobs.now/jobs/sanford-health/medical-laboratory-technician-vermillion-medical-center-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Vermillion, SD | $29.50 - $44.00/hour | Oct 9 |
 | [MRI Technologist (Straight Weekend)](https://carejobs.now/jobs/sanford-health/mri-technologist-straight-weekend?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bismarck, ND | $31.50 - $49.50/hour | Sep 18 |
 | [MRI Technologist - Straight Nights](https://carejobs.now/jobs/sanford-health/mri-technologist-straight-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bismarck, ND | $31.50 - $49.50/hour | Aug 28 |
-| [Network Lead Radiology Technologist - MRI](https://carejobs.now/jobs/sanford-health/network-lead-radiology-technologist-mri?utm_source=github&utm_medium=imaging-lab-jobs-list) | Detroit Lakes, MN | $35.00 - $57.00/hour | May 29 |
 | [MLS/MLT - Bemidji Clinic - PRN](https://carejobs.now/jobs/sanford-health/mls-mlt-bemidji-clinic-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bemidji, MN | $23.50 - $44/hour | Jan 28, 2026 |

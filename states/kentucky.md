@@ -1,43 +1,46 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Kentucky (2027)"
-description: "537 open imaging and laboratory jobs in Kentucky, at UofL Health, Baptist Health (Kentucky), LifePoint Health and others, with the pay each posting states. Updated every day."
+description: "540 open imaging and laboratory jobs in Kentucky, at Baptist Health (Kentucky), UofL Health, LifePoint Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Kentucky (2027)
 
 Jobs whose page sends you on to that same job come first, then the newest.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Louisville](../cities/louisville-ky.md) (51), [Lexington](../cities/lexington-ky.md) (21), [Maysville](../cities/maysville-ky.md) (16), [Somerset](../cities/somerset-ky.md) (16), [Lebanon](../cities/lebanon-ky.md) (15), [Hopkinsville](../cities/hopkinsville-ky.md) (14), [Owensboro](../cities/owensboro-ky.md) (10), [Barbourville](../cities/barbourville-ky.md) (7), [Ukkd](../cities/ukkd-ky.md) (7), [Edgewood](../cities/edgewood-ky.md) (6), [Corbin](../cities/corbin-ky.md) (5), [Elizabethtown](../cities/elizabethtown-ky.md) (5), [Hazard](../cities/hazard-ky.md) (5), [Leitchfield](../cities/leitchfield-ky.md) (5), [Morehead](../cities/morehead-ky.md) (5)
+By city: [Louisville](../cities/louisville-ky.md) (51), [Lexington](../cities/lexington-ky.md) (23), [Somerset](../cities/somerset-ky.md) (19), [Lebanon](../cities/lebanon-ky.md) (16), [Maysville](../cities/maysville-ky.md) (16), [Hopkinsville](../cities/hopkinsville-ky.md) (14), [Owensboro](../cities/owensboro-ky.md) (10), [Corbin](../cities/corbin-ky.md) (8), [Barbourville](../cities/barbourville-ky.md) (7), [Edgewood](../cities/edgewood-ky.md) (7), [Ukkd](../cities/ukkd-ky.md) (7), [Hazard](../cities/hazard-ky.md) (5), [Leitchfield](../cities/leitchfield-ky.md) (5), [Morehead](../cities/morehead-ky.md) (5)
 
-Jump to: [Radiologic technologists](#radiologic-technologists) (257), [MRI technologists](#mri-technologists) (42), [Sonographers](#sonographers) (67), [Medical laboratory scientists](#medical-laboratory-scientists) (69), [Medical laboratory technicians](#medical-laboratory-technicians) (45), [Phlebotomists](#phlebotomists) (57)
+Jump to: [Radiologic technologists](#radiologic-technologists) (257), [MRI technologists](#mri-technologists) (49), [Sonographers](#sonographers) (62), [Medical laboratory scientists](#medical-laboratory-scientists) (70), [Medical laboratory technicians](#medical-laboratory-technicians) (45), [Phlebotomists](#phlebotomists) (57)
 
 ## Radiologic technologists
 
-**257 open in Kentucky. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $32.43 and $44.05, with $37.32 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**257 open in Kentucky. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $30.66 and $44.05, with $37.32 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/radiologic-technologist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Gifted Healthcare | [Travel Interventional Radiology Rad Tech - Lexington, KY](https://carejobs.now/jobs/gifted-healthcare/travel-interventional-radiology-rad-tech-lexington-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY |  | Jan 1 |
+| AHS Staffing | [CT Tech Radiology / Cardiology](https://carejobs.now/jobs/ahs-staffing/ct-tech-radiology-cardiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Liberty, KY | $16-$44.32/hr | Jan 1 |
+| Voca Healthcare | [Travel CT Tech](https://carejobs.now/jobs/voca-healthcare/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maysville, KY | $54.81-$88.49/hr | Jan 1 |
+| Health Advocates Network | [CT Tech](https://carejobs.now/jobs/health-advocates-network/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon and Maysville, KY |  | Jan 1 |
+| ADN Healthcare | [Travel Radiologic Technologist - Interventional Radiology Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-radiologic-technologist-interventional-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY | $2,301-$3,927/wk | Jan 1 |
+| Converdia Health Staffing | [Travel Radiology - CT](https://carejobs.now/jobs/converdia-health-staffing/travel-radiology-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maysville, KY | $1,529-$3,216/wk | Jan 1 |
+| THP Healthcare Staffing | [Travel Radiology/Cardiology - CT Tech](https://carejobs.now/jobs/thp-healthcare-staffing/travel-radiology-cardiology-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maysville, KY | $2,039-$3,396/wk | Jan 1 |
+| TGL MedStaff | [Travel Radiology - CT](https://carejobs.now/jobs/tgl-medstaff/travel-radiology-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maysville, KY | $1,235-$3,489/wk | Jan 1 |
+| Anders Group | [Travel CT Tech](https://carejobs.now/jobs/anders-group/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon and Maysville, KY |  | Jan 1 |
+| Trustaff | [CT Tech](https://carejobs.now/jobs/trustaff/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Frankfort, KY | $1,852-$3,211/wk | Jan 1 |
+| Trustaff | [Interventional Radiology Tech](https://carejobs.now/jobs/trustaff/interventional-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY | $2,375-$3,511/wk | Dec 31 |
+| Anders Group | [Travel IR Tech](https://carejobs.now/jobs/anders-group/travel-ir-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY |  | Dec 31 |
+| LifePoint Health | [Cat Scan (CT) Technician, Acute](https://carejobs.now/jobs/lifepoint-health/cat-scan-ct-technician-acute?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon and Winchester, KY |  | Dec 31 |
 | Malone Healthcare | [CT Tech - West Liberty, KY](https://carejobs.now/jobs/malone-healthcare/ct-tech-west-liberty-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Liberty, KY | $2,436.27/week | Dec 31 |
-| AHS Staffing | [CT Tech Radiology / Cardiology](https://carejobs.now/jobs/ahs-staffing/ct-tech-radiology-cardiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Liberty, KY | $22.21-$44.32/hr | Dec 30 |
-| Trustaff | [CT Tech](https://carejobs.now/jobs/trustaff/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Frankfort, KY | $1,852-$3,211/wk | Dec 30 |
-| Trustaff | [Interventional Radiology Tech](https://carejobs.now/jobs/trustaff/interventional-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY | $2,602-$3,511/wk | Dec 30 |
-| Voca Healthcare | [Travel CT Tech](https://carejobs.now/jobs/voca-healthcare/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maysville, KY | $54.81-$88.49/hr | Dec 30 |
-| ADN Healthcare | [Travel Radiologic Technologist - Interventional Radiology Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-radiologic-technologist-interventional-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY | $2,400-$3,927/wk | Dec 30 |
-| Health Advocates Network | [CT Tech](https://carejobs.now/jobs/health-advocates-network/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon and Maysville, KY |  | Dec 30 |
+| Atlas MedStaff | [CT Tech: CT Tech](https://carejobs.now/jobs/atlas-medstaff/ct-tech-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon and Maysville, KY |  | Dec 31 |
 | Gifted Healthcare | [Local Interventional Radiology Rad Tech - Lexington, KY](https://carejobs.now/jobs/gifted-healthcare/local-interventional-radiology-rad-tech-lexington-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY |  | Dec 30 |
 | Heartland Imaging | [PRN CT Technologist (Outpatient)](https://carejobs.now/jobs/heartland-imaging/prn-ct-technologist-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elizabethtown, KY |  | Dec 30 |
-| Converdia Health Staffing | [Travel Radiology - CT](https://carejobs.now/jobs/converdia-health-staffing/travel-radiology-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maysville, KY | $1,627-$3,216/wk | Dec 30 |
-| THP Healthcare Staffing | [Travel Radiology/Cardiology - CT Tech](https://carejobs.now/jobs/thp-healthcare-staffing/travel-radiology-cardiology-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maysville, KY | $2,039-$3,386/wk | Dec 30 |
-| TGL MedStaff | [Travel Radiology - CT](https://carejobs.now/jobs/tgl-medstaff/travel-radiology-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maysville, KY | $1,235-$3,489/wk | Dec 30 |
-| Anders Group | [Travel CT Tech](https://carejobs.now/jobs/anders-group/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon and Maysville, KY |  | Dec 30 |
 | All-Stat Portable | [Radiologic Technologist](https://carejobs.now/jobs/all-stat-portable/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 30 |
 | UofL Health | [Rad Tech, Outpatient Care Center, Part-time, 8a-4:30p - Louisville, KY](https://carejobs.now/jobs/uofl-health/rad-tech-outpatient-care-center-part-time-8a-4-30p-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 30 |
 | Advantis Medical | [Travel CT Tech - Frankfort, KY](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-frankfort-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Frankfort, KY | $2037/wk | Dec 29 |
-| Anders Group | [Travel IR Tech](https://carejobs.now/jobs/anders-group/travel-ir-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY |  | Dec 29 |
 | Cross Country Healthcare | [Travel CT Technologist - Frankfort, KY](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-frankfort-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Frankfort, KY | $1958/wk | Dec 29 |
 | Health Carousel Travel Nursing | [Travel IR/Special Procedures Technologist](https://carejobs.now/jobs/health-carousel/travel-ir-special-procedures-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington and Louisville, KY | $2,327-$3,540/wk | Dec 29 |
 | Malone Healthcare | [CT Tech - Lebanon, KY](https://carejobs.now/jobs/malone-healthcare/ct-tech-lebanon-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, KY | $2,086.44/week | Dec 29 |
@@ -45,7 +48,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (257), [MRI techn
 | LifePoint Health | [Radiology Technician (RT) PRN, Acute](https://carejobs.now/jobs/lifepoint-health/radiology-technician-rt-prn-acute?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somerset, KY |  | Dec 29 |
 | LifePoint Health | [Radiology Technician (RT), Acute](https://carejobs.now/jobs/lifepoint-health/radiology-technician-rt-acute?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somerset, KY |  | Dec 29 |
 | TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Frankfort, KY](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-frankfort-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Frankfort, KY | $2025.36/wk | Dec 29 |
-| Atlas MedStaff | [CT Tech: CT Tech](https://carejobs.now/jobs/atlas-medstaff/ct-tech-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon and Maysville, KY |  | Dec 29 |
 | Baptist Health (Kentucky) | [Rad Tech/ Medical Assistant](https://carejobs.now/jobs/baptist-health-kentucky/rad-tech-medical-assistant?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 29 |
 | Baptist Health (Kentucky) | [Radiology Technologist](https://carejobs.now/jobs/baptist-health-kentucky/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY |  | Dec 29 |
 | St. Elizabeth Healthcare | [Radiologic Technologist I Electrophysiology](https://carejobs.now/jobs/st-elizabeth-healthcare/radiologic-technologist-i-electrophysiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edgewood, KY |  | Dec 29 |
@@ -59,19 +61,24 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (257), [MRI techn
 | TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Maysville, KY](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-maysville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maysville, KY | $2235.54/wk | Dec 28 |
 | Cross Country Healthcare | [Travel CT Technologist - Lebanon, KY](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-lebanon-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, KY | $2015/wk | Dec 28 |
 | Owensboro Health | [CT Technologist - Train](https://carejobs.now/jobs/owensboro-health/ct-technologist-train?utm_source=github&utm_medium=imaging-lab-jobs-list) | Leitchfield, Greenville and 1 more, KY |  | Dec 28 |
-| UofL Health | [CT Tech, South Hospital, Tuesday- Thurs, 7p-7a - Shepherdsville, KY](https://carejobs.now/jobs/uofl-health/ct-tech-south-hospital-tuesday-thurs-7p-7a-shepherdsville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shepherdsville, KY |  | Dec 28 |
-| UofL Health | [CT Technologist, UofL Hospital, Part Time, 10a-6:30p - Louisville, KY](https://carejobs.now/jobs/uofl-health/ct-technologist-uofl-hospital-part-time-10a-6-30p-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 28 |
 
 ## MRI technologists
 
-**42 open in Kentucky. Updated Dec 31, 2026.** The 33 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**49 open in Kentucky. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $44.26 and $56.21, with $46.99 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/mri-technologist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| St. Elizabeth Healthcare | [MRI Technologist](https://carejobs.now/jobs/st-elizabeth-healthcare/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Thomas and Edgewood, KY |  | Dec 31 |
-| Malone Healthcare | [MRI Tech - Louisville, KY](https://carejobs.now/jobs/malone-healthcare/mri-tech-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY | $2,336-$2,352/wk | Dec 31 |
+| Voca Healthcare | [Travel MRI Tech](https://carejobs.now/jobs/voca-healthcare/travel-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somerset, KY | $57.09-$87.31/hr | Jan 1 |
+| Health Advocates Network | [MRI Tech](https://carejobs.now/jobs/health-advocates-network/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somerset, KY |  | Jan 1 |
+| Converdia Health Staffing | [Travel MRI Tech](https://carejobs.now/jobs/converdia-health-staffing/travel-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somerset, KY | $1,744-$3,650/wk | Jan 1 |
+| Openwork Health | [Travel MRI Tech](https://carejobs.now/jobs/openwork-health/travel-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somerset, KY | $1,777-$3,393/wk | Jan 1 |
+| THP Healthcare Staffing | [Travel Radiology/Cardiology - MRI Tech](https://carejobs.now/jobs/thp-healthcare-staffing/travel-radiology-cardiology-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somerset, KY | $1,946-$3,086/wk | Jan 1 |
+| TGL MedStaff | [Travel Radiology - MRI](https://carejobs.now/jobs/tgl-medstaff/travel-radiology-mri?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somerset, KY | $1,476-$3,253/wk | Jan 1 |
+| Anders Group | [Travel MRI Tech](https://carejobs.now/jobs/anders-group/travel-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somerset, KY |  | Jan 1 |
 | Advantis Medical | [Travel MRI Tech - Somerset, KY](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-somerset-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somerset, KY | $2304/wk | Dec 30 |
 | Heartland Imaging | [PRN MRI Technologist (Outpatient)](https://carejobs.now/jobs/heartland-imaging/prn-mri-technologist-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elizabethtown, KY |  | Dec 30 |
+| Malone Healthcare | [MRI Tech - Louisville, KY](https://carejobs.now/jobs/malone-healthcare/mri-tech-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY | $2,352.08/week | Dec 30 |
+| St. Elizabeth Healthcare | [MRI Technologist](https://carejobs.now/jobs/st-elizabeth-healthcare/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Thomas and Edgewood, KY |  | Dec 30 |
 | LifePoint Health | [MRI Technician, Acute](https://carejobs.now/jobs/lifepoint-health/mri-technician-acute?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somerset and Winchester, KY |  | Dec 29 |
 | Akumin | [MRI Technologist](https://carejobs.now/jobs/akumin/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | London, KY |  | Dec 28 |
 | Advantis Medical | [Travel MRI Tech - Lexington, KY](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-lexington-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY | $2,075-$2,449/wk | Dec 25 |
@@ -104,30 +111,27 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (257), [MRI techn
 
 ## Sonographers
 
-**67 open in Kentucky. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $30.33 and $45.30, with $44.43 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**62 open in Kentucky. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $30.33 and $45.30, with $44.43 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Trustaff | [Ultrasound Tech](https://carejobs.now/jobs/trustaff/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hopkinsville, KY | $1,704-$2,973/wk | Dec 31 |
+| Health Advocates Network | [Ultrasound Tech](https://carejobs.now/jobs/health-advocates-network/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corbin, KY |  | Jan 1 |
+| THP Healthcare Staffing | [Travel Radiology/Cardiology - Ultrasound Tech - General](https://carejobs.now/jobs/thp-healthcare-staffing/travel-radiology-cardiology-ultrasound-tech-general?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hopkinsville, KY | $1,674-$3,245/wk | Jan 1 |
+| Anders Group | [Travel Ultrasound Tech](https://carejobs.now/jobs/anders-group/travel-ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hopkinsville, KY |  | Dec 31 |
+| Atlas MedStaff | [Ultrasound/Sonographer: Ultrasound](https://carejobs.now/jobs/atlas-medstaff/ultrasound-sonographer-ultrasound?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hopkinsville, KY |  | Dec 31 |
+| Trustaff | [Ultrasound Tech](https://carejobs.now/jobs/trustaff/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hopkinsville, KY | $1,704-$3,522/wk | Dec 30 |
 | SimonMed Imaging | [Ultrasound Technologist](https://carejobs.now/jobs/simonmed-imaging/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 30 |
-| Health Advocates Network | [ABD/OB Sonographer](https://carejobs.now/jobs/health-advocates-network/abd-ob-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somerset, KY |  | Dec 30 |
-| Health Advocates Network | [Ultrasound Tech](https://carejobs.now/jobs/health-advocates-network/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corbin, KY |  | Dec 30 |
-| THP Healthcare Staffing | [Travel Radiology/Cardiology - Ultrasound Tech - General](https://carejobs.now/jobs/thp-healthcare-staffing/travel-radiology-cardiology-ultrasound-tech-general?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hopkinsville, KY | $2,059-$3,245/wk | Dec 30 |
 | Malone Healthcare | [Sonographer/Ultrasound - Tech - Hopkinsville, KY](https://carejobs.now/jobs/malone-healthcare/sonographer-ultrasound-tech-hopkinsville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hopkinsville, KY | $2,273.02/week | Dec 30 |
-| Anders Group | [Travel Ultrasound Tech](https://carejobs.now/jobs/anders-group/travel-ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hopkinsville, KY |  | Dec 29 |
 | Cross Country Healthcare | [Travel Ultrasonographer General - Hopkinsville, KY](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-hopkinsville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hopkinsville, KY | $2384/wk | Dec 29 |
 | LifePoint Health | [Ultrasound Technician, Acute](https://carejobs.now/jobs/lifepoint-health/ultrasound-technician-acute?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somerset, Winchester and 1 more, KY |  | Dec 29 |
 | LifePoint Health | [Ultrasound Technician PRN, Acute](https://carejobs.now/jobs/lifepoint-health/ultrasound-technician-prn-acute?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somerset, Lebanon and 1 more, KY |  | Dec 29 |
 | TRS Healthcare | [Travel Sono/US Tech - Radiology - Hopkinsville, KY](https://carejobs.now/jobs/trs-healthcare/travel-sono-us-tech-radiology-hopkinsville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hopkinsville, KY | $2547.66/wk | Dec 29 |
-| Atlas MedStaff | [Ultrasound/Sonographer: Ultrasound](https://carejobs.now/jobs/atlas-medstaff/ultrasound-sonographer-ultrasound?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hopkinsville, KY |  | Dec 29 |
 | UK King's Daughters | [Vascular Sonographer I, Registered](https://carejobs.now/jobs/uk-kings-daughters/vascular-sonographer-i-registered?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ukkd, KY |  | Dec 29 |
 | Advantis Medical | [Travel Ultrasound Tech - Corbin, KY](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-corbin-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corbin, KY | $2344/wk | Dec 22 |
 | Cross Country Healthcare | [Travel Ultrasonographer General - Somerset, KY](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-somerset-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somerset, KY | $2,140-$2,400/wk | Dec 22 |
 | Baptist Health (Kentucky) | [Maternal Fetal Clinic PRN Ultrasonographer](https://carejobs.now/jobs/baptist-health-kentucky/maternal-fetal-clinic-prn-ultrasonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 22 |
 | St. Elizabeth Healthcare | [Reg Vascular Technologist](https://carejobs.now/jobs/st-elizabeth-healthcare/reg-vascular-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edgewood, KY |  | Dec 21 |
-| St. Elizabeth Healthcare | [Ultrasound Technologist](https://carejobs.now/jobs/st-elizabeth-healthcare/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Florence, KY |  | Dec 21 |
 | UofL Health | [Sonographer II, Medical Center Southwest, Part Time, 6:30a-7:30p - Louisville, KY](https://carejobs.now/jobs/uofl-health/sonographer-ii-medical-center-southwest-part-time-6-30a-7-30p-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 18 |
-| Ventura MedStaff | [Travel Ultrasound - Somerset, KY](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-somerset-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somerset, KY | $2113/wk | Dec 18 |
 | Norton Healthcare | [Diagnostic Sonographer PRN, As Needed](https://carejobs.now/jobs/norton-healthcare/diagnostic-sonographer-prn-as-needed?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 15 |
 | CommonSpirit Health | [CV Sonographer I](https://carejobs.now/jobs/commonspirit-health/cv-sonographer-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY | $34.69-$54.17/hr | Dec 11 |
 | Deaconess Health System | [Sonographer Inpatient II](https://carejobs.now/jobs/deaconess-health-system/sonographer-inpatient-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hopkinsville, KY |  | Dec 10 |
@@ -139,23 +143,27 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (257), [MRI techn
 | Deaconess Health System | [OBGYN Sonographer - Outpatient](https://carejobs.now/jobs/deaconess-health-system/obgyn-sonographer-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Henderson and Hopkinsville, KY |  | Dec 2 |
 | GLC Group (GLC On-The-Go) | [Ultrasound Tech - Rad Tech/Ultrasound - Somerset, KY](https://carejobs.now/jobs/glc-on-the-go/ultrasound-tech-rad-tech-ultrasound-somerset-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somerset, KY | $54/hour | Dec 1 |
 | Ephraim McDowell Health | [ECHO or Dual Certified Sonographer - ECHO Lab - Flex - 1st Shift](https://carejobs.now/jobs/ephraim-mcdowell-health/echo-or-dual-certified-sonographer-echo-lab-flex-1st-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Danville, KY |  | Dec 1 |
-| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - Ultrasound Tech - Sonography - Somerset, KY](https://carejobs.now/jobs/epic-travel-staffing/travel-ultrasound-tech-sonography-somerset-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somerset, KY | $2015-$2265/wk | Nov 30 |
 | Advantis Medical | [Travel Ultrasound Tech - Somerset, KY](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-somerset-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somerset, KY | $2197/wk | Nov 30 |
-| TRS Healthcare | [Travel Sono/US Tech - Radiology - Somerset, KY](https://carejobs.now/jobs/trs-healthcare/travel-sono-us-tech-radiology-somerset-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Somerset, KY | $2259.36/wk | Nov 30 |
 | Baptist Health (Kentucky) | [Ultrasound Technologist](https://carejobs.now/jobs/baptist-health-kentucky/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corbin and Richmond, KY |  | Nov 24 |
 | Owensboro Health | [Ultrasound Technologist](https://carejobs.now/jobs/owensboro-health/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Leitchfield and Owensboro, KY |  | Nov 24 |
 | UK St. Claire | [Cardiac Sonographer I, Registered](https://carejobs.now/jobs/uk-st-claire/cardiac-sonographer-i-registered?utm_source=github&utm_medium=imaging-lab-jobs-list) | Morehead, KY |  | Nov 16 |
 | Owensboro Health | [Ultrasound Technologist - Maternal Fetal Medicine](https://carejobs.now/jobs/owensboro-health/ultrasound-technologist-maternal-fetal-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) | Owensboro, KY |  | Nov 12 |
 | UK King's Daughters | [Sonographer I](https://carejobs.now/jobs/uk-kings-daughters/sonographer-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ukkd, KY |  | Nov 11 |
 | Owensboro Health | [Ultrasound Technologist-Vascular](https://carejobs.now/jobs/owensboro-health/ultrasound-technologist-vascular?utm_source=github&utm_medium=imaging-lab-jobs-list) | Owensboro, KY |  | Nov 9 |
+| Grace Health | [Sonographer](https://carejobs.now/jobs/grace-health/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corbin, KY |  | Nov 5 |
+| Norton Healthcare | [Non-Invasive Vascular Technologist PRN, As Needed, 11p-7a](https://carejobs.now/jobs/norton-healthcare/non-invasive-vascular-technologist-prn-as-needed-11p-7a?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Nov 4 |
+| Grace Health | [OB Sonographer/Ultrasound Tech (Part Time)](https://carejobs.now/jobs/grace-health/ob-sonographer-ultrasound-tech-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corbin, KY |  | Oct 29 |
+| Grace Health | [OB Sonographer/Ultrasound Tech](https://carejobs.now/jobs/grace-health/ob-sonographer-ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corbin, KY |  | Oct 22 |
+| Appalachian Regional Healthcare | [Registered Ultrasound Technologist](https://carejobs.now/jobs/appalachian-regional-healthcare/registered-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Harlan, KY |  | Oct 19 |
 
 ## Medical laboratory scientists
 
-**69 open in Kentucky. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $34.45 and $34.45, with $34.45 in the middle. The 39 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**70 open in Kentucky. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $34.45 and $34.45, with $34.45 in the middle. The 39 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| THP Healthcare Staffing | [Travel Medical Lab Technologist (MLT)](https://carejobs.now/jobs/thp-healthcare-staffing/travel-medical-lab-technologist-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Whitesburg, Barbourville and 1 more, KY | $889-$1,949/wk | Dec 30 |
+| THP Healthcare Staffing | [Travel Medical Lab Technologist (MLT)](https://carejobs.now/jobs/thp-healthcare-staffing/travel-medical-lab-technologist-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Whitesburg, Barbourville and 1 more, KY | $889-$2,794/wk | Jan 1 |
+| St. Elizabeth Healthcare | [Medical Technologist / Medical Lab Tech / Medical Lab Scientist](https://carejobs.now/jobs/st-elizabeth-healthcare/medical-technologist-medical-lab-tech-medical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Edgewood, KY |  | Dec 31 |
 | iDEAL Hire | [Tech MLT/Medical Technologist/Clinical Lab Scientist - Louisville, KY](https://carejobs.now/jobs/ideal-hire/tech-mlt-medical-technologist-clinical-lab-scientist-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY | $1613/wk | Dec 30 |
 | TRS Healthcare | [Travel Medical Technologist - Lab - General - Lebanon, KY](https://carejobs.now/jobs/trs-healthcare/travel-medical-technologist-lab-general-lebanon-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, KY | $1835.66/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Medical Laboratory Technologist - Lebanon, KY](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-laboratory-technologist-lebanon-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, KY | $1294/wk | Dec 28 |
@@ -181,7 +189,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (257), [MRI techn
 | Baptist Health (Kentucky) | [Medical Laboratory Scientist](https://carejobs.now/jobs/baptist-health-kentucky/medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY |  | Dec 10 |
 | Baptist Health (Kentucky) | [Medical Laboratory Technologist, PRN](https://carejobs.now/jobs/baptist-health-kentucky/medical-laboratory-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY |  | Dec 10 |
 | Norton Healthcare | [Medical Laboratory Technician or Medical Laboratory Scientist, WOW, 6a-6:30p](https://carejobs.now/jobs/norton-healthcare/medical-laboratory-technician-or-medical-laboratory-scientist-wow-6a-6-30p?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 8 |
-| St. Elizabeth Healthcare | [Medical Laboratory Scientist MLS/MT/MLT](https://carejobs.now/jobs/st-elizabeth-healthcare/medical-laboratory-scientist-mls-mt-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Covington, KY |  | Dec 8 |
 | Baptist Health (Kentucky) | [Medical Laboratory Scientist Full Time Days](https://carejobs.now/jobs/baptist-health-kentucky/medical-laboratory-scientist-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 7 |
 | Norton Healthcare | [Medical Laboratory Technician or Medical Laboratory Scientist, Microbiology, 8p-6:30a](https://carejobs.now/jobs/norton-healthcare/medical-laboratory-technician-or-medical-laboratory-scientist-microbiology-8p-6-30a?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 4 |
 | Ephraim McDowell Health | [Medical Laboratory Scientist / Technologist - Laboratory - Full Time - 1st Shift](https://carejobs.now/jobs/ephraim-mcdowell-health/medical-laboratory-scientist-technologist-laboratory-full-time-1st-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Harrodsburg, KY |  | Nov 17 |
@@ -197,11 +204,11 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (257), [MRI techn
 
 ## Medical laboratory technicians
 
-**45 open in Kentucky. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $16.59 and $34.55, with $26.23 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**45 open in Kentucky. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $16.59 and $34.55, with $26.23 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-technician/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Trustaff | [Medical Laboratory Technician (MLT)](https://carejobs.now/jobs/trustaff/medical-laboratory-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hartford, Hazard and 1 more, KY | $1,235-$3,169/wk | Dec 30 |
+| Trustaff | [Medical Laboratory Technician (MLT)](https://carejobs.now/jobs/trustaff/medical-laboratory-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hazard, Hartford and 1 more, KY | $1,235-$3,169/wk | Dec 30 |
 | Malone Healthcare | [Medical Laboratory Technician - Tech - Murray, KY](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-murray-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Murray, KY | $1,783.26/week | Dec 30 |
 | Malone Healthcare | [Medical Laboratory Technician - Tech - Radcliff, KY](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-radcliff-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Radcliff, KY | $1,952.78/week | Dec 29 |
 | Malone Healthcare | [Medical Laboratory Technician - Tech - Lebanon, KY](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-lebanon-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, KY | $1,512.84/week | Dec 29 |
@@ -213,6 +220,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (257), [MRI techn
 | UofL Health | [Medical Lab Technician, South Hospital, 6p-6a - Shepherdsville, KY](https://carejobs.now/jobs/uofl-health/medical-lab-technician-south-hospital-6p-6a-shepherdsville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shepherdsville, KY |  | Dec 21 |
 | GLC Group (GLC On-The-Go) | [Medical Lab Technician - Laboratory - Hazard, KY](https://carejobs.now/jobs/glc-on-the-go/medical-lab-technician-laboratory-hazard-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hazard, KY |  | Dec 18 |
 | TRS Healthcare | [Travel Medical Lab Tech - General - Hazard, KY](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-hazard-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hazard, KY | $1901.04/wk | Dec 18 |
+| GLC Group (GLC On-The-Go) | [Medical Lab Technician - Laboratory - Barbourville, KY](https://carejobs.now/jobs/glc-on-the-go/medical-lab-technician-laboratory-barbourville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Barbourville, KY | $1,513 - $1,592/week | Dec 18 |
 | TRS Healthcare | [Travel Medical Lab Tech - General - Barbourville, KY](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-barbourville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Barbourville, KY | $1633.32/wk | Dec 18 |
 | Baptist Health (Kentucky) | [Medical Laboratory Technician - Full Time Nights - Glenmary Freestanding ED](https://carejobs.now/jobs/baptist-health-kentucky/medical-laboratory-technician-full-time-nights-glenmary-freestanding-ed?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 18 |
 | TRS Healthcare | [Travel Medical Lab Tech - General - Louisville, KY](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY | $1567.08/wk | Dec 17 |
@@ -223,24 +231,24 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (257), [MRI techn
 | LifePoint Health | [Medical Lab Technician (MLT) PRN](https://carejobs.now/jobs/lifepoint-health/medical-lab-technician-mlt-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maysville, KY |  | Dec 16 |
 | GLC Group (GLC On-The-Go) | [Laboratory Technician - Acute Travel Tech - Maysville, KY](https://carejobs.now/jobs/glc-on-the-go/laboratory-technician-acute-travel-tech-maysville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maysville, KY |  | Dec 15 |
 | Deaconess Health System | [Medical Lab Technician Inpatient](https://carejobs.now/jobs/deaconess-health-system/medical-lab-technician-inpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Morganfield, KY | $28.71-$40.99/hr | Dec 13 |
-| GLC Group (GLC On-The-Go) | [Medical Lab Technician - Laboratory - Barbourville, KY](https://carejobs.now/jobs/glc-on-the-go/medical-lab-technician-laboratory-barbourville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Barbourville, KY | $1,513 - $1,592/week | Dec 11 |
 | Baptist Health (Kentucky) | [MT/MLT](https://carejobs.now/jobs/baptist-health-kentucky/mt-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corbin, KY |  | Dec 11 |
 | LifePoint Health | [Medical Lab Technician (MLT)PRN, Acute](https://carejobs.now/jobs/lifepoint-health/medical-lab-technician-mlt-prn-acute?utm_source=github&utm_medium=imaging-lab-jobs-list) | Paris, Georgetown and 1 more, KY |  | Dec 10 |
 | LifePoint Health | [Medical Lab Technician (MLT), Acute](https://carejobs.now/jobs/lifepoint-health/medical-lab-technician-mlt-acute?utm_source=github&utm_medium=imaging-lab-jobs-list) | Flemingsburg, Lebanon and 2 more, KY |  | Dec 10 |
 | Baptist Health (Kentucky) | [Glenmary Freestanding ED/UC - Medical Laboratory Technician PT Nights](https://carejobs.now/jobs/baptist-health-kentucky/glenmary-freestanding-ed-uc-medical-laboratory-technician-pt-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 4 |
 | Visionworks | [Lab Technician](https://carejobs.now/jobs/visionworks/lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY | $10.64 - 14.10/hr | Nov 11 |
+| Kentucky Blood Center | [Components Laboratory Technician Wed-Sat (8pm-6:30am)](https://carejobs.now/jobs/kentucky-blood-center/components-laboratory-technician-wed-sat-8pm-6-30am?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY | $17.00 - $19.00 per hour | Nov 5 |
 | Mercy Health (Ohio and Kentucky) | [Medical Lab Technician (MLT) PRN - Marcum & Wallace](https://carejobs.now/jobs/mercy-health-ohio-kentucky/medical-lab-technician-mlt-prn-marcum-wallace?utm_source=github&utm_medium=imaging-lab-jobs-list) | Irvine, KY |  | Oct 22 |
-| Kentucky Blood Center | [Components Laboratory Technician Wed-Sat (8pm-6:30am)](https://carejobs.now/jobs/kentucky-blood-center/components-laboratory-technician-wed-sat-8pm-6-30am?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY | $17.00 - $19.00 per hour | Sep 29 |
 | St. Elizabeth Healthcare | [Medical Lab Tech](https://carejobs.now/jobs/st-elizabeth-healthcare/medical-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Thomas, KY |  | Sep 21 |
 
 ## Phlebotomists
 
-**57 open in Kentucky. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $18.00 and $18.75, with $18.00 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**57 open in Kentucky. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $18.00 and $18.75, with $18.00 in the middle. The 37 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Octapharma Plasma | [Phlebotomist 1](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY |  | Dec 31 |
 | Octapharma Plasma | [Donor Center Technician 1](https://carejobs.now/jobs/octapharma-plasma/donor-center-technician-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 31 |
+| UofL Health | [Phlebotomist, Jewish Hospital, 5a-3:30p - Louisville, KY](https://carejobs.now/jobs/uofl-health/phlebotomist-jewish-hospital-5a-3-30p-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 31 |
 | Med Center Health | [Phlebotomy Technician](https://carejobs.now/jobs/med-center-health/phlebotomy-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bowling Green, KY | $10.1-$15.15/hr | Dec 30 |
 | Owensboro Health | [Phlebotomist](https://carejobs.now/jobs/owensboro-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Owensboro, KY |  | Dec 30 |
 | American Health Associates | [Phlebotomist](https://carejobs.now/jobs/american-health-associates/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville and Lexington, KY |  | Dec 29 |
@@ -252,10 +260,8 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (257), [MRI techn
 | UofL Health | [Phlebotomist, UofL Hospital, Lab, 11a-7:30p - Louisville, KY](https://carejobs.now/jobs/uofl-health/phlebotomist-uofl-hospital-lab-11a-7-30p-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 22 |
 | St. Elizabeth Healthcare | [Phlebotomist - OP](https://carejobs.now/jobs/st-elizabeth-healthcare/phlebotomist-op?utm_source=github&utm_medium=imaging-lab-jobs-list) | Florence, KY |  | Dec 21 |
 | PathGroup | [Patient Services/Phlebotomist Team Lead](https://carejobs.now/jobs/pathgroup/patient-services-phlebotomist-team-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glasgow, KY |  | Dec 17 |
-| Baptist Health (Kentucky) | [Phlebotomist PRN](https://carejobs.now/jobs/baptist-health-kentucky/phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elizabethtown, Hodgenville and 1 more, KY |  | Dec 17 |
 | UK St. Claire | [Phlebotomist II (Full Time)](https://carejobs.now/jobs/uk-st-claire/phlebotomist-ii-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Morehead, KY |  | Dec 17 |
 | UofL Health | [Phlebotomist, UofL Hospital, Lab, 7a-7p - Louisville, KY](https://carejobs.now/jobs/uofl-health/phlebotomist-uofl-hospital-lab-7a-7p-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 16 |
-| UofL Health | [Phlebotomist, UofL Hospital, Lab, Part time, 7p-7a - Louisville, KY](https://carejobs.now/jobs/uofl-health/phlebotomist-uofl-hospital-lab-part-time-7p-7a-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 16 |
 | PathGroup | [Patient Services Technician/Phlebotomist](https://carejobs.now/jobs/pathgroup/patient-services-technician-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Manchester, KY |  | Dec 15 |
 | American Red Cross | [Phlebotomist – No Experience Required- Paid Training](https://carejobs.now/jobs/american-red-cross/phlebotomist-no-experience-required-paid-training?utm_source=github&utm_medium=imaging-lab-jobs-list) | Paducah and Louisville, KY | $17.50-$20/hr | Dec 15 |
 | Baptist Health (Kentucky) | [Phlebotomist Clerk Full Time Days](https://carejobs.now/jobs/baptist-health-kentucky/phlebotomist-clerk-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 14 |
@@ -263,14 +269,15 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (257), [MRI techn
 | Getlabs | [Mobile Phlebotomist - PRN](https://carejobs.now/jobs/getlabs/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY | $17.50-$30/hr | Dec 11 |
 | Mercy Health (Ohio and Kentucky) | [Phlebotomist - Lourdes Hospital](https://carejobs.now/jobs/mercy-health-ohio-kentucky/phlebotomist-lourdes-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Paducah, KY |  | Dec 10 |
 | Owensboro Health | [Phlebotomist - Muhlenberg Community Hospital](https://carejobs.now/jobs/owensboro-health/phlebotomist-muhlenberg-community-hospital?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greenville, KY |  | Dec 10 |
+| PathGroup | [Traveling Phlebotomist](https://carejobs.now/jobs/pathgroup/traveling-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elizabethtown and Williamsburg, KY |  | Dec 8 |
 | Labcorp | [Phlebotomist - Float - Lexington, KY](https://carejobs.now/jobs/labcorp/phlebotomist-float-lexington-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY |  | Dec 8 |
 | Labcorp | [Phlebotomist - Louisville, KY](https://carejobs.now/jobs/labcorp/phlebotomist-louisville-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY |  | Dec 4 |
+| Baptist Health (Kentucky) | [Phlebotomist/Admission Coordinator](https://carejobs.now/jobs/baptist-health-kentucky/phlebotomist-admission-coordinator?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY |  | Dec 4 |
 | Appalachian Regional Healthcare | [Phlebotomist](https://carejobs.now/jobs/appalachian-regional-healthcare/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Paintsville, Barbourville and 1 more, KY |  | Nov 24 |
 | Biodesix | [Mobile Phlebotomy (Contract)](https://carejobs.now/jobs/biodesix/mobile-phlebotomy-contract?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pikeville and Louisville, KY |  | Nov 19 |
 | Owensboro Health | [Lead Phlebotomist](https://carejobs.now/jobs/owensboro-health/lead-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Owensboro, KY |  | Nov 18 |
 | UK King's Daughters | [Phlebotomist II (Full Time)](https://carejobs.now/jobs/uk-kings-daughters/phlebotomist-ii-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ukkd, KY |  | Nov 16 |
 | Mercy Health (Ohio and Kentucky) | [Phlebotomist - Marcum & Wallace Hospital - PRN](https://carejobs.now/jobs/mercy-health-ohio-kentucky/phlebotomist-marcum-wallace-hospital-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Irvine, KY |  | Nov 12 |
-| PathGroup | [Traveling Phlebotomist](https://carejobs.now/jobs/pathgroup/traveling-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elizabethtown and Williamsburg, KY |  | Nov 7 |
 | Kentucky Blood Center | [Phlebotomist-Middletown Donor Center (Shelbyville Rd)](https://carejobs.now/jobs/kentucky-blood-center/phlebotomist-middletown-donor-center-shelbyville-rd?utm_source=github&utm_medium=imaging-lab-jobs-list) | Louisville, KY | $17.00 to $19.00 per hour | Nov 2 |
 | Kentucky Blood Center | [Mobile Phlebotomist -Pikeville $17-19/HR (We Train You)](https://carejobs.now/jobs/kentucky-blood-center/mobile-phlebotomist-pikeville-17-19-hr-we-train-you?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pikeville, KY | $17.00 to $19.00 per hour | Oct 26 |
 | UK St. Claire | [Phlebotomist II (Part Time)](https://carejobs.now/jobs/uk-st-claire/phlebotomist-ii-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Morehead, KY |  | Oct 6 |

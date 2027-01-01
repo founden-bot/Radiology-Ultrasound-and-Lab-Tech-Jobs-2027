@@ -1,13 +1,13 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Bossier City, LA (2027)"
-description: "13 open imaging and laboratory jobs in Bossier City, Louisiana, with the pay each posting states. Updated every day."
+description: "14 open imaging and laboratory jobs in Bossier City, Louisiana, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Bossier City, LA (2027)
 
-**13 open imaging and laboratory jobs in Bossier City, LA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Louisiana: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**14 open imaging and laboratory jobs in Bossier City, LA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Louisiana: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/louisiana?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Louisiana](../states/louisiana.md) · [All imaging and laboratory jobs](../README.md)
 
@@ -18,6 +18,7 @@ description: "13 open imaging and laboratory jobs in Bossier City, Louisiana, wi
 | Wellspring One | [Travel Allied: Medical Laboratory Scientist - Bossier City, LA](https://carejobs.now/jobs/wellspring-one/travel-allied-medical-laboratory-scientist-bossier-city-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1699/wk | Dec 30 |
 | Malone Healthcare | [Medical Laboratory Technician - Tech - Bossier City, LA](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-bossier-city-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,563.3/week | Dec 29 |
 | TRS Healthcare | [Travel X-ray Tech - Radiology - General X-Ray - Bossier City, LA](https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-radiology-general-x-ray-bossier-city-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2648.46/wk | Dec 28 |
+| iDEAL Hire | [Tech MLT/Medical Technologist/Clinical Lab Scientist - Bossier City, LA](https://carejobs.now/jobs/ideal-hire/tech-mlt-medical-technologist-clinical-lab-scientist-bossier-city-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1512/wk | Dec 28 |
 | Cross Country Healthcare | [Travel Medical Technologist - Bossier City, LA](https://carejobs.now/jobs/cross-country-healthcare/travel-medical-technologist-bossier-city-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1351/wk | Dec 17 |
 | Ventura MedStaff | [Travel MT/MLT - Bossier City, LA](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-bossier-city-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1373/wk | Dec 15 |
 | BioLife Plasma Services | [Senior Phlebotomist](https://carejobs.now/jobs/biolife-plasma-services/senior-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $17.00/hour | Nov 25 |

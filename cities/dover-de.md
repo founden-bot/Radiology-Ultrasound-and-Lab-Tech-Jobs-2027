@@ -1,13 +1,13 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Dover, DE (2027)"
-description: "15 open imaging and laboratory jobs in Dover, Delaware, with the pay each posting states. Updated every day."
+description: "16 open imaging and laboratory jobs in Dover, Delaware, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Dover, DE (2027)
 
-**15 open imaging and laboratory jobs in Dover, DE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Delaware: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**16 open imaging and laboratory jobs in Dover, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Delaware: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/delaware?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Delaware](../states/delaware.md) · [All imaging and laboratory jobs](../README.md)
 
@@ -22,6 +22,7 @@ description: "15 open imaging and laboratory jobs in Dover, Delaware, with the p
 | CSL Plasma | [Phlebotomist - Dover, DE](https://carejobs.now/jobs/csl-plasma/phlebotomist-dover-de?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 8 |
 | Bayhealth | [Clinical Lab Scientist](https://carejobs.now/jobs/bayhealth/clinical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 24 |
 | Medical Edge Recruitment | [Echo Technologist- Direct Hire - Dover, DE](https://carejobs.now/jobs/medical-edge-recruitment/echo-technologist-direct-hire-dover-de?utm_source=github&utm_medium=imaging-lab-jobs-list) | $75000-$114000/yr | Nov 17 |
+| Medical Edge Recruitment | [Radiologic Technologist – $15,000 Sign-On Bonus! - Dover, DE](https://carejobs.now/jobs/medical-edge-recruitment/radiologic-technologist-15-000-sign-on-bonus-dover-de?utm_source=github&utm_medium=imaging-lab-jobs-list) | $77000-$118000/yr | Nov 5 |
 | Bayhealth | [Lead Medical Lab Scientist - Microbiology $12,000 Sign On Bonus](https://carejobs.now/jobs/bayhealth/lead-medical-lab-scientist-microbiology-12-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 29 |
 | GLC Group (GLC On-The-Go) | [Interventional Radiology Tech - Dover, DE](https://carejobs.now/jobs/glc-on-the-go/interventional-radiology-tech-dover-de?utm_source=github&utm_medium=imaging-lab-jobs-list) | $37.07 - $57.47/hour | Oct 26 |
 | Bayhealth | [Ultrasound Technologist](https://carejobs.now/jobs/bayhealth/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Sep 21 |

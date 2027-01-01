@@ -5,18 +5,18 @@ description: "8 open imaging and laboratory jobs in Bethlehem, Pennsylvania, wit
 
 # Radiology, Ultrasound and Lab Tech Jobs in Bethlehem, PA (2027)
 
-**8 open imaging and laboratory jobs in Bethlehem, PA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Pennsylvania: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**8 open imaging and laboratory jobs in Bethlehem, PA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Pennsylvania: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/pennsylvania?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Pennsylvania](../states/pennsylvania.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Trustaff | [CT Technologist](https://carejobs.now/jobs/trustaff/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,367-$3,701/wk | Dec 31 |
+| Health Advocates Network | [CT Tech](https://carejobs.now/jobs/health-advocates-network/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Jan 1 |
+| THP Healthcare Staffing | [Travel Radiology/Cardiology - CT Tech](https://carejobs.now/jobs/thp-healthcare-staffing/travel-radiology-cardiology-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,039-$3,396/wk | Jan 1 |
+| Trustaff | [CT Technologist](https://carejobs.now/jobs/trustaff/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,367-$4,014/wk | Dec 31 |
 | St. Luke's University Health Network | [Breast Ultrasound Technologist](https://carejobs.now/jobs/st-lukes-university-health-network/breast-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
-| THP Healthcare Staffing | [Travel Radiology/Cardiology - CT Tech](https://carejobs.now/jobs/thp-healthcare-staffing/travel-radiology-cardiology-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,039-$3,386/wk | Dec 30 |
-| White Glove Placement | [Radiology Tech - CT Tech - Bethlehem, PA](https://carejobs.now/jobs/white-glove-placement/radiology-tech-ct-tech-bethlehem-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2989-$3067/wk | Dec 30 |
 | Jefferson Health | [MRI Technologist](https://carejobs.now/jobs/jefferson-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | Jefferson Health | [MRI Technologist II - Weekend](https://carejobs.now/jobs/jefferson-health/mri-technologist-ii-weekend?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | B Positive National Blood Services | [Plasma Center Specialist/Phlebotomist](https://carejobs.now/jobs/b-positive-national-blood-services/plasma-center-specialist-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 24 |

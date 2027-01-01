@@ -5,15 +5,15 @@ description: "8 open imaging and laboratory jobs in Carson City, Nevada, with th
 
 # Radiology, Ultrasound and Lab Tech Jobs in Carson City, NV (2027)
 
-**8 open imaging and laboratory jobs in Carson City, NV, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Nevada: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**8 open imaging and laboratory jobs in Carson City, NV, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Nevada: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/nevada?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Nevada](../states/nevada.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Amergis Healthcare Staffing | [Mammography Technologist](https://carejobs.now/jobs/amergis/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
+| Amergis Healthcare Staffing | [Mammography Technologist](https://carejobs.now/jobs/amergis/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Jan 1 |
 | Carson Tahoe Health | [Clinical Laboratory Scientist per Diem](https://carejobs.now/jobs/carson-tahoe-health/clinical-laboratory-scientist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 3 |
 | Carson Tahoe Health | [Cardiac Sonographer](https://carejobs.now/jobs/carson-tahoe-health/cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 17 |
 | Carson Tahoe Health | [Clinical Laboratory Scientist](https://carejobs.now/jobs/carson-tahoe-health/clinical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 13 |

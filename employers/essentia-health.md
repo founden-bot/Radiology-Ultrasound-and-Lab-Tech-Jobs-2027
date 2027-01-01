@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at Essentia Health, with the pay 
 
 # Essentia Health: imaging and laboratory jobs (2027)
 
-**11 open imaging and laboratory jobs at Essentia Health on this list. Updated Dec 31, 2026.** [Essentia Health on CareJobs.Now](https://carejobs.now/employers/essentia-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**10 open imaging and laboratory jobs at Essentia Health on this list. Updated Jan 1, 2027.** [Essentia Health on CareJobs.Now](https://carejobs.now/employers/essentia-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -17,7 +17,6 @@ description: "Open imaging and laboratory jobs at Essentia Health, with the pay 
 | [Medical Laboratory Technician or Scientist - Ashland, WI](https://carejobs.now/jobs/essentia-health/medical-laboratory-technician-or-scientist-ashland-wi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ashland, WI |  | Dec 22 |
 | [Medical Laboratory Technician or Scientists - Superior, WI](https://carejobs.now/jobs/essentia-health/medical-laboratory-technician-or-scientists-superior-wi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Superior, WI |  | Dec 14 |
 | [Medical Laboratory Scientist - Duluth, MN](https://carejobs.now/jobs/essentia-health/medical-laboratory-scientist-duluth-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Duluth, MN |  | Dec 10 |
-| [Sonographer - Duluth, MN](https://carejobs.now/jobs/essentia-health/sonographer-duluth-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Duluth, MN |  | Dec 3 |
 | [Medical Laboratory Technician or Scientists - Brainerd, MN](https://carejobs.now/jobs/essentia-health/medical-laboratory-technician-or-scientists-brainerd-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brainerd, MN |  | Nov 15 |
 | [Medical Laboratory Technician or Scientist - Detroit Lakes, MN](https://carejobs.now/jobs/essentia-health/medical-laboratory-technician-or-scientist-detroit-lakes-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Detroit Lakes, MN |  | Nov 12 |
 | [Radiologic Technologist - Fargo, ND](https://carejobs.now/jobs/essentia-health/radiologic-technologist-fargo-nd?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fargo, ND |  | Nov 4 |

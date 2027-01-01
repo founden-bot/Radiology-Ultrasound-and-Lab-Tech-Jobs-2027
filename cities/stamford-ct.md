@@ -5,16 +5,16 @@ description: "11 open imaging and laboratory jobs in Stamford, Connecticut, with
 
 # Radiology, Ultrasound and Lab Tech Jobs in Stamford, CT (2027)
 
-**11 open imaging and laboratory jobs in Stamford, CT, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Connecticut: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**11 open imaging and laboratory jobs in Stamford, CT, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Connecticut: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/connecticut?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Connecticut](../states/connecticut.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Trustaff | [CT Technologist](https://carejobs.now/jobs/trustaff/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,367-$4,014/wk | Dec 31 |
 | American Family Care | [X-Ray Technologist](https://carejobs.now/jobs/american-family-care/x-ray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
-| Stamford Health | [CT Tech](https://carejobs.now/jobs/stamford-health/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | Labcorp | [Phlebotomist - PT - Stamford, CT](https://carejobs.now/jobs/labcorp/phlebotomist-pt-stamford-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | $17.75 - $21.00 per hour | Dec 24 |
 | Hospital for Special Surgery | [Ultrasound Technologist - Stamford, CT](https://carejobs.now/jobs/hospital-for-special-surgery/ultrasound-technologist-stamford-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | $57.47 - $61.99/hour | Dec 14 |
 | Oula | [High-Risk OB/GYN (MFM) Ultrasound Sonographer - Oula /Stamford Health Collaboration/ $20k Sign On!](https://carejobs.now/jobs/oula/high-risk-ob-gyn-mfm-ultrasound-sonographer-oula-stamford-health-collaboration-20k-sign-on?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 12 |

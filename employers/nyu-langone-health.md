@@ -5,18 +5,18 @@ description: "Open imaging and laboratory jobs at NYU Langone Health, with the p
 
 # NYU Langone Health: imaging and laboratory jobs (2027)
 
-**7 open imaging and laboratory jobs at NYU Langone Health on this list. Updated Dec 31, 2026.** [NYU Langone Health on CareJobs.Now](https://carejobs.now/employers/nyu-langone-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**7 open imaging and laboratory jobs at NYU Langone Health on this list. Updated Jan 1, 2027.** [NYU Langone Health on CareJobs.Now](https://carejobs.now/employers/nyu-langone-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Cardiac/Vascular Sonographer, FGP - Lake Success](https://carejobs.now/jobs/nyu-langone-health/cardiac-vascular-sonographer-fgp-lake-success?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lake Success, NY | $120457.28-$132844.97/yr | Dec 31 |
 | [Cardiac Sonographer (FGP) - Manhattan, Chelsea](https://carejobs.now/jobs/nyu-langone-health/cardiac-sonographer-fgp-manhattan-chelsea?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $121101.44-$133489.13/yr | Dec 29 |
 | [Clinical Lab Technologist - Hematopathology](https://carejobs.now/jobs/nyu-langone-health/clinical-lab-technologist-hematopathology?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $105659.78-$132724.12/yr | Dec 24 |
 | [Senior Ultrasound Technologist - Fort Hamilton](https://carejobs.now/jobs/nyu-langone-health/senior-ultrasound-technologist-fort-hamilton?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brooklyn, NY | $116928.76-$130352.04/yr | Dec 23 |
-| [Part Time Ultrasound Technologist (FGP) - Staten Island, Evenings & Saturdays](https://carejobs.now/jobs/nyu-langone-health/part-time-ultrasound-technologist-fgp-staten-island-evenings-saturdays?utm_source=github&utm_medium=imaging-lab-jobs-list) | Staten Island, NY | $59.93-$66.73/hr | Dec 22 |
 | [Per Diem Clinical Lab Technologist - Biochemistry](https://carejobs.now/jobs/nyu-langone-health/per-diem-clinical-lab-technologist-biochemistry?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $65/hr | Dec 22 |
 | [Per Diem Clinical Lab Technologist - Hematology](https://carejobs.now/jobs/nyu-langone-health/per-diem-clinical-lab-technologist-hematology?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $65/hr | Dec 17 |
 | [Staff Andrologist (FGP) - OB/GYN, IVF (Clinical Lab Tech License required)](https://carejobs.now/jobs/nyu-langone-health/staff-andrologist-fgp-ob-gyn-ivf-clinical-lab-tech-license-required?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $61288.35-$105722.27/yr | Nov 3 |

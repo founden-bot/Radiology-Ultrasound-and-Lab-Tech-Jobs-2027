@@ -1,21 +1,22 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Lebanon, KY (2027)"
-description: "15 open imaging and laboratory jobs in Lebanon, Kentucky, with the pay each posting states. Updated every day."
+description: "16 open imaging and laboratory jobs in Lebanon, Kentucky, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Lebanon, KY (2027)
 
-**15 open imaging and laboratory jobs in Lebanon, KY, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Kentucky: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**16 open imaging and laboratory jobs in Lebanon, KY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Kentucky: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/kentucky?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Kentucky](../states/kentucky.md) · [All imaging and laboratory jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Anders Group | [Travel CT Tech](https://carejobs.now/jobs/anders-group/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
-| Health Advocates Network | [CT Tech](https://carejobs.now/jobs/health-advocates-network/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
-| Atlas MedStaff | [CT Tech: CT Tech](https://carejobs.now/jobs/atlas-medstaff/ct-tech-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
+| Anders Group | [Travel CT Tech](https://carejobs.now/jobs/anders-group/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Jan 1 |
+| Health Advocates Network | [CT Tech](https://carejobs.now/jobs/health-advocates-network/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Jan 1 |
+| Atlas MedStaff | [CT Tech: CT Tech](https://carejobs.now/jobs/atlas-medstaff/ct-tech-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
+| LifePoint Health | [Cat Scan (CT) Technician, Acute](https://carejobs.now/jobs/lifepoint-health/cat-scan-ct-technician-acute?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
 | LifePoint Health | [Ultrasound Technician PRN, Acute](https://carejobs.now/jobs/lifepoint-health/ultrasound-technician-prn-acute?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | Malone Healthcare | [CT Tech - Lebanon, KY](https://carejobs.now/jobs/malone-healthcare/ct-tech-lebanon-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,086.44/week | Dec 29 |
 | Malone Healthcare | [Medical Laboratory Technician - Tech - Lebanon, KY](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-lebanon-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,512.84/week | Dec 29 |

@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at AB Staffing Solutions, with th
 
 # AB Staffing Solutions: imaging and laboratory jobs (2027)
 
-**18 open imaging and laboratory jobs at AB Staffing Solutions on this list. Updated Dec 31, 2026.** [AB Staffing Solutions on CareJobs.Now](https://carejobs.now/employers/ab-staffing-solutions?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**16 open imaging and laboratory jobs at AB Staffing Solutions on this list. Updated Jan 1, 2027.** [AB Staffing Solutions on CareJobs.Now](https://carejobs.now/employers/ab-staffing-solutions?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -22,8 +22,6 @@ description: "Open imaging and laboratory jobs at AB Staffing Solutions, with th
 | [Ultrasound Technologist - Watford City, ND](https://carejobs.now/jobs/ab-staffing-solutions/ultrasound-technologist-watford-city-nd?utm_source=github&utm_medium=imaging-lab-jobs-list) | Watford City, ND |  | Jan 7, 2026 |
 | [X-Ray/CT Technician - Emmett, ID](https://carejobs.now/jobs/ab-staffing-solutions/x-ray-ct-technician-emmett-id?utm_source=github&utm_medium=imaging-lab-jobs-list) | Emmett, ID |  | Jan 7, 2026 |
 | [MRI Technologist - Fort Defiance, AZ](https://carejobs.now/jobs/ab-staffing-solutions/mri-technologist-fort-defiance-az?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Defiance, AZ |  | May 6, 2025 |
-| [MRI Technologist - Trumbull, CT](https://carejobs.now/jobs/ab-staffing-solutions/mri-technologist-trumbull-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Trumbull, CT |  | Jan 24, 2025 |
-| [MRI Technologist - Fairfield, CT](https://carejobs.now/jobs/ab-staffing-solutions/mri-technologist-fairfield-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairfield, CT |  | Sep 19, 2024 |
 | [CT Technologist - Williston, ND](https://carejobs.now/jobs/ab-staffing-solutions/ct-technologist-williston-nd?utm_source=github&utm_medium=imaging-lab-jobs-list) | Williston, ND |  | Aug 15, 2024 |
 | [X-Ray/CT Technician - Teton Valley, ID](https://carejobs.now/jobs/ab-staffing-solutions/x-ray-ct-technician-teton-valley-id?utm_source=github&utm_medium=imaging-lab-jobs-list) | Teton Valley, ID |  | Sep 25, 2023 |
 | [Ultrasound Technologist - Siloam Springs, AR](https://carejobs.now/jobs/ab-staffing-solutions/ultrasound-technologist-siloam-springs-ar?utm_source=github&utm_medium=imaging-lab-jobs-list) | Siloam Springs, AR |  | Sep 22, 2023 |

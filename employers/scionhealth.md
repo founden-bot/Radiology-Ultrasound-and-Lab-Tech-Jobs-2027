@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at ScionHealth, with the pay each
 
 # ScionHealth: imaging and laboratory jobs (2027)
 
-**34 open imaging and laboratory jobs at ScionHealth on this list. Updated Dec 31, 2026.** [ScionHealth on CareJobs.Now](https://carejobs.now/employers/scionhealth?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**30 open imaging and laboratory jobs at ScionHealth on this list. Updated Jan 1, 2027.** [ScionHealth on CareJobs.Now](https://carejobs.now/employers/scionhealth?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -16,10 +16,8 @@ description: "Open imaging and laboratory jobs at ScionHealth, with the pay each
 | [Radiologic Technologist, Full Time, Days](https://carejobs.now/jobs/scionhealth/radiologic-technologist-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Logan, WV |  | Dec 29 |
 | [Phlebotomist PRN Nights](https://carejobs.now/jobs/scionhealth/phlebotomist-prn-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | El Paso, TX |  | Dec 28 |
 | [CT Tech - FT Nights](https://carejobs.now/jobs/scionhealth/ct-tech-ft-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Selma, AL |  | Dec 22 |
-| [Phlebotomist PRN/Weekends](https://carejobs.now/jobs/scionhealth/phlebotomist-prn-weekends?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Covina, CA | $23.10-$24.90/hr | Dec 21 |
 | [Laboratory Technician](https://carejobs.now/jobs/scionhealth/laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Greensboro, NC |  | Dec 19 |
 | [MLT Night PRN](https://carejobs.now/jobs/scionhealth/mlt-night-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Palestine, TX |  | Dec 18 |
-| [Phlebotomist, PRN, Days](https://carejobs.now/jobs/scionhealth/phlebotomist-prn-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Logan, WV |  | Dec 17 |
 | [Rad Tech CT Registered M-F 7A-330P](https://carejobs.now/jobs/scionhealth/rad-tech-ct-registered-m-f-7a-330p?utm_source=github&utm_medium=imaging-lab-jobs-list) | Andalusia, AL |  | Dec 15 |
 | [MRI Technologist Full Time Days](https://carejobs.now/jobs/scionhealth/mri-technologist-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Andalusia, AL |  | Dec 11 |
 | [Medical Lab Technician (PT/Day)](https://carejobs.now/jobs/scionhealth/medical-lab-technician-pt-day?utm_source=github&utm_medium=imaging-lab-jobs-list) | Watertown, WI |  | Dec 4 |
@@ -27,7 +25,6 @@ description: "Open imaging and laboratory jobs at ScionHealth, with the pay each
 | [Phlebotomist (FT/3rd Shift/Night)](https://carejobs.now/jobs/scionhealth/phlebotomist-ft-3rd-shift-night?utm_source=github&utm_medium=imaging-lab-jobs-list) | Watertown, WI |  | Dec 4 |
 | [Medical Lab Tech](https://carejobs.now/jobs/scionhealth/medical-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hartsville, SC |  | Dec 1 |
 | [Medical Lab Tech FT Nights](https://carejobs.now/jobs/scionhealth/medical-lab-tech-ft-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Livingston, TN |  | Nov 17 |
-| [MRI Technologist](https://carejobs.now/jobs/scionhealth/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hartsville, SC |  | Nov 11 |
 | [Medical Technologist - FT Nights](https://carejobs.now/jobs/scionhealth/medical-technologist-ft-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Andalusia, AL |  | Nov 11 |
 | [Certified Clinic Medical Assistant Interventional Radiology Full-Time Days](https://carejobs.now/jobs/scionhealth/certified-clinic-medical-assistant-interventional-radiology-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lewiston, ID |  | Oct 30 |
 | [Medical Laboratory Tech, Full Time, Days](https://carejobs.now/jobs/scionhealth/medical-laboratory-tech-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Logan, WV |  | Oct 30 |
@@ -46,4 +43,3 @@ description: "Open imaging and laboratory jobs at ScionHealth, with the pay each
 | [Medical Technologist, PRN Day](https://carejobs.now/jobs/scionhealth/medical-technologist-prn-day?utm_source=github&utm_medium=imaging-lab-jobs-list) | Selma, AL |  | Aug 24 |
 | [Medical Technologist](https://carejobs.now/jobs/scionhealth/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lander, WY |  | Aug 6 |
 | [CT Tech, Full-Time Nights](https://carejobs.now/jobs/scionhealth/ct-tech-full-time-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lewiston, ID |  | Aug 4 |
-| [Medical Laboratory Tech, PRN](https://carejobs.now/jobs/scionhealth/medical-laboratory-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbus, GA |  | May 22 |

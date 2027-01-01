@@ -5,9 +5,9 @@ description: "Open imaging and laboratory jobs at Universal Health Services, wit
 
 # Universal Health Services: imaging and laboratory jobs (2027)
 
-**26 open imaging and laboratory jobs at Universal Health Services on this list. Updated Dec 31, 2026.** [Universal Health Services on CareJobs.Now](https://carejobs.now/employers/universal-health-services?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**25 open imaging and laboratory jobs at Universal Health Services on this list. Updated Jan 1, 2027.** [Universal Health Services on CareJobs.Now](https://carejobs.now/employers/universal-health-services?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All imaging and laboratory jobs](../README.md)
 
@@ -37,5 +37,4 @@ description: "Open imaging and laboratory jobs at Universal Health Services, wit
 | [Ultrasound Technologist](https://carejobs.now/jobs/universal-health-services/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Washington, DC | $39.96-$59.94/hr | Nov 19 |
 | [Lead Medical Technologist - Summerlin (Full-Time)](https://carejobs.now/jobs/universal-health-services/lead-medical-technologist-summerlin-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Las Vegas, NV | $41.02-$54.35/hr | Nov 10 |
 | [Medical Lab Tech- PRN - Evening Shift](https://carejobs.now/jobs/universal-health-services/medical-lab-tech-prn-evening-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Enid, OK |  | Oct 29 |
-| [TECH - MLT](https://carejobs.now/jobs/universal-health-services/tech-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Palmdale, CA | $28.51-$41.34/hr | Oct 22 |
 | [Phlebotomist-PRN-Varied Shifts](https://carejobs.now/jobs/universal-health-services/phlebotomist-prn-varied-shifts?utm_source=github&utm_medium=imaging-lab-jobs-list) | Enid, OK |  | Oct 21 |
