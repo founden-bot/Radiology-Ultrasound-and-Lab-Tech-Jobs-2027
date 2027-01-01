@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Kansas City](../cities/kansas-city-ks.md) (35), [Wichita](../cities/wichita-ks.md) (33), [Topeka](../cities/topeka-ks.md) (30), [Olathe](../cities/olathe-ks.md) (19), [Overland Park](../cities/overland-park-ks.md) (16), [Ottawa](../cities/ottawa-ks.md) (10), [Liberal](../cities/liberal-ks.md) (9), [Great Bend](../cities/great-bend-ks.md) (8), [Satanta](../cities/satanta-ks.md) (7), [Shawnee Mission](../cities/shawnee-mission-ks.md) (6), [Wamego](../cities/wamego-ks.md) (6), [Lenexa](../cities/lenexa-ks.md) (5), [Paola](../cities/paola-ks.md) (5), [Salina](../cities/salina-ks.md) (5)
+By city: [Wichita](../cities/wichita-ks.md) (34), [Kansas City](../cities/kansas-city-ks.md) (33), [Topeka](../cities/topeka-ks.md) (32), [Olathe](../cities/olathe-ks.md) (18), [Overland Park](../cities/overland-park-ks.md) (16), [Ottawa](../cities/ottawa-ks.md) (10), [Liberal](../cities/liberal-ks.md) (9), [Great Bend](../cities/great-bend-ks.md) (8), [Satanta](../cities/satanta-ks.md) (7), [Shawnee Mission](../cities/shawnee-mission-ks.md) (6), [Wamego](../cities/wamego-ks.md) (6), [Lenexa](../cities/lenexa-ks.md) (5), [Paola](../cities/paola-ks.md) (5), [Salina](../cities/salina-ks.md) (5)
 
 Jump to: [Radiologic technologists](#radiologic-technologists) (209), [MRI technologists](#mri-technologists) (54), [Sonographers](#sonographers) (70), [Medical laboratory scientists](#medical-laboratory-scientists) (47), [Medical laboratory technicians](#medical-laboratory-technicians) (13), [Phlebotomists](#phlebotomists) (44)
 
@@ -21,8 +21,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (209), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| The University of Kansas Health System | [Interventional Radiologic Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/interventional-radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, KS |  | Oct 27 |
-| The University of Kansas Health System | [CT Technologist - Lead](https://carejobs.now/jobs/the-university-of-kansas-health-system/ct-technologist-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olathe, KS |  | Oct 19 |
 | Trustaff | [CT Technologist](https://carejobs.now/jobs/trustaff/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ottawa and Satanta, KS | $1,367-$3,701/wk | Dec 31 |
 | iDEAL Hire | [Tech CT - Kansas City, KS](https://carejobs.now/jobs/ideal-hire/tech-ct-kansas-city-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, KS |  | Dec 31 |
 | AHS Staffing | [Interventional Rad Tech](https://carejobs.now/jobs/ahs-staffing/interventional-rad-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, KS | $45.28/hr | Dec 30 |
@@ -61,6 +59,8 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (209), [MRI techn
 | Favorite Staffing | [CT Technologist - Overland Park, KS](https://carejobs.now/jobs/favorite-staffing/ct-technologist-overland-park-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Overland Park, KS | $2352-$2857/wk | Dec 30 |
 | Favorite Staffing | [Radiology Technologist - Great Bend, KS](https://carejobs.now/jobs/favorite-staffing/radiology-technologist-great-bend-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Great Bend, KS | $29.97-$37.65/hr | Dec 30 |
 | iDEAL Hire | [Tech CT - Overland Park, KS](https://carejobs.now/jobs/ideal-hire/tech-ct-overland-park-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Overland Park, KS | $2100/wk | Dec 30 |
+| iDEAL Hire | [Tech IR/Special Procedures - Wichita, KS](https://carejobs.now/jobs/ideal-hire/tech-ir-special-procedures-wichita-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wichita, KS | $3402/wk | Dec 30 |
+| Stormont Vail Health | [Acute Care Radiology Technologist - Radiology Diagnostic - FT - Day](https://carejobs.now/jobs/stormont-vail-health/acute-care-radiology-technologist-radiology-diagnostic-ft-day?utm_source=github&utm_medium=imaging-lab-jobs-list) | Topeka, KS |  | Dec 30 |
 
 ## MRI technologists
 
@@ -68,7 +68,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (209), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| The University of Kansas Health System | [MRI Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, Westwood and 3 more, KS |  | Dec 22 |
 | Trustaff | [MRI Tech](https://carejobs.now/jobs/trustaff/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ottawa, KS | $1,459-$3,245/wk | Dec 31 |
 | AHS Staffing | [MRI Technologist](https://carejobs.now/jobs/ahs-staffing/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, KS |  | Dec 30 |
 | Health Advocates Network | [MRI Tech](https://carejobs.now/jobs/health-advocates-network/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City and Liberal, KS |  | Dec 30 |
@@ -89,6 +88,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (209), [MRI techn
 | Malone Healthcare | [MRI Tech - Wichita, KS](https://carejobs.now/jobs/malone-healthcare/mri-tech-wichita-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wichita, KS | $2,178.83/week | Dec 28 |
 | iDEAL Hire | [Tech MRI - Olathe, KS](https://carejobs.now/jobs/ideal-hire/tech-mri-olathe-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olathe, KS |  | Dec 28 |
 | Nutex Health | [MRI Tech](https://carejobs.now/jobs/nutex-health/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Topeka, KS |  | Dec 28 |
+| The University of Kansas Health System | [MRI Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, Westwood and 3 more, KS |  | Dec 22 |
 | Revolution Healthcare Services | [Radiology/Imaging: MRI Tech - Liberal, KS](https://carejobs.now/jobs/revolution-healthcare-services/radiology-imaging-mri-tech-liberal-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Liberal, KS | $47/hr | Dec 16 |
 | Advantis Medical | [Travel MRI Tech - Liberal, KS](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-liberal-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Liberal, KS | $2832/wk | Dec 16 |
 | TRS Healthcare | [Travel MRI Tech - Radiology - Magnetic Resonance Imaging - Liberal, KS](https://carejobs.now/jobs/trs-healthcare/travel-mri-tech-radiology-magnetic-resonance-imaging-liberal-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Liberal, KS | $2941.14/wk | Dec 16 |
@@ -115,7 +115,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (209), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| The University of Kansas Health System | [Cardiac or Cardiovascular Sonographer](https://carejobs.now/jobs/the-university-of-kansas-health-system/cardiac-or-cardiovascular-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, KS |  | Oct 19 |
 | Health Advocates Network | [Ultrasound Tech](https://carejobs.now/jobs/health-advocates-network/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Topeka and Olathe, KS |  | Dec 30 |
 | Talent4Health | [Travel Echo Technologist](https://carejobs.now/jobs/talent4health/travel-echo-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olathe, KS | $2,067-$2,937/wk | Dec 30 |
 | Ascension | [Cardiac Sonographer](https://carejobs.now/jobs/ascension/cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Derby and Wichita, KS | $39.58-$58.07/hr | Dec 30 |
@@ -155,6 +154,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (209), [MRI techn
 | AdventHealth | [Ultrasound Technologist II, FT Nights](https://carejobs.now/jobs/adventhealth/ultrasound-technologist-ii-ft-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shawnee Mission, KS | $29.33 - $54.55/hour | Dec 15 |
 | Life Line Screening | [Sonographer (Ultrasound Technologist)](https://carejobs.now/jobs/life-line-screening/sonographer-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Overland Park, KS |  | Dec 14 |
 | Ascension | [Vascular Tech](https://carejobs.now/jobs/ascension/vascular-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wichita, KS | $36.65-$51.07/hr | Dec 11 |
+| CrossMed | [Allied Cardiac Sonographer](https://carejobs.now/jobs/crossmed/allied-cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Topeka, KS | $1,962-$3,003/wk | Dec 10 |
 
 ## Medical laboratory scientists
 

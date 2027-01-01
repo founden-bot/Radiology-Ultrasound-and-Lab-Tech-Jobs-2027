@@ -27,7 +27,7 @@ description: "Open imaging and laboratory jobs at Talent4Health, with the pay ea
 | [Travel Multi-modality Technologist](https://carejobs.now/jobs/talent4health/travel-multi-modality-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Littleton, NH | $2,575 - $2,711/week | Dec 30 |
 | [Travel OB/GYN Sonographer](https://carejobs.now/jobs/talent4health/travel-ob-gyn-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Maryland | $1,479 - $1,557/week | Dec 30 |
 | [Travel Phlebotomist](https://carejobs.now/jobs/talent4health/travel-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mission Viejo, CA | $971-$1,570/wk | Dec 30 |
-| [Travel Radiology Technologist](https://carejobs.now/jobs/talent4health/travel-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sonora and Reedley, CA | $1,886-$3,589/wk | Dec 30 |
+| [Travel Radiology Technologist](https://carejobs.now/jobs/talent4health/travel-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austell, GA | $1,886-$3,589/wk | Dec 30 |
 | [Travel Special Procedures Technologist](https://carejobs.now/jobs/talent4health/travel-special-procedures-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rhinelander, WI | $1,246 - $1,312/week | Dec 30 |
 | [Travel Ultrasound Technologist](https://carejobs.now/jobs/talent4health/travel-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairbanks, AK | $1,828-$3,143/wk | Dec 30 |
 | [Travel x-Ray Technician](https://carejobs.now/jobs/talent4health/travel-x-ray-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $1,415-$2,626/wk | Dec 30 |

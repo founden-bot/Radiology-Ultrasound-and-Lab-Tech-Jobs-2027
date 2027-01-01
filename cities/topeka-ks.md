@@ -1,11 +1,11 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Topeka, KS (2027)"
-description: "30 open imaging and laboratory jobs in Topeka, Kansas, with the pay each posting states. Updated every day."
+description: "32 open imaging and laboratory jobs in Topeka, Kansas, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Topeka, KS (2027)
 
-**30 open imaging and laboratory jobs in Topeka, KS, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Kansas: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**32 open imaging and laboratory jobs in Topeka, KS, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Kansas: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -21,6 +21,7 @@ description: "30 open imaging and laboratory jobs in Topeka, Kansas, with the pa
 | Health Advocates Network | [Phlebotomist](https://carejobs.now/jobs/health-advocates-network/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
 | Health Advocates Network | [Ultrasound Tech](https://carejobs.now/jobs/health-advocates-network/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
 | Malone Healthcare | [CT Tech - Topeka, KS](https://carejobs.now/jobs/malone-healthcare/ct-tech-topeka-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,561.2/week | Dec 30 |
+| Stormont Vail Health | [Acute Care Radiology Technologist - Radiology Diagnostic - FT - Day](https://carejobs.now/jobs/stormont-vail-health/acute-care-radiology-technologist-radiology-diagnostic-ft-day?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
 | TGL MedStaff | [Travel CLS (Clinical Laboratory Scientist) (MT or Med Tech or MLS)](https://carejobs.now/jobs/tgl-medstaff/travel-cls-clinical-laboratory-scientist-mt-or-med-tech-or-mls?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,671 - $2,142/week | Dec 30 |
 | TGL MedStaff | [Travel Phlebotomist](https://carejobs.now/jobs/tgl-medstaff/travel-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $615-$1,175/wk | Dec 30 |
 | TGL MedStaff | [Travel Radiology - Sonography/Ultrasound](https://carejobs.now/jobs/tgl-medstaff/travel-radiology-sonography-ultrasound?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,409-$2,889/wk | Dec 30 |
@@ -35,6 +36,7 @@ description: "30 open imaging and laboratory jobs in Topeka, Kansas, with the pa
 | Wayward Medical | [Travel Laboratory: Clinical Lab Scientist](https://carejobs.now/jobs/wayward/travel-laboratory-clinical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | Ventura MedStaff | [Travel Ultrasound - Topeka, KS](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-topeka-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2407/wk | Dec 24 |
 | Global Diagnostic Services | [Part-Time Mobile Ultrasound Technologist](https://carejobs.now/jobs/global-diagnostic-services/part-time-mobile-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 18 |
+| CrossMed | [Allied Cardiac Sonographer](https://carejobs.now/jobs/crossmed/allied-cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,962-$3,003/wk | Dec 10 |
 | The University of Kansas Health System | [Phlebotomist II](https://carejobs.now/jobs/the-university-of-kansas-health-system/phlebotomist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 4 |
 | The University of Kansas Health System | [MRI Tech](https://carejobs.now/jobs/the-university-of-kansas-health-system/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 1 |
 | Stormont Vail Health | [Medical Laboratory Scientist or Medical Lab Tech - Laboratory - FT - Evening](https://carejobs.now/jobs/stormont-vail-health/medical-laboratory-scientist-or-medical-lab-tech-laboratory-ft-evening?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 24 |

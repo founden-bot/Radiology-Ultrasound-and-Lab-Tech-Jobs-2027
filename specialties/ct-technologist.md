@@ -1,11 +1,11 @@
 ---
 title: "CT Tech Jobs (2027)"
-description: "523 open jobs whose title says CT tech, with the place and the pay each posting states. Updated every day."
+description: "522 open jobs whose title says CT tech, with the place and the pay each posting states. Updated every day."
 ---
 
 # CT Tech Jobs (2027)
 
-**523 open jobs on this list whose title names this work, in 50 states and Washington, DC. Updated Dec 31, 2026.**
+**522 open jobs on this list whose title names this work, in 50 states and Washington, DC. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -25,7 +25,6 @@ description: "523 open jobs whose title says CT tech, with the place and the pay
 | Methodist Le Bonheur Healthcare | [Lead CT Technologist / Full Time / University](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/lead-ct-technologist-full-time-university?utm_source=github&utm_medium=imaging-lab-jobs-list) | Memphis, TN |  | Nov 17 |
 | ThedaCare | [CT Technologist](https://carejobs.now/jobs/thedacare/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Appleton, WI |  | Nov 9 |
 | Ochsner Health | [CT Technologist- PRN - Clinic](https://carejobs.now/jobs/ochsner-health/ct-technologist-prn-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Covington, LA |  | Oct 20 |
-| The University of Kansas Health System | [CT Technologist - Lead](https://carejobs.now/jobs/the-university-of-kansas-health-system/ct-technologist-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olathe, KS |  | Oct 19 |
 | Ochsner Health | [CT Technologist - FT - West Bank](https://carejobs.now/jobs/ochsner-health/ct-technologist-ft-west-bank?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gretna, LA |  | Oct 8 |
 | Prisma Health | [CT Tech-Eligible, PRN, Variable Shifts](https://carejobs.now/jobs/prisma-health/ct-tech-eligible-prn-variable-shifts?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seneca, SC |  | Aug 11 |
 | Ochsner Health | [CT Technologist – Interventional Radiology Department - OMC New Orleans - Full Time (Days)](https://carejobs.now/jobs/ochsner-health/ct-technologist-interventional-radiology-department-omc-new-orleans-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA |  | Jun 23 |
@@ -213,3 +212,4 @@ description: "523 open jobs whose title says CT tech, with the place and the pay
 | Lucid Staffing Solutions | [Travel Radiologic Technologist: CT - Lewiston, ID](https://carejobs.now/jobs/lucid-staffing-solutions/travel-radiologic-technologist-ct-lewiston-id?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lewiston, ID | $2489.80/week | Dec 30 |
 | Lucid Staffing Solutions | [Travel Radiologic Technologist: CT - St. Petersburg, FL](https://carejobs.now/jobs/lucid-staffing-solutions/travel-radiologic-technologist-ct-st-petersburg-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Petersburg, FL | $1902.65/week | Dec 30 |
 | Lucid Staffing Solutions | [Travel Radiologic Technologist: CT - Tucson, AZ](https://carejobs.now/jobs/lucid-staffing-solutions/travel-radiologic-technologist-ct-tucson-az?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tucson, AZ | $2626.60/week | Dec 30 |
+| Malone Healthcare | [CT Tech - Boone, NC](https://carejobs.now/jobs/malone-healthcare/ct-tech-boone-nc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boone, NC | $2,320.63/week | Dec 30 |

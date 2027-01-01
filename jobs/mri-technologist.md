@@ -76,7 +76,6 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 |---|---|---|---|---|
 | Geisinger | [MRI Technologist - Evenings](https://carejobs.now/jobs/geisinger/mri-technologist-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Muncy, Bloomsburg and 2 more, PA |  | Dec 30 |
 | Mayo Clinic | [MRI Technologist](https://carejobs.now/jobs/mayo-clinic/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Prague and Rochester, MN | $35.45-$56.40/hr | Dec 23 |
-| The University of Kansas Health System | [MRI Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, Westwood and 3 more, KS |  | Dec 22 |
 | Methodist Le Bonheur Healthcare | [MRI Technologist / PRN / Germantown](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/mri-technologist-prn-germantown?utm_source=github&utm_medium=imaging-lab-jobs-list) | Germantown, TN |  | Dec 19 |
 | Geisinger | [MRI Technologist - Per Diem](https://carejobs.now/jobs/geisinger/mri-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, Jersey Shore and 1 more, PA |  | Dec 7 |
 | Methodist Le Bonheur Healthcare | [Lead MRI Technologist / Full Time / University](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/lead-mri-technologist-full-time-university?utm_source=github&utm_medium=imaging-lab-jobs-list) | Memphis, TN |  | Nov 17 |
@@ -274,3 +273,4 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Northwell Health | [$75/HR - MRI Technologist Contract - FlexStaff](https://carejobs.now/jobs/northwell-health/75-hr-mri-technologist-contract-flexstaff?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, NY | $60-$75/hr | Dec 29 |
 | O.R. Staffing Solutions | [Rad Tech (R.T. R)-MRI - Des Moines, IA](https://carejobs.now/jobs/or-staffing-solutions/rad-tech-r-t-r-mri-des-moines-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Des Moines, IA |  | Dec 29 |
 | O.R. Staffing Solutions | [Rad Tech (R.T. R)-MRI - New Albany, OH](https://carejobs.now/jobs/or-staffing-solutions/rad-tech-r-t-r-mri-new-albany-oh?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Albany, OH |  | Dec 29 |
+| ProCare USA | [Travel MRI Tech - Coral Terrace, FL](https://carejobs.now/jobs/procare-usa/travel-mri-tech-coral-terrace-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Coral Terrace, FL | $2706.33/wk | Dec 29 |

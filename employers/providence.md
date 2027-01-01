@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at Providence, with the pay each 
 
 # Providence: imaging and laboratory jobs (2027)
 
-**43 open imaging and laboratory jobs at Providence on this list. Updated Dec 31, 2026.** [Providence on CareJobs.Now](https://carejobs.now/employers/providence?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**44 open imaging and laboratory jobs at Providence on this list. Updated Dec 31, 2026.** [Providence on CareJobs.Now](https://carejobs.now/employers/providence?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -13,6 +13,7 @@ description: "Open imaging and laboratory jobs at Providence, with the pay each 
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Medical Assistant - Interventional Radiology](https://carejobs.now/jobs/providence/medical-assistant-interventional-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mission Viejo, CA | $25-$37.11/hr | Dec 23 |
 | [Echocardiograph Technologist](https://carejobs.now/jobs/providence/echocardiograph-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seaside and Newberg, OR | $43.64-$72.66/hr | Dec 31 |
 | [Medical Laboratory Scientist - Blood Bank (primary)](https://carejobs.now/jobs/providence/medical-laboratory-scientist-blood-bank-primary?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spokane, WA | $33.67-$52.28/hr | Dec 31 |
 | [Medical Laboratory Scientist - Clinical Laboratory](https://carejobs.now/jobs/providence/medical-laboratory-scientist-clinical-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Apple Valley, Torrance and 1 more, CA | $28.86-$80.34/hr | Dec 31 |

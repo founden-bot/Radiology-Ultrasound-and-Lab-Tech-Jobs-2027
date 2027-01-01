@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at iDEAL Hire, with the pay each 
 
 # iDEAL Hire: imaging and laboratory jobs (2027)
 
-**91 open imaging and laboratory jobs at iDEAL Hire on this list. Updated Dec 31, 2026.** [iDEAL Hire on CareJobs.Now](https://carejobs.now/employers/ideal-hire?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**92 open imaging and laboratory jobs at iDEAL Hire on this list. Updated Dec 31, 2026.** [iDEAL Hire on CareJobs.Now](https://carejobs.now/employers/ideal-hire?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -58,6 +58,7 @@ description: "Open imaging and laboratory jobs at iDEAL Hire, with the pay each 
 | [Tech IR/Special Procedures - Baltimore, MD](https://carejobs.now/jobs/ideal-hire/tech-ir-special-procedures-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $3360/wk | Dec 30 |
 | [Tech IR/Special Procedures - Bridgeport, CT](https://carejobs.now/jobs/ideal-hire/tech-ir-special-procedures-bridgeport-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bridgeport, CT | $3,360-$3,640/wk | Dec 30 |
 | [Tech IR/Special Procedures - Rockville, MD](https://carejobs.now/jobs/ideal-hire/tech-ir-special-procedures-rockville-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockville, MD | $3360/wk | Dec 30 |
+| [Tech IR/Special Procedures - Wichita, KS](https://carejobs.now/jobs/ideal-hire/tech-ir-special-procedures-wichita-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wichita, KS | $3402/wk | Dec 30 |
 | [Tech MLT/Medical Technologist/Clinical Lab Scientist - Anchorage, AK](https://carejobs.now/jobs/ideal-hire/tech-mlt-medical-technologist-clinical-lab-scientist-anchorage-ak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage, AK | $2150/wk | Dec 30 |
 | [Tech MLT/Medical Technologist/Clinical Lab Scientist - Canton, GA](https://carejobs.now/jobs/ideal-hire/tech-mlt-medical-technologist-clinical-lab-scientist-canton-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Canton, GA | $1594/wk | Dec 30 |
 | [Tech MLT/Medical Technologist/Clinical Lab Scientist - Charleston, SC](https://carejobs.now/jobs/ideal-hire/tech-mlt-medical-technologist-clinical-lab-scientist-charleston-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC | $1,302-$1,736/wk | Dec 30 |

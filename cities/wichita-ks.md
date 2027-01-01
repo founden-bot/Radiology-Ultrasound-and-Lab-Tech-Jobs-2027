@@ -1,11 +1,11 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Wichita, KS (2027)"
-description: "33 open imaging and laboratory jobs in Wichita, Kansas, with the pay each posting states. Updated every day."
+description: "34 open imaging and laboratory jobs in Wichita, Kansas, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Wichita, KS (2027)
 
-**33 open imaging and laboratory jobs in Wichita, KS, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Kansas: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**34 open imaging and laboratory jobs in Wichita, KS, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs. All of them in Kansas: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/kansas?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -27,6 +27,7 @@ description: "33 open imaging and laboratory jobs in Wichita, Kansas, with the p
 | Prime Healthcare Staffing | [Travel CT Tech](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,669-$3,136/wk | Dec 30 |
 | Prime Healthcare Staffing | [Travel Interventional Radiology Tech](https://carejobs.now/jobs/prime-healthcare-staffing/travel-interventional-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,102-$3,434/wk | Dec 30 |
 | THP Healthcare Staffing | [Travel Radiology/Cardiology - Echo Tech/Cardiac Sonographer](https://carejobs.now/jobs/thp-healthcare-staffing/travel-radiology-cardiology-echo-tech-cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,985-$2,685/wk | Dec 30 |
+| iDEAL Hire | [Tech IR/Special Procedures - Wichita, KS](https://carejobs.now/jobs/ideal-hire/tech-ir-special-procedures-wichita-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | $3402/wk | Dec 30 |
 | Ascension | [Sonography Tech](https://carejobs.now/jobs/ascension/sonography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $39.58-$62.71/hr | Dec 29 |
 | Malone Healthcare | [MRI Tech - Wichita, KS](https://carejobs.now/jobs/malone-healthcare/mri-tech-wichita-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,178.83/week | Dec 28 |
 | Advantis Medical | [Travel Ultrasound Tech - Wichita, KS](https://carejobs.now/jobs/advantis-medical/travel-ultrasound-tech-wichita-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2151/wk | Dec 23 |

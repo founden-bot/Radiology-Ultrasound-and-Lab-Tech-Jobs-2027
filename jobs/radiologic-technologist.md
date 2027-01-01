@@ -78,6 +78,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | ThedaCare | [Radiologic Technologist II](https://carejobs.now/jobs/thedacare/radiologic-technologist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Appleton, WI |  | Dec 30 |
+| Providence | [Medical Assistant - Interventional Radiology](https://carejobs.now/jobs/providence/medical-assistant-interventional-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mission Viejo, CA | $25-$37.11/hr | Dec 23 |
 | Geisinger | [CT Technologist - Part Time Days](https://carejobs.now/jobs/geisinger/ct-technologist-part-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Dec 17 |
 | Geisinger | [CT Technologist - Weekender Evenings](https://carejobs.now/jobs/geisinger/ct-technologist-weekender-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Dec 17 |
 | Geisinger | [CT Technologist - Nights](https://carejobs.now/jobs/geisinger/ct-technologist-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre and Scranton, PA |  | Dec 16 |
@@ -90,9 +91,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Ochsner Health | [CT Technologist- Nights](https://carejobs.now/jobs/ochsner-health/ct-technologist-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lafayette, LA |  | Nov 24 |
 | Methodist Le Bonheur Healthcare | [Lead CT Technologist / Full Time / University](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/lead-ct-technologist-full-time-university?utm_source=github&utm_medium=imaging-lab-jobs-list) | Memphis, TN |  | Nov 17 |
 | ThedaCare | [CT Technologist](https://carejobs.now/jobs/thedacare/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Appleton, WI |  | Nov 9 |
-| The University of Kansas Health System | [Interventional Radiologic Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/interventional-radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, KS |  | Oct 27 |
 | Ochsner Health | [CT Technologist- PRN - Clinic](https://carejobs.now/jobs/ochsner-health/ct-technologist-prn-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Covington, LA |  | Oct 20 |
-| The University of Kansas Health System | [CT Technologist - Lead](https://carejobs.now/jobs/the-university-of-kansas-health-system/ct-technologist-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Olathe, KS |  | Oct 19 |
 | Ochsner Health | [CT Technologist - FT - West Bank](https://carejobs.now/jobs/ochsner-health/ct-technologist-ft-west-bank?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gretna, LA |  | Oct 8 |
 | Solis Mammography | [Travel Mammography Technologist](https://carejobs.now/jobs/solis-mammography/travel-mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Denver, CO |  | Sep 2 |
 | Prisma Health | [CT Tech-Eligible, PRN, Variable Shifts](https://carejobs.now/jobs/prisma-health/ct-tech-eligible-prn-variable-shifts?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seneca, SC |  | Aug 11 |
@@ -277,3 +276,4 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Amergis Healthcare Staffing | [Mammography Technologist](https://carejobs.now/jobs/amergis/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage, AK |  | Dec 30 |
 | Amergis Healthcare Staffing | [Radiology Technologist](https://carejobs.now/jobs/amergis/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bridgeport, CT |  | Dec 30 |
 | American Family Care | [X-Ray Technologist](https://carejobs.now/jobs/american-family-care/x-ray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Longmont, Aurora and 2 more, CO |  | Dec 30 |
+| Anders Group | [Travel CT Tech](https://carejobs.now/jobs/anders-group/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ketchikan, AK |  | Dec 30 |

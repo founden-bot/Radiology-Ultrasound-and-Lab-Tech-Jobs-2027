@@ -1,11 +1,11 @@
 ---
 title: "IR Tech Jobs (2027)"
-description: "133 open jobs whose title says IR tech, with the place and the pay each posting states. Updated every day."
+description: "134 open jobs whose title says IR tech, with the place and the pay each posting states. Updated every day."
 ---
 
 # IR Tech Jobs (2027)
 
-**133 open jobs on this list whose title names this work, in 48 states and Washington, DC. Updated Dec 31, 2026.**
+**134 open jobs on this list whose title names this work, in 48 states and Washington, DC. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -13,7 +13,7 @@ description: "133 open jobs whose title says IR tech, with the place and the pay
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| The University of Kansas Health System | [Interventional Radiologic Technologist](https://carejobs.now/jobs/the-university-of-kansas-health-system/interventional-radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, KS |  | Oct 27 |
+| Providence | [Medical Assistant - Interventional Radiology](https://carejobs.now/jobs/providence/medical-assistant-interventional-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mission Viejo, CA | $25-$37.11/hr | Dec 23 |
 | CHRISTUS Health | [Non Certified Surgical Technician - Radiology Interventional - Alexandria, LA](https://carejobs.now/jobs/christus-health/non-certified-surgical-technician-radiology-interventional-alexandria-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alexandria, LA |  | Dec 31 |
 | ADN Healthcare | [Travel Radiologic Technologist - Interventional Radiology Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-radiologic-technologist-interventional-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kingman, AZ | $2,400-$3,927/wk | Dec 30 |
 | AHS Staffing | [Backfill- Travel - IR Tech - IR (727) - HCA Florida Kendall Regional - 7:00AM - 5:30PM (26 weeks)](https://carejobs.now/jobs/ahs-staffing/backfill-travel-ir-tech-ir-727-hca-florida-kendall-regional-7-00am-5-30pm-26-weeks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Miami, FL | $19.26/hr | Dec 30 |
@@ -81,6 +81,7 @@ description: "133 open jobs whose title says IR tech, with the place and the pay
 | iDEAL Hire | [Tech IR/Special Procedures - Baltimore, MD](https://carejobs.now/jobs/ideal-hire/tech-ir-special-procedures-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $3360/wk | Dec 30 |
 | iDEAL Hire | [Tech IR/Special Procedures - Bridgeport, CT](https://carejobs.now/jobs/ideal-hire/tech-ir-special-procedures-bridgeport-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bridgeport, CT | $3,360-$3,640/wk | Dec 30 |
 | iDEAL Hire | [Tech IR/Special Procedures - Rockville, MD](https://carejobs.now/jobs/ideal-hire/tech-ir-special-procedures-rockville-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockville, MD | $3360/wk | Dec 30 |
+| iDEAL Hire | [Tech IR/Special Procedures - Wichita, KS](https://carejobs.now/jobs/ideal-hire/tech-ir-special-procedures-wichita-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wichita, KS | $3402/wk | Dec 30 |
 | Anders Group | [Travel IR Tech](https://carejobs.now/jobs/anders-group/travel-ir-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Des Moines, IA |  | Dec 29 |
 | Ascension | [Interventional Radiology Tech](https://carejobs.now/jobs/ascension/interventional-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Indianapolis, IN | $30.62-$53.76/hr | Dec 29 |
 | Atlas MedStaff | [SP/IR Tech: SP/IR Tech](https://carejobs.now/jobs/atlas-medstaff/sp-ir-tech-sp-ir-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elkhart, IN |  | Dec 29 |

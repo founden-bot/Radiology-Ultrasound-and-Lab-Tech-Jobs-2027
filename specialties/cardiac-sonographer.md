@@ -1,11 +1,11 @@
 ---
 title: "Echo Tech Jobs (2027)"
-description: "441 open jobs whose title says echo tech, with the place and the pay each posting states. Updated every day."
+description: "440 open jobs whose title says echo tech, with the place and the pay each posting states. Updated every day."
 ---
 
 # Echo Tech Jobs (2027)
 
-**441 open jobs on this list whose title names this work, in 49 states and Washington, DC. Updated Dec 31, 2026.**
+**440 open jobs on this list whose title names this work, in 49 states and Washington, DC. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -14,7 +14,6 @@ description: "441 open jobs whose title says echo tech, with the place and the p
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Optima Medical | [Cardiac Sonographer](https://carejobs.now/jobs/optima-medical/cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bullhead City and Kingman, AZ |  | Oct 20 |
-| The University of Kansas Health System | [Cardiac or Cardiovascular Sonographer](https://carejobs.now/jobs/the-university-of-kansas-health-system/cardiac-or-cardiovascular-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kansas City, KS |  | Oct 19 |
 | ARMStaffing | [Travel Radiology Echo - Cardiac Sonographer - Naples, FL - $1879 Est. Wkly - Naples, FL](https://carejobs.now/jobs/armstaffing/travel-radiology-echo-cardiac-sonographer-naples-fl-1879-est-wkly-naples-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Naples, FL | $1879.3/wk | Dec 31 |
 | Providence | [Echocardiograph Technologist](https://carejobs.now/jobs/providence/echocardiograph-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Seaside and Newberg, OR | $43.64-$72.66/hr | Dec 31 |
 | Trustaff | [Echo Tech](https://carejobs.now/jobs/trustaff/echo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Modesto, CA | $1,372-$3,211/wk | Dec 31 |
@@ -213,3 +212,4 @@ description: "441 open jobs whose title says echo tech, with the place and the p
 | ARMStaffing | [Travel Radiology Echo - Cardiac Sonographer - Wichita, KS - $2259 Est. Wkly - Wichita, KS](https://carejobs.now/jobs/armstaffing/travel-radiology-echo-cardiac-sonographer-wichita-ks-2259-est-wkly-wichita-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wichita, KS | $2259/wk | Dec 22 |
 | Advantis Medical | [Travel Echo Tech - Augusta, GA](https://carejobs.now/jobs/advantis-medical/travel-echo-tech-augusta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Augusta, GA | $2272/wk | Dec 22 |
 | Advantis Medical | [Travel Echo Tech - Glens Falls, NY](https://carejobs.now/jobs/advantis-medical/travel-echo-tech-glens-falls-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glens Falls, NY | $2657/wk | Dec 22 |
+| Advantis Medical | [Travel Echo Tech - Ottawa, IL](https://carejobs.now/jobs/advantis-medical/travel-echo-tech-ottawa-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ottawa, IL | $2831/wk | Dec 22 |

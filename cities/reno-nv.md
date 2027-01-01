@@ -43,5 +43,5 @@ description: "32 open imaging and laboratory jobs in Reno, Nevada, with the pay 
 | Renown Health | [Medical Lab Scientist](https://carejobs.now/jobs/renown-health/medical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $38.88-$51.55/hr | Dec 2 |
 | NaphCare | [Certified Medical Assistant (CMA) / Phlebotomist](https://carejobs.now/jobs/naphcare/certified-medical-assistant-cma-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $19.95-$21/hr | Nov 17 |
 | Ansible Government Solutions | [Certified Phlebotomy Technician (CPT)](https://carejobs.now/jobs/ansible-government-solutions/certified-phlebotomy-technician-cpt?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 29 |
-| Liron | [Mobile Phlebotomy Technician - Reno, NV](https://carejobs.now/jobs/liron/mobile-phlebotomy-technician-reno-nv?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Mar 6 |
+| Liron | [Mobile Phlebotomy Technician - Reno, NV](https://carejobs.now/jobs/liron/mobile-phlebotomy-technician-reno-nv?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Mar 6, 2026 |
 | All Med Search | [Perinatal Sonographer / Up to $30,000 Sign On Bonus - Reno, NV](https://carejobs.now/jobs/all-med-search/perinatal-sonographer-up-to-30-000-sign-on-bonus-reno-nv?utm_source=github&utm_medium=imaging-lab-jobs-list) | $122000-$150000/yr | Feb 17, 2026 |

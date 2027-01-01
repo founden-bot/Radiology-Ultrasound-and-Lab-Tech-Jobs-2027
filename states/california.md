@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Los Angeles](../cities/los-angeles-ca.md) (25), [Mission Viejo](../cities/mission-viejo-ca.md) (16), [San Francisco](../cities/san-francisco-ca.md) (11), [Lodi](../cities/lodi-ca.md) (9), [San Diego](../cities/san-diego-ca.md) (9), [Oakland](../cities/oakland-ca.md) (7), [Alturas](../cities/alturas-ca.md) (6), [Bakersfield](../cities/bakersfield-ca.md) (6), [King City](../cities/king-city-ca.md) (6), [Bishop](../cities/bishop-ca.md) (5), [Modesto](../cities/modesto-ca.md) (5), [Mountain View](../cities/mountain-view-ca.md) (5), [Palo Alto](../cities/palo-alto-ca.md) (5), [Reedley](../cities/reedley-ca.md) (5), [Santa Monica](../cities/santa-monica-ca.md) (5), [Santa Rosa](../cities/santa-rosa-ca.md) (5), [Sonora](../cities/sonora-ca.md) (5)
+By city: [Los Angeles](../cities/los-angeles-ca.md) (25), [Mission Viejo](../cities/mission-viejo-ca.md) (17), [San Francisco](../cities/san-francisco-ca.md) (11), [Lodi](../cities/lodi-ca.md) (9), [San Diego](../cities/san-diego-ca.md) (9), [Oakland](../cities/oakland-ca.md) (7), [Alturas](../cities/alturas-ca.md) (6), [Bakersfield](../cities/bakersfield-ca.md) (6), [King City](../cities/king-city-ca.md) (6), [Bishop](../cities/bishop-ca.md) (5), [Modesto](../cities/modesto-ca.md) (5), [Mountain View](../cities/mountain-view-ca.md) (5), [Palo Alto](../cities/palo-alto-ca.md) (5), [Santa Monica](../cities/santa-monica-ca.md) (5), [Santa Rosa](../cities/santa-rosa-ca.md) (5)
 
 Jump to: [Radiologic technologists](#radiologic-technologists) (919), [MRI technologists](#mri-technologists) (99), [Sonographers](#sonographers) (241), [Medical laboratory scientists](#medical-laboratory-scientists) (231), [Medical laboratory technicians](#medical-laboratory-technicians) (41), [Phlebotomists](#phlebotomists) (164)
 
@@ -21,6 +21,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (919), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [Medical Assistant - Interventional Radiology](https://carejobs.now/jobs/providence/medical-assistant-interventional-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mission Viejo, CA | $25-$37.11/hr | Dec 23 |
 | Advantis Medical | [Travel CT Tech - Reedley, CA](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-reedley-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reedley, CA | $2,550-$2,828/wk | Dec 31 |
 | Trustaff | [CT Technologist](https://carejobs.now/jobs/trustaff/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Rosa and Mission Viejo, CA | $1,367-$3,701/wk | Dec 31 |
 | NorthBay Health | [Radiologic Technologist - Lead - NBMC (Full Time, Day)](https://carejobs.now/jobs/northbay-health/radiologic-technologist-lead-nbmc-full-time-day?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairfield, CA | $67.67-$82.26/hr | Dec 31 |
@@ -60,7 +61,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (919), [MRI techn
 | Cedars-Sinai | [CT Technologist I - 12-Hour Evening Shift - $7500 Hiring Incentive!](https://carejobs.now/jobs/cedars-sinai/ct-technologist-i-12-hour-evening-shift-7500-hiring-incentive?utm_source=github&utm_medium=imaging-lab-jobs-list) | Los Angeles, CA | $41.65-$64.56/hr | Dec 30 |
 | Talent4Health | [Travel CT Technologist](https://carejobs.now/jobs/talent4health/travel-ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mission Viejo, Fort Bragg and 2 more, CA | $1,965-$4,644/wk | Dec 30 |
 | Talent4Health | [Travel Mammography Technologist](https://carejobs.now/jobs/talent4health/travel-mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Monica and Salinas, CA | $2,199-$3,813/wk | Dec 30 |
-| Talent4Health | [Travel Radiology Technologist](https://carejobs.now/jobs/talent4health/travel-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sonora and Reedley, CA | $1,886-$3,589/wk | Dec 30 |
 
 ## MRI technologists
 
