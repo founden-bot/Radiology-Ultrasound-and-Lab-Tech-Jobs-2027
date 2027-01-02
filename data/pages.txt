@@ -13,7 +13,6 @@ https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/ann-arbor-mi.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/annapolis-md.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/anniston-al.html
-https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/appleton-wi.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/arlington-heights-il.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/arlington-va.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/asheville-nc.html
@@ -122,6 +121,7 @@ https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/danbury-ct.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/danville-pa.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/davenport-ia.html
+https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/deerfield-beach-fl.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/denver-co.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/derry-nh.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/des-moines-ia.html
@@ -186,7 +186,6 @@ https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/glens-falls-ny.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/goodyear-az.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/grand-forks-nd.html
-https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/grand-island-ne.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/grand-rapids-mi.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/grand-rapids-mn.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/great-bend-ks.html
@@ -423,7 +422,6 @@ https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/randolph-vt.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/rapid-city-sd.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/red-bank-nj.html
-https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/reedley-ca.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/reno-nv.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/rhinelander-wi.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/richlands-va.html
@@ -452,6 +450,7 @@ https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/san-antonio-tx.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/san-diego-ca.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/san-francisco-ca.html
+https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/san-luis-obispo-ca.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/santa-fe-nm.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/santa-monica-ca.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/cities/santa-rosa-ca.html
@@ -698,6 +697,7 @@ https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/employ
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/employers/jefferson-health.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/employers/johns-hopkins-medicine.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/employers/kaiser-permanente.html
+https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/employers/kettering-health.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/employers/kingman-regional-medical-center.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/employers/labcorp.html
 https://founden-bot.github.io/Radiology-Ultrasound-and-Lab-Tech-Jobs-2027/employers/lake-charles-memorial-health-system.html

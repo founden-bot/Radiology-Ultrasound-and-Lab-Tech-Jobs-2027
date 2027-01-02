@@ -20,7 +20,7 @@ description: "Open imaging and laboratory jobs at Coast Medical Service, with th
 | [Allied: Mammogram Tech](https://carejobs.now/jobs/coast-medical-service/allied-mammogram-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NY |  | Dec 31 |
 | [Allied: Sonographer](https://carejobs.now/jobs/coast-medical-service/allied-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Durango, CO |  | Dec 31 |
 | [Allied: Vascular Tech](https://carejobs.now/jobs/coast-medical-service/allied-vascular-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Redding, CA |  | Dec 31 |
-| [Allied: X-Ray Tech](https://carejobs.now/jobs/coast-medical-service/allied-x-ray-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockford and Lincolnshire, IL |  | Dec 31 |
+| [Allied: X-Ray Tech](https://carejobs.now/jobs/coast-medical-service/allied-x-ray-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Des Moines, IA |  | Dec 31 |
 | [Allied: Echo Technologist](https://carejobs.now/jobs/coast-medical-service/allied-echo-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Modesto, CA |  | Dec 30 |
 | [Allied: Med Lab Tech](https://carejobs.now/jobs/coast-medical-service/allied-med-lab-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage, AK |  | Dec 30 |
 | [Allied: Radiology Tech](https://carejobs.now/jobs/coast-medical-service/allied-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Britain, CT |  | Dec 30 |

@@ -1,11 +1,11 @@
 ---
 title: "CT Tech Jobs (2027)"
-description: "472 open jobs whose title says CT tech, with the place and the pay each posting states. Updated every day."
+description: "470 open jobs whose title says CT tech, with the place and the pay each posting states. Updated every day."
 ---
 
 # CT Tech Jobs (2027)
 
-**472 open jobs on this list whose title names this work, in 50 states and Washington, DC. Updated Jan 1, 2027.**
+**470 open jobs on this list whose title names this work, in 50 states and Washington, DC. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,7 +13,6 @@ description: "472 open jobs whose title says CT tech, with the place and the pay
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Bryan Health | [CT Technologist](https://carejobs.now/jobs/bryan-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lincoln, NE |  | Dec 31 |
 | Baptist Memorial Health Care | [Technologist-CT](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jonesboro, AR |  | Dec 30 |
 | Baptist Memorial Health Care | [Technologist-CT Weekender Nights](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-ct-weekender-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Southaven, MS |  | Dec 30 |
 | Baptist Memorial Health Care | [Technologist-CT PRN II](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-ct-prn-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Memphis, AR |  | Dec 18 |
@@ -23,17 +22,20 @@ description: "472 open jobs whose title says CT tech, with the place and the pay
 | Geisinger | [CT Technologist Per Diem](https://carejobs.now/jobs/geisinger/ct-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lewistown, Tunkhannock and 1 more, PA |  | Dec 16 |
 | Advocate Health | [CT Technologist](https://carejobs.now/jobs/advocate-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tinley Park, Aurora and 5 more, IL | $33.05-$53.25/hr | Dec 15 |
 | Methodist Le Bonheur Healthcare | [CT Technologist / Full Time / Nights / University](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/ct-technologist-full-time-nights-university?utm_source=github&utm_medium=imaging-lab-jobs-list) | Memphis, TN |  | Dec 10 |
+| Adventist Health | [CT Technologist (Full-time, Night Shift)](https://carejobs.now/jobs/adventist-health/ct-technologist-full-time-night-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hanford, Selma and 5 more, CA | $45.39-$72.77/hr | Dec 8 |
 | Advocate Health | [CT Technologist I](https://carejobs.now/jobs/advocate-health/ct-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | High Point, Winston-Salem and 1 more, NC | $33.05-$49.6/hr | Dec 8 |
 | Ochsner Health | [CT Technologist - PRN](https://carejobs.now/jobs/ochsner-health/ct-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Slidell, LA |  | Dec 8 |
 | Baptist Memorial Health Care | [Technologist-CT- Full-Time - Rotating](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-ct-full-time-rotating?utm_source=github&utm_medium=imaging-lab-jobs-list) | Union City, TN |  | Dec 2 |
 | Ochsner Health | [CT Technologist- Evenings](https://carejobs.now/jobs/ochsner-health/ct-technologist-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Slidell, LA |  | Dec 2 |
 | Baptist Memorial Health Care | [Technologist-CT Seasonal](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-ct-seasonal?utm_source=github&utm_medium=imaging-lab-jobs-list) | Starkville, MS |  | Dec 1 |
+| Endeavor Health | [CT Technologist Lead](https://carejobs.now/jobs/endeavor-health/ct-technologist-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $41.69 - $64.62/hour | Nov 30 |
 | Ochsner Health | [CT Technologist WOW (Work on Weekend) - FT - Main Campus](https://carejobs.now/jobs/ochsner-health/ct-technologist-wow-work-on-weekend-ft-main-campus?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA |  | Nov 25 |
 | Methodist Le Bonheur Healthcare | [Lead CT Technologist / Full Time / University](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/lead-ct-technologist-full-time-university?utm_source=github&utm_medium=imaging-lab-jobs-list) | Memphis, TN |  | Nov 17 |
+| Adventist Health | [CT Technologist Full-Time, Variable Shift](https://carejobs.now/jobs/adventist-health/ct-technologist-full-time-variable-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Luis Obispo and Lodi, CA | $44.86-$72.77/hr | Nov 14 |
 | Advocate Health | [CT Technologist I SE (New CMC Bed Tower) FT days](https://carejobs.now/jobs/advocate-health/ct-technologist-i-se-new-cmc-bed-tower-ft-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charlotte, NC | $33.05-$49.6/hr | Nov 11 |
 | Advocate Health | [CT Technologist - Weekend Nights](https://carejobs.now/jobs/advocate-health/ct-technologist-weekend-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charlotte, NC | $33.05-$49.6/hr | Nov 9 |
-| ThedaCare | [CT Technologist](https://carejobs.now/jobs/thedacare/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Appleton, WI |  | Nov 9 |
 | Advocate Health | [CT Technologist I SE](https://carejobs.now/jobs/advocate-health/ct-technologist-i-se?utm_source=github&utm_medium=imaging-lab-jobs-list) | Concord and Shelby, NC | $33.05-$49.6/hr | Oct 29 |
+| Kettering Health | [CT Technologist - CT](https://carejobs.now/jobs/kettering-health/ct-technologist-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Miamisburg, Xenia and 2 more, OH |  | Oct 28 |
 | Tufts Medicine | [CT Technologist III](https://carejobs.now/jobs/tufts-medicine/ct-technologist-iii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston and Lowell, MA | $48.60 - $61.96/hour | Oct 21 |
 | Ochsner Health | [CT Technologist- PRN - Clinic](https://carejobs.now/jobs/ochsner-health/ct-technologist-prn-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Covington, LA |  | Oct 20 |
 | Advocate Health | [CT Technologist Weekend Program](https://carejobs.now/jobs/advocate-health/ct-technologist-weekend-program?utm_source=github&utm_medium=imaging-lab-jobs-list) | Libertyville, IL | $33.05-$53.25/hr | Oct 9 |
@@ -44,7 +46,6 @@ description: "472 open jobs whose title says CT tech, with the place and the pay
 | Advocate Health | [CT Technologist 2nd shift 1pm-9:30pm](https://carejobs.now/jobs/advocate-health/ct-technologist-2nd-shift-1pm-9-30pm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kenosha, WI | $33.05-$53.25/hr | Sep 28 |
 | Baptist Memorial Health Care | [Technologist-CT- Nights PRN](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-ct-nights-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Booneville, MS |  | Sep 23 |
 | Advocate Health | [CT Technologist SE](https://carejobs.now/jobs/advocate-health/ct-technologist-se?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cornelius, NC | $33.05-$49.6/hr | Sep 16 |
-| Johns Hopkins Medicine | [Senior CT Technologist - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/senior-ct-technologist-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD |  | Aug 26 |
 | Advocate Health | [CT Technologist I Weekend Program-2nd shift](https://carejobs.now/jobs/advocate-health/ct-technologist-i-weekend-program-2nd-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Concord, NC | $33.05-$49.6/hr | Aug 24 |
 | Advocate Health | [CT Technologist Opportunities](https://carejobs.now/jobs/advocate-health/ct-technologist-opportunities?utm_source=github&utm_medium=imaging-lab-jobs-list) | Libertyville, IL | $35.5-$53.25/hr | Aug 24 |
 | Advocate Health | [CT Technologist -FT Nights](https://carejobs.now/jobs/advocate-health/ct-technologist-ft-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Concord, NC | $33.05-$49.6/hr | Aug 18 |
@@ -54,19 +55,20 @@ description: "472 open jobs whose title says CT tech, with the place and the pay
 | Advocate Health | [CT Technologist - Atrium Health Cabarrus FT Nights](https://carejobs.now/jobs/advocate-health/ct-technologist-atrium-health-cabarrus-ft-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Concord, NC | $33.05-$49.6/hr | Jul 27 |
 | Advocate Health | [CT Technologist I (CT)](https://carejobs.now/jobs/advocate-health/ct-technologist-i-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winston-Salem, NC | $33.05-$49.6/hr | Jul 17 |
 | Advocate Health | [CT Technologist - Atrium Health Cabarrus FT Weekend Days](https://carejobs.now/jobs/advocate-health/ct-technologist-atrium-health-cabarrus-ft-weekend-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Concord, NC | $33.05-$49.6/hr | Jul 13 |
+| Adventist Health | [CT Technologist - Full time, Evening Shift](https://carejobs.now/jobs/adventist-health/ct-technologist-full-time-evening-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR | $43.11-$72.77/hr | Jun 24 |
 | Mayo Clinic | [CT Technologist - Days](https://carejobs.now/jobs/mayo-clinic/ct-technologist-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ | $41.39-$56.4/hr | Jun 24 |
 | Ochsner Health | [CT Technologist – Interventional Radiology Department - OMC New Orleans - Full Time (Days)](https://carejobs.now/jobs/ochsner-health/ct-technologist-interventional-radiology-department-omc-new-orleans-full-time-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | New Orleans, LA |  | Jun 23 |
 | Advocate Health | [CT Technologist - Atrium Health Carolinas Medical Center - (CMC Tower Expansion) - Full Time](https://carejobs.now/jobs/advocate-health/ct-technologist-atrium-health-carolinas-medical-center-cmc-tower-expansion-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charlotte, NC | $33.05-$49.6/hr | Jun 15 |
 | Advocate Health | [CT Technologist - Atrium Health Carolinas Medical Center - New Bed Tower Expansion - FT Weekends](https://carejobs.now/jobs/advocate-health/ct-technologist-atrium-health-carolinas-medical-center-new-bed-tower-expansion-ft-weekends?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charlotte, NC | $33.05-$49.6/hr | Jun 15 |
 | Advocate Health | [CT Technologist - Atrium Health Carolinas Medical Center - New Bed Tower Expansion - Part-time](https://carejobs.now/jobs/advocate-health/ct-technologist-atrium-health-carolinas-medical-center-new-bed-tower-expansion-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charlotte, NC | $33.05-$49.6/hr | Jun 15 |
 | Advocate Health | [CT Technologist PRN - Atrium Health Carolinas Medical Center - New Bed Tower Expansion](https://carejobs.now/jobs/advocate-health/ct-technologist-prn-atrium-health-carolinas-medical-center-new-bed-tower-expansion?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charlotte, NC | $42/hr | Jun 15 |
+| Adventist Health | [Sr. CT Technologist, Variable Shift, Full Time](https://carejobs.now/jobs/adventist-health/sr-ct-technologist-variable-shift-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Bragg, CA | $48.55-$72.77/hr | May 19 |
 | Ochsner Health | [CT Technologist - Kenner - PRN](https://carejobs.now/jobs/ochsner-health/ct-technologist-kenner-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kenner, LA |  | May 12 |
 | Advocate Health | [CT Technologist - Atrium Health Kannapolis FT Weekend Nights](https://carejobs.now/jobs/advocate-health/ct-technologist-atrium-health-kannapolis-ft-weekend-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kannapolis, NC | $33.05-$49.6/hr | May 6 |
 | Advocate Health | [CT Technologist - Atrium Health Harrisburg FT Nights](https://carejobs.now/jobs/advocate-health/ct-technologist-atrium-health-harrisburg-ft-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charlotte, NC | $33.05-$49.6/hr | Apr 24 |
 | Advocate Health | [CT Technologist - Atrium Health Kannapolis FT Weekend Days](https://carejobs.now/jobs/advocate-health/ct-technologist-atrium-health-kannapolis-ft-weekend-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kannapolis, NC | $33.05-$49.6/hr | Apr 24 |
 | Advocate Health | [CT Technologist - Atrium Health Providence/Ballantyne](https://carejobs.now/jobs/advocate-health/ct-technologist-atrium-health-providence-ballantyne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charlotte, NC | $33.05-$49.6/hr | Apr 16 |
 | Advocate Health | [Atrium Health Pineville-CT Technologist FT Nights](https://carejobs.now/jobs/advocate-health/atrium-health-pineville-ct-technologist-ft-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charlotte, NC | $33.05-$49.6/hr | Apr 14 |
-| Bryan Health | [CT Technologist- Sat/Sun/Mon](https://carejobs.now/jobs/bryan-health/ct-technologist-sat-sun-mon?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lincoln, NE |  | Mar 26 |
 | Geisinger | [CT Technologist -Per Diem - Rotation](https://carejobs.now/jobs/geisinger/ct-technologist-per-diem-rotation?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Jan 28, 2026 |
 | Geisinger | [CT Technologist Float - North Centra Western Region - Per Diem](https://carejobs.now/jobs/geisinger/ct-technologist-float-north-centra-western-region-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Danville, PA |  | Jan 6, 2026 |
 | Ochsner Health | [CT Technologist - Ochsner Kenner (230p-11p)](https://carejobs.now/jobs/ochsner-health/ct-technologist-ochsner-kenner-230p-11p?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kenner, LA |  | Nov 18, 2025 |
@@ -87,8 +89,6 @@ description: "472 open jobs whose title says CT tech, with the place and the pay
 | AHS Staffing | [Travel - Tech - CT Shawnee FSED (772) - 7A-7:30P - Fri-Sun](https://carejobs.now/jobs/ahs-staffing/travel-tech-ct-shawnee-fsed-772-7a-7-30p-fri-sun?utm_source=github&utm_medium=imaging-lab-jobs-list) | Overland Park, KS | $16/hr | Jan 1 |
 | AHS Staffing | [Travel Radiologic Technologist - CT Tech](https://carejobs.now/jobs/ahs-staffing/travel-radiologic-technologist-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chinle, AZ | $2,840-$2,966/wk | Jan 1 |
 | AHS Staffing | [Travel: CT/X-Ray Tech (Fri, Sat & Sun 3x12's - Nights)](https://carejobs.now/jobs/ahs-staffing/travel-ct-x-ray-tech-fri-sat-sun-3x12-s-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Front Royal, VA | $34.72/hr | Jan 1 |
-| ARMStaffing | [Travel CT Tech CT Tech - Reedley, CA - $2637 Est. Wkly - Reedley, CA](https://carejobs.now/jobs/armstaffing/travel-ct-tech-ct-tech-reedley-ca-2637-est-wkly-reedley-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reedley, CA | $2637.6/wk | Jan 1 |
-| ARMStaffing | [Travel CT Tech CT Tech - Reedley, CA - $2906 Est. Wkly - Reedley, CA](https://carejobs.now/jobs/armstaffing/travel-ct-tech-ct-tech-reedley-ca-2906-est-wkly-reedley-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reedley, CA | $2906/wk | Jan 1 |
 | ARMStaffing | [Travel Radiology CT Tech - Baltimore, MD - $2728 Est. Wkly - Baltimore, MD](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-baltimore-md-2728-est-wkly-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $2728.8/wk | Jan 1 |
 | ARMStaffing | [Travel Radiology CT Tech - Brandon, FL - $1824 Est. Wkly - Brandon, FL](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-brandon-fl-1824-est-wkly-brandon-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brandon, FL | $1824.59/wk | Jan 1 |
 | ARMStaffing | [Travel Radiology CT Tech - Brandon, FL - $1825 Est. Wkly - Brandon, FL](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-brandon-fl-1825-est-wkly-brandon-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brandon, FL | $1825.45/wk | Jan 1 |
@@ -114,7 +114,6 @@ description: "472 open jobs whose title says CT tech, with the place and the pay
 | Malone Healthcare | [CT Tech - Brookfield, WI](https://carejobs.now/jobs/malone-healthcare/ct-tech-brookfield-wi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brookfield, WI | $2,473.5/week | Jan 1 |
 | Malone Healthcare | [CT Tech - Cleveland, OH](https://carejobs.now/jobs/malone-healthcare/ct-tech-cleveland-oh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cleveland, OH | $2,070.9/week | Jan 1 |
 | Malone Healthcare | [CT Tech - Columbia, SC](https://carejobs.now/jobs/malone-healthcare/ct-tech-columbia-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, SC | $2,207.02/week | Jan 1 |
-| Malone Healthcare | [CT Tech - Mt Shasta, CA](https://carejobs.now/jobs/malone-healthcare/ct-tech-mt-shasta-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Shasta, CA | $2,654.99/week | Jan 1 |
 | Malone Healthcare | [CT Tech - St. Cloud, MN](https://carejobs.now/jobs/malone-healthcare/ct-tech-st-cloud-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $2,493.89/week | Jan 1 |
 | Malone Healthcare | [CT Tech - Tallahassee, FL](https://carejobs.now/jobs/malone-healthcare/ct-tech-tallahassee-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tallahassee, FL | $1,878.23/week | Jan 1 |
 | Modern Healthcare Solutions | [CT Tech](https://carejobs.now/jobs/modern-healthcare-solutions/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Rosa, CA |  | Jan 1 |
@@ -143,6 +142,7 @@ description: "472 open jobs whose title says CT tech, with the place and the pay
 | AdventHealth | [CT Tech PRN](https://carejobs.now/jobs/adventhealth/ct-tech-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Parker, CO | $32.85 - $61.10/hour | Dec 31 |
 | AdventHealth | [CT Technologist](https://carejobs.now/jobs/adventhealth/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Littleton and Parker, CO |  | Dec 31 |
 | Atlas MedStaff | [CT Tech: CT Tech](https://carejobs.now/jobs/atlas-medstaff/ct-tech-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gadsden, AL |  | Dec 31 |
+| Bryan Health | [CT Technologist](https://carejobs.now/jobs/bryan-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lincoln, NE |  | Dec 31 |
 | ChristianaCare | [CT Scan Technologist I - Outpatient - FT - Day - Helen Graham Center](https://carejobs.now/jobs/christianacare/ct-scan-technologist-i-outpatient-ft-day-helen-graham-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newark, Wilmington and 2 more, DE |  | Dec 31 |
 | Coast Medical Service | [Allied: CT Tech](https://carejobs.now/jobs/coast-medical-service/allied-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ketchikan and Fairbanks, AK |  | Dec 31 |
 | Cross Country Healthcare | [Travel CT Technologist - Aurora, MO](https://carejobs.now/jobs/cross-country-healthcare/travel-ct-technologist-aurora-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Aurora, MO | $2223/wk | Dec 31 |
@@ -175,7 +175,6 @@ description: "472 open jobs whose title says CT tech, with the place and the pay
 | Malone Healthcare | [CT Tech - Lone Tree, CO](https://carejobs.now/jobs/malone-healthcare/ct-tech-lone-tree-co?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lone Tree, CO | $2,220.54/week | Dec 31 |
 | Malone Healthcare | [CT Tech - Madelia, MN](https://carejobs.now/jobs/malone-healthcare/ct-tech-madelia-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madelia, MN | $2,413.34/week | Dec 31 |
 | Malone Healthcare | [CT Tech - Mooresville, IN](https://carejobs.now/jobs/malone-healthcare/ct-tech-mooresville-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mooresville, IN | $2,321.6/week | Dec 31 |
-| Malone Healthcare | [CT Tech - Nashua, NH](https://carejobs.now/jobs/malone-healthcare/ct-tech-nashua-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nashua, NH | $3,155.7/week | Dec 31 |
 | Malone Healthcare | [CT Tech - Uniontown, PA](https://carejobs.now/jobs/malone-healthcare/ct-tech-uniontown-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Uniontown, PA | $2,607.29/week | Dec 31 |
 | Malone Healthcare | [CT Tech - West Liberty, KY](https://carejobs.now/jobs/malone-healthcare/ct-tech-west-liberty-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Liberty, KY | $2,436.27/week | Dec 31 |
 | Mayo Clinic | [Radiologic Technologist (CT)](https://carejobs.now/jobs/mayo-clinic/radiologic-technologist-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Waseca, MN | $35.45-$53.15/hr | Dec 31 |
@@ -185,7 +184,6 @@ description: "472 open jobs whose title says CT tech, with the place and the pay
 | Providence | [CT Technologist - Radiology Stewart Meadows](https://carejobs.now/jobs/providence/ct-technologist-radiology-stewart-meadows?utm_source=github&utm_medium=imaging-lab-jobs-list) | Medford, OR | $41.13-$63.86/hr | Dec 31 |
 | Revolution Healthcare Services | [Radiology/Imaging: CT Tech - Baltimore, MD](https://carejobs.now/jobs/revolution-healthcare-services/radiology-imaging-ct-tech-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $32/hr | Dec 31 |
 | Revolution Healthcare Services | [Radiology/Imaging: CT Tech - Cedar Falls, IA](https://carejobs.now/jobs/revolution-healthcare-services/radiology-imaging-ct-tech-cedar-falls-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cedar Falls, IA | $40/hr | Dec 31 |
-| Revolution Healthcare Services | [Radiology/Imaging: CT Tech - Herrin, IL](https://carejobs.now/jobs/revolution-healthcare-services/radiology-imaging-ct-tech-herrin-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Herrin, IL | $37/hr | Dec 31 |
 | Revolution Healthcare Services | [Radiology/Imaging: CT Tech - Hilo, HI](https://carejobs.now/jobs/revolution-healthcare-services/radiology-imaging-ct-tech-hilo-hi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hilo, HI | $26/hr | Dec 31 |
 | Revolution Healthcare Services | [Radiology/Imaging: CT Tech - Lincoln, ME](https://carejobs.now/jobs/revolution-healthcare-services/radiology-imaging-ct-tech-lincoln-me?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lincoln, ME | $50-$53/hr | Dec 31 |
 | Revolution Healthcare Services | [Radiology/Imaging: CT Tech - Morrisville, VT](https://carejobs.now/jobs/revolution-healthcare-services/radiology-imaging-ct-tech-morrisville-vt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Morrisville, VT | $32/hr | Dec 31 |
@@ -213,3 +211,5 @@ description: "472 open jobs whose title says CT tech, with the place and the pay
 | iDEAL Hire | [Tech CT - Nashville, TN](https://carejobs.now/jobs/ideal-hire/tech-ct-nashville-tn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nashville, TN | $2,016-$2,520/wk | Dec 31 |
 | iDEAL Hire | [Tech CT - Newburyport, MS](https://carejobs.now/jobs/ideal-hire/tech-ct-newburyport-ms?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newburyport, MS | $3150/wk | Dec 31 |
 | iDEAL Hire | [Tech CT - Newport News, VA](https://carejobs.now/jobs/ideal-hire/tech-ct-newport-news-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newport News, VA | $2520/wk | Dec 31 |
+| iDEAL Hire | [Tech CT - North Adams, MS](https://carejobs.now/jobs/ideal-hire/tech-ct-north-adams-ms?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Adams, MS | $2,914-$3,108/wk | Dec 31 |
+| iDEAL Hire | [Tech CT - Ogden, UT](https://carejobs.now/jobs/ideal-hire/tech-ct-ogden-ut?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ogden, UT | $2142/wk | Dec 31 |

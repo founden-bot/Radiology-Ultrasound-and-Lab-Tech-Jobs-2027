@@ -1,6 +1,6 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Wisconsin (2027)"
-description: "725 open imaging and laboratory jobs in Wisconsin, at Advocate Health, ThedaCare, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "725 open imaging and laboratory jobs in Wisconsin, at Advocate Health, Cross Country Healthcare, UW Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Wisconsin (2027)
@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Madison](../cities/madison-wi.md) (60), [Milwaukee](../cities/milwaukee-wi.md) (48), [Janesville](../cities/janesville-wi.md) (19), [Rhinelander](../cities/rhinelander-wi.md) (14), [Franklin](../cities/franklin-wi.md) (11), [Mauston](../cities/mauston-wi.md) (9), [Marshfield](../cities/marshfield-wi.md) (8), [Appleton](../cities/appleton-wi.md) (7), [Brookfield](../cities/brookfield-wi.md) (7), [Wausau](../cities/wausau-wi.md) (7), [Beloit](../cities/beloit-wi.md) (5), [Green Bay](../cities/green-bay-wi.md) (5), [Menomonee Falls](../cities/menomonee-falls-wi.md) (5), [Pleasant Prairie](../cities/pleasant-prairie-wi.md) (5)
+By city: [Madison](../cities/madison-wi.md) (61), [Milwaukee](../cities/milwaukee-wi.md) (48), [Janesville](../cities/janesville-wi.md) (19), [Rhinelander](../cities/rhinelander-wi.md) (14), [Franklin](../cities/franklin-wi.md) (11), [Marshfield](../cities/marshfield-wi.md) (9), [Mauston](../cities/mauston-wi.md) (9), [Brookfield](../cities/brookfield-wi.md) (8), [Wausau](../cities/wausau-wi.md) (7), [Beloit](../cities/beloit-wi.md) (5), [Green Bay](../cities/green-bay-wi.md) (5), [Menomonee Falls](../cities/menomonee-falls-wi.md) (5), [Pleasant Prairie](../cities/pleasant-prairie-wi.md) (5)
 
 Jump to: [Radiologic technologists](#radiologic-technologists) (352), [MRI technologists](#mri-technologists) (75), [Sonographers](#sonographers) (86), [Medical laboratory scientists](#medical-laboratory-scientists) (84), [Medical laboratory technicians](#medical-laboratory-technicians) (37), [Phlebotomists](#phlebotomists) (91)
 
@@ -24,8 +24,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (352), [MRI techn
 | Advocate Health | [CT Technologist](https://carejobs.now/jobs/advocate-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milwaukee, Grafton and 1 more, WI | $33.05-$53.25/hr | Dec 15 |
 | Advocate Health | [CT Technologist Weekend Program](https://carejobs.now/jobs/advocate-health/ct-technologist-weekend-program?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milwaukee, WI | $33.05-$53.25/hr | Oct 9 |
 | Advocate Health | [CT Technologist 2nd shift 1pm-9:30pm](https://carejobs.now/jobs/advocate-health/ct-technologist-2nd-shift-1pm-9-30pm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kenosha, WI | $33.05-$53.25/hr | Sep 28 |
-| ThedaCare | [Radiologic Technologist II](https://carejobs.now/jobs/thedacare/radiologic-technologist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Appleton, WI |  | Dec 30 |
-| ThedaCare | [CT Technologist](https://carejobs.now/jobs/thedacare/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Appleton, WI |  | Nov 9 |
 | AHS Staffing | [Radiologic Technologist - CT Tech](https://carejobs.now/jobs/ahs-staffing/radiologic-technologist-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wausau, WI | $16-$47.39/hr | Jan 1 |
 | Voca Healthcare | [Travel CT Tech](https://carejobs.now/jobs/voca-healthcare/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milwaukee and Rhinelander, WI | $54.81-$88.49/hr | Jan 1 |
 | Voca Healthcare | [Travel Interventional Radiology Tech](https://carejobs.now/jobs/voca-healthcare/travel-interventional-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milwaukee, Franklin and 1 more, WI | $70.53-$96.93/hr | Jan 1 |
@@ -61,6 +59,8 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (352), [MRI techn
 | Health Carousel Travel Nursing | [Travel Computed Tomography Technologist](https://carejobs.now/jobs/health-carousel/travel-computed-tomography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rhinelander and Madison, WI | $2,284-$3,526/wk | Dec 31 |
 | Anders Group | [Travel IR Tech](https://carejobs.now/jobs/anders-group/travel-ir-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madison, WI |  | Dec 31 |
 | Mayo Clinic | [Radiologic Technologist (CT)](https://carejobs.now/jobs/mayo-clinic/radiologic-technologist-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bloomer, WI | $35.45-$53.15/hr | Dec 31 |
+| Atlas MedStaff | [CT Tech: CT Tech](https://carejobs.now/jobs/atlas-medstaff/ct-tech-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fond du Lac and Madison, WI |  | Dec 31 |
+| Atlas MedStaff | [SP/IR Tech: IR](https://carejobs.now/jobs/atlas-medstaff/sp-ir-tech-ir?utm_source=github&utm_medium=imaging-lab-jobs-list) | Marshfield, WI |  | Dec 31 |
 
 ## MRI technologists
 
@@ -71,7 +71,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (352), [MRI techn
 | Advocate Health | [MRI Technologist](https://carejobs.now/jobs/advocate-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Green Bay, Grafton and 1 more, WI | $35.50-$57.30/hr | Dec 8 |
 | Advocate Health | [Lead MRI Technologist - Second Shift](https://carejobs.now/jobs/advocate-health/lead-mri-technologist-second-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milwaukee, WI | $41.1-$61.65/hr | Oct 15 |
 | Advocate Health | [Weekend MRI Technologist](https://carejobs.now/jobs/advocate-health/weekend-mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milwaukee, WI | $35.5-$53.25/hr | Aug 13 |
-| ThedaCare | [MRI Technologist](https://carejobs.now/jobs/thedacare/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Appleton and Neenah, WI |  | Oct 7 |
 | AHS Staffing | [Radiologic Technologist - MRI Tech](https://carejobs.now/jobs/ahs-staffing/radiologic-technologist-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wausau, WI | $38.39/hr | Jan 1 |
 | Voca Healthcare | [Travel MRI Tech](https://carejobs.now/jobs/voca-healthcare/travel-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milwaukee and Brookfield, WI | $57.09-$87.31/hr | Jan 1 |
 | Health Advocates Network | [MRI Tech](https://carejobs.now/jobs/health-advocates-network/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milwaukee and Brookfield, WI |  | Jan 1 |
@@ -108,6 +107,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (352), [MRI techn
 | Advocate Health | [MRI Technologist - Good Hope Clinic](https://carejobs.now/jobs/advocate-health/mri-technologist-good-hope-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milwaukee, WI | $33.05-$49.6/hr | Dec 18 |
 | Ventura MedStaff | [Travel MRI Tech - Pleasant Prairie, WI](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-pleasant-prairie-wi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Pleasant Prairie, WI | $2947/wk | Dec 18 |
 | Hospital Sisters Health System | [MRI Technologist](https://carejobs.now/jobs/hospital-sisters-health-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sheboygan, WI | $35.92 - $53.88/hour | Dec 14 |
+| Ventura MedStaff | [Travel MRI Tech - Brookfield, WI](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-brookfield-wi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brookfield, WI | $2447/wk | Dec 14 |
 
 ## Sonographers
 
@@ -119,7 +119,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (352), [MRI techn
 | Advocate Health | [Sonographer - Weekend Program](https://carejobs.now/jobs/advocate-health/sonographer-weekend-program?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milwaukee, WI | $41.1-$61.65/hr | May 8 |
 | Advocate Health | [Lead Sonographer](https://carejobs.now/jobs/advocate-health/lead-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sheboygan, WI | $44.15-$66.25/hr | Apr 22 |
 | Advocate Health | [Perinatal Sonographer](https://carejobs.now/jobs/advocate-health/perinatal-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milwaukee, WI | $44.15-$66.25/hr | Feb 12, 2026 |
-| ThedaCare | [Ultrasound Technologist II](https://carejobs.now/jobs/thedacare/ultrasound-technologist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Appleton, WI |  | Dec 30 |
 | ADN Healthcare | [Travel Echo Tech - Echo Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-echo-tech-echo-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madison, WI | $1,707-$3,327/wk | Jan 1 |
 | Clear Choice Resources | [Travel Imaging - Ultrasound](https://carejobs.now/jobs/clear-choice-resources/travel-imaging-ultrasound?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richland Center, WI | $1,207-$2,447/wk | Jan 1 |
 | TGL MedStaff | [Travel Cardiac Sonography (Echo Tech)](https://carejobs.now/jobs/tgl-medstaff/travel-cardiac-sonography-echo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madison, WI | $1,461-$2,762/wk | Jan 1 |
@@ -134,6 +133,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (352), [MRI techn
 | Clear Choice Resources | [Travel Echo Tech](https://carejobs.now/jobs/clear-choice-resources/travel-echo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Woodruff, WI | $1,677-$2,966/wk | Dec 30 |
 | All-Stat Portable | [Ultrasound Sonographer](https://carejobs.now/jobs/all-stat-portable/ultrasound-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milwaukee, WI |  | Dec 30 |
 | Aspirus Health | [General & Vascular Sonographer (Echo Training Provided](https://carejobs.now/jobs/aspirus/general-vascular-sonographer-echo-training-provided?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wausau, WI |  | Dec 30 |
+| ThedaCare | [Ultrasound Technologist II](https://carejobs.now/jobs/thedacare/ultrasound-technologist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Appleton, WI |  | Dec 30 |
 | Ascension | [Sonography Tech](https://carejobs.now/jobs/ascension/sonography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Racine, WI | $39.58-$62.71/hr | Dec 29 |
 | SSM Health | [Echo Sonographer](https://carejobs.now/jobs/ssm-health/echo-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madison, WI |  | Dec 29 |
 | Ascension | [Echocardiography Technologist](https://carejobs.now/jobs/ascension/echocardiography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milwaukee, WI | $37.49-$58.07/hr | Dec 23 |
@@ -209,6 +209,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (352), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Burnett Medical Center | [Medical Laboratory Technician](https://carejobs.now/jobs/burnett-medical-center/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grantsburg, WI |  | Oct 7 |
 | Clear Choice Resources | [Travel Laboratory - MLT](https://carejobs.now/jobs/clear-choice-resources/travel-laboratory-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rhinelander and Janesville, WI |  | Jan 1 |
 | TGL MedStaff | [Travel Medical Laboratory Technician (MLT)](https://carejobs.now/jobs/tgl-medstaff/travel-medical-laboratory-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rhinelander, WI | $854-$2,042/wk | Jan 1 |
 | Anders Group | [Travel Medical Laboratory Tech](https://carejobs.now/jobs/anders-group/travel-medical-laboratory-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Janesville and Rhinelander, WI |  | Dec 31 |
@@ -240,7 +241,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (352), [MRI techn
 | GLC Group (GLC On-The-Go) | [Medical Laboratory Technician - Ashland, WI](https://carejobs.now/jobs/glc-on-the-go/medical-laboratory-technician-ashland-wi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ashland, WI |  | Nov 8 |
 | Essentia Health | [Medical Laboratory Technician or Scientist - Spooner, WI](https://carejobs.now/jobs/essentia-health/medical-laboratory-technician-or-scientist-spooner-wi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spooner, WI |  | Oct 13 |
 | ThedaCare | [Medical Laboratory Technician - MT - Nights](https://carejobs.now/jobs/thedacare/medical-laboratory-technician-mt-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Shawano, WI |  | Oct 7 |
-| Burnett Medical Center | [Medical Laboratory Technician](https://carejobs.now/jobs/burnett-medical-center/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grantsburg, WI |  | Oct 7 |
 | Medical College of Wisconsin | [Lab Technician I](https://carejobs.now/jobs/medical-college-of-wisconsin/lab-technician-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milwaukee, WI |  | Aug 20 |
 
 ## Phlebotomists

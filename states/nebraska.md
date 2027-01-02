@@ -1,6 +1,6 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Nebraska (2027)"
-description: "211 open imaging and laboratory jobs in Nebraska, at Bryan Health, Nebraska Medicine, CommonSpirit Health and others, with the pay each posting states. Updated every day."
+description: "211 open imaging and laboratory jobs in Nebraska, at Nebraska Medicine, Bryan Health, CommonSpirit Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Nebraska (2027)
@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Omaha](../cities/omaha-ne.md) (66), [Lincoln](../cities/lincoln-ne.md) (19), [Scottsbluff](../cities/scottsbluff-ne.md) (17), [Winnebago](../cities/winnebago-ne.md) (14), [North Platte](../cities/north-platte-ne.md) (11), [Hastings](../cities/hastings-ne.md) (7), [Kearney](../cities/kearney-ne.md) (6), [Grand Island](../cities/grand-island-ne.md) (5)
+By city: [Omaha](../cities/omaha-ne.md) (66), [Lincoln](../cities/lincoln-ne.md) (18), [Scottsbluff](../cities/scottsbluff-ne.md) (17), [Winnebago](../cities/winnebago-ne.md) (14), [North Platte](../cities/north-platte-ne.md) (11), [Hastings](../cities/hastings-ne.md) (7), [Kearney](../cities/kearney-ne.md) (6)
 
 Jump to: [Radiologic technologists](#radiologic-technologists) (84), [MRI technologists](#mri-technologists) (10), [Sonographers](#sonographers) (44), [Medical laboratory scientists](#medical-laboratory-scientists) (23), [Medical laboratory technicians](#medical-laboratory-technicians) (25), [Phlebotomists](#phlebotomists) (25)
 
@@ -21,13 +21,13 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (84), [MRI techno
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Bryan Health | [CT Technologist](https://carejobs.now/jobs/bryan-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lincoln, NE |  | Dec 31 |
-| Bryan Health | [CT Technologist- Sat/Sun/Mon](https://carejobs.now/jobs/bryan-health/ct-technologist-sat-sun-mon?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lincoln, NE |  | Mar 26 |
+| Cherry County Hospital and Clinic | [Radiologic Technologist\*](https://carejobs.now/jobs/cherry-county-hospital-and-clinic/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Valentine, NE |  | Oct 20 |
 | ADN Healthcare | [Travel Radiologic Technologist - Interventional Radiology Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-radiologic-technologist-interventional-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Scottsbluff, NE | $2,301-$3,927/wk | Jan 1 |
 | Convergence Medical Staffing | [Travel Rad Tech - Interventional Radiology](https://carejobs.now/jobs/convergence-medical-staffing/travel-rad-tech-interventional-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Scottsbluff, NE | $2,259-$3,404/wk | Jan 1 |
 | THP Healthcare Staffing | [Travel Radiology/Cardiology - Interventional Radiology Tech](https://carejobs.now/jobs/thp-healthcare-staffing/travel-radiology-cardiology-interventional-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $2,259-$3,506/wk | Jan 1 |
 | Trustaff | [Radiology Tech](https://carejobs.now/jobs/trustaff/radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $1,151-$3,056/wk | Dec 31 |
 | Trustaff | [Interventional Radiology Tech](https://carejobs.now/jobs/trustaff/interventional-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $2,375-$3,511/wk | Dec 31 |
+| Bryan Health | [CT Technologist](https://carejobs.now/jobs/bryan-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lincoln, NE |  | Dec 31 |
 | AHS Staffing | [NE - $120 Interventional Radiology (IR) Technologist $2500 Completion Bonus](https://carejobs.now/jobs/ahs-staffing/ne-120-interventional-radiology-ir-technologist-2500-completion-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Scottsbluff, NE | $53.14/hr | Dec 30 |
 | American Family Care | [X-Ray Technologist](https://carejobs.now/jobs/american-family-care/x-ray-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE |  | Dec 30 |
 | Avera Health | [Radiology Technologist / PRN](https://carejobs.now/jobs/avera-health/radiology-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | O'Neill, NE |  | Dec 30 |
@@ -81,11 +81,10 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (84), [MRI techno
 
 ## Sonographers
 
-**44 open in Nebraska. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.00 and $44.14, with $42.50 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/nebraska?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**44 open in Nebraska. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.00 and $44.14, with $42.50 in the middle. The 39 below are some of them: [all of them, with filters](https://carejobs.now/occupations/sonographer/nebraska?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Bryan Health | [GIRMC Ultrasonographer/Cardiovascular Technologist](https://carejobs.now/jobs/bryan-health/girmc-ultrasonographer-cardiovascular-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grand Island, NE |  | Jul 24, 2025 |
 | Avera Health | [Sonographer](https://carejobs.now/jobs/avera-health/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Omaha, NE | $32.25-$56.02/hr | Dec 16 |
 | Converdia Health Staffing | [Travel Sonography - Ultrasound Tech](https://carejobs.now/jobs/converdia-health-staffing/travel-sonography-ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lincoln, NE | $1,838-$2,775/wk | Jan 1 |
 | THP Healthcare Staffing | [Travel Radiology/Cardiology - Ultrasound Tech - General](https://carejobs.now/jobs/thp-healthcare-staffing/travel-radiology-cardiology-ultrasound-tech-general?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lincoln, NE | $1,674-$3,245/wk | Jan 1 |
@@ -159,6 +158,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (84), [MRI techno
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sonora Quest Laboratories | [Medical Lab Technician I](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ogallala, NE |  | Dec 15 |
 | Clear Choice Resources | [Travel Laboratory - MLT](https://carejobs.now/jobs/clear-choice-resources/travel-laboratory-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winnebago, NE |  | Jan 1 |
 | Anders Group | [Travel Medical Laboratory Tech](https://carejobs.now/jobs/anders-group/travel-medical-laboratory-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Platte, NE |  | Dec 31 |
 | Malone Healthcare | [Medical Laboratory Technician - Tech - North Platte, NE](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-north-platte-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Platte, NE | $1,920.25/week | Dec 31 |
@@ -175,7 +175,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (84), [MRI techno
 | ARMStaffing | [Travel Laboratory Medical Lab Technician - Winnebago, NE - $1959 Est. Wkly - Winnebago, NE](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-winnebago-ne-1959-est-wkly-winnebago-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winnebago, NE | $1959/wk | Dec 24 |
 | Ventura MedStaff | [Travel MT/MLT - Winnebago, NE](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-winnebago-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winnebago, NE | $1765/wk | Dec 24 |
 | TRS Healthcare | [Travel Medical Lab Tech - General - Winnebago, NE](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-winnebago-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winnebago, NE | $1951.86/wk | Dec 23 |
-| Sonora Quest Laboratories | [Medical Lab Technician I](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Ogallala, NE |  | Dec 15 |
 | ProCare USA | [Travel Medical Lab Tech - Winnebago, NE](https://carejobs.now/jobs/procare-usa/travel-medical-lab-tech-winnebago-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Winnebago, NE | $1905.2/wk | Dec 11 |
 | CommonSpirit Health | [Medical Laboratory Technician](https://carejobs.now/jobs/commonspirit-health/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Schuyler and Nebraska City, NE | $19.44-$49.05/hr | Dec 3 |
 | Cherry County Hospital and Clinic | [Medical Laboratory Technician\*](https://carejobs.now/jobs/cherry-county-hospital-and-clinic/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Valentine, NE |  | Nov 25 |

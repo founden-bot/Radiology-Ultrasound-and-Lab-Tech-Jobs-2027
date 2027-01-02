@@ -1,11 +1,11 @@
 ---
 title: "Mammo Tech Jobs (2027)"
-description: "76 open jobs whose title says mammo tech, with the place and the pay each posting states. Updated every day."
+description: "78 open jobs whose title says mammo tech, with the place and the pay each posting states. Updated every day."
 ---
 
 # Mammo Tech Jobs (2027)
 
-**76 open jobs on this list whose title names this work, in 39 states and Washington, DC. Updated Jan 1, 2027.**
+**78 open jobs on this list whose title names this work, in 39 states and Washington, DC. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,8 +13,10 @@ description: "76 open jobs whose title says mammo tech, with the place and the p
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| OneStaff Medical | [Travel Mammography Technologist - Chicago, IL](https://carejobs.now/jobs/onestaff-medical/travel-mammography-technologist-chicago-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $2577.65/wk | Dec 21 |
 | Baptist Memorial Health Care | [Technologist-Mammography](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-mammography?utm_source=github&utm_medium=imaging-lab-jobs-list) | Paragould, AR |  | Nov 13 |
 | Baptist Memorial Health Care | [Technologist-Mammography- Womens Health Center](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-mammography-womens-health-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Memphis, TN |  | Nov 6 |
+| OneStaff Medical | [Travel Mammography Technologist - North Conway, NH](https://carejobs.now/jobs/onestaff-medical/travel-mammography-technologist-north-conway-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Conway, NH | $2594.65/wk | Nov 2 |
 | Solis Mammography | [Travel Mammography Technologist](https://carejobs.now/jobs/solis-mammography/travel-mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Denver, CO |  | Sep 2 |
 | The Rose | [Full-Time Mobile Mammographer Needed](https://carejobs.now/jobs/the-rose/full-time-mobile-mammographer-needed?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Apr 29, 2025 |
 | ADN Healthcare | [Travel Mammography Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bethel, AK | $2,039-$3,209/wk | Jan 1 |

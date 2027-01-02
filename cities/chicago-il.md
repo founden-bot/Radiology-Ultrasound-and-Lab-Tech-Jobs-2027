@@ -1,11 +1,11 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Chicago, IL (2027)"
-description: "42 open imaging and laboratory jobs in Chicago, Illinois, with the pay each posting states. Updated every day."
+description: "43 open imaging and laboratory jobs in Chicago, Illinois, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Chicago, IL (2027)
 
-**42 open imaging and laboratory jobs in Chicago, IL, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Illinois: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**43 open imaging and laboratory jobs in Chicago, IL, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Illinois: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/illinois?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,8 @@ description: "42 open imaging and laboratory jobs in Chicago, Illinois, with the
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| OneStaff Medical | [Travel Mammography Technologist - Chicago, IL](https://carejobs.now/jobs/onestaff-medical/travel-mammography-technologist-chicago-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2577.65/wk | Dec 21 |
+| Endeavor Health | [CT Technologist Lead](https://carejobs.now/jobs/endeavor-health/ct-technologist-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | $41.69 - $64.62/hour | Nov 30 |
 | Endeavor Health | [Cardiac Sonographer - Per Diem - Weekends](https://carejobs.now/jobs/endeavor-health/cardiac-sonographer-per-diem-weekends?utm_source=github&utm_medium=imaging-lab-jobs-list) | $36.42 - $56.45/hour | Nov 24 |
 | ADN Healthcare | [Travel Radiologic Technologist - Interventional Radiology Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-radiologic-technologist-interventional-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,301-$3,927/wk | Jan 1 |
 | ADN Healthcare | [Travel Radiologic Technologist - Radiology Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-radiologic-technologist-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Jan 1 |
@@ -25,7 +27,6 @@ description: "42 open imaging and laboratory jobs in Chicago, Illinois, with the
 | TGL MedStaff | [Travel X-ray Tech](https://carejobs.now/jobs/tgl-medstaff/travel-x-ray-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,301-$2,688/wk | Jan 1 |
 | Talent4Health | [Travel Mammography Technologist](https://carejobs.now/jobs/talent4health/travel-mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,199-$3,813/wk | Jan 1 |
 | Trustaff | [Mammography Tech](https://carejobs.now/jobs/trustaff/mammography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,985-$3,033/wk | Jan 1 |
-| Anders Group | [Travel IR Tech](https://carejobs.now/jobs/anders-group/travel-ir-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
 | Anders Group | [Travel Rad Tech](https://carejobs.now/jobs/anders-group/travel-rad-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
 | Atlas MedStaff | [MRI Tech: MRI Tech](https://carejobs.now/jobs/atlas-medstaff/mri-tech-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
 | Malone Healthcare | [MRI Tech - Chicago, IL](https://carejobs.now/jobs/malone-healthcare/mri-tech-chicago-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,230.75/week | Dec 31 |

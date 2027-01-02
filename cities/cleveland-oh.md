@@ -1,11 +1,11 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Cleveland, OH (2027)"
-description: "34 open imaging and laboratory jobs in Cleveland, Ohio, with the pay each posting states. Updated every day."
+description: "33 open imaging and laboratory jobs in Cleveland, Ohio, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Cleveland, OH (2027)
 
-**34 open imaging and laboratory jobs in Cleveland, OH, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Ohio: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**33 open imaging and laboratory jobs in Cleveland, OH, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Ohio: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -31,7 +31,6 @@ description: "34 open imaging and laboratory jobs in Cleveland, Ohio, with the p
 | Voca Healthcare | [Travel CT Tech](https://carejobs.now/jobs/voca-healthcare/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $54.81-$88.49/hr | Jan 1 |
 | Voca Healthcare | [Travel Interventional Radiology Tech](https://carejobs.now/jobs/voca-healthcare/travel-interventional-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $70.53-$96.93/hr | Jan 1 |
 | Voca Healthcare | [Travel X-Ray Technician](https://carejobs.now/jobs/voca-healthcare/travel-x-ray-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | $53.83-$63.74/hr | Jan 1 |
-| Anders Group | [Travel Rad Tech](https://carejobs.now/jobs/anders-group/travel-rad-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
 | Cleveland Clinic | [Medical Technologist/MLT/Lab Technician](https://carejobs.now/jobs/cleveland-clinic/medical-technologist-mlt-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
 | Life Line Screening | [Phlebotomist/Medical Assistant](https://carejobs.now/jobs/life-line-screening/phlebotomist-medical-assistant?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
 | Octapharma Plasma | [Phlebotomist 3](https://carejobs.now/jobs/octapharma-plasma/phlebotomist-3?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |

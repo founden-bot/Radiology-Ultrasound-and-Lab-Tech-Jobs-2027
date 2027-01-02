@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at Cross Country Healthcare, with
 
 # Cross Country Healthcare: imaging and laboratory jobs (2027)
 
-**292 open imaging and laboratory jobs at Cross Country Healthcare on this list. Updated Jan 1, 2027.** [Cross Country Healthcare on CareJobs.Now](https://carejobs.now/employers/cross-country-healthcare?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**293 open imaging and laboratory jobs at Cross Country Healthcare on this list. Updated Jan 1, 2027.** [Cross Country Healthcare on CareJobs.Now](https://carejobs.now/employers/cross-country-healthcare?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 

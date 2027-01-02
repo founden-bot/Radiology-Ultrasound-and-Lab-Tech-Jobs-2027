@@ -1,6 +1,6 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in California (2027)"
-description: "1,733 open imaging and laboratory jobs in California, at Providence, Sutter Health, Converdia Health Staffing and others, with the pay each posting states. Updated every day."
+description: "1,733 open imaging and laboratory jobs in California, at Adventist Health, Sutter Health, Providence and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in California (2027)
@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [King City](../cities/king-city-ca.md) (17), [Los Angeles](../cities/los-angeles-ca.md) (17), [Mission Viejo](../cities/mission-viejo-ca.md) (16), [Modesto](../cities/modesto-ca.md) (11), [Sonora](../cities/sonora-ca.md) (10), [San Francisco](../cities/san-francisco-ca.md) (9), [San Diego](../cities/san-diego-ca.md) (8), [Santa Monica](../cities/santa-monica-ca.md) (8), [Santa Rosa](../cities/santa-rosa-ca.md) (8), [Alturas](../cities/alturas-ca.md) (7), [Lodi](../cities/lodi-ca.md) (7), [Riverside](../cities/riverside-ca.md) (7), [Fortuna](../cities/fortuna-ca.md) (6), [Palo Alto](../cities/palo-alto-ca.md) (6), [Reedley](../cities/reedley-ca.md) (6), [Avalon](../cities/avalon-ca.md) (5), [Mountain View](../cities/mountain-view-ca.md) (5), [Roseville](../cities/roseville-ca.md) (5)
+By city: [King City](../cities/king-city-ca.md) (17), [Los Angeles](../cities/los-angeles-ca.md) (17), [Mission Viejo](../cities/mission-viejo-ca.md) (16), [Sonora](../cities/sonora-ca.md) (11), [Lodi](../cities/lodi-ca.md) (10), [Modesto](../cities/modesto-ca.md) (9), [San Francisco](../cities/san-francisco-ca.md) (9), [San Diego](../cities/san-diego-ca.md) (8), [Riverside](../cities/riverside-ca.md) (7), [Santa Monica](../cities/santa-monica-ca.md) (7), [Alturas](../cities/alturas-ca.md) (6), [Fortuna](../cities/fortuna-ca.md) (6), [Palo Alto](../cities/palo-alto-ca.md) (6), [Santa Rosa](../cities/santa-rosa-ca.md) (6), [Avalon](../cities/avalon-ca.md) (5), [Mountain View](../cities/mountain-view-ca.md) (5), [Roseville](../cities/roseville-ca.md) (5), [San Luis Obispo](../cities/san-luis-obispo-ca.md) (5)
 
 Jump to: [Radiologic technologists](#radiologic-technologists) (936), [MRI technologists](#mri-technologists) (97), [Sonographers](#sonographers) (246), [Medical laboratory scientists](#medical-laboratory-scientists) (234), [Medical laboratory technicians](#medical-laboratory-technicians) (46), [Phlebotomists](#phlebotomists) (174)
 
@@ -22,6 +22,13 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (936), [MRI techn
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Providence | [Medical Assistant - Interventional Radiology](https://carejobs.now/jobs/providence/medical-assistant-interventional-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mission Viejo, CA | $25-$37.11/hr | Dec 23 |
+| Adventist Health | [CT Technologist (Full-time, Night Shift)](https://carejobs.now/jobs/adventist-health/ct-technologist-full-time-night-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hanford, Selma and 5 more, CA | $45.39-$72.77/hr | Dec 8 |
+| Adventist Health | [CT Technologist Full-Time, Variable Shift](https://carejobs.now/jobs/adventist-health/ct-technologist-full-time-variable-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Luis Obispo and Lodi, CA | $44.86-$72.77/hr | Nov 14 |
+| Adventist Health | [Radiologic Technologist, Full-time, Day Shift](https://carejobs.now/jobs/adventist-health/radiologic-technologist-full-time-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sonora, San Luis Obispo and 1 more, CA | $36.08-$62.11/hr | Oct 29 |
+| Adventist Health | [Radiologic Technologist, Full-time, Evening Shift](https://carejobs.now/jobs/adventist-health/radiologic-technologist-full-time-evening-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lodi, CA | $36.08-$64.62/hr | Sep 15 |
+| Adventist Health | [Radiologic Technologist - Full-time, Night shift](https://carejobs.now/jobs/adventist-health/radiologic-technologist-full-time-night-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lodi, CA | $36.08-$64.62/hr | Aug 10 |
+| Adventist Health | [Sr. CT Technologist, Variable Shift, Full Time](https://carejobs.now/jobs/adventist-health/sr-ct-technologist-variable-shift-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Bragg, CA | $48.55-$72.77/hr | May 19 |
+| Adventist Health | [Cardiovascular Radiologic Technologist, Full Time, Variable Shift](https://carejobs.now/jobs/adventist-health/cardiovascular-radiologic-technologist-full-time-variable-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulare, CA | $51.09-$70.07/hr | May 6 |
 | Voca Healthcare | [Travel CT Tech](https://carejobs.now/jobs/voca-healthcare/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Rosa, Reedley and 2 more, CA | $54.81-$88.49/hr | Jan 1 |
 | Voca Healthcare | [Travel Radiology Tech](https://carejobs.now/jobs/voca-healthcare/travel-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alturas, CA | $42.81-$107.40/hr | Jan 1 |
 | Health Advocates Network | [CT Tech](https://carejobs.now/jobs/health-advocates-network/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Luis Obispo, Lodi and 8 more, CA |  | Jan 1 |
@@ -54,13 +61,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (936), [MRI techn
 | Skyline Med Staff | [Travel CT Tech](https://carejobs.now/jobs/skyline-med-staff/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Alturas, Mission Viejo and 2 more, CA | $1,690-$3,550/wk | Jan 1 |
 | Skyline Med Staff | [Travel Mammo Tech](https://carejobs.now/jobs/skyline-med-staff/travel-mammo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Monica, CA | $2,331-$2,520/wk | Jan 1 |
 | Anders Group | [Travel CT Tech](https://carejobs.now/jobs/anders-group/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Cruz, Santa Rosa and 4 more, CA |  | Jan 1 |
-| Providence | [Radiology Technologist](https://carejobs.now/jobs/providence/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Monica and Santa Rosa, CA | $29.78-$71.59/hr | Jan 1 |
-| Trustaff | [CT Tech](https://carejobs.now/jobs/trustaff/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Cruz and Alturas, CA | $1,852-$3,211/wk | Jan 1 |
-| Malone Healthcare | [CT Tech - Mt Shasta, CA](https://carejobs.now/jobs/malone-healthcare/ct-tech-mt-shasta-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Shasta, CA | $2,654.99/week | Jan 1 |
-| ARMStaffing | [Travel CT Tech CT Tech - Reedley, CA - $2637 Est. Wkly - Reedley, CA](https://carejobs.now/jobs/armstaffing/travel-ct-tech-ct-tech-reedley-ca-2637-est-wkly-reedley-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reedley, CA | $2637.6/wk | Jan 1 |
-| ARMStaffing | [Travel CT Tech CT Tech - Reedley, CA - $2906 Est. Wkly - Reedley, CA](https://carejobs.now/jobs/armstaffing/travel-ct-tech-ct-tech-reedley-ca-2906-est-wkly-reedley-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reedley, CA | $2906/wk | Jan 1 |
-| Coast Medical Service | [Allied: CT Tech](https://carejobs.now/jobs/coast-medical-service/allied-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Modesto, Joshua Tree and 7 more, CA |  | Dec 31 |
-| Trustaff | [CT Technologist](https://carejobs.now/jobs/trustaff/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Modesto, Santa Rosa and 1 more, CA | $1,367-$4,014/wk | Dec 31 |
 
 ## MRI technologists
 
@@ -115,6 +115,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (936), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Adventist Health | [Pediatric Cardiovascular Sonographer, Full-time, Rotating Shift](https://carejobs.now/jobs/adventist-health/pediatric-cardiovascular-sonographer-full-time-rotating-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Luis Obispo, CA | $44.86-$67.23/hr | Mar 3, 2026 |
 | AHS Staffing | [Ultrasound Technician II](https://carejobs.now/jobs/ahs-staffing/ultrasound-technician-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bakersfield, CA | $24/hr | Jan 1 |
 | Voca Healthcare | [Travel Echo Tech](https://carejobs.now/jobs/voca-healthcare/travel-echo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sonora and Fortuna, CA | $57.92-$75.93/hr | Jan 1 |
 | Voca Healthcare | [Travel Sonographer](https://carejobs.now/jobs/voca-healthcare/travel-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lodi, CA | $62.23-$73.33/hr | Jan 1 |
@@ -154,7 +155,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (936), [MRI techn
 | Amare Medical Network | [Travel Radiology/Imaging - Ultrasound](https://carejobs.now/jobs/amare-medical-network/travel-radiology-imaging-ultrasound?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mountain View, CA | $58.06-$89.65/hr | Dec 30 |
 | Cross Country Healthcare | [Travel Ultrasonographer General - Bishop, CA](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-general-bishop-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bishop, CA | $2822/wk | Dec 30 |
 | Coast Medical Service | [Allied: Echo Technologist](https://carejobs.now/jobs/coast-medical-service/allied-echo-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Modesto, CA |  | Dec 30 |
-| GHR Healthcare | [Travel Vascular Tech Hospital - Fremont, CA](https://carejobs.now/jobs/ghr-healthcare-llc/travel-vascular-tech-hospital-fremont-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fremont, CA | $2,440 - $2,620/week | Dec 30 |
 
 ## Medical laboratory scientists
 

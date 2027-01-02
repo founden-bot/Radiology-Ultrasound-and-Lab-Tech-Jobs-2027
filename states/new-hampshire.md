@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Keene](../cities/keene-nh.md) (46), [Manchester](../cities/manchester-nh.md) (33), [Lebanon](../cities/lebanon-nh.md) (25), [Portsmouth](../cities/portsmouth-nh.md) (25), [Littleton](../cities/littleton-nh.md) (19), [Nashua](../cities/nashua-nh.md) (14), [Concord](../cities/concord-nh.md) (11), [Derry](../cities/derry-nh.md) (9), [Berlin](../cities/berlin-nh.md) (7), [Dover](../cities/dover-nh.md) (6), [Rochester](../cities/rochester-nh.md) (6)
+By city: [Keene](../cities/keene-nh.md) (46), [Manchester](../cities/manchester-nh.md) (33), [Lebanon](../cities/lebanon-nh.md) (25), [Portsmouth](../cities/portsmouth-nh.md) (25), [Littleton](../cities/littleton-nh.md) (19), [Nashua](../cities/nashua-nh.md) (13), [Concord](../cities/concord-nh.md) (11), [Derry](../cities/derry-nh.md) (9), [Berlin](../cities/berlin-nh.md) (7), [Dover](../cities/dover-nh.md) (6), [Rochester](../cities/rochester-nh.md) (6)
 
 Jump to: [Radiologic technologists](#radiologic-technologists) (212), [MRI technologists](#mri-technologists) (67), [Sonographers](#sonographers) (93), [Medical laboratory scientists](#medical-laboratory-scientists) (31), [Medical laboratory technicians](#medical-laboratory-technicians) (11), [Phlebotomists](#phlebotomists) (38)
 
@@ -21,6 +21,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (212), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| OneStaff Medical | [Travel Mammography Technologist - North Conway, NH](https://carejobs.now/jobs/onestaff-medical/travel-mammography-technologist-north-conway-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | North Conway, NH | $2594.65/wk | Nov 2 |
 | AHS Staffing | [Mammography Technologist](https://carejobs.now/jobs/ahs-staffing/mammography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lebanon, NH | $44.56/hr | Jan 1 |
 | AHS Staffing | [Travel -Radiographer (728)7:00pm-7:00am + Call /13 Weeks](https://carejobs.now/jobs/ahs-staffing/travel-radiographer-728-7-00pm-7-00am-call-13-weeks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Manchester, NH | $16/hr | Jan 1 |
 | Voca Healthcare | [Travel CT Tech](https://carejobs.now/jobs/voca-healthcare/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Berlin and Keene, NH | $54.81-$88.49/hr | Jan 1 |
@@ -60,7 +61,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (212), [MRI techn
 | Lucid Staffing Solutions | [Travel Radiologic Technologist: CT - Berlin, NH](https://carejobs.now/jobs/lucid-staffing-solutions/travel-radiologic-technologist-ct-berlin-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Berlin, NH | $3236.20/week | Dec 31 |
 | Health Carousel Travel Nursing | [Travel Computed Tomography Technologist](https://carejobs.now/jobs/health-carousel/travel-computed-tomography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NH | $2,284-$3,526/wk | Dec 31 |
 | TRS Healthcare | [Travel X-ray Tech - Radiology - General X-Ray - Derry, NH](https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-radiology-general-x-ray-derry-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Derry, NH | $1784.16/wk | Dec 31 |
-| Malone Healthcare | [CT Tech - Nashua, NH](https://carejobs.now/jobs/malone-healthcare/ct-tech-nashua-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nashua, NH | $3,155.7/week | Dec 31 |
 
 ## MRI technologists
 

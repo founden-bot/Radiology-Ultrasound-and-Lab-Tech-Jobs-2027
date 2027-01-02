@@ -13,6 +13,7 @@ description: "12 open imaging and laboratory jobs in Kingman, Arizona, with the 
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Sonora Quest Laboratories | [Phlebotomy Tech I - Kingman](https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomy-tech-i-kingman?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 17 |
 | Optima Medical | [Cardiac Sonographer](https://carejobs.now/jobs/optima-medical/cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 20 |
 | ADN Healthcare | [Travel Radiologic Technologist - Interventional Radiology Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-radiologic-technologist-interventional-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,301-$3,927/wk | Jan 1 |
 | Trustaff | [Interventional Radiology Tech](https://carejobs.now/jobs/trustaff/interventional-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,375-$3,511/wk | Dec 31 |
@@ -24,4 +25,3 @@ description: "12 open imaging and laboratory jobs in Kingman, Arizona, with the 
 | Kingman Regional Medical Center | [Lead MRI Tech - Sign On Bonus](https://carejobs.now/jobs/kingman-regional-medical-center/lead-mri-tech-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 13 |
 | Kingman Regional Medical Center | [MRI Tech - Full Time - $10k Sign On](https://carejobs.now/jobs/kingman-regional-medical-center/mri-tech-full-time-10k-sign-on?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 13 |
 | Kingman Regional Medical Center | [MRI Tech - Per Diem $49.88](https://carejobs.now/jobs/kingman-regional-medical-center/mri-tech-per-diem-49-88?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 13 |
-| Kingman Regional Medical Center | [Medical Technologist-$15,000 Sign-On Bonus](https://carejobs.now/jobs/kingman-regional-medical-center/medical-technologist-15-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Sep 9 |

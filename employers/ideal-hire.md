@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at iDEAL Hire, with the pay each 
 
 # iDEAL Hire: imaging and laboratory jobs (2027)
 
-**108 open imaging and laboratory jobs at iDEAL Hire on this list. Updated Jan 1, 2027.** [iDEAL Hire on CareJobs.Now](https://carejobs.now/employers/ideal-hire?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**109 open imaging and laboratory jobs at iDEAL Hire on this list. Updated Jan 1, 2027.** [iDEAL Hire on CareJobs.Now](https://carejobs.now/employers/ideal-hire?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -70,6 +70,7 @@ description: "Open imaging and laboratory jobs at iDEAL Hire, with the pay each 
 | [Tech Echo/Ultrasound/Sonographer - Charleston, SC](https://carejobs.now/jobs/ideal-hire/tech-echo-ultrasound-sonographer-charleston-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charleston, SC | $2184/wk | Dec 30 |
 | [Tech Echo/Ultrasound/Sonographer - Morristown, VT](https://carejobs.now/jobs/ideal-hire/tech-echo-ultrasound-sonographer-morristown-vt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Morristown, VT | $2419/wk | Dec 30 |
 | [Tech Echo/Ultrasound/Sonographer - Spokane, WA](https://carejobs.now/jobs/ideal-hire/tech-echo-ultrasound-sonographer-spokane-wa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Spokane, WA | $2957/wk | Dec 30 |
+| [Tech IR/Special Procedures - Baltimore, MD](https://carejobs.now/jobs/ideal-hire/tech-ir-special-procedures-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $3360/wk | Dec 30 |
 | [Tech IR/Special Procedures - Bridgeport, CT](https://carejobs.now/jobs/ideal-hire/tech-ir-special-procedures-bridgeport-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bridgeport, CT | $3,360-$3,640/wk | Dec 30 |
 | [Tech MLT/Medical Technologist/Clinical Lab Scientist - Anchorage, AK](https://carejobs.now/jobs/ideal-hire/tech-mlt-medical-technologist-clinical-lab-scientist-anchorage-ak?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage, AK | $2150/wk | Dec 30 |
 | [Tech MLT/Medical Technologist/Clinical Lab Scientist - Canton, GA](https://carejobs.now/jobs/ideal-hire/tech-mlt-medical-technologist-clinical-lab-scientist-canton-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Canton, GA | $1594/wk | Dec 30 |

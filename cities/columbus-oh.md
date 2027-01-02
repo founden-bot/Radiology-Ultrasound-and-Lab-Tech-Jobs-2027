@@ -1,11 +1,11 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Columbus, OH (2027)"
-description: "49 open imaging and laboratory jobs in Columbus, Ohio, with the pay each posting states. Updated every day."
+description: "48 open imaging and laboratory jobs in Columbus, Ohio, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Columbus, OH (2027)
 
-**49 open imaging and laboratory jobs in Columbus, OH, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Ohio: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**48 open imaging and laboratory jobs in Columbus, OH, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Ohio: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/ohio?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -37,7 +37,6 @@ description: "49 open imaging and laboratory jobs in Columbus, Ohio, with the pa
 | Voca Healthcare | [Travel MRI Tech](https://carejobs.now/jobs/voca-healthcare/travel-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $57.09-$87.31/hr | Jan 1 |
 | Voca Healthcare | [Travel X-Ray Technician](https://carejobs.now/jobs/voca-healthcare/travel-x-ray-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | $53.83-$63.74/hr | Jan 1 |
 | ARMStaffing | [Travel Radiology MRI - Columbus, OH - $2526 Est. Wkly - Columbus, OH](https://carejobs.now/jobs/armstaffing/travel-radiology-mri-columbus-oh-2526-est-wkly-columbus-oh?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2526.8/wk | Dec 31 |
-| Anders Group | [Travel Rad Tech](https://carejobs.now/jobs/anders-group/travel-rad-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
 | Atlas MedStaff | [MRI Tech: MRI Tech](https://carejobs.now/jobs/atlas-medstaff/mri-tech-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
 | Coast Medical Service | [Allied: CT Tech](https://carejobs.now/jobs/coast-medical-service/allied-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
 | Coast Medical Service | [Allied: MRI Tech](https://carejobs.now/jobs/coast-medical-service/allied-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |

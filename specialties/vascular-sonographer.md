@@ -1,11 +1,11 @@
 ---
 title: "Vascular Tech Jobs (2027)"
-description: "76 open jobs whose title says vascular tech, with the place and the pay each posting states. Updated every day."
+description: "75 open jobs whose title says vascular tech, with the place and the pay each posting states. Updated every day."
 ---
 
 # Vascular Tech Jobs (2027)
 
-**76 open jobs on this list whose title names this work, in 35 states and Washington, DC. Updated Jan 1, 2027.**
+**75 open jobs on this list whose title names this work, in 35 states and Washington, DC. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -31,7 +31,6 @@ description: "76 open jobs whose title says vascular tech, with the place and th
 | Aspirus Health | [General & Vascular Sonographer (Echo Training Provided](https://carejobs.now/jobs/aspirus/general-vascular-sonographer-echo-training-provided?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wausau, WI |  | Dec 30 |
 | Beyond Podiatry | [Part-Time Registered Vascular Technician](https://carejobs.now/jobs/beyond-podiatry/part-time-registered-vascular-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hendersonville, TN | $45-$50/hr | Dec 30 |
 | Clear Choice Resources | [Travel Vascular Tech](https://carejobs.now/jobs/clear-choice-resources/travel-vascular-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hilo, HI | $2,145-$2,410/wk | Dec 30 |
-| GHR Healthcare | [Travel Vascular Tech Hospital - Fremont, CA](https://carejobs.now/jobs/ghr-healthcare-llc/travel-vascular-tech-hospital-fremont-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fremont, CA | $2,440 - $2,620/week | Dec 30 |
 | Health Advocates Network | [Vascular Tech](https://carejobs.now/jobs/health-advocates-network/vascular-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Dublin, OH |  | Dec 30 |
 | TGL MedStaff | [Travel Vascular Tech/Sonographer](https://carejobs.now/jobs/tgl-medstaff/travel-vascular-tech-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hilo, HI | $1,672-$2,482/wk | Dec 30 |
 | Talent4Health | [Travel Allied Health Professional - Vascular Sonography](https://carejobs.now/jobs/talent4health/travel-allied-health-professional-vascular-sonography?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cincinnati, OH | $2,519-$2,717/wk | Dec 30 |

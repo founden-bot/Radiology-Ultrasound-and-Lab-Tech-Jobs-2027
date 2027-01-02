@@ -1,11 +1,11 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Albany, NY (2027)"
-description: "13 open imaging and laboratory jobs in Albany, New York, with the pay each posting states. Updated every day."
+description: "14 open imaging and laboratory jobs in Albany, New York, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Albany, NY (2027)
 
-**13 open imaging and laboratory jobs in Albany, NY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in New York: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**14 open imaging and laboratory jobs in Albany, NY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in New York: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,7 @@ description: "13 open imaging and laboratory jobs in Albany, New York, with the 
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Everleap Fertility | [Per Diem Phlebotomist - Albany, NY](https://carejobs.now/jobs/everleap-fertility/per-diem-phlebotomist-albany-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | $22-$23/hr | Oct 15 |
 | ADN Healthcare | [Travel CT Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Jan 1 |
 | Convergence Medical Staffing | [Travel Rad Tech - Interventional Radiology](https://carejobs.now/jobs/convergence-medical-staffing/travel-rad-tech-interventional-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,259-$3,404/wk | Jan 1 |
 | Prime Healthcare Staffing | [Travel CT Tech](https://carejobs.now/jobs/prime-healthcare-staffing/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,660-$3,198/wk | Jan 1 |

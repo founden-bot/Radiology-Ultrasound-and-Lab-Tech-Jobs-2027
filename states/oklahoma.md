@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (68), [Tulsa](../cities/tulsa-ok.md) (36), [Lawton](../cities/lawton-ok.md) (30), [Edmond](../cities/edmond-ok.md) (17), [Muskogee](../cities/muskogee-ok.md) (6)
+By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (69), [Tulsa](../cities/tulsa-ok.md) (35), [Lawton](../cities/lawton-ok.md) (30), [Edmond](../cities/edmond-ok.md) (17), [Muskogee](../cities/muskogee-ok.md) (6)
 
 Jump to: [Radiologic technologists](#radiologic-technologists) (191), [MRI technologists](#mri-technologists) (33), [Sonographers](#sonographers) (77), [Medical laboratory scientists](#medical-laboratory-scientists) (49), [Medical laboratory technicians](#medical-laboratory-technicians) (11), [Phlebotomists](#phlebotomists) (42)
 
@@ -21,6 +21,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (191), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - Interventional Technologist I - Oklahoma City, OK](https://carejobs.now/jobs/epic-travel-staffing/travel-interventional-technologist-i-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK | $3072-$3322/wk | Dec 18 |
 | Gifted Healthcare | [Local Radiology CT Technologist - Tahlequah, OK](https://carejobs.now/jobs/gifted-healthcare/local-radiology-ct-technologist-tahlequah-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tahlequah, OK |  | Jan 1 |
 | Gifted Healthcare | [Travel CT Technologist - Oklahoma City, OK](https://carejobs.now/jobs/gifted-healthcare/travel-ct-technologist-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Jan 1 |
 | Gifted Healthcare | [Travel Interventional Radiology Rad Tech - Oklahoma City, OK](https://carejobs.now/jobs/gifted-healthcare/travel-interventional-radiology-rad-tech-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Jan 1 |
@@ -60,7 +61,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (191), [MRI techn
 | Wayward Medical | [Travel Radiology: CT](https://carejobs.now/jobs/wayward/travel-radiology-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, Tahlequah and 1 more, OK |  | Dec 30 |
 | Wayward Medical | [Travel Radiology: X-Ray](https://carejobs.now/jobs/wayward/travel-radiology-x-ray?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK |  | Dec 30 |
 | TRS Healthcare | [Travel CT Tech - Radiology - CT Scan - Oklahoma City, OK](https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK | $2,743-$2,743/wk | Dec 30 |
-| Saint Francis Health System | [Radiology Technologist Multi-Modality](https://carejobs.now/jobs/saint-francis-health-system/radiology-technologist-multi-modality?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, Eufaula and 1 more, OK |  | Dec 30 |
 
 ## MRI technologists
 

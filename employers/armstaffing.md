@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at ARMStaffing, with the pay each
 
 # ARMStaffing: imaging and laboratory jobs (2027)
 
-**130 open imaging and laboratory jobs at ARMStaffing on this list. Updated Jan 1, 2027.** [ARMStaffing on CareJobs.Now](https://carejobs.now/employers/armstaffing?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**128 open imaging and laboratory jobs at ARMStaffing on this list. Updated Jan 1, 2027.** [ARMStaffing on CareJobs.Now](https://carejobs.now/employers/armstaffing?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,8 +13,6 @@ description: "Open imaging and laboratory jobs at ARMStaffing, with the pay each
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Travel CT Tech CT Tech - Reedley, CA - $2637 Est. Wkly - Reedley, CA](https://carejobs.now/jobs/armstaffing/travel-ct-tech-ct-tech-reedley-ca-2637-est-wkly-reedley-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reedley, CA | $2637.6/wk | Jan 1 |
-| [Travel CT Tech CT Tech - Reedley, CA - $2906 Est. Wkly - Reedley, CA](https://carejobs.now/jobs/armstaffing/travel-ct-tech-ct-tech-reedley-ca-2906-est-wkly-reedley-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reedley, CA | $2906/wk | Jan 1 |
 | [Travel Laboratory Medical Lab Technician - Englewood, CO - $1440 Est. Wkly - Englewood, CO](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-englewood-co-1440-est-wkly-englewood-co?utm_source=github&utm_medium=imaging-lab-jobs-list) | Englewood, CO | $1440.2/wk | Jan 1 |
 | [Travel Laboratory Medical Lab Technician - Naples, FL - $1336 Est. Wkly - Naples, FL](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-naples-fl-1336-est-wkly-naples-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Naples, FL | $1336.45/wk | Jan 1 |
 | [Travel Medical Technologist Medical Technologist - Richlands, VA - $1581 Est. Wkly - Richlands, VA](https://carejobs.now/jobs/armstaffing/travel-medical-technologist-medical-technologist-richlands-va-1581-est-wkly-richlands-va?utm_source=github&utm_medium=imaging-lab-jobs-list) | Richlands, VA | $1581/wk | Jan 1 |

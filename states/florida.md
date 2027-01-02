@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Brandon](../cities/brandon-fl.md) (21), [Jacksonville](../cities/jacksonville-fl.md) (21), [Miami](../cities/miami-fl.md) (21), [Naples](../cities/naples-fl.md) (20), [Pensacola](../cities/pensacola-fl.md) (15), [Gainesville](../cities/gainesville-fl.md) (11), [Tallahassee](../cities/tallahassee-fl.md) (9), [Tampa](../cities/tampa-fl.md) (8), [St. Petersburg](../cities/st-petersburg-fl.md) (7), [Hudson](../cities/hudson-fl.md) (6), [Fort Walton Beach](../cities/fort-walton-beach-fl.md) (5), [Orlando](../cities/orlando-fl.md) (5), [Port Charlotte](../cities/port-charlotte-fl.md) (5)
+By city: [Brandon](../cities/brandon-fl.md) (21), [Jacksonville](../cities/jacksonville-fl.md) (21), [Miami](../cities/miami-fl.md) (21), [Naples](../cities/naples-fl.md) (20), [Pensacola](../cities/pensacola-fl.md) (15), [Gainesville](../cities/gainesville-fl.md) (11), [Tallahassee](../cities/tallahassee-fl.md) (9), [St. Petersburg](../cities/st-petersburg-fl.md) (7), [Tampa](../cities/tampa-fl.md) (7), [Hudson](../cities/hudson-fl.md) (6), [Deerfield Beach](../cities/deerfield-beach-fl.md) (5), [Fort Walton Beach](../cities/fort-walton-beach-fl.md) (5), [Orlando](../cities/orlando-fl.md) (5), [Port Charlotte](../cities/port-charlotte-fl.md) (5)
 
 Jump to: [Radiologic technologists](#radiologic-technologists) (1,232), [MRI technologists](#mri-technologists) (270), [Sonographers](#sonographers) (395), [Medical laboratory scientists](#medical-laboratory-scientists) (337), [Medical laboratory technicians](#medical-laboratory-technicians) (46), [Phlebotomists](#phlebotomists) (191)
 
@@ -68,7 +68,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (1,232), [MRI tec
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Johns Hopkins Medicine | [MRI Technologist I - Tampa - Tampa, FL](https://carejobs.now/jobs/johns-hopkins-medicine/mri-technologist-i-tampa-tampa-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tampa, FL |  | Jun 30 |
 | Gifted Healthcare | [Travel Radiology MRI Technologist - Plantation, FL](https://carejobs.now/jobs/gifted-healthcare/travel-radiology-mri-technologist-plantation-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plantation, FL |  | Jan 1 |
 | Health Advocates Network | [MRI Tech](https://carejobs.now/jobs/health-advocates-network/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brandon, Margate and 9 more, FL |  | Jan 1 |
 | Convergence Medical Staffing | [Travel MRI Tech - MRI](https://carejobs.now/jobs/convergence-medical-staffing/travel-mri-tech-mri?utm_source=github&utm_medium=imaging-lab-jobs-list) | Plantation, Brandon and 5 more, FL | $1,771-$3,260/wk | Jan 1 |
@@ -108,6 +107,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (1,232), [MRI tec
 | Mount Sinai Medical Center (Miami Beach) | [MRI Technologist Per Diem](https://carejobs.now/jobs/mount-sinai-medical-center-miami/mri-technologist-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Miami Beach, FL |  | Dec 28 |
 | University of Miami | [MRI Technologist](https://carejobs.now/jobs/university-of-miami/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Miami, FL |  | Dec 28 |
 | Ventura MedStaff | [Travel MRI Tech - Margate, FL](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-margate-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Margate, FL | $2022/wk | Dec 27 |
+| Advantis Medical | [Travel MRI Tech - Deerfield Beach, FL](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-deerfield-beach-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Deerfield Beach, FL | $2687/wk | Dec 26 |
 
 ## Sonographers
 

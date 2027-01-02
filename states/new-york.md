@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Rochester](../cities/rochester-ny.md) (31), [New York](../cities/new-york-ny.md) (21), [Syracuse](../cities/syracuse-ny.md) (17), [Albany](../cities/albany-ny.md) (13), [Glens Falls](../cities/glens-falls-ny.md) (13), [Binghamton](../cities/binghamton-ny.md) (9), [White Plains](../cities/white-plains-ny.md) (9), [Troy](../cities/troy-ny.md) (8), [Bronx](../cities/bronx-ny.md) (7), [Buffalo](../cities/buffalo-ny.md) (7), [Saranac Lake](../cities/saranac-lake-ny.md) (6), [Utica](../cities/utica-ny.md) (6), [Auburn](../cities/auburn-ny.md) (5)
+By city: [Rochester](../cities/rochester-ny.md) (34), [New York](../cities/new-york-ny.md) (20), [Syracuse](../cities/syracuse-ny.md) (18), [Albany](../cities/albany-ny.md) (14), [Glens Falls](../cities/glens-falls-ny.md) (13), [Binghamton](../cities/binghamton-ny.md) (9), [White Plains](../cities/white-plains-ny.md) (9), [Troy](../cities/troy-ny.md) (8), [Bronx](../cities/bronx-ny.md) (7), [Buffalo](../cities/buffalo-ny.md) (7), [Saranac Lake](../cities/saranac-lake-ny.md) (6), [Utica](../cities/utica-ny.md) (6), [Auburn](../cities/auburn-ny.md) (5)
 
 Jump to: [Radiologic technologists](#radiologic-technologists) (663), [MRI technologists](#mri-technologists) (168), [Sonographers](#sonographers) (249), [Medical laboratory scientists](#medical-laboratory-scientists) (143), [Medical laboratory technicians](#medical-laboratory-technicians) (24), [Phlebotomists](#phlebotomists) (160)
 
@@ -68,6 +68,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (663), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Supplemental Health Care | [MRI Technologist - Contract Opportunity](https://carejobs.now/jobs/supplemental-health-care/mri-technologist-contract-opportunity?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NY | $1,454-$3,098/wk | Jan 1 |
 | Gifted Healthcare | [Travel MRI Technologist - Rochester, NY](https://carejobs.now/jobs/gifted-healthcare/travel-mri-technologist-rochester-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NY |  | Jan 1 |
 | AHS Staffing | [MRI Tech](https://carejobs.now/jobs/ahs-staffing/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Buffalo, NY | $28.53-$37.69/hr | Jan 1 |
 | AHS Staffing | [SMH MRI Tech: Weekend Days at Miracle Mile](https://carejobs.now/jobs/ahs-staffing/smh-mri-tech-weekend-days-at-miracle-mile?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NY | $30.53/hr | Jan 1 |
@@ -107,7 +108,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (663), [MRI techn
 | Albany Med Health System | [MRI Technologist](https://carejobs.now/jobs/albany-med-health-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Albany, NY | $59,066.00 - $88,599.00/year | Dec 21 |
 | Finger Lakes Health | [MRI TECHNOLOGIST](https://carejobs.now/jobs/finger-lakes-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Geneva, NY |  | Dec 18 |
 | GHR Healthcare | [Travel MRI Tech General - White Plains, NY](https://carejobs.now/jobs/ghr-healthcare-llc/travel-mri-tech-general-white-plains-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | White Plains, NY | $2,260 - $2,430/week | Dec 17 |
-| RadNet | [MRI Technologist](https://carejobs.now/jobs/radnet/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York, Freeport and 8 more, NY | $25-$60/hr | Dec 16 |
 
 ## Sonographers
 
@@ -115,6 +115,8 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (663), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Supplemental Health Care | [Medical Sonographer](https://carejobs.now/jobs/supplemental-health-care/medical-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Syracuse, Rochester and 1 more, NY | $1,494-$2,802/wk | Jan 1 |
+| Supplemental Health Care | [Medical Sonographer – Ultrasound Technologist](https://carejobs.now/jobs/supplemental-health-care/medical-sonographer-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NY | $2,189 - $2,410 per week | Dec 28 |
 | AHS Staffing | [Ultrasound Technician](https://carejobs.now/jobs/ahs-staffing/ultrasound-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Saranac Lake, NY | $33.14/hr | Jan 1 |
 | Voca Healthcare | [Travel Ultrasound Technologist](https://carejobs.now/jobs/voca-healthcare/travel-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | New York | $53.94-$76.42/hr | Jan 1 |
 | Health Advocates Network | [Ultrasound Tech](https://carejobs.now/jobs/health-advocates-network/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Syracuse, Saranac Lake and 2 more, NY |  | Jan 1 |
@@ -153,8 +155,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (663), [MRI techn
 | NYU Langone Health | [Senior Ultrasound Technologist - Fort Hamilton](https://carejobs.now/jobs/nyu-langone-health/senior-ultrasound-technologist-fort-hamilton?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brooklyn, NY | $116928.76-$130352.04/yr | Dec 23 |
 | Guthrie | [Cardiac Sonographer - Per Diem](https://carejobs.now/jobs/guthrie/cardiac-sonographer-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cortland, NY |  | Dec 23 |
 | ARMStaffing | [Travel Radiology Ultrasound - Sonographer - Glens Falls, NY - $2661 Est. Wkly - Glens Falls, NY](https://carejobs.now/jobs/armstaffing/travel-radiology-ultrasound-sonographer-glens-falls-ny-2661-est-wkly-glens-falls-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glens Falls, NY | $2661/wk | Dec 23 |
-| New York Cancer & Blood Specialists | [Ultrasound Technologist - Urology](https://carejobs.now/jobs/new-york-cancer-and-blood-specialists/ultrasound-technologist-urology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Riverhead, NY | $42/hr | Dec 23 |
-| Saratoga Hospital | [Ultrasonographer - Wilton Medical Arts](https://carejobs.now/jobs/saratoga-hospital/ultrasonographer-wilton-medical-arts?utm_source=github&utm_medium=imaging-lab-jobs-list) | Saratoga Springs, NY | $40.64 - $66.72 hourly | Dec 23 |
 
 ## Medical laboratory scientists
 
@@ -237,6 +237,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (663), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Everleap Fertility | [Per Diem Phlebotomist - Albany, NY](https://carejobs.now/jobs/everleap-fertility/per-diem-phlebotomist-albany-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Albany, NY | $22-$23/hr | Oct 15 |
 | Quest Diagnostics | [Phlebotomist I](https://carejobs.now/jobs/quest-diagnostics/phlebotomist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cedarhurst, Buffalo and 14 more, NY |  | Dec 31 |
 | Guthrie | [Phlebotomist I - Laboratory Collection - Full Time](https://carejobs.now/jobs/guthrie/phlebotomist-i-laboratory-collection-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Binghamton and Corning, NY |  | Dec 30 |
 | American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Albany, NY |  | Dec 30 |
@@ -276,5 +277,4 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (663), [MRI techn
 | Rochester Regional Health | [Registered Phlebotomist - Canton-Potsdam Hospital (Full-Time, Variable Shifts) - Potsdam, NY](https://carejobs.now/jobs/rochester-regional-health/registered-phlebotomist-canton-potsdam-hospital-full-time-variable-shifts-potsdam-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | Potsdam, NY |  | Dec 14 |
 | BioReference Health | [Phlebotomist](https://carejobs.now/jobs/bioreference-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Comstock and Romulus, NY |  | Dec 12 |
 | Getlabs | [Mobile Phlebotomist - PRN](https://carejobs.now/jobs/getlabs/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Queens, NY | $17.50-$30/hr | Dec 11 |
-| Stony Brook Southampton Hospital | [Phlebotomist /Associate -Part Time](https://carejobs.now/jobs/stony-brook-southampton-hospital/phlebotomist-associate-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Southampton, NY | $28.74-$32.04/hr | Dec 10 |
 

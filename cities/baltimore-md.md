@@ -13,9 +13,6 @@ description: "81 open imaging and laboratory jobs in Baltimore, Maryland, with t
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| University of Maryland Medical System | [Sonographer PRN](https://carejobs.now/jobs/university-of-maryland-medical-system/sonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 19 |
-| Johns Hopkins Medicine | [Cardiac Sonographer (Pediatric) - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/cardiac-sonographer-pediatric-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 6 |
-| Johns Hopkins Medicine | [Senior CT Technologist - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/senior-ct-technologist-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Aug 26 |
 | ADN Healthcare | [Travel CT Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Jan 1 |
 | AHS Staffing | [Ultrasound Tech Maternal Fetal Radiology / Cardiology](https://carejobs.now/jobs/ahs-staffing/ultrasound-tech-maternal-fetal-radiology-cardiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | $18.57-$36.54/hr | Jan 1 |
 | ARMStaffing | [Travel Radiology CT Tech - Baltimore, MD - $2728 Est. Wkly - Baltimore, MD](https://carejobs.now/jobs/armstaffing/travel-radiology-ct-tech-baltimore-md-2728-est-wkly-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2728.8/wk | Jan 1 |
@@ -60,6 +57,7 @@ description: "81 open imaging and laboratory jobs in Baltimore, Maryland, with t
 | Lucid Staffing Solutions | [Travel Ultrasound Tech/Sonographer: OB - Baltimore, MD](https://carejobs.now/jobs/lucid-staffing-solutions/travel-ultrasound-tech-sonographer-ob-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2332.60/week | Dec 30 |
 | Trustaff | [Ultrasound Tech](https://carejobs.now/jobs/trustaff/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,704-$3,522/wk | Dec 30 |
 | iDEAL Hire | [Tech Echo/Ultrasound/Sonographer - Baltimore, MD](https://carejobs.now/jobs/ideal-hire/tech-echo-ultrasound-sonographer-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2800/wk | Dec 30 |
+| iDEAL Hire | [Tech IR/Special Procedures - Baltimore, MD](https://carejobs.now/jobs/ideal-hire/tech-ir-special-procedures-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | $3360/wk | Dec 30 |
 | University of Maryland Medical System | [Medical Laboratory Scientist I, Lab Services (Nights)](https://carejobs.now/jobs/university-of-maryland-medical-system/medical-laboratory-scientist-i-lab-services-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | Johns Hopkins Medicine | [Medical Laboratory Scientist - Core Lab - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/medical-laboratory-scientist-core-lab-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
 | University of Maryland Medical System | [Medical Laboratory Scientist I, Lab Services (Days)](https://carejobs.now/jobs/university-of-maryland-medical-system/medical-laboratory-scientist-i-lab-services-days?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 25 |
@@ -68,7 +66,9 @@ description: "81 open imaging and laboratory jobs in Baltimore, Maryland, with t
 | Ventura MedStaff | [Travel Ultrasound - Baltimore, MD](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,570-$2,724/wk | Dec 22 |
 | Labcorp | [Clinical Laboratory Technologist - Microbiology - Part Time - Baltimore, MD](https://carejobs.now/jobs/labcorp/clinical-laboratory-technologist-microbiology-part-time-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | $32.50 - $43.00/hour | Dec 19 |
 | Labcorp | [Clinical Laboratory Technologist - Microbiology - Baltimore, MD](https://carejobs.now/jobs/labcorp/clinical-laboratory-technologist-microbiology-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | $32.50-$43/hr | Dec 17 |
+| Cross Country Healthcare | [Travel Ultrasonographer Echo - Baltimore, MD](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-echo-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2748/wk | Dec 16 |
 | RadNet | [Ultrasound Technologist](https://carejobs.now/jobs/radnet/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $24-$65/hr | Dec 16 |
+| Advantis Medical | [Travel Echo Tech - Baltimore, MD](https://carejobs.now/jobs/advantis-medical/travel-echo-tech-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2819/wk | Dec 15 |
 | MedStar Health | [Phlebotomy Speciallty Technician - PRN](https://carejobs.now/jobs/medstar-health/phlebotomy-speciallty-technician-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | $20.04 - $35.45 /Hr | Dec 15 |
 | MedStar Health | [Phlebotomy Specialty Technician](https://carejobs.now/jobs/medstar-health/phlebotomy-specialty-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | $20.04 - $35.45 /Hr | Dec 15 |
 | University of Maryland Medical System | [MRI Technologist PRN](https://carejobs.now/jobs/university-of-maryland-medical-system/mri-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 14 |

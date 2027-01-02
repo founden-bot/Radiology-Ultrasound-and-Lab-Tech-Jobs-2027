@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at Ventura MedStaff, with the pay
 
 # Ventura MedStaff: imaging and laboratory jobs (2027)
 
-**147 open imaging and laboratory jobs at Ventura MedStaff on this list. Updated Jan 1, 2027.** [Ventura MedStaff on CareJobs.Now](https://carejobs.now/employers/ventura-medstaff?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**148 open imaging and laboratory jobs at Ventura MedStaff on this list. Updated Jan 1, 2027.** [Ventura MedStaff on CareJobs.Now](https://carejobs.now/employers/ventura-medstaff?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -126,6 +126,7 @@ description: "Open imaging and laboratory jobs at Ventura MedStaff, with the pay
 | [Travel Ultrasound - Hilo, HI](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-hilo-hi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hilo, HI | $2518/wk | Dec 15 |
 | [Travel CT/X Ray - Jamestown, ND](https://carejobs.now/jobs/ventura-medstaff/travel-ct-x-ray-jamestown-nd?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jamestown, ND | $3227/wk | Dec 14 |
 | [Travel Echo Tech - Washington, DC](https://carejobs.now/jobs/ventura-medstaff/travel-echo-tech-washington-dc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Washington, DC | $2826/wk | Dec 14 |
+| [Travel MRI Tech - Brookfield, WI](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-brookfield-wi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brookfield, WI | $2447/wk | Dec 14 |
 | [Travel MRI Tech - Nashua, NH](https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-nashua-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nashua, NH | $2890/wk | Dec 14 |
 | [Travel MT/MLT - Cottonwood, ID](https://carejobs.now/jobs/ventura-medstaff/travel-mt-mlt-cottonwood-id?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cottonwood, ID | $2023/wk | Dec 14 |
 | [Travel Ultrasound - Berlin, VT](https://carejobs.now/jobs/ventura-medstaff/travel-ultrasound-berlin-vt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Berlin, VT | $2867/wk | Dec 14 |

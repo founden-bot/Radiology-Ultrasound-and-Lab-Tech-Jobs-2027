@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at Johns Hopkins Medicine, with t
 
 # Johns Hopkins Medicine: imaging and laboratory jobs (2027)
 
-**14 open imaging and laboratory jobs at Johns Hopkins Medicine on this list. Updated Jan 1, 2027.** [Johns Hopkins Medicine on CareJobs.Now](https://carejobs.now/employers/johns-hopkins-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**11 open imaging and laboratory jobs at Johns Hopkins Medicine on this list. Updated Jan 1, 2027.** [Johns Hopkins Medicine on CareJobs.Now](https://carejobs.now/employers/johns-hopkins-medicine?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,9 +13,6 @@ description: "Open imaging and laboratory jobs at Johns Hopkins Medicine, with t
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Cardiac Sonographer (Pediatric) - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/cardiac-sonographer-pediatric-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD |  | Nov 6 |
-| [Senior CT Technologist - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/senior-ct-technologist-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD |  | Aug 26 |
-| [MRI Technologist I - Tampa - Tampa, FL](https://carejobs.now/jobs/johns-hopkins-medicine/mri-technologist-i-tampa-tampa-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tampa, FL |  | Jun 30 |
 | [MRI Technologist I, Evening Shift - St. Petersburg, FL](https://carejobs.now/jobs/johns-hopkins-medicine/mri-technologist-i-evening-shift-st-petersburg-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Petersburg, FL |  | Dec 28 |
 | [Medical Laboratory Scientist - Core Lab - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/medical-laboratory-scientist-core-lab-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD |  | Dec 28 |
 | [Sonographer Senior PRN - Washington, DC](https://carejobs.now/jobs/johns-hopkins-medicine/sonographer-senior-prn-washington-dc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Washington, DC |  | Nov 25 |

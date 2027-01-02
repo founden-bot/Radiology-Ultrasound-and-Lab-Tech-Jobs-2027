@@ -74,7 +74,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Bryan Health | [MRI Technologist](https://carejobs.now/jobs/bryan-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lincoln, NE |  | Dec 31 |
+| Supplemental Health Care | [MRI Technologist - Contract Opportunity](https://carejobs.now/jobs/supplemental-health-care/mri-technologist-contract-opportunity?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rochester, NY | $1,454-$3,098/wk | Jan 1 |
 | Geisinger | [MRI Technologist - Evenings](https://carejobs.now/jobs/geisinger/mri-technologist-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Muncy, Bloomsburg and 1 more, PA |  | Dec 30 |
 | Texas Children's | [MRI Technologist - Specialist - PRN](https://carejobs.now/jobs/texas-childrens/mri-technologist-specialist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Austin, TX |  | Dec 21 |
 | Methodist Le Bonheur Healthcare | [MRI Technologist / PRN / Germantown](https://carejobs.now/jobs/methodist-le-bonheur-healthcare/mri-technologist-prn-germantown?utm_source=github&utm_medium=imaging-lab-jobs-list) | Germantown, TN |  | Dec 19 |
@@ -89,14 +89,12 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Geisinger | [MRI Technologist -Weekender Nights](https://carejobs.now/jobs/geisinger/mri-technologist-weekender-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Nov 3 |
 | Advocate Health | [MRI Technologist I Cardiac](https://carejobs.now/jobs/advocate-health/mri-technologist-i-cardiac?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charlotte, NC | $38.2-$57.3/hr | Oct 21 |
 | Advocate Health | [Lead MRI Technologist - Second Shift](https://carejobs.now/jobs/advocate-health/lead-mri-technologist-second-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milwaukee, WI | $41.1-$61.65/hr | Oct 15 |
-| ThedaCare | [MRI Technologist](https://carejobs.now/jobs/thedacare/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Appleton and Neenah, WI |  | Oct 7 |
 | Baptist Memorial Health Care | [Technologist-MRI Float Pool](https://carejobs.now/jobs/baptist-memorial-health-care/technologist-mri-float-pool?utm_source=github&utm_medium=imaging-lab-jobs-list) | Southaven, MS |  | Sep 29 |
 | Advocate Health | [Weekend MRI Technologist](https://carejobs.now/jobs/advocate-health/weekend-mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Milwaukee, WI | $35.5-$53.25/hr | Aug 13 |
 | Advocate Health | [MRI Technologist I - Days](https://carejobs.now/jobs/advocate-health/mri-technologist-i-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kannapolis, NC | $35.5-$53.25/hr | Aug 12 |
 | Advocate Health | [MRI Technologist I -Days (CMC Tower Expansion)](https://carejobs.now/jobs/advocate-health/mri-technologist-i-days-cmc-tower-expansion?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charlotte, NC | $35.5-$53.25/hr | Aug 11 |
 | Advocate Health | [MRI Technologist I WP-Nights (CMC Tower Expansion)](https://carejobs.now/jobs/advocate-health/mri-technologist-i-wp-nights-cmc-tower-expansion?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charlotte, NC | $35.5-$53.25/hr | Aug 11 |
 | Advocate Health | [MRI Technologist I-Nights (CMC Tower Expansion)](https://carejobs.now/jobs/advocate-health/mri-technologist-i-nights-cmc-tower-expansion?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charlotte, NC | $35.5-$53.25/hr | Aug 11 |
-| Johns Hopkins Medicine | [MRI Technologist I - Tampa - Tampa, FL](https://carejobs.now/jobs/johns-hopkins-medicine/mri-technologist-i-tampa-tampa-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tampa, FL |  | Jun 30 |
 | Mayo Clinic | [MRI Technologist - Full-Time](https://carejobs.now/jobs/mayo-clinic/mri-technologist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ | $39.86-$59.84/hr | Jun 23 |
 | Advocate Health | [MRI Technologist - Atrium Health Carolinas Medical Center - New Bed Tower Expansion - FT Weekends](https://carejobs.now/jobs/advocate-health/mri-technologist-atrium-health-carolinas-medical-center-new-bed-tower-expansion-ft?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charlotte, NC | $35.5-$53.25/hr | Jun 15 |
 | Advocate Health | [MRI Technologist - Atrium Health Carolinas Medical Center - New Bed Tower Expansion - Full-time](https://carejobs.now/jobs/advocate-health/mri-technologist-atrium-health-carolinas-medical-center-new-bed-tower-expansion-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | Charlotte, NC | $35.5-$53.25/hr | Jun 15 |
@@ -161,6 +159,7 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Atlas MedStaff | [MRI Tech: MRI Tech](https://carejobs.now/jobs/atlas-medstaff/mri-tech-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairbanks, AK |  | Dec 31 |
 | BayCare Health System | [MRI Technologist-Outpt](https://carejobs.now/jobs/baycare-health-system/mri-technologist-outpt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tampa, St. Petersburg and 1 more, FL |  | Dec 31 |
 | Bon Secours | [MRI Technologist - Maryview Medical Center - Weekend Only/Option](https://carejobs.now/jobs/bon-secours/mri-technologist-maryview-medical-center-weekend-only-option?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portsmouth, VA | $35.82 - $55.52/hour | Dec 31 |
+| Bryan Health | [MRI Technologist](https://carejobs.now/jobs/bryan-health/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lincoln, NE |  | Dec 31 |
 | Coast Medical Service | [Allied: MRI Tech](https://carejobs.now/jobs/coast-medical-service/allied-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fairbanks, AK |  | Dec 31 |
 | Corewell Health | [MRI Technologist PRN](https://carejobs.now/jobs/corewell-health/mri-technologist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wayne, MI |  | Dec 31 |
 | Cross Country Healthcare | [Travel MRI Technologist - Hilo, HI](https://carejobs.now/jobs/cross-country-healthcare/travel-mri-technologist-hilo-hi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hilo, HI | $2793/wk | Dec 31 |
@@ -274,3 +273,4 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 | Health Carousel Travel Nursing | [Travel MRI Technologist](https://carejobs.now/jobs/health-carousel/travel-mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Rosa, CA | $2,316-$3,130/wk | Dec 30 |
 | Health Carousel Travel Nursing | [Travel MRI Technologist - Pediatrics](https://carejobs.now/jobs/health-carousel/travel-mri-technologist-pediatrics?utm_source=github&utm_medium=imaging-lab-jobs-list) | Little Rock, AR | $2,327-$2,405/wk | Dec 30 |
 | Heartland Imaging | [PRN MRI Technologist (Outpatient)](https://carejobs.now/jobs/heartland-imaging/prn-mri-technologist-outpatient?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elizabethtown, KY |  | Dec 30 |
+| Houston Methodist | [MRI Technologist I - Houston, TX](https://carejobs.now/jobs/houston-methodist/mri-technologist-i-houston-tx?utm_source=github&utm_medium=imaging-lab-jobs-list) | Houston, TX |  | Dec 30 |

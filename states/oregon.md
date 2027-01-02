@@ -1,6 +1,6 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Oregon (2027)"
-description: "426 open imaging and laboratory jobs in Oregon, at Providence, Adventist Health, OHSU and others, with the pay each posting states. Updated every day."
+description: "426 open imaging and laboratory jobs in Oregon, at Adventist Health, Providence, OHSU and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Oregon (2027)
@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Portland](../cities/portland-or.md) (45), [Corvallis](../cities/corvallis-or.md) (28), [Coos Bay](../cities/coos-bay-or.md) (9), [Salem](../cities/salem-or.md) (8), [Baker City](../cities/baker-city-or.md) (6), [Bend](../cities/bend-or.md) (6), [Oregon City](../cities/oregon-city-or.md) (6), [Coquille](../cities/coquille-or.md) (5), [Hermiston](../cities/hermiston-or.md) (5)
+By city: [Portland](../cities/portland-or.md) (46), [Corvallis](../cities/corvallis-or.md) (28), [Coos Bay](../cities/coos-bay-or.md) (9), [Salem](../cities/salem-or.md) (8), [Bend](../cities/bend-or.md) (6), [Oregon City](../cities/oregon-city-or.md) (6), [Baker City](../cities/baker-city-or.md) (5), [Coquille](../cities/coquille-or.md) (5), [Hermiston](../cities/hermiston-or.md) (5)
 
 Jump to: [Radiologic technologists](#radiologic-technologists) (271), [MRI technologists](#mri-technologists) (28), [Sonographers](#sonographers) (60), [Medical laboratory scientists](#medical-laboratory-scientists) (24), [Medical laboratory technicians](#medical-laboratory-technicians) (12), [Phlebotomists](#phlebotomists) (31)
 
@@ -21,6 +21,8 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (271), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Adventist Health | [Radiologic Technologist - Full-time, Night shift](https://carejobs.now/jobs/adventist-health/radiologic-technologist-full-time-night-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR | $36.08-$64.62/hr | Aug 10 |
+| Adventist Health | [CT Technologist - Full time, Evening Shift](https://carejobs.now/jobs/adventist-health/ct-technologist-full-time-evening-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR | $43.11-$72.77/hr | Jun 24 |
 | AHS Staffing | [CT Tech Radiology / Cardiology](https://carejobs.now/jobs/ahs-staffing/ct-tech-radiology-cardiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Newberg, OR | $16-$44.32/hr | Jan 1 |
 | AHS Staffing | [QHC - Travel:CT Scan Tech / Radiology (R)](https://carejobs.now/jobs/ahs-staffing/qhc-travel-ct-scan-tech-radiology-r?utm_source=github&utm_medium=imaging-lab-jobs-list) | Springfield, OR | $34.08/hr | Jan 1 |
 | Voca Healthcare | [Travel CT Tech](https://carejobs.now/jobs/voca-healthcare/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oregon City, The Dalles and 3 more, OR | $54.81-$88.49/hr | Jan 1 |
@@ -59,8 +61,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (271), [MRI techn
 | Anders Group | [Travel Mammography Tech](https://carejobs.now/jobs/anders-group/travel-mammography-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR |  | Dec 31 |
 | Anders Group | [Travel Rad Tech](https://carejobs.now/jobs/anders-group/travel-rad-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Corvallis, OR |  | Dec 31 |
 | Providence | [CT Technologist - Radiology Stewart Meadows](https://carejobs.now/jobs/providence/ct-technologist-radiology-stewart-meadows?utm_source=github&utm_medium=imaging-lab-jobs-list) | Medford, OR | $41.13-$63.86/hr | Dec 31 |
-| Health Carousel Travel Nursing | [Travel Computed Tomography Technologist](https://carejobs.now/jobs/health-carousel/travel-computed-tomography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lakeview and Baker City, OR | $2,284-$3,526/wk | Dec 31 |
-| Coast Medical Service | [Allied: Mammogram Tech](https://carejobs.now/jobs/coast-medical-service/allied-mammogram-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Portland, OR |  | Dec 31 |
 
 ## MRI technologists
 

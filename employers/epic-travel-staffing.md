@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at Tidepoint Healthcare Staffing 
 
 # Tidepoint Healthcare Staffing (Stone Harbor): imaging and laboratory jobs (2027)
 
-**61 open imaging and laboratory jobs at Tidepoint Healthcare Staffing (Stone Harbor) on this list. Updated Jan 1, 2027.** [Tidepoint Healthcare Staffing (Stone Harbor) on CareJobs.Now](https://carejobs.now/employers/epic-travel-staffing?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**62 open imaging and laboratory jobs at Tidepoint Healthcare Staffing (Stone Harbor) on this list. Updated Jan 1, 2027.** [Tidepoint Healthcare Staffing (Stone Harbor) on CareJobs.Now](https://carejobs.now/employers/epic-travel-staffing?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,7 @@ description: "Open imaging and laboratory jobs at Tidepoint Healthcare Staffing 
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Travel - Interventional Technologist I - Oklahoma City, OK](https://carejobs.now/jobs/epic-travel-staffing/travel-interventional-technologist-i-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK | $3072-$3322/wk | Dec 18 |
 | [Travel Medical Technologist/Clinical Lab Scientist - Laboratory - Flint, MI](https://carejobs.now/jobs/epic-travel-staffing/travel-medical-technologist-clinical-lab-scientist-laboratory-flint-mi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Flint, MI | $1248-$1498/wk | Dec 31 |
 | [Travel - Cardiac Sonographer - Echocardiology - Northampton, MA](https://carejobs.now/jobs/epic-travel-staffing/travel-cardiac-sonographer-echocardiology-northampton-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Northampton, MA | $2408-$2658/wk | Dec 30 |
 | [Travel - Medical Technologist (Generalist) - Palm Coast, FL](https://carejobs.now/jobs/epic-travel-staffing/travel-medical-technologist-generalist-palm-coast-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Palm Coast, FL | $1679-$1929/wk | Dec 30 |

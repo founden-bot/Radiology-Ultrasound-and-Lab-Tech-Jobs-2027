@@ -1,11 +1,11 @@
 ---
 title: "Echo Tech Jobs (2027)"
-description: "426 open jobs whose title says echo tech, with the place and the pay each posting states. Updated every day."
+description: "428 open jobs whose title says echo tech, with the place and the pay each posting states. Updated every day."
 ---
 
 # Echo Tech Jobs (2027)
 
-**426 open jobs on this list whose title names this work, in 49 states and Washington, DC. Updated Jan 1, 2027.**
+**428 open jobs on this list whose title names this work, in 49 states and Washington, DC. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -14,10 +14,10 @@ description: "426 open jobs whose title says echo tech, with the place and the p
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Endeavor Health | [Cardiac Sonographer - Per Diem - Weekends](https://carejobs.now/jobs/endeavor-health/cardiac-sonographer-per-diem-weekends?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $36.42 - $56.45/hour | Nov 24 |
-| Johns Hopkins Medicine | [Cardiac Sonographer (Pediatric) - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/cardiac-sonographer-pediatric-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD |  | Nov 6 |
 | Optima Medical | [Cardiac Sonographer](https://carejobs.now/jobs/optima-medical/cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bullhead City and Kingman, AZ |  | Oct 20 |
 | Endeavor Health | [Cardiac Sonographer](https://carejobs.now/jobs/endeavor-health/cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Highland Park, Arlington Heights and 1 more, IL | $36.42 - $56.45/hour | Oct 5 |
 | Endeavor Health | [Cardiac Sonographer - Per Diem](https://carejobs.now/jobs/endeavor-health/cardiac-sonographer-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Arlington Heights, Fox River Grove and 2 more, IL | $33.35 - $51.69/hour | Jul 10 |
+| Adventist Health | [Pediatric Cardiovascular Sonographer, Full-time, Rotating Shift](https://carejobs.now/jobs/adventist-health/pediatric-cardiovascular-sonographer-full-time-rotating-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Luis Obispo, CA | $44.86-$67.23/hr | Mar 3, 2026 |
 | ADN Healthcare | [Travel Echo Tech - Echo Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-echo-tech-echo-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lewes, DE | $1,707-$3,327/wk | Jan 1 |
 | AHS Staffing | [Echo Tech](https://carejobs.now/jobs/ahs-staffing/echo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grand Junction, CO | $33.36-$33.69/hr | Jan 1 |
 | ARMStaffing | [Travel Radiology Echo - Cardiac Sonographer - Walterboro, SC - $2199 Est. Wkly - Walterboro, SC](https://carejobs.now/jobs/armstaffing/travel-radiology-echo-cardiac-sonographer-walterboro-sc-2199-est-wkly-walterboro-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Walterboro, SC | $2199/wk | Jan 1 |

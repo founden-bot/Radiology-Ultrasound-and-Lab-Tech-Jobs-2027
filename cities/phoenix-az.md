@@ -1,11 +1,11 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Phoenix, AZ (2027)"
-description: "44 open imaging and laboratory jobs in Phoenix, Arizona, with the pay each posting states. Updated every day."
+description: "53 open imaging and laboratory jobs in Phoenix, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Phoenix, AZ (2027)
 
-**44 open imaging and laboratory jobs in Phoenix, AZ, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Arizona: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**53 open imaging and laboratory jobs in Phoenix, AZ, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Arizona: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,17 @@ description: "44 open imaging and laboratory jobs in Phoenix, Arizona, with the 
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Sonora Quest Laboratories | [Medical Laboratory Technician/ Medical Laboratory Scientist - Blood Bank](https://carejobs.now/jobs/sonora-quest-laboratories/medical-laboratory-technician-medical-laboratory-scientist-blood-bank?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 15 |
+| Sonora Quest Laboratories | [Phlebotomy Tech](https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomy-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 15 |
+| Sonora Quest Laboratories | [Phlebotomy Tech I](https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomy-tech-i?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 15 |
+| Sonora Quest Laboratories | [Medical Lab Scientist - Microbiology](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-scientist-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 14 |
+| Sonora Quest Laboratories | [Medical Lab Technician - Microbiology](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 14 |
+| Sonora Quest Laboratories | [Medical Lab Technician / Medical Lab Scientist](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-medical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 11 |
+| Sonora Quest Laboratories | [Phlebotomist Float Phoenix Metro](https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomist-float-phoenix-metro?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 13 |
+| Sonora Quest Laboratories | [Medical Lab Scientist I](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 5 |
+| Sonora Quest Laboratories | [Phlebotomist Phoenix Metro](https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomist-phoenix-metro?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 26 |
+| Sonora Quest Laboratories | [Hospital Phlebotomy Technician](https://carejobs.now/jobs/sonora-quest-laboratories/hospital-phlebotomy-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 21 |
+| Sonora Quest Laboratories | [Medical Lab Scientist I PRN](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-scientist-i-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Sep 22 |
 | Mayo Clinic | [CT Technologist - Days](https://carejobs.now/jobs/mayo-clinic/ct-technologist-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | $41.39-$56.4/hr | Jun 24 |
 | Mayo Clinic | [MRI Technologist - Full-Time](https://carejobs.now/jobs/mayo-clinic/mri-technologist-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list) | $39.86-$59.84/hr | Jun 23 |
 | Mayo Clinic | [Interventional Radiologic Technologist](https://carejobs.now/jobs/mayo-clinic/interventional-radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $36.89-$55.29/hr | Jun 18 |
@@ -36,8 +47,6 @@ description: "44 open imaging and laboratory jobs in Phoenix, Arizona, with the 
 | CommonSpirit Health | [Sonographer](https://carejobs.now/jobs/commonspirit-health/sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | $30.10-$90.35/hr | Dec 16 |
 | RadNet | [MRI Technologist](https://carejobs.now/jobs/radnet/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $25-$60/hr | Dec 16 |
 | Sonora Quest Laboratories | [Medical Lab Technician I](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-i?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 15 |
-| Sonora Quest Laboratories | [Medical Laboratory Technician/ Medical Laboratory Scientist - Blood Bank](https://carejobs.now/jobs/sonora-quest-laboratories/medical-laboratory-technician-medical-laboratory-scientist-blood-bank?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 15 |
-| Sonora Quest Laboratories | [Medical Lab Technician - Microbiology](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 14 |
 | Labcorp | [Phlebotomist Float - Phoenix, AZ](https://carejobs.now/jobs/labcorp/phlebotomist-float-phoenix-az?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 13 |
 | Getlabs | [Mobile Phlebotomist - PRN](https://carejobs.now/jobs/getlabs/mobile-phlebotomist-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | $17.50-$30/hr | Dec 11 |
 | Banner Health | [Acute MRI Technologist](https://carejobs.now/jobs/banner-health/acute-mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 10 |

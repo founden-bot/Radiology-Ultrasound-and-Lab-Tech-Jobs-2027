@@ -1,11 +1,11 @@
 ---
 title: "IR Tech Jobs (2027)"
-description: "114 open jobs whose title says IR tech, with the place and the pay each posting states. Updated every day."
+description: "117 open jobs whose title says IR tech, with the place and the pay each posting states. Updated every day."
 ---
 
 # IR Tech Jobs (2027)
 
-**114 open jobs on this list whose title names this work, in 48 states and Washington, DC. Updated Jan 1, 2027.**
+**117 open jobs on this list whose title names this work, in 48 states and Washington, DC. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -14,6 +14,7 @@ description: "114 open jobs whose title says IR tech, with the place and the pay
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Providence | [Medical Assistant - Interventional Radiology](https://carejobs.now/jobs/providence/medical-assistant-interventional-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mission Viejo, CA | $25-$37.11/hr | Dec 23 |
+| Tidepoint Healthcare Staffing (Stone Harbor) | [Travel - Interventional Technologist I - Oklahoma City, OK](https://carejobs.now/jobs/epic-travel-staffing/travel-interventional-technologist-i-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oklahoma City, OK | $3072-$3322/wk | Dec 18 |
 | Endeavor Health | [Interventional Procedures Technologist III - Cath Lab](https://carejobs.now/jobs/endeavor-health/interventional-procedures-technologist-iii-cath-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Naperville, IL |  | Dec 10 |
 | Endeavor Health | [Interventional Procedures Radiology Technologist II](https://carejobs.now/jobs/endeavor-health/interventional-procedures-radiology-technologist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Highland Park, IL | $36.42 - $56.45/hour | Nov 13 |
 | Endeavor Health | [Interventional Procedures Tech - Cath Lab & Interventional Radiology](https://carejobs.now/jobs/endeavor-health/interventional-procedures-tech-cath-lab-interventional-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glenview and Evanston, IL | $36.42 - $56.45/hour | Nov 3 |
@@ -21,6 +22,7 @@ description: "114 open jobs whose title says IR tech, with the place and the pay
 | Endeavor Health | [Interventional Procedures Tech - Cath Lab - PRN](https://carejobs.now/jobs/endeavor-health/interventional-procedures-tech-cath-lab-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Naperville, IL | $38.96 - $60.39/hour | Sep 29 |
 | Endeavor Health | [Interventional Procedures Radiology Tech III - PRN](https://carejobs.now/jobs/endeavor-health/interventional-procedures-radiology-tech-iii-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elmhurst, IL | $38.96 - $60.39/hour | Sep 28 |
 | Endeavor Health | [Interventional Procedures Radiology Technologist](https://carejobs.now/jobs/endeavor-health/interventional-procedures-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Evanston, IL | $38.96 - $60.39/hour | Sep 28 |
+| Endeavor Health | [Neuro Lead Interventional Procedures Tech](https://carejobs.now/jobs/endeavor-health/neuro-lead-interventional-procedures-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Evanston, IL | $41.69 - $64.62/hour | Sep 28 |
 | Endeavor Health | [Interventional Procedures Technologist - Cath Lab](https://carejobs.now/jobs/endeavor-health/interventional-procedures-technologist-cath-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Arlington Heights, IL | $37.47 - $58.08/hour | Sep 1 |
 | Mayo Clinic | [Interventional Radiologic Technologist](https://carejobs.now/jobs/mayo-clinic/interventional-radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ | $36.89-$55.29/hr | Jun 18 |
 | ADN Healthcare | [Travel Radiologic Technologist - Interventional Radiology Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-radiologic-technologist-interventional-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kingman, AZ | $2,301-$3,927/wk | Jan 1 |
@@ -77,6 +79,7 @@ description: "114 open jobs whose title says IR tech, with the place and the pay
 | Wellspring One | [Travel Allied: Interventional Radiology Technologist - Bridgeport, CT](https://carejobs.now/jobs/wellspring-one/travel-allied-interventional-radiology-technologist-bridgeport-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bridgeport, CT | $3754/wk | Dec 30 |
 | Wellspring One | [Travel Allied: Interventional Radiology Technologist - Elkhart, IN](https://carejobs.now/jobs/wellspring-one/travel-allied-interventional-radiology-technologist-elkhart-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elkhart, IN | $2,827-$3,327/wk | Dec 30 |
 | Wellspring One | [Travel Allied: Interventional Radiology Technologist - Scottsbluff, NE](https://carejobs.now/jobs/wellspring-one/travel-allied-interventional-radiology-technologist-scottsbluff-ne?utm_source=github&utm_medium=imaging-lab-jobs-list) | Scottsbluff, NE | $3407/wk | Dec 30 |
+| iDEAL Hire | [Tech IR/Special Procedures - Baltimore, MD](https://carejobs.now/jobs/ideal-hire/tech-ir-special-procedures-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $3360/wk | Dec 30 |
 | iDEAL Hire | [Tech IR/Special Procedures - Bridgeport, CT](https://carejobs.now/jobs/ideal-hire/tech-ir-special-procedures-bridgeport-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bridgeport, CT | $3,360-$3,640/wk | Dec 30 |
 | Health Carousel Travel Nursing | [Travel IR/Special Procedures Technologist](https://carejobs.now/jobs/health-carousel/travel-ir-special-procedures-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington and Louisville, KY | $2,327-$3,540/wk | Dec 29 |
 | Providence | [Neurovascular and Interventional Radiology Technologist - Providence Anchorage](https://carejobs.now/jobs/providence/neurovascular-and-interventional-radiology-technologist-providence-anchorage?utm_source=github&utm_medium=imaging-lab-jobs-list) | Anchorage, AK | $46.81-$72.66/hr | Dec 29 |

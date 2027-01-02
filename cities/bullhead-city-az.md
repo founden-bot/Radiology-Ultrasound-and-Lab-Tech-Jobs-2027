@@ -1,11 +1,11 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Bullhead City, AZ (2027)"
-description: "22 open imaging and laboratory jobs in Bullhead City, Arizona, with the pay each posting states. Updated every day."
+description: "23 open imaging and laboratory jobs in Bullhead City, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Bullhead City, AZ (2027)
 
-**22 open imaging and laboratory jobs in Bullhead City, AZ, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Arizona: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**23 open imaging and laboratory jobs in Bullhead City, AZ, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Arizona: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,7 @@ description: "22 open imaging and laboratory jobs in Bullhead City, Arizona, wit
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Sonora Quest Laboratories | [Phlebotomy Tech I - Bullhead City](https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomy-tech-i-bullhead-city?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 10 |
 | Optima Medical | [Cardiac Sonographer](https://carejobs.now/jobs/optima-medical/cardiac-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Oct 20 |
 | Convergence Medical Staffing | [Travel Medical Technologist - Laboratory](https://carejobs.now/jobs/convergence-medical-staffing/travel-medical-technologist-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,125-$2,257/wk | Jan 1 |
 | CHS (Community Health Systems) | [Phlebotomist](https://carejobs.now/jobs/chs-community-health-systems/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |

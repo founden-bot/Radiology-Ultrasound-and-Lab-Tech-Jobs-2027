@@ -1,11 +1,11 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Tulsa, OK (2027)"
-description: "36 open imaging and laboratory jobs in Tulsa, Oklahoma, with the pay each posting states. Updated every day."
+description: "35 open imaging and laboratory jobs in Tulsa, Oklahoma, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Tulsa, OK (2027)
 
-**36 open imaging and laboratory jobs in Tulsa, OK, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Oklahoma: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**35 open imaging and laboratory jobs in Tulsa, OK, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Oklahoma: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/oklahoma?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -21,7 +21,6 @@ description: "36 open imaging and laboratory jobs in Tulsa, Oklahoma, with the p
 | Saint Francis Health System | [Radiology Technologist](https://carejobs.now/jobs/saint-francis-health-system/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
 | Ascension | [MRI Tech](https://carejobs.now/jobs/ascension/mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $33.45-$56.45/hr | Dec 30 |
 | OSU Medical Center | [Phlebotomist (Nights)](https://carejobs.now/jobs/osu-medical-center/phlebotomist-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
-| Saint Francis Health System | [Radiology Technologist Multi-Modality](https://carejobs.now/jobs/saint-francis-health-system/radiology-technologist-multi-modality?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
 | Saint Francis Health System | [Registered Ultrasound Technologist](https://carejobs.now/jobs/saint-francis-health-system/registered-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |
 | Labcorp | [Hospital Phlebotomist - 2nd Shift - Tulsa, OK](https://carejobs.now/jobs/labcorp/hospital-phlebotomist-2nd-shift-tulsa-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |
 | Labcorp | [Phlebotomist - Tulsa, OK](https://carejobs.now/jobs/labcorp/phlebotomist-tulsa-ok?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 29 |

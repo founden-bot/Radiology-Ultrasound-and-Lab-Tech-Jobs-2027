@@ -1,6 +1,6 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Arizona (2027)"
-description: "495 open imaging and laboratory jobs in Arizona, at CHS (Community Health Systems), HonorHealth, LifePoint Health and others, with the pay each posting states. Updated every day."
+description: "495 open imaging and laboratory jobs in Arizona, at Sonora Quest Laboratories, CHS (Community Health Systems), HonorHealth and others, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Arizona (2027)
@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Phoenix](../cities/phoenix-az.md) (44), [Tucson](../cities/tucson-az.md) (24), [Bullhead City](../cities/bullhead-city-az.md) (22), [Gilbert](../cities/gilbert-az.md) (13), [Kingman](../cities/kingman-az.md) (12), [Glendale](../cities/glendale-az.md) (11), [Goodyear](../cities/goodyear-az.md) (11), [Lake Havasu City](../cities/lake-havasu-city-az.md) (9), [Scottsdale](../cities/scottsdale-az.md) (9), [Prescott](../cities/prescott-az.md) (8), [Flagstaff](../cities/flagstaff-az.md) (7), [Tempe](../cities/tempe-az.md) (7), [Mesa](../cities/mesa-az.md) (6), [Prescott Valley](../cities/prescott-valley-az.md) (6), [Chandler](../cities/chandler-az.md) (5), [Fort Mohave](../cities/fort-mohave-az.md) (5)
+By city: [Phoenix](../cities/phoenix-az.md) (53), [Tucson](../cities/tucson-az.md) (27), [Bullhead City](../cities/bullhead-city-az.md) (23), [Gilbert](../cities/gilbert-az.md) (13), [Kingman](../cities/kingman-az.md) (12), [Goodyear](../cities/goodyear-az.md) (11), [Glendale](../cities/glendale-az.md) (10), [Lake Havasu City](../cities/lake-havasu-city-az.md) (9), [Prescott](../cities/prescott-az.md) (9), [Scottsdale](../cities/scottsdale-az.md) (9), [Tempe](../cities/tempe-az.md) (7), [Prescott Valley](../cities/prescott-valley-az.md) (6), [Chandler](../cities/chandler-az.md) (5), [Flagstaff](../cities/flagstaff-az.md) (5), [Fort Mohave](../cities/fort-mohave-az.md) (5), [Mesa](../cities/mesa-az.md) (5)
 
 Jump to: [Radiologic technologists](#radiologic-technologists) (272), [MRI technologists](#mri-technologists) (26), [Sonographers](#sonographers) (54), [Medical laboratory scientists](#medical-laboratory-scientists) (47), [Medical laboratory technicians](#medical-laboratory-technicians) (35), [Phlebotomists](#phlebotomists) (61)
 
@@ -144,10 +144,17 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (272), [MRI techn
 
 ## Medical laboratory scientists
 
-**47 open in Arizona. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $31.08 and $34.75, with $31.08 in the middle. The 38 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**47 open in Arizona. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $31.08 and $34.75, with $31.08 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/medical-laboratory-scientist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sonora Quest Laboratories | [Medical Laboratory Technician/ Medical Laboratory Scientist - Blood Bank](https://carejobs.now/jobs/sonora-quest-laboratories/medical-laboratory-technician-medical-laboratory-scientist-blood-bank?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ |  | Dec 15 |
+| Sonora Quest Laboratories | [Medical Lab Scientist - Microbiology](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-scientist-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ |  | Dec 14 |
+| Sonora Quest Laboratories | [Medical Lab Technician / Medical Lab Scientist](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-medical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix and Page, AZ |  | Dec 11 |
+| Sonora Quest Laboratories | [Medical Lab Technician / Medical Lab Scientist - 3 12hr shifts](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-medical-lab-scientist-3-12hr-shifts?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tucson, AZ |  | Nov 23 |
+| Sonora Quest Laboratories | [Medical Lab Scientist/Medical Lab Technician](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-scientist-medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tucson, AZ |  | Nov 20 |
+| Sonora Quest Laboratories | [Medical Lab Scientist I](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ |  | Nov 5 |
+| Sonora Quest Laboratories | [Medical Lab Scientist I PRN](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-scientist-i-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ |  | Sep 22 |
 | Convergence Medical Staffing | [Travel Medical Technologist - Laboratory](https://carejobs.now/jobs/convergence-medical-staffing/travel-medical-technologist-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tuba City, Bullhead City and 1 more, AZ | $1,125-$2,257/wk | Jan 1 |
 | AHS Staffing | [CHS Travel: Medical Technologist (MT) ASCP](https://carejobs.now/jobs/ahs-staffing/chs-travel-medical-technologist-mt-ascp?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bullhead City, AZ | $15.65/hr | Dec 30 |
 | Concentric Healthcare Solutions | [CHS Travel: Medical Technologist ASCP - Days](https://carejobs.now/jobs/concentric-healthcare-solutions/chs-travel-medical-technologist-ascp-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bullhead City, AZ |  | Dec 30 |
@@ -163,7 +170,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (272), [MRI techn
 | Vitalant | [Medical Lab Scientist I - 2nd Shift](https://carejobs.now/jobs/vitalant/medical-lab-scientist-i-2nd-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tempe, AZ |  | Dec 16 |
 | CHS (Community Health Systems) | [Medical Technologist - Evening](https://carejobs.now/jobs/chs-community-health-systems/medical-technologist-evening?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bullhead City, AZ |  | Dec 15 |
 | Sonora Quest Laboratories | [Medical Lab Technician I / Medical Lab Scientist I - Banner Gateway (Night Shift)](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-i-medical-lab-scientist-i-banner-gateway-night-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gilbert, AZ | $31.08 per hour | Dec 15 |
-| Sonora Quest Laboratories | [Medical Laboratory Technician/ Medical Laboratory Scientist - Blood Bank](https://carejobs.now/jobs/sonora-quest-laboratories/medical-laboratory-technician-medical-laboratory-scientist-blood-bank?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ |  | Dec 15 |
 | Sonora Quest Laboratories | [Medical Lab Scientist - Banner Gateway (Night Shift)](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-scientist-banner-gateway-night-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gilbert, AZ | $31.08 per hour | Dec 14 |
 | Onvida Health | [Medical Lab Scientist I / Nights - Yuma, AZ](https://carejobs.now/jobs/onvida-health/medical-lab-scientist-i-nights-yuma-az?utm_source=github&utm_medium=imaging-lab-jobs-list) | Yuma, AZ |  | Dec 7 |
 | CHS (Community Health Systems) | [Medical Technologist - Sign-on bonus $7k](https://carejobs.now/jobs/chs-community-health-systems/medical-technologist-sign-on-bonus-7k?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bullhead City, AZ |  | Dec 7 |
@@ -182,10 +188,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (272), [MRI techn
 | Bookmark Medical | [Medical Technologist](https://carejobs.now/jobs/bookmark-medical/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ |  | Nov 7 |
 | Ansible Government Solutions | [Medical Technologist (MT)](https://carejobs.now/jobs/ansible-government-solutions/medical-technologist-mt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Prescott and Phoenix, AZ |  | Oct 29 |
 | Prairie Band, LLC & Subsidiaries | [Medical Lab Technologist](https://carejobs.now/jobs/prairie-band-llc-and-subsidiaries/medical-lab-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Polacca, AZ |  | Oct 27 |
-| Northern Arizona Healthcare | [Lead Medical Technologist - Flagstaff Medical Center](https://carejobs.now/jobs/northern-arizona-healthcare/lead-medical-technologist-flagstaff-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Flagstaff, AZ |  | Oct 19 |
-| Northern Arizona Healthcare | [Medical Lab Scientist 1 - Flagstaff Medical Center](https://carejobs.now/jobs/northern-arizona-healthcare/medical-lab-scientist-1-flagstaff-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) | Flagstaff, AZ |  | Oct 19 |
-| Kingman Regional Medical Center | [Medical Technologist-$15,000 Sign-On Bonus](https://carejobs.now/jobs/kingman-regional-medical-center/medical-technologist-15-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kingman, AZ |  | Sep 9 |
-| CVRMC | [Medical Technologist](https://carejobs.now/jobs/cvrmc/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Globe, AZ | $30.2/hr | Jun 29 |
 
 ## Medical laboratory technicians
 
@@ -193,6 +195,8 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (272), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sonora Quest Laboratories | [Medical Lab Technician](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Casa Grande, AZ |  | Dec 14 |
+| Sonora Quest Laboratories | [Medical Lab Technician - Microbiology](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ |  | Dec 14 |
 | CHS (Community Health Systems) | [Medical Lab Technician](https://carejobs.now/jobs/chs-community-health-systems/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tucson, AZ |  | Dec 30 |
 | Trustaff | [Medical Laboratory Technician (MLT)](https://carejobs.now/jobs/trustaff/medical-laboratory-technician-mlt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kingman, AZ | $1,235-$3,169/wk | Dec 30 |
 | Concentric Healthcare Solutions | [LPNT-West Travel Tech: Lab MLT (6a-6p) Valley View Medical Center, Fort Mohave, AZ](https://carejobs.now/jobs/concentric-healthcare-solutions/lpnt-west-travel-tech-lab-mlt-6a-6p-valley-view-medical-center-fort-mohave-az?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fort Mohave, AZ |  | Dec 30 |
@@ -208,8 +212,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (272), [MRI techn
 | TRS Healthcare | [Travel Medical Lab Tech - General - Bullhead City, AZ](https://carejobs.now/jobs/trs-healthcare/travel-medical-lab-tech-general-bullhead-city-az?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bullhead City, AZ | $966.36/wk | Dec 18 |
 | ARMStaffing | [Travel Laboratory Medical Lab Technician - Bullhead City, AZ - $1413 Est. Wkly - Bullhead City, AZ](https://carejobs.now/jobs/armstaffing/travel-laboratory-medical-lab-technician-bullhead-city-az-1413-est-wkly-bullhead-city-az?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bullhead City, AZ | $1413.8/wk | Dec 15 |
 | Sonora Quest Laboratories | [Medical Lab Technician I](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ |  | Dec 15 |
-| Sonora Quest Laboratories | [Medical Lab Technician](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Casa Grande, AZ |  | Dec 14 |
-| Sonora Quest Laboratories | [Medical Lab Technician - Microbiology](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ |  | Dec 14 |
 | HonorHealth | [Lead Laboratory Tech](https://carejobs.now/jobs/honorhealth/lead-laboratory-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ |  | Dec 9 |
 | CHS (Community Health Systems) | [Medical Lab Tech - Sign-on bonus $7k - Night](https://carejobs.now/jobs/chs-community-health-systems/medical-lab-tech-sign-on-bonus-7k-night?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bullhead City, AZ |  | Dec 7 |
 | Vitalant | [Lab Technician I - 2nd Shift](https://carejobs.now/jobs/vitalant/lab-technician-i-2nd-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tempe, AZ |  | Dec 4 |
@@ -225,11 +227,22 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (272), [MRI techn
 
 ## Phlebotomists
 
-**61 open in Arizona. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.00 and $22.41, with $19.93 in the middle. The 31 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**61 open in Arizona. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $19.00 and $22.41, with $19.93 in the middle. The 40 below are some of them: [all of them, with filters](https://carejobs.now/occupations/phlebotomist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Sonora Quest Laboratories | [Mobile Phlebotomist - Southern AZ](https://carejobs.now/jobs/sonora-quest-laboratories/mobile-phlebotomist-southern-az?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tucson, AZ |  | Dec 28 |
+| Sonora Quest Laboratories | [Phlebotomy Tech I Benson AZ](https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomy-tech-i-benson-az?utm_source=github&utm_medium=imaging-lab-jobs-list) | Benson, AZ |  | Dec 22 |
+| Sonora Quest Laboratories | [Phlebotomy Tech](https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomy-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ |  | Dec 15 |
+| Sonora Quest Laboratories | [Phlebotomy Tech I](https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomy-tech-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ |  | Dec 15 |
+| Sonora Quest Laboratories | [Phlebotomy Tech I - Bullhead City](https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomy-tech-i-bullhead-city?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bullhead City, AZ |  | Dec 10 |
+| Sonora Quest Laboratories | [Phlebotomy Tech I - Kingman](https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomy-tech-i-kingman?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kingman, AZ |  | Nov 17 |
+| Sonora Quest Laboratories | [Phlebotomist Float Phoenix Metro](https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomist-float-phoenix-metro?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, PSD and 2 more, AZ |  | Nov 13 |
+| Sonora Quest Laboratories | [Phlebotomist Prescott](https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomist-prescott?utm_source=github&utm_medium=imaging-lab-jobs-list) | Prescott, AZ |  | Nov 8 |
 | Sonora Quest Laboratories | [Phlebotomy Technician - NEW Cancer Clinic](https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomy-technician-new-cancer-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list) | Scottsdale, AZ |  | Nov 8 |
+| Sonora Quest Laboratories | [Hospital Phlebotomy Technician](https://carejobs.now/jobs/sonora-quest-laboratories/hospital-phlebotomy-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, AZ |  | Oct 21 |
+| Sonora Quest Laboratories | [Phlebotomist - Payson](https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomist-payson?utm_source=github&utm_medium=imaging-lab-jobs-list) | Payson, AZ |  | Sep 24 |
+| Sonora Quest Laboratories | [Phlebotomist Phoenix Metro](https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomist-phoenix-metro?utm_source=github&utm_medium=imaging-lab-jobs-list) | Phoenix, PSD and 2 more, AZ |  | Oct 26 |
 | CHS (Community Health Systems) | [Phlebotomist](https://carejobs.now/jobs/chs-community-health-systems/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bullhead City, AZ |  | Dec 31 |
 | American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tucson and Gilbert, AZ |  | Dec 30 |
 | Sonora Quest Laboratories | [Hospital Phlebotomy Tech I - Banner Gateway (Day Shift)](https://carejobs.now/jobs/sonora-quest-laboratories/hospital-phlebotomy-tech-i-banner-gateway-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list) | Gilbert, AZ | $19 per hour | Dec 30 |
@@ -258,6 +271,4 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (272), [MRI techn
 | El Rio Health | [Phlebotomist (Float) - Manning - Laboratory](https://carejobs.now/jobs/el-rio-health/phlebotomist-float-manning-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tucson, AZ |  | Oct 3 |
 | CHS (Community Health Systems) | [Lead Phlebotomist](https://carejobs.now/jobs/chs-community-health-systems/lead-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tucson, AZ |  | Oct 2 |
 | El Rio Health | [Phlebotomist (Float) - Congress - Laboratory](https://carejobs.now/jobs/el-rio-health/phlebotomist-float-congress-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tucson, AZ |  | Sep 5 |
-| CVRMC | [Phlebotomist](https://carejobs.now/jobs/cvrmc/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Globe, AZ | $20.86/hr | Aug 20 |
-| DOCS Health | [Phlebotomist](https://carejobs.now/jobs/docs-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mesa and Glendale, AZ |  | Apr 24 |
 

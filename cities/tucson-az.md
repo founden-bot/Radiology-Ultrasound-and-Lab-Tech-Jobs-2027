@@ -1,11 +1,11 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Tucson, AZ (2027)"
-description: "24 open imaging and laboratory jobs in Tucson, Arizona, with the pay each posting states. Updated every day."
+description: "27 open imaging and laboratory jobs in Tucson, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Tucson, AZ (2027)
 
-**24 open imaging and laboratory jobs in Tucson, AZ, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Arizona: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**27 open imaging and laboratory jobs in Tucson, AZ, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Arizona: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/arizona?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,9 @@ description: "24 open imaging and laboratory jobs in Tucson, Arizona, with the p
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Sonora Quest Laboratories | [Mobile Phlebotomist - Southern AZ](https://carejobs.now/jobs/sonora-quest-laboratories/mobile-phlebotomist-southern-az?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 28 |
+| Sonora Quest Laboratories | [Medical Lab Technician / Medical Lab Scientist - 3 12hr shifts](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-medical-lab-scientist-3-12hr-shifts?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 23 |
+| Sonora Quest Laboratories | [Medical Lab Scientist/Medical Lab Technician](https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-scientist-medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Nov 20 |
 | Concentric Healthcare Solutions | [Radiology - CT Tech](https://carejobs.now/jobs/concentric-healthcare-solutions/radiology-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Jan 1 |
 | Health Advocates Network | [Ultrasound Tech](https://carejobs.now/jobs/health-advocates-network/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Jan 1 |
 | American Red Cross | [Donor Center Phlebotomist](https://carejobs.now/jobs/american-red-cross/donor-center-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 30 |

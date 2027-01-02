@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at Geisinger, with the pay each p
 
 # Geisinger: imaging and laboratory jobs (2027)
 
-**33 open imaging and laboratory jobs at Geisinger on this list. Updated Jan 1, 2027.** [Geisinger on CareJobs.Now](https://carejobs.now/employers/geisinger?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**34 open imaging and laboratory jobs at Geisinger on this list. Updated Jan 1, 2027.** [Geisinger on CareJobs.Now](https://carejobs.now/employers/geisinger?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -26,6 +26,7 @@ description: "Open imaging and laboratory jobs at Geisinger, with the pay each p
 | [MRI Technologist -Nights](https://carejobs.now/jobs/geisinger/mri-technologist-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Danville, PA |  | Dec 1 |
 | [Medical Laboratory Scientist, Expert - Toxicology](https://carejobs.now/jobs/geisinger/medical-laboratory-scientist-expert-toxicology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Danville, PA |  | Dec 1 |
 | [Medical Laboratory Scientist - Evenings](https://carejobs.now/jobs/geisinger/medical-laboratory-scientist-evenings?utm_source=github&utm_medium=imaging-lab-jobs-list) | Danville and Coal Township, PA |  | Nov 25 |
+| [Medical Laboratory Scientist / Medical Laboratory Technician - Part Time, Overnight](https://carejobs.now/jobs/geisinger/medical-laboratory-scientist-medical-laboratory-technician-part-time-overnight?utm_source=github&utm_medium=imaging-lab-jobs-list) | Danville, PA |  | Nov 10 |
 | [MRI Technologist - Weekender - Days](https://carejobs.now/jobs/geisinger/mri-technologist-weekender-days?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Nov 3 |
 | [MRI Technologist -Weekender Nights](https://carejobs.now/jobs/geisinger/mri-technologist-weekender-nights?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Nov 3 |
 | [Medical Laboratory Scientist Expert - Overnight GMC](https://carejobs.now/jobs/geisinger/medical-laboratory-scientist-expert-overnight-gmc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Danville, PA |  | Nov 2 |

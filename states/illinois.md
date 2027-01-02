@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Chicago](../cities/chicago-il.md) (42), [Rockford](../cities/rockford-il.md) (16), [Rushville](../cities/rushville-il.md) (16), [Peoria](../cities/peoria-il.md) (15), [Evanston](../cities/evanston-il.md) (13), [Springfield](../cities/springfield-il.md) (11), [Arlington Heights](../cities/arlington-heights-il.md) (9), [Urbana](../cities/urbana-il.md) (8), [Centreville](../cities/centreville-il.md) (6), [East St. Louis](../cities/east-st-louis-il.md) (6), [Herrin](../cities/herrin-il.md) (6), [Hoffman Estates](../cities/hoffman-estates-il.md) (6), [New Lenox](../cities/new-lenox-il.md) (5)
+By city: [Chicago](../cities/chicago-il.md) (43), [Rushville](../cities/rushville-il.md) (16), [Peoria](../cities/peoria-il.md) (15), [Rockford](../cities/rockford-il.md) (15), [Evanston](../cities/evanston-il.md) (14), [Springfield](../cities/springfield-il.md) (11), [Arlington Heights](../cities/arlington-heights-il.md) (9), [Urbana](../cities/urbana-il.md) (8), [Centreville](../cities/centreville-il.md) (6), [East St. Louis](../cities/east-st-louis-il.md) (6), [Hoffman Estates](../cities/hoffman-estates-il.md) (6), [Herrin](../cities/herrin-il.md) (5), [New Lenox](../cities/new-lenox-il.md) (5)
 
 Jump to: [Radiologic technologists](#radiologic-technologists) (580), [MRI technologists](#mri-technologists) (120), [Sonographers](#sonographers) (182), [Medical laboratory scientists](#medical-laboratory-scientists) (123), [Medical laboratory technicians](#medical-laboratory-technicians) (50), [Phlebotomists](#phlebotomists) (149)
 
@@ -28,10 +28,13 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (580), [MRI techn
 | Endeavor Health | [Radiology Technologist - Interventional Procedures](https://carejobs.now/jobs/endeavor-health/radiology-technologist-interventional-procedures?utm_source=github&utm_medium=imaging-lab-jobs-list) | Evanston, IL | $34.03 - $52.75/hour | Oct 7 |
 | Endeavor Health | [Interventional Procedures Tech - Cath Lab - PRN](https://carejobs.now/jobs/endeavor-health/interventional-procedures-tech-cath-lab-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Naperville, IL | $38.96 - $60.39/hour | Sep 29 |
 | Endeavor Health | [Interventional Procedures Radiology Technologist](https://carejobs.now/jobs/endeavor-health/interventional-procedures-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Evanston, IL | $38.96 - $60.39/hour | Sep 28 |
+| Endeavor Health | [Neuro Lead Interventional Procedures Tech](https://carejobs.now/jobs/endeavor-health/neuro-lead-interventional-procedures-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Evanston, IL | $41.69 - $64.62/hour | Sep 28 |
 | Endeavor Health | [Interventional Procedures Technologist - Cath Lab](https://carejobs.now/jobs/endeavor-health/interventional-procedures-technologist-cath-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Arlington Heights, IL | $37.47 - $58.08/hour | Sep 1 |
+| Endeavor Health | [CT Technologist Lead](https://carejobs.now/jobs/endeavor-health/ct-technologist-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $41.69 - $64.62/hour | Nov 30 |
 | Advocate Health | [CT Technologist](https://carejobs.now/jobs/advocate-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tinley Park, Aurora and 5 more, IL | $33.05-$53.25/hr | Dec 15 |
 | Advocate Health | [CT Technologist Weekend Program](https://carejobs.now/jobs/advocate-health/ct-technologist-weekend-program?utm_source=github&utm_medium=imaging-lab-jobs-list) | Libertyville, IL | $33.05-$53.25/hr | Oct 9 |
 | Advocate Health | [CT Technologist Opportunities](https://carejobs.now/jobs/advocate-health/ct-technologist-opportunities?utm_source=github&utm_medium=imaging-lab-jobs-list) | Libertyville, IL | $35.5-$53.25/hr | Aug 24 |
+| OneStaff Medical | [Travel Mammography Technologist - Chicago, IL](https://carejobs.now/jobs/onestaff-medical/travel-mammography-technologist-chicago-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $2577.65/wk | Dec 21 |
 | AHS Staffing | [Mammo Tech](https://carejobs.now/jobs/ahs-staffing/mammo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Danville, IL | $20.91-$33.93/hr | Jan 1 |
 | AHS Staffing | [Rad Tech - BMC Radiology](https://carejobs.now/jobs/ahs-staffing/rad-tech-bmc-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Normal, IL | $27.55/hr | Jan 1 |
 | Health Advocates Network | [CT Tech](https://carejobs.now/jobs/health-advocates-network/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Carlinville, Herrin and 1 more, IL |  | Jan 1 |
@@ -58,9 +61,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (580), [MRI techn
 | Trustaff | [CT Technologist](https://carejobs.now/jobs/trustaff/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Harvey and Urbana, IL | $1,367-$4,014/wk | Dec 31 |
 | Anders Group | [Travel Rad Tech](https://carejobs.now/jobs/anders-group/travel-rad-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Woodridge, Chicago and 2 more, IL |  | Dec 31 |
 | Health Carousel Travel Nursing | [Travel Computed Tomography Technologist](https://carejobs.now/jobs/health-carousel/travel-computed-tomography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Urbana and Northlake, IL | $2,284-$3,526/wk | Dec 31 |
-| Coast Medical Service | [Allied: X-Ray Tech](https://carejobs.now/jobs/coast-medical-service/allied-x-ray-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rockford and Lincolnshire, IL |  | Dec 31 |
-| Anders Group | [Travel IR Tech](https://carejobs.now/jobs/anders-group/travel-ir-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL |  | Dec 31 |
-| Revolution Healthcare Services | [Radiology/Imaging: CT Tech - Herrin, IL](https://carejobs.now/jobs/revolution-healthcare-services/radiology-imaging-ct-tech-herrin-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Herrin, IL | $37/hr | Dec 31 |
 
 ## MRI technologists
 

@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Philadelphia](../cities/philadelphia-pa.md) (41), [Pittsburgh](../cities/pittsburgh-pa.md) (22), [Uniontown](../cities/uniontown-pa.md) (20), [York](../cities/york-pa.md) (15), [Wilkes-Barre](../cities/wilkes-barre-pa.md) (13), [Danville](../cities/danville-pa.md) (12), [Hazleton](../cities/hazleton-pa.md) (9), [Allentown](../cities/allentown-pa.md) (8), [Bethlehem](../cities/bethlehem-pa.md) (8), [Scranton](../cities/scranton-pa.md) (8), [Lancaster](../cities/lancaster-pa.md) (7), [Chambersburg](../cities/chambersburg-pa.md) (6), [Erie](../cities/erie-pa.md) (6), [Latrobe](../cities/latrobe-pa.md) (5)
+By city: [Philadelphia](../cities/philadelphia-pa.md) (41), [Pittsburgh](../cities/pittsburgh-pa.md) (22), [Uniontown](../cities/uniontown-pa.md) (20), [York](../cities/york-pa.md) (14), [Danville](../cities/danville-pa.md) (13), [Wilkes-Barre](../cities/wilkes-barre-pa.md) (13), [Hazleton](../cities/hazleton-pa.md) (9), [Allentown](../cities/allentown-pa.md) (8), [Bethlehem](../cities/bethlehem-pa.md) (8), [Scranton](../cities/scranton-pa.md) (8), [Lancaster](../cities/lancaster-pa.md) (7), [Chambersburg](../cities/chambersburg-pa.md) (6), [Erie](../cities/erie-pa.md) (6), [Latrobe](../cities/latrobe-pa.md) (5)
 
 Jump to: [Radiologic technologists](#radiologic-technologists) (589), [MRI technologists](#mri-technologists) (166), [Sonographers](#sonographers) (157), [Medical laboratory scientists](#medical-laboratory-scientists) (146), [Medical laboratory technicians](#medical-laboratory-technicians) (57), [Phlebotomists](#phlebotomists) (140)
 
@@ -174,6 +174,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (589), [MRI techn
 | Geisinger | [Medical Laboratory Scientist or Medical Laboratory Technician](https://carejobs.now/jobs/geisinger/medical-laboratory-scientist-or-medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bloomsburg, PA |  | Oct 23 |
 | Geisinger | [Medical Laboratory Scientist 1](https://carejobs.now/jobs/geisinger/medical-laboratory-scientist-1?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilkes-Barre, PA |  | Oct 7 |
 | Geisinger | [Medical Laboratory Scientist or Medical Laboratory Technician - Per Diem](https://carejobs.now/jobs/geisinger/medical-laboratory-scientist-or-medical-laboratory-technician-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Coal Township, PA |  | Aug 12 |
+| Geisinger | [Medical Laboratory Scientist / Medical Laboratory Technician - Part Time, Overnight](https://carejobs.now/jobs/geisinger/medical-laboratory-scientist-medical-laboratory-technician-part-time-overnight?utm_source=github&utm_medium=imaging-lab-jobs-list) | Danville, PA |  | Nov 10 |
 | LifePoint Health | [Clinical Lab Scientist](https://carejobs.now/jobs/lifepoint-health/clinical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Johnstown, PA |  | Dec 31 |
 | Guthrie | [Medical Technologist - Clinical Laboratory - Per Diem](https://carejobs.now/jobs/guthrie/medical-technologist-clinical-laboratory-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Sayre and Towanda, PA |  | Dec 31 |
 | Coast Medical Service | [Allied: Clinical Lab Scientist](https://carejobs.now/jobs/coast-medical-service/allied-clinical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Philadelphia, PA |  | Dec 31 |
@@ -201,7 +202,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (589), [MRI techn
 | Health Network Laboratories | [Cytogenetic Technologist](https://carejobs.now/jobs/health-network-laboratories/cytogenetic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Allentown, PA |  | Dec 11 |
 | CrossMed | [Allied Medical Technologist/Medical Lab Technologist](https://carejobs.now/jobs/crossmed/allied-medical-technologist-medical-lab-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hazleton, PA | $1,045-$2,717/wk | Dec 10 |
 | WellSpan Health | [Certified Medical Laboratory Scientist I](https://carejobs.now/jobs/wellspan-health/certified-medical-laboratory-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | York, PA |  | Dec 9 |
-| WellSpan Health | [Certified Medical Laboratory Scientist](https://carejobs.now/jobs/wellspan-health/certified-medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Waynesboro, York and 1 more, PA |  | Dec 9 |
 
 ## Medical laboratory technicians
 

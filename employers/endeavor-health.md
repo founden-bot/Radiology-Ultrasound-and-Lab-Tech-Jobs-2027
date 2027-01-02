@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at Endeavor Health, with the pay 
 
 # Endeavor Health: imaging and laboratory jobs (2027)
 
-**18 open imaging and laboratory jobs at Endeavor Health on this list. Updated Jan 1, 2027.** [Endeavor Health on CareJobs.Now](https://carejobs.now/employers/endeavor-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**20 open imaging and laboratory jobs at Endeavor Health on this list. Updated Jan 1, 2027.** [Endeavor Health on CareJobs.Now](https://carejobs.now/employers/endeavor-health?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -14,6 +14,7 @@ description: "Open imaging and laboratory jobs at Endeavor Health, with the pay 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Interventional Procedures Technologist III - Cath Lab](https://carejobs.now/jobs/endeavor-health/interventional-procedures-technologist-iii-cath-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Naperville, IL |  | Dec 10 |
+| [CT Technologist Lead](https://carejobs.now/jobs/endeavor-health/ct-technologist-lead?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $41.69 - $64.62/hour | Nov 30 |
 | [Cardiac Sonographer - Per Diem - Weekends](https://carejobs.now/jobs/endeavor-health/cardiac-sonographer-per-diem-weekends?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $36.42 - $56.45/hour | Nov 24 |
 | [Interventional Procedures Radiology Technologist II](https://carejobs.now/jobs/endeavor-health/interventional-procedures-radiology-technologist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Highland Park, IL | $36.42 - $56.45/hour | Nov 13 |
 | [Interventional Procedures Tech - Cath Lab & Interventional Radiology](https://carejobs.now/jobs/endeavor-health/interventional-procedures-tech-cath-lab-interventional-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Glenview and Evanston, IL | $36.42 - $56.45/hour | Nov 3 |
@@ -22,6 +23,7 @@ description: "Open imaging and laboratory jobs at Endeavor Health, with the pay 
 | [Interventional Procedures Tech - Cath Lab - PRN](https://carejobs.now/jobs/endeavor-health/interventional-procedures-tech-cath-lab-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Naperville, IL | $38.96 - $60.39/hour | Sep 29 |
 | [Interventional Procedures Radiology Tech III - PRN](https://carejobs.now/jobs/endeavor-health/interventional-procedures-radiology-tech-iii-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elmhurst, IL | $38.96 - $60.39/hour | Sep 28 |
 | [Interventional Procedures Radiology Technologist](https://carejobs.now/jobs/endeavor-health/interventional-procedures-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Evanston, IL | $38.96 - $60.39/hour | Sep 28 |
+| [Neuro Lead Interventional Procedures Tech](https://carejobs.now/jobs/endeavor-health/neuro-lead-interventional-procedures-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Evanston, IL | $41.69 - $64.62/hour | Sep 28 |
 | [Interventional Procedures Technologist - Cath Lab](https://carejobs.now/jobs/endeavor-health/interventional-procedures-technologist-cath-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Arlington Heights, IL | $37.47 - $58.08/hour | Sep 1 |
 | [Cardiac Sonographer - Per Diem](https://carejobs.now/jobs/endeavor-health/cardiac-sonographer-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list) | Arlington Heights, Fox River Grove and 2 more, IL | $33.35 - $51.69/hour | Jul 10 |
 | [Ultrasound/Vascular Technologist](https://carejobs.now/jobs/endeavor-health/ultrasound-vascular-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chicago, IL | $36.42 - $56.45/hour | Dec 28 |

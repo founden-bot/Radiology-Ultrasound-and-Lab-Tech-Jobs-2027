@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at Kingman Regional Medical Cente
 
 # Kingman Regional Medical Center: imaging and laboratory jobs (2027)
 
-**7 open imaging and laboratory jobs at Kingman Regional Medical Center on this list. Updated Jan 1, 2027.** [Kingman Regional Medical Center on CareJobs.Now](https://carejobs.now/employers/kingman-regional-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**6 open imaging and laboratory jobs at Kingman Regional Medical Center on this list. Updated Jan 1, 2027.** [Kingman Regional Medical Center on CareJobs.Now](https://carejobs.now/employers/kingman-regional-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -19,4 +19,3 @@ description: "Open imaging and laboratory jobs at Kingman Regional Medical Cente
 | [Lead MRI Tech - Sign On Bonus](https://carejobs.now/jobs/kingman-regional-medical-center/lead-mri-tech-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kingman, AZ |  | Nov 13 |
 | [MRI Tech - Full Time - $10k Sign On](https://carejobs.now/jobs/kingman-regional-medical-center/mri-tech-full-time-10k-sign-on?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kingman, AZ |  | Nov 13 |
 | [MRI Tech - Per Diem $49.88](https://carejobs.now/jobs/kingman-regional-medical-center/mri-tech-per-diem-49-88?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kingman, AZ |  | Nov 13 |
-| [Medical Technologist-$15,000 Sign-On Bonus](https://carejobs.now/jobs/kingman-regional-medical-center/medical-technologist-15-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kingman, AZ |  | Sep 9 |

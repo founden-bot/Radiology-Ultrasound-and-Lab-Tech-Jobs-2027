@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at GHR Healthcare, with the pay e
 
 # GHR Healthcare: imaging and laboratory jobs (2027)
 
-**13 open imaging and laboratory jobs at GHR Healthcare on this list. Updated Jan 1, 2027.** [GHR Healthcare on CareJobs.Now](https://carejobs.now/employers/ghr-healthcare-llc?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**12 open imaging and laboratory jobs at GHR Healthcare on this list. Updated Jan 1, 2027.** [GHR Healthcare on CareJobs.Now](https://carejobs.now/employers/ghr-healthcare-llc?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,7 +13,6 @@ description: "Open imaging and laboratory jobs at GHR Healthcare, with the pay e
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Travel Vascular Tech Hospital - Fremont, CA](https://carejobs.now/jobs/ghr-healthcare-llc/travel-vascular-tech-hospital-fremont-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | Fremont, CA | $2,440 - $2,620/week | Dec 30 |
 | [Travel Echo Tech Hospital - Chambersburg, PA](https://carejobs.now/jobs/ghr-healthcare-llc/travel-echo-tech-hospital-chambersburg-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Chambersburg, PA | $2,060 - $2,210/week | Dec 28 |
 | [Travel Lab Tech Hospital - Miami, FL](https://carejobs.now/jobs/ghr-healthcare-llc/travel-lab-tech-hospital-miami-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Miami, FL | $1,420 - $1,530/week | Dec 27 |
 | [Travel Lab Tech Hospital - San Francisco, CA](https://carejobs.now/jobs/ghr-healthcare-llc/travel-lab-tech-hospital-san-francisco-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | San Francisco, CA | $2,840 - $3,050/week | Dec 21 |

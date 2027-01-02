@@ -1,11 +1,11 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Rochester, NY (2027)"
-description: "31 open imaging and laboratory jobs in Rochester, New York, with the pay each posting states. Updated every day."
+description: "34 open imaging and laboratory jobs in Rochester, New York, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Rochester, NY (2027)
 
-**31 open imaging and laboratory jobs in Rochester, NY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in New York: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**34 open imaging and laboratory jobs in Rochester, NY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in New York: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/new-york?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,9 @@ description: "31 open imaging and laboratory jobs in Rochester, New York, with t
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Supplemental Health Care | [MRI Technologist - Contract Opportunity](https://carejobs.now/jobs/supplemental-health-care/mri-technologist-contract-opportunity?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,454-$3,098/wk | Jan 1 |
+| Supplemental Health Care | [Medical Sonographer](https://carejobs.now/jobs/supplemental-health-care/medical-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,494-$2,802/wk | Jan 1 |
+| Supplemental Health Care | [Medical Sonographer – Ultrasound Technologist](https://carejobs.now/jobs/supplemental-health-care/medical-sonographer-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,189 - $2,410 per week | Dec 28 |
 | AHS Staffing | [SMH MRI Tech: Weekend Days at Miracle Mile](https://carejobs.now/jobs/ahs-staffing/smh-mri-tech-weekend-days-at-miracle-mile?utm_source=github&utm_medium=imaging-lab-jobs-list) | $30.53/hr | Jan 1 |
 | ARMStaffing | [Travel Radiology Mammography - Rochester, NY - $2904 Est. Wkly - Rochester, NY](https://carejobs.now/jobs/armstaffing/travel-radiology-mammography-rochester-ny-2904-est-wkly-rochester-ny?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2904/wk | Jan 1 |
 | Anders Group | [Travel MRI Tech](https://carejobs.now/jobs/anders-group/travel-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Jan 1 |

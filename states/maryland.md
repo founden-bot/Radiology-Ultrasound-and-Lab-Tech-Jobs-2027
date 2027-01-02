@@ -21,7 +21,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (246), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Johns Hopkins Medicine | [Senior CT Technologist - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/senior-ct-technologist-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD |  | Aug 26 |
 | Voca Healthcare | [Travel CT Tech](https://carejobs.now/jobs/voca-healthcare/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $54.81-$88.49/hr | Jan 1 |
 | Health Advocates Network | [CT Tech](https://carejobs.now/jobs/health-advocates-network/ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, Oakland and 1 more, MD |  | Jan 1 |
 | Health Advocates Network | [Interventional Radiographer](https://carejobs.now/jobs/health-advocates-network/interventional-radiographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Towson, MD |  | Jan 1 |
@@ -61,6 +60,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (246), [MRI techn
 | All-Stat Portable | [Radiologic Technologist](https://carejobs.now/jobs/all-stat-portable/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Beltsville, Hyattsville and 2 more, MD |  | Dec 30 |
 | GoHealth Urgent Care | [Radiologic Technologist](https://carejobs.now/jobs/gohealth-urgent-care/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Elkton and North East, MD |  | Dec 30 |
 | iDEAL Hire | [Tech CT - Hagerstown, MD](https://carejobs.now/jobs/ideal-hire/tech-ct-hagerstown-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hagerstown, MD | $2621/wk | Dec 30 |
+| iDEAL Hire | [Tech IR/Special Procedures - Baltimore, MD](https://carejobs.now/jobs/ideal-hire/tech-ir-special-procedures-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $3360/wk | Dec 30 |
 
 ## MRI technologists
 
@@ -109,8 +109,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (246), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Johns Hopkins Medicine | [Cardiac Sonographer (Pediatric) - Baltimore, MD](https://carejobs.now/jobs/johns-hopkins-medicine/cardiac-sonographer-pediatric-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD |  | Nov 6 |
-| University of Maryland Medical System | [Sonographer PRN](https://carejobs.now/jobs/university-of-maryland-medical-system/sonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Bel Air and Baltimore, MD |  | Nov 19 |
 | AHS Staffing | [Ultrasound Tech Maternal Fetal Radiology / Cardiology](https://carejobs.now/jobs/ahs-staffing/ultrasound-tech-maternal-fetal-radiology-cardiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $18.57-$36.54/hr | Jan 1 |
 | Health Advocates Network | [Ultrasound Tech](https://carejobs.now/jobs/health-advocates-network/ultrasound-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Clinton and Baltimore, MD |  | Jan 1 |
 | ADN Healthcare | [Travel Ultrasound Tech - Ultrasound Technologist](https://carejobs.now/jobs/adn-healthcare-llc/travel-ultrasound-tech-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Salisbury, MD | $1,680-$3,037/wk | Jan 1 |
@@ -149,6 +147,8 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (246), [MRI techn
 | UPMC | [Echocardiographer](https://carejobs.now/jobs/upmc/echocardiographer?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cumberland, MD | $34.78-$49.66/hr | Dec 17 |
 | RadNet | [Ultrasound Technologist](https://carejobs.now/jobs/radnet/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, Baltimore and 14 more, MD | $24-$65/hr | Dec 16 |
 | MedStar Health | [Ultrasound Technologist](https://carejobs.now/jobs/medstar-health/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Clinton, MD | $36.57 - $66.98 /Hr | Dec 16 |
+| Cross Country Healthcare | [Travel Ultrasonographer Echo - Baltimore, MD](https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-echo-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $2748/wk | Dec 16 |
+| Advantis Medical | [Travel Echo Tech - Baltimore, MD](https://carejobs.now/jobs/advantis-medical/travel-echo-tech-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $2819/wk | Dec 15 |
 
 ## Medical laboratory scientists
 

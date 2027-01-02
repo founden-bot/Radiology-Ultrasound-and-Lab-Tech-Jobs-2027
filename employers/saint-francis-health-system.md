@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at Saint Francis Health System, w
 
 # Saint Francis Health System: imaging and laboratory jobs (2027)
 
-**12 open imaging and laboratory jobs at Saint Francis Health System on this list. Updated Jan 1, 2027.** [Saint Francis Health System on CareJobs.Now](https://carejobs.now/employers/saint-francis-health-system?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**11 open imaging and laboratory jobs at Saint Francis Health System on this list. Updated Jan 1, 2027.** [Saint Francis Health System on CareJobs.Now](https://carejobs.now/employers/saint-francis-health-system?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -14,7 +14,6 @@ description: "Open imaging and laboratory jobs at Saint Francis Health System, w
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [Radiology Technologist](https://carejobs.now/jobs/saint-francis-health-system/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa and Muskogee, OK |  | Dec 31 |
-| [Radiology Technologist Multi-Modality](https://carejobs.now/jobs/saint-francis-health-system/radiology-technologist-multi-modality?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, Eufaula and 1 more, OK |  | Dec 30 |
 | [Registered Ultrasound Technologist](https://carejobs.now/jobs/saint-francis-health-system/registered-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Muskogee and Tulsa, OK |  | Dec 30 |
 | [MRI Technologist](https://carejobs.now/jobs/saint-francis-health-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa and Muskogee, OK |  | Dec 28 |
 | [Registered Ultrasound Technologist I](https://carejobs.now/jobs/saint-francis-health-system/registered-ultrasound-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tulsa, OK |  | Dec 23 |

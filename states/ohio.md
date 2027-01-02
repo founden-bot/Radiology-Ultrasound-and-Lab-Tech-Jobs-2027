@@ -11,7 +11,7 @@ Jobs whose page sends you on to that same job come first, then the newest.
 
 [All imaging and laboratory jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Columbus](../cities/columbus-oh.md) (49), [Cleveland](../cities/cleveland-oh.md) (34), [Cincinnati](../cities/cincinnati-oh.md) (29), [New Albany](../cities/new-albany-oh.md) (16), [Toledo](../cities/toledo-oh.md) (13), [Akron](../cities/akron-oh.md) (12), [Dublin](../cities/dublin-oh.md) (12), [Grove City](../cities/grove-city-oh.md) (12), [Oregon](../cities/oregon-oh.md) (11), [Westerville](../cities/westerville-oh.md) (10), [Lima](../cities/lima-oh.md) (9), [Montgomery](../cities/montgomery-oh.md) (6)
+By city: [Columbus](../cities/columbus-oh.md) (48), [Cleveland](../cities/cleveland-oh.md) (33), [Cincinnati](../cities/cincinnati-oh.md) (29), [New Albany](../cities/new-albany-oh.md) (16), [Toledo](../cities/toledo-oh.md) (13), [Akron](../cities/akron-oh.md) (12), [Dublin](../cities/dublin-oh.md) (12), [Grove City](../cities/grove-city-oh.md) (12), [Oregon](../cities/oregon-oh.md) (11), [Westerville](../cities/westerville-oh.md) (10), [Lima](../cities/lima-oh.md) (9), [Montgomery](../cities/montgomery-oh.md) (6)
 
 Jump to: [Radiologic technologists](#radiologic-technologists) (655), [MRI technologists](#mri-technologists) (154), [Sonographers](#sonographers) (212), [Medical laboratory scientists](#medical-laboratory-scientists) (125), [Medical laboratory technicians](#medical-laboratory-technicians) (63), [Phlebotomists](#phlebotomists) (151)
 
@@ -21,6 +21,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (655), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Kettering Health | [CT Technologist - CT](https://carejobs.now/jobs/kettering-health/ct-technologist-ct?utm_source=github&utm_medium=imaging-lab-jobs-list) | Miamisburg, Xenia and 2 more, OH |  | Oct 28 |
 | AHS Staffing | [CT Tech Radiology / Cardiology](https://carejobs.now/jobs/ahs-staffing/ct-tech-radiology-cardiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cleveland, OH | $16-$44.32/hr | Jan 1 |
 | Voca Healthcare | [Travel CT Tech](https://carejobs.now/jobs/voca-healthcare/travel-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbus, Cleveland and 1 more, OH | $54.81-$88.49/hr | Jan 1 |
 | Voca Healthcare | [Travel Interventional Radiology Tech](https://carejobs.now/jobs/voca-healthcare/travel-interventional-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cleveland, Columbus and 1 more, OH | $70.53-$96.93/hr | Jan 1 |
@@ -60,7 +61,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (655), [MRI techn
 | Trustaff | [Radiology Tech](https://carejobs.now/jobs/trustaff/radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbus and Cleveland, OH | $1,151-$3,056/wk | Dec 31 |
 | Trustaff | [CT Technologist](https://carejobs.now/jobs/trustaff/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | Westlake, Cleveland and 2 more, OH | $1,367-$4,014/wk | Dec 31 |
 | Trustaff | [Interventional Radiology Tech](https://carejobs.now/jobs/trustaff/interventional-radiology-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Akron, OH | $2,375-$3,511/wk | Dec 31 |
-| Anders Group | [Travel Rad Tech](https://carejobs.now/jobs/anders-group/travel-rad-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbus, Cleveland and 1 more, OH |  | Dec 31 |
 
 ## MRI technologists
 
@@ -162,6 +162,7 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (655), [MRI techn
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Kettering Health | [Medical Technologist (MLS/MT/MLT) - Microbiology](https://carejobs.now/jobs/kettering-health/medical-technologist-mls-mt-mlt-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kettering, OH |  | Oct 19 |
 | Convergence Medical Staffing | [Travel Medical Technologist - Laboratory](https://carejobs.now/jobs/convergence-medical-staffing/travel-medical-technologist-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grove City, OH | $1,125-$2,257/wk | Jan 1 |
 | ARMStaffing | [Travel Medical Technologist Medical Technologist - Grove City, OH - $1382 Est. Wkly - Grove City, OH](https://carejobs.now/jobs/armstaffing/travel-medical-technologist-medical-technologist-grove-city-oh-1382-est-wkly-grove-city-oh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Grove City, OH | $1382.3/wk | Dec 31 |
 | Cleveland Clinic | [Medical Technologist/MLT/Lab Technician](https://carejobs.now/jobs/cleveland-clinic/medical-technologist-mlt-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cleveland, Avon and 5 more, OH |  | Dec 31 |
@@ -201,7 +202,6 @@ Jump to: [Radiologic technologists](#radiologic-technologists) (655), [MRI techn
 | Cincinnati Children's Hospital Medical Center | [Clinical Lab Technologist II](https://carejobs.now/jobs/cincinnati-childrens/clinical-lab-technologist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cincinnati, OH |  | Dec 4 |
 | Kettering Health | [Medical Lab Tech II(MT, MLT, MLS)-Core Lab](https://carejobs.now/jobs/kettering-health/medical-lab-tech-ii-mt-mlt-mls-core-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilmington, OH |  | Dec 4 |
 | CompuNet Clinical Laboratories | [Medical Laboratory Scientist/Technician](https://carejobs.now/jobs/compunet-clinical-laboratories/medical-laboratory-scientist-technician?utm_source=github&utm_medium=imaging-lab-jobs-list) | Centerville, Greenville and 4 more, OH |  | Dec 4 |
-| Kettering Health | [Medical Technologist II-Core Lab](https://carejobs.now/jobs/kettering-health/medical-technologist-ii-core-lab?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wilmington, Troy and 1 more, OH |  | Dec 2 |
 
 ## Medical laboratory technicians
 

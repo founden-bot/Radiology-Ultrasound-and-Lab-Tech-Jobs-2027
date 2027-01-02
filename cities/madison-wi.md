@@ -1,11 +1,11 @@
 ---
 title: "Radiology, Ultrasound and Lab Tech Jobs in Madison, WI (2027)"
-description: "60 open imaging and laboratory jobs in Madison, Wisconsin, with the pay each posting states. Updated every day."
+description: "61 open imaging and laboratory jobs in Madison, Wisconsin, with the pay each posting states. Updated every day."
 ---
 
 # Radiology, Ultrasound and Lab Tech Jobs in Madison, WI (2027)
 
-**60 open imaging and laboratory jobs in Madison, WI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Wisconsin: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list).
+**61 open imaging and laboratory jobs in Madison, WI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs. All of them in Wisconsin: [radiologic technologists](https://carejobs.now/occupations/radiologic-technologist/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list), [MRI technologists](https://carejobs.now/occupations/mri-technologist/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list), [sonographers](https://carejobs.now/occupations/sonographer/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory scientists](https://carejobs.now/occupations/medical-laboratory-scientist/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list), [medical laboratory technicians](https://carejobs.now/occupations/medical-laboratory-technician/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list), [phlebotomists](https://carejobs.now/occupations/phlebotomist/wisconsin?utm_source=github&utm_medium=imaging-lab-jobs-list).
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -27,6 +27,7 @@ description: "60 open imaging and laboratory jobs in Madison, Wisconsin, with th
 | TGL MedStaff | [Travel X-ray Tech](https://carejobs.now/jobs/tgl-medstaff/travel-x-ray-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) | $1,301-$2,688/wk | Jan 1 |
 | Anders Group | [Travel IR Tech](https://carejobs.now/jobs/anders-group/travel-ir-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
 | Anders Group | [Travel Rad Tech](https://carejobs.now/jobs/anders-group/travel-rad-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
+| Atlas MedStaff | [CT Tech: CT Tech](https://carejobs.now/jobs/atlas-medstaff/ct-tech-ct-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
 | Atlas MedStaff | [MRI Tech: MRI Tech](https://carejobs.now/jobs/atlas-medstaff/mri-tech-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
 | Coast Medical Service | [Allied: MRI Tech](https://carejobs.now/jobs/coast-medical-service/allied-mri-tech?utm_source=github&utm_medium=imaging-lab-jobs-list) |  | Dec 31 |
 | Health Carousel Travel Nursing | [Travel Computed Tomography Technologist](https://carejobs.now/jobs/health-carousel/travel-computed-tomography-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list) | $2,284-$3,526/wk | Dec 31 |

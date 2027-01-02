@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at Revolution Healthcare Services
 
 # Revolution Healthcare Services: imaging and laboratory jobs (2027)
 
-**86 open imaging and laboratory jobs at Revolution Healthcare Services on this list. Updated Jan 1, 2027.** [Revolution Healthcare Services on CareJobs.Now](https://carejobs.now/employers/revolution-healthcare-services?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**85 open imaging and laboratory jobs at Revolution Healthcare Services on this list. Updated Jan 1, 2027.** [Revolution Healthcare Services on CareJobs.Now](https://carejobs.now/employers/revolution-healthcare-services?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -25,7 +25,6 @@ description: "Open imaging and laboratory jobs at Revolution Healthcare Services
 | [Laboratory Services: Phlebotomist - Riverside, CA](https://carejobs.now/jobs/revolution-healthcare-services/laboratory-services-phlebotomist-riverside-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | Riverside, CA | $29/hr | Dec 31 |
 | [Radiology/Imaging: CT Tech - Baltimore, MD](https://carejobs.now/jobs/revolution-healthcare-services/radiology-imaging-ct-tech-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $32/hr | Dec 31 |
 | [Radiology/Imaging: CT Tech - Cedar Falls, IA](https://carejobs.now/jobs/revolution-healthcare-services/radiology-imaging-ct-tech-cedar-falls-ia?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cedar Falls, IA | $40/hr | Dec 31 |
-| [Radiology/Imaging: CT Tech - Herrin, IL](https://carejobs.now/jobs/revolution-healthcare-services/radiology-imaging-ct-tech-herrin-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Herrin, IL | $37/hr | Dec 31 |
 | [Radiology/Imaging: CT Tech - Hilo, HI](https://carejobs.now/jobs/revolution-healthcare-services/radiology-imaging-ct-tech-hilo-hi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Hilo, HI | $26/hr | Dec 31 |
 | [Radiology/Imaging: CT Tech - Lincoln, ME](https://carejobs.now/jobs/revolution-healthcare-services/radiology-imaging-ct-tech-lincoln-me?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lincoln, ME | $50-$53/hr | Dec 31 |
 | [Radiology/Imaging: CT Tech - Morrisville, VT](https://carejobs.now/jobs/revolution-healthcare-services/radiology-imaging-ct-tech-morrisville-vt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Morrisville, VT | $32/hr | Dec 31 |

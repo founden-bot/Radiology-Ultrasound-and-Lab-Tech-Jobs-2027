@@ -648,7 +648,6 @@
     "IL",
     "MI",
     "NJ",
-    "OH",
     "OR",
     "PA",
     "TX",
@@ -707,6 +706,7 @@
     "TN",
     "VA",
     "VT",
+    "WI",
     "WV"
    ],
    "specialty": "CT tech",
@@ -1679,7 +1679,6 @@
    "where": "Ketchikan and Fairbanks, AK",
    "states": [
     "AK",
-    "CA",
     "CO",
     "CT",
     "FL",
@@ -1721,7 +1720,6 @@
    "where": "Ketchikan, AK",
    "states": [
     "AK",
-    "CA",
     "CO",
     "CT",
     "GA",
@@ -1787,7 +1785,6 @@
     "NV",
     "NY",
     "OK",
-    "OR",
     "PA",
     "SD",
     "TN",
@@ -2189,7 +2186,6 @@
    "where": "Sierra Vista, AZ",
    "states": [
     "AZ",
-    "CA",
     "CO",
     "FL",
     "GA",
@@ -3166,6 +3162,108 @@
    "url": "https://carejobs.now/jobs/providence/medical-assistant-interventional-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
+   "title": "CT Technologist (Full-time, Night Shift)",
+   "employer": "Adventist Health",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Hanford, Selma and 5 more, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$45.39–$72.77/hr",
+   "specialty": "CT tech",
+   "posted_on": "2026-12-08",
+   "url": "https://carejobs.now/jobs/adventist-health/ct-technologist-full-time-night-shift?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "CT Technologist Full-Time, Variable Shift",
+   "employer": "Adventist Health",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "San Luis Obispo and Lodi, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$44.86–$72.77/hr",
+   "specialty": "CT tech",
+   "posted_on": "2026-11-14",
+   "url": "https://carejobs.now/jobs/adventist-health/ct-technologist-full-time-variable-shift?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Radiologic Technologist, Full-time, Day Shift",
+   "employer": "Adventist Health",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Sonora, San Luis Obispo and 1 more, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$36.08–$62.11/hr",
+   "posted_on": "2026-10-29",
+   "url": "https://carejobs.now/jobs/adventist-health/radiologic-technologist-full-time-day-shift?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Radiologic Technologist, Full-time, Evening Shift",
+   "employer": "Adventist Health",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Lodi, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$36.08–$64.62/hr",
+   "posted_on": "2026-09-15",
+   "url": "https://carejobs.now/jobs/adventist-health/radiologic-technologist-full-time-evening-shift?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Radiologic Technologist - Full-time, Night shift",
+   "employer": "Adventist Health",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Lodi, CA",
+   "states": [
+    "CA",
+    "OR"
+   ],
+   "pay": "$36.08–$64.62/hr",
+   "posted_on": "2026-08-10",
+   "url": "https://carejobs.now/jobs/adventist-health/radiologic-technologist-full-time-night-shift?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Sr. CT Technologist, Variable Shift, Full Time",
+   "employer": "Adventist Health",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Fort Bragg, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$48.55-$72.77/hr",
+   "specialty": "CT tech",
+   "posted_on": "2026-05-19",
+   "url": "https://carejobs.now/jobs/adventist-health/sr-ct-technologist-variable-shift-full-time?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Cardiovascular Radiologic Technologist, Full Time, Variable Shift",
+   "employer": "Adventist Health",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Tulare, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$51.09-$70.07/hr",
+   "posted_on": "2026-05-06",
+   "url": "https://carejobs.now/jobs/adventist-health/cardiovascular-radiologic-technologist-full-time-variable-shift?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
    "title": "Travel CT Tech",
    "employer": "Voca Healthcare",
    "kinds": [
@@ -3569,68 +3667,6 @@
    "url": "https://carejobs.now/jobs/skyline-med-staff/travel-mammo-tech?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
-   "title": "Radiology Technologist",
-   "employer": "Providence",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Santa Monica and Santa Rosa, CA",
-   "states": [
-    "CA",
-    "MT",
-    "OR",
-    "WA"
-   ],
-   "pay": "$29.78–$71.59/hr",
-   "posted_on": "2027-01-01",
-   "url": "https://carejobs.now/jobs/providence/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "CT Tech - Mt Shasta, CA",
-   "employer": "Malone Healthcare",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Mount Shasta, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$2,654.99/week",
-   "specialty": "CT tech",
-   "posted_on": "2027-01-01",
-   "url": "https://carejobs.now/jobs/malone-healthcare/ct-tech-mt-shasta-ca?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Travel CT Tech CT Tech — Reedley, CA — $2637 Est. Wkly - Reedley, CA",
-   "employer": "ARMStaffing",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Reedley, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$2637.6/wk",
-   "specialty": "CT tech",
-   "posted_on": "2027-01-01",
-   "url": "https://carejobs.now/jobs/armstaffing/travel-ct-tech-ct-tech-reedley-ca-2637-est-wkly-reedley-ca?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Travel CT Tech CT Tech — Reedley, CA — $2906 Est. Wkly - Reedley, CA",
-   "employer": "ARMStaffing",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Reedley, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$2906/wk",
-   "specialty": "CT tech",
-   "posted_on": "2027-01-01",
-   "url": "https://carejobs.now/jobs/armstaffing/travel-ct-tech-ct-tech-reedley-ca-2906-est-wkly-reedley-ca?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
    "title": "Travel Mammography Technologist",
    "employer": "Solis Mammography",
    "kinds": [
@@ -3896,7 +3932,6 @@
    "states": [
     "CT",
     "IA",
-    "IL",
     "KY",
     "MD",
     "NJ",
@@ -5955,6 +5990,21 @@
    "url": "https://carejobs.now/jobs/endeavor-health/interventional-procedures-radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
+   "title": "Neuro Lead Interventional Procedures Tech",
+   "employer": "Endeavor Health",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Evanston, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$41.69 - $64.62/hour",
+   "specialty": "IR tech",
+   "posted_on": "2026-09-28",
+   "url": "https://carejobs.now/jobs/endeavor-health/neuro-lead-interventional-procedures-tech?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
    "title": "Interventional Procedures Technologist - Cath Lab",
    "employer": "Endeavor Health",
    "kinds": [
@@ -5968,6 +6018,21 @@
    "specialty": "IR tech",
    "posted_on": "2026-09-01",
    "url": "https://carejobs.now/jobs/endeavor-health/interventional-procedures-technologist-cath-lab?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "CT Technologist Lead",
+   "employer": "Endeavor Health",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Chicago, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$41.69 - $64.62/hour",
+   "specialty": "CT tech",
+   "posted_on": "2026-11-30",
+   "url": "https://carejobs.now/jobs/endeavor-health/ct-technologist-lead?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "CT Technologist",
@@ -6018,6 +6083,21 @@
    "url": "https://carejobs.now/jobs/advocate-health/ct-technologist-opportunities?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
+   "title": "Travel Mammography Technologist - Chicago, IL",
+   "employer": "OneStaff Medical",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Chicago, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$2577.65/wk",
+   "specialty": "Mammo tech",
+   "posted_on": "2026-12-21",
+   "url": "https://carejobs.now/jobs/onestaff-medical/travel-mammography-technologist-chicago-il?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
    "title": "Mammo Tech",
    "employer": "AHS Staffing",
    "kinds": [
@@ -6046,36 +6126,6 @@
    "pay": "$27.55/hr",
    "posted_on": "2027-01-01",
    "url": "https://carejobs.now/jobs/ahs-staffing/rad-tech-bmc-radiology?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Allied: X-Ray Tech",
-   "employer": "Coast Medical Service",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Rockford and Lincolnshire, IL",
-   "states": [
-    "IA",
-    "IL",
-    "NJ"
-   ],
-   "posted_on": "2026-12-31",
-   "url": "https://carejobs.now/jobs/coast-medical-service/allied-x-ray-tech?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Radiology/Imaging: CT Tech - Herrin, IL",
-   "employer": "Revolution Healthcare Services",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Herrin, IL",
-   "states": [
-    "IL"
-   ],
-   "pay": "$37/hr",
-   "specialty": "CT tech",
-   "posted_on": "2026-12-31",
-   "url": "https://carejobs.now/jobs/revolution-healthcare-services/radiology-imaging-ct-tech-herrin-il?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Radiologic Technologist - CT Tech",
@@ -6386,6 +6436,20 @@
    "url": "https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-des-moines-ia?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
+   "title": "Allied: X-Ray Tech",
+   "employer": "Coast Medical Service",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Des Moines, IA",
+   "states": [
+    "IA",
+    "NJ"
+   ],
+   "posted_on": "2026-12-31",
+   "url": "https://carejobs.now/jobs/coast-medical-service/allied-x-ray-tech?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
    "title": "SP/IR Tech: IR",
    "employer": "Atlas MedStaff",
    "kinds": [
@@ -6394,7 +6458,8 @@
    "where": "Des Moines, IA",
    "states": [
     "IA",
-    "SD"
+    "SD",
+    "WI"
    ],
    "specialty": "IR tech",
    "posted_on": "2026-12-31",
@@ -7761,20 +7826,6 @@
    "url": "https://carejobs.now/jobs/glc-on-the-go/ct-tech-rad-tech-portland-me?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
-   "title": "Senior CT Technologist - Baltimore, MD",
-   "employer": "Johns Hopkins Medicine",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Baltimore, MD",
-   "states": [
-    "MD"
-   ],
-   "specialty": "CT tech",
-   "posted_on": "2026-08-26",
-   "url": "https://carejobs.now/jobs/johns-hopkins-medicine/senior-ct-technologist-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
    "title": "Travel x-Ray Technician",
    "employer": "Talent4Health",
    "kinds": [
@@ -7910,6 +7961,21 @@
    "specialty": "CT tech",
    "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/ideal-hire/tech-ct-hagerstown-md?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Tech IR/Special Procedures - Baltimore, MD",
+   "employer": "iDEAL Hire",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Baltimore, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": "$3360/wk",
+   "specialty": "IR tech",
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/ideal-hire/tech-ir-special-procedures-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "CT Technologist III",
@@ -9056,6 +9122,22 @@
    "url": "https://carejobs.now/jobs/ahs-staffing/lpnt-acute-travel-tech-ct-x-ray-4x10-s-community-medical-center-missoula-mt?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
+   "title": "Radiology Technologist",
+   "employer": "Providence",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Missoula, MT",
+   "states": [
+    "MT",
+    "OR",
+    "WA"
+   ],
+   "pay": "$29.78–$71.59/hr",
+   "posted_on": "2027-01-01",
+   "url": "https://carejobs.now/jobs/providence/radiology-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
    "title": "Travel Interventional Radiology Technologist - Interventional Radiology CL - Missoula, MT",
    "employer": "Cross Country Healthcare",
    "kinds": [
@@ -9405,6 +9487,19 @@
    "url": "https://carejobs.now/jobs/advantis-medical/travel-ir-tech-missoula-mt?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
+   "title": "Radiologic Technologist*",
+   "employer": "Cherry County Hospital and Clinic",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Valentine, NE",
+   "states": [
+    "NE"
+   ],
+   "posted_on": "2026-10-20",
+   "url": "https://carejobs.now/jobs/cherry-county-hospital-and-clinic/radiologic-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
    "title": "CT Technologist",
    "employer": "Bryan Health",
    "kinds": [
@@ -9417,20 +9512,6 @@
    "specialty": "CT tech",
    "posted_on": "2026-12-31",
    "url": "https://carejobs.now/jobs/bryan-health/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "CT Technologist- Sat/Sun/Mon",
-   "employer": "Bryan Health",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Lincoln, NE",
-   "states": [
-    "NE"
-   ],
-   "specialty": "CT tech",
-   "posted_on": "2026-03-26",
-   "url": "https://carejobs.now/jobs/bryan-health/ct-technologist-sat-sun-mon?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "NE - $120 Interventional Radiology (IR) Technologist $2500 Completion Bonus",
@@ -10189,6 +10270,21 @@
    "url": "https://carejobs.now/jobs/renown-health/interventional-technologist-i?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
+   "title": "Travel Mammography Technologist - North Conway, NH",
+   "employer": "OneStaff Medical",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "North Conway, NH",
+   "states": [
+    "NH"
+   ],
+   "pay": "$2594.65/wk",
+   "specialty": "Mammo tech",
+   "posted_on": "2026-11-02",
+   "url": "https://carejobs.now/jobs/onestaff-medical/travel-mammography-technologist-north-conway-nh?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
    "title": "Mammography Technologist",
    "employer": "AHS Staffing",
    "kinds": [
@@ -10329,21 +10425,6 @@
    "pay": "$1784.16/wk",
    "posted_on": "2026-12-31",
    "url": "https://carejobs.now/jobs/trs-healthcare/travel-x-ray-tech-radiology-general-x-ray-derry-nh?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "CT Tech - Nashua, NH",
-   "employer": "Malone Healthcare",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Nashua, NH",
-   "states": [
-    "NH"
-   ],
-   "pay": "$3,155.7/week",
-   "specialty": "CT tech",
-   "posted_on": "2026-12-31",
-   "url": "https://carejobs.now/jobs/malone-healthcare/ct-tech-nashua-nh?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "X-Ray Tech - Toms River, NJ",
@@ -11047,7 +11128,6 @@
    "where": "Rochester, NY",
    "states": [
     "NY",
-    "OR",
     "UT",
     "WA"
    ],
@@ -11847,6 +11927,20 @@
    "url": "https://carejobs.now/jobs/ab-staffing-solutions/ct-technologist-williston-nd?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
+   "title": "CT Technologist - CT",
+   "employer": "Kettering Health",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Miamisburg, Xenia and 2 more, OH",
+   "states": [
+    "OH"
+   ],
+   "specialty": "CT tech",
+   "posted_on": "2026-10-28",
+   "url": "https://carejobs.now/jobs/kettering-health/ct-technologist-ct?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
    "title": "Lead Rad Tech/Full-Time-Days/Miami Valley Hospital-North",
    "employer": "Premier Health",
    "kinds": [
@@ -11873,6 +11967,21 @@
    "specialty": "CT tech",
    "posted_on": "2027-01-01",
    "url": "https://carejobs.now/jobs/malone-healthcare/ct-tech-cleveland-oh?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Travel - Interventional Technologist I - Oklahoma City, OK",
+   "employer": "Tidepoint Healthcare Staffing (Stone Harbor)",
+   "kinds": [
+    "radiologic-technologist"
+   ],
+   "where": "Oklahoma City, OK",
+   "states": [
+    "OK"
+   ],
+   "pay": "$3072-$3322/wk",
+   "specialty": "IR tech",
+   "posted_on": "2026-12-18",
+   "url": "https://carejobs.now/jobs/epic-travel-staffing/travel-interventional-technologist-i-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Local Radiology CT Technologist - Tahlequah, OK",
@@ -12091,17 +12200,19 @@
    "url": "https://carejobs.now/jobs/trs-healthcare/travel-ct-tech-radiology-ct-scan-oklahoma-city-ok?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
-   "title": "Radiology Technologist Multi-Modality",
-   "employer": "Saint Francis Health System",
+   "title": "CT Technologist - Full time, Evening Shift",
+   "employer": "Adventist Health",
    "kinds": [
     "radiologic-technologist"
    ],
-   "where": "Tulsa, Eufaula and 1 more, OK",
+   "where": "Portland, OR",
    "states": [
-    "OK"
+    "OR"
    ],
-   "posted_on": "2026-12-30",
-   "url": "https://carejobs.now/jobs/saint-francis-health-system/radiology-technologist-multi-modality?utm_source=github&utm_medium=imaging-lab-jobs-list"
+   "pay": "$43.11–$72.77/hr",
+   "specialty": "CT tech",
+   "posted_on": "2026-06-24",
+   "url": "https://carejobs.now/jobs/adventist-health/ct-technologist-full-time-evening-shift?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "QHC - Travel:CT Scan Tech / Radiology (R)",
@@ -14678,33 +14789,6 @@
    "url": "https://carejobs.now/jobs/advocate-health/ct-technologist-2nd-shift-1pm-9-30pm?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
-   "title": "Radiologic Technologist II",
-   "employer": "ThedaCare",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Appleton, WI",
-   "states": [
-    "WI"
-   ],
-   "posted_on": "2026-12-30",
-   "url": "https://carejobs.now/jobs/thedacare/radiologic-technologist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "CT Technologist",
-   "employer": "ThedaCare",
-   "kinds": [
-    "radiologic-technologist"
-   ],
-   "where": "Appleton, WI",
-   "states": [
-    "WI"
-   ],
-   "specialty": "CT tech",
-   "posted_on": "2026-11-09",
-   "url": "https://carejobs.now/jobs/thedacare/ct-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
    "title": "CT Tech - Brookfield, WI",
    "employer": "Malone Healthcare",
    "kinds": [
@@ -15830,7 +15914,6 @@
     "IN",
     "MD",
     "NJ",
-    "NY",
     "OR"
    ],
    "pay": "$25–$60/hr",
@@ -18213,19 +18296,6 @@
    "url": "https://carejobs.now/jobs/nemours/mri-technologist-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
-   "title": "MRI Technologist I - Tampa - Tampa, FL",
-   "employer": "Johns Hopkins Medicine",
-   "kinds": [
-    "mri-technologist"
-   ],
-   "where": "Tampa, FL",
-   "states": [
-    "FL"
-   ],
-   "posted_on": "2026-06-30",
-   "url": "https://carejobs.now/jobs/johns-hopkins-medicine/mri-technologist-i-tampa-tampa-fl?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
    "title": "Travel Radiology MRI Technologist - Plantation, FL",
    "employer": "Gifted Healthcare",
    "kinds": [
@@ -18624,6 +18694,20 @@
    "pay": "$2022/wk",
    "posted_on": "2026-12-27",
    "url": "https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-margate-fl?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Travel MRI Tech - Deerfield Beach, FL",
+   "employer": "Advantis Medical",
+   "kinds": [
+    "mri-technologist"
+   ],
+   "where": "Deerfield Beach, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$2687/wk",
+   "posted_on": "2026-12-26",
+   "url": "https://carejobs.now/jobs/advantis-medical/travel-mri-tech-deerfield-beach-fl?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Travel MRI Tech - MRI Technologist",
@@ -25081,6 +25165,20 @@
    "url": "https://carejobs.now/jobs/christus-health/magnetic-resonance-imaging-technologist-imaging-mri-prn-alamogordo-nm?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
+   "title": "MRI Technologist - Contract Opportunity",
+   "employer": "Supplemental Health Care",
+   "kinds": [
+    "mri-technologist"
+   ],
+   "where": "Rochester, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$1,454–$3,098/wk",
+   "posted_on": "2027-01-01",
+   "url": "https://carejobs.now/jobs/supplemental-health-care/mri-technologist-contract-opportunity?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
    "title": "Travel MRI Technologist - Rochester, NY",
    "employer": "Gifted Healthcare",
    "kinds": [
@@ -29579,19 +29677,6 @@
    "url": "https://carejobs.now/jobs/advocate-health/weekend-mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
-   "title": "MRI Technologist",
-   "employer": "ThedaCare",
-   "kinds": [
-    "mri-technologist"
-   ],
-   "where": "Appleton and Neenah, WI",
-   "states": [
-    "WI"
-   ],
-   "posted_on": "2026-10-07",
-   "url": "https://carejobs.now/jobs/thedacare/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
    "title": "Radiologic Technologist - MRI Tech",
    "employer": "AHS Staffing",
    "kinds": [
@@ -29895,6 +29980,20 @@
    "pay": "$35.92 - $53.88/hour",
    "posted_on": "2026-12-14",
    "url": "https://carejobs.now/jobs/hospital-sisters-health-system/mri-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Travel MRI Tech - Brookfield, WI",
+   "employer": "Ventura MedStaff",
+   "kinds": [
+    "mri-technologist"
+   ],
+   "where": "Brookfield, WI",
+   "states": [
+    "WI"
+   ],
+   "pay": "$2447/wk",
+   "posted_on": "2026-12-14",
+   "url": "https://carejobs.now/jobs/ventura-medstaff/travel-mri-tech-brookfield-wi?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "ABD/OB Sonographer",
@@ -31949,6 +32048,21 @@
    "url": "https://carejobs.now/jobs/ab-staffing-solutions/ultrasound-technologist-siloam-springs-ar?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
+   "title": "Pediatric Cardiovascular Sonographer, Full-time, Rotating Shift",
+   "employer": "Adventist Health",
+   "kinds": [
+    "sonographer"
+   ],
+   "where": "San Luis Obispo, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$44.86-$67.23/hr",
+   "specialty": "Echo tech",
+   "posted_on": "2026-03-03",
+   "url": "https://carejobs.now/jobs/adventist-health/pediatric-cardiovascular-sonographer-full-time-rotating-shift?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
    "title": "Ultrasound Technician II",
    "employer": "AHS Staffing",
    "kinds": [
@@ -32607,21 +32721,6 @@
    "specialty": "Echo tech",
    "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/coast-medical-service/allied-echo-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Travel Vascular Tech Hospital - Fremont, CA",
-   "employer": "GHR Healthcare",
-   "kinds": [
-    "sonographer"
-   ],
-   "where": "Fremont, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$2,440 - $2,620/week",
-   "specialty": "Vascular tech",
-   "posted_on": "2026-12-30",
-   "url": "https://carejobs.now/jobs/ghr-healthcare-llc/travel-vascular-tech-hospital-fremont-ca?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Echo Tech",
@@ -38362,33 +38461,6 @@
    "url": "https://carejobs.now/jobs/glc-on-the-go/diagnostic-med-sonographer-rad-tech-ultrasound-portland-me?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
-   "title": "Cardiac Sonographer (Pediatric) - Baltimore, MD",
-   "employer": "Johns Hopkins Medicine",
-   "kinds": [
-    "sonographer"
-   ],
-   "where": "Baltimore, MD",
-   "states": [
-    "MD"
-   ],
-   "specialty": "Echo tech",
-   "posted_on": "2026-11-06",
-   "url": "https://carejobs.now/jobs/johns-hopkins-medicine/cardiac-sonographer-pediatric-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Sonographer PRN",
-   "employer": "University of Maryland Medical System",
-   "kinds": [
-    "sonographer"
-   ],
-   "where": "Bel Air and Baltimore, MD",
-   "states": [
-    "MD"
-   ],
-   "posted_on": "2026-11-19",
-   "url": "https://carejobs.now/jobs/university-of-maryland-medical-system/sonographer-prn?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
    "title": "Ultrasound Tech Maternal Fetal Radiology / Cardiology",
    "employer": "AHS Staffing",
    "kinds": [
@@ -38701,6 +38773,36 @@
    "pay": "$36.57 - $66.98 /Hr",
    "posted_on": "2026-12-16",
    "url": "https://carejobs.now/jobs/medstar-health/ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Travel Ultrasonographer Echo - Baltimore, MD",
+   "employer": "Cross Country Healthcare",
+   "kinds": [
+    "sonographer"
+   ],
+   "where": "Baltimore, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": "$2748/wk",
+   "specialty": "Echo tech",
+   "posted_on": "2026-12-16",
+   "url": "https://carejobs.now/jobs/cross-country-healthcare/travel-ultrasonographer-echo-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Travel Echo Tech - Baltimore, MD",
+   "employer": "Advantis Medical",
+   "kinds": [
+    "sonographer"
+   ],
+   "where": "Baltimore, MD",
+   "states": [
+    "MD"
+   ],
+   "pay": "$2819/wk",
+   "specialty": "Echo tech",
+   "posted_on": "2026-12-15",
+   "url": "https://carejobs.now/jobs/advantis-medical/travel-echo-tech-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Ultrasound Tech - Mammo",
@@ -40701,19 +40803,6 @@
    "url": "https://carejobs.now/jobs/wellspring-one/travel-allied-echo-technologist-bozeman-mt?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
-   "title": "GIRMC Ultrasonographer/Cardiovascular Technologist",
-   "employer": "Bryan Health",
-   "kinds": [
-    "sonographer"
-   ],
-   "where": "Grand Island, NE",
-   "states": [
-    "NE"
-   ],
-   "posted_on": "2025-07-24",
-   "url": "https://carejobs.now/jobs/bryan-health/girmc-ultrasonographer-cardiovascular-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
    "title": "Sonographer/Ultrasound - Tech - Lincoln, NE",
    "employer": "Malone Healthcare",
    "kinds": [
@@ -42533,6 +42622,34 @@
    "url": "https://carejobs.now/jobs/bluebird-staffing/san-juan-regional-travel-tech-cardiac-echo-sonographer-7a-3-30p-farmington-nm?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
+   "title": "Medical Sonographer",
+   "employer": "Supplemental Health Care",
+   "kinds": [
+    "sonographer"
+   ],
+   "where": "Syracuse, Rochester and 1 more, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$1,494–$2,802/wk",
+   "posted_on": "2027-01-01",
+   "url": "https://carejobs.now/jobs/supplemental-health-care/medical-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Medical Sonographer – Ultrasound Technologist",
+   "employer": "Supplemental Health Care",
+   "kinds": [
+    "sonographer"
+   ],
+   "where": "Rochester, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$2,189 - $2,410 per week",
+   "posted_on": "2026-12-28",
+   "url": "https://carejobs.now/jobs/supplemental-health-care/medical-sonographer-ultrasound-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
    "title": "Ultrasound Technician",
    "employer": "AHS Staffing",
    "kinds": [
@@ -42847,34 +42964,6 @@
    "pay": "$2661/wk",
    "posted_on": "2026-12-23",
    "url": "https://carejobs.now/jobs/armstaffing/travel-radiology-ultrasound-sonographer-glens-falls-ny-2661-est-wkly-glens-falls-ny?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Ultrasound Technologist - Urology",
-   "employer": "New York Cancer & Blood Specialists",
-   "kinds": [
-    "sonographer"
-   ],
-   "where": "Riverhead, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$42/hr",
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/new-york-cancer-and-blood-specialists/ultrasound-technologist-urology?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Ultrasonographer - Wilton Medical Arts",
-   "employer": "Saratoga Hospital",
-   "kinds": [
-    "sonographer"
-   ],
-   "where": "Saratoga Springs, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$40.64 - $66.72 hourly",
-   "posted_on": "2026-12-23",
-   "url": "https://carejobs.now/jobs/saratoga-hospital/ultrasonographer-wilton-medical-arts?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Sonographer",
@@ -47692,19 +47781,6 @@
    "url": "https://carejobs.now/jobs/advocate-health/perinatal-sonographer?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
-   "title": "Ultrasound Technologist II",
-   "employer": "ThedaCare",
-   "kinds": [
-    "sonographer"
-   ],
-   "where": "Appleton, WI",
-   "states": [
-    "WI"
-   ],
-   "posted_on": "2026-12-30",
-   "url": "https://carejobs.now/jobs/thedacare/ultrasound-technologist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
    "title": "SONOGRAPHER",
    "employer": "Aspirus Health",
    "kinds": [
@@ -47759,6 +47835,19 @@
    "specialty": "Vascular tech",
    "posted_on": "2026-12-30",
    "url": "https://carejobs.now/jobs/aspirus/general-vascular-sonographer-echo-training-provided?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Ultrasound Technologist II",
+   "employer": "ThedaCare",
+   "kinds": [
+    "sonographer"
+   ],
+   "where": "Appleton, WI",
+   "states": [
+    "WI"
+   ],
+   "posted_on": "2026-12-30",
+   "url": "https://carejobs.now/jobs/thedacare/ultrasound-technologist-ii?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "PRN Ultrasound Technologist",
@@ -48933,6 +49022,98 @@
    "url": "https://carejobs.now/jobs/foundation-health/medical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
+   "title": "Medical Laboratory Technician/ Medical Laboratory Scientist - Blood Bank",
+   "employer": "Sonora Quest Laboratories",
+   "kinds": [
+    "medical-laboratory-scientist"
+   ],
+   "where": "Phoenix, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2026-12-15",
+   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/medical-laboratory-technician-medical-laboratory-scientist-blood-bank?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Medical Lab Scientist - Microbiology",
+   "employer": "Sonora Quest Laboratories",
+   "kinds": [
+    "medical-laboratory-scientist"
+   ],
+   "where": "Phoenix, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2026-12-14",
+   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-scientist-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Medical Lab Technician / Medical Lab Scientist",
+   "employer": "Sonora Quest Laboratories",
+   "kinds": [
+    "medical-laboratory-scientist"
+   ],
+   "where": "Phoenix and Page, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2026-12-11",
+   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-medical-lab-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Medical Lab Technician / Medical Lab Scientist - 3 12hr shifts",
+   "employer": "Sonora Quest Laboratories",
+   "kinds": [
+    "medical-laboratory-scientist"
+   ],
+   "where": "Tucson, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2026-11-23",
+   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-medical-lab-scientist-3-12hr-shifts?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Medical Lab Scientist/Medical Lab Technician",
+   "employer": "Sonora Quest Laboratories",
+   "kinds": [
+    "medical-laboratory-scientist"
+   ],
+   "where": "Tucson, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2026-11-20",
+   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-scientist-medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Medical Lab Scientist I",
+   "employer": "Sonora Quest Laboratories",
+   "kinds": [
+    "medical-laboratory-scientist"
+   ],
+   "where": "Phoenix, AZ",
+   "states": [
+    "AZ",
+    "NV"
+   ],
+   "posted_on": "2026-11-05",
+   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Medical Lab Scientist I PRN",
+   "employer": "Sonora Quest Laboratories",
+   "kinds": [
+    "medical-laboratory-scientist"
+   ],
+   "where": "Phoenix, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2026-09-22",
+   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-scientist-i-prn?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
    "title": "Travel Medical Technologist - Laboratory",
    "employer": "Convergence Medical Staffing",
    "kinds": [
@@ -49167,19 +49348,6 @@
    "pay": "$31.08 per hour",
    "posted_on": "2026-12-15",
    "url": "https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-i-medical-lab-scientist-i-banner-gateway-night-shift?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Medical Laboratory Technician/ Medical Laboratory Scientist - Blood Bank",
-   "employer": "Sonora Quest Laboratories",
-   "kinds": [
-    "medical-laboratory-scientist"
-   ],
-   "where": "Phoenix, AZ",
-   "states": [
-    "AZ"
-   ],
-   "posted_on": "2026-12-15",
-   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/medical-laboratory-technician-medical-laboratory-scientist-blood-bank?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Medical Lab Scientist - Banner Gateway (Night Shift)",
@@ -49424,59 +49592,6 @@
    ],
    "posted_on": "2026-10-27",
    "url": "https://carejobs.now/jobs/prairie-band-llc-and-subsidiaries/medical-lab-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Lead Medical Technologist - Flagstaff Medical Center",
-   "employer": "Northern Arizona Healthcare",
-   "kinds": [
-    "medical-laboratory-scientist"
-   ],
-   "where": "Flagstaff, AZ",
-   "states": [
-    "AZ"
-   ],
-   "posted_on": "2026-10-19",
-   "url": "https://carejobs.now/jobs/northern-arizona-healthcare/lead-medical-technologist-flagstaff-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Medical Lab Scientist 1 - Flagstaff Medical Center",
-   "employer": "Northern Arizona Healthcare",
-   "kinds": [
-    "medical-laboratory-scientist"
-   ],
-   "where": "Flagstaff, AZ",
-   "states": [
-    "AZ"
-   ],
-   "posted_on": "2026-10-19",
-   "url": "https://carejobs.now/jobs/northern-arizona-healthcare/medical-lab-scientist-1-flagstaff-medical-center?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Medical Technologist-$15,000 Sign-On Bonus",
-   "employer": "Kingman Regional Medical Center",
-   "kinds": [
-    "medical-laboratory-scientist"
-   ],
-   "where": "Kingman, AZ",
-   "states": [
-    "AZ"
-   ],
-   "posted_on": "2026-09-09",
-   "url": "https://carejobs.now/jobs/kingman-regional-medical-center/medical-technologist-15-000-sign-on-bonus?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Medical Technologist",
-   "employer": "CVRMC",
-   "kinds": [
-    "medical-laboratory-scientist"
-   ],
-   "where": "Globe, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$30.2/hr",
-   "posted_on": "2026-06-29",
-   "url": "https://carejobs.now/jobs/cvrmc/medical-technologist?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Medical Technologist I",
@@ -58795,19 +58910,6 @@
    "url": "https://carejobs.now/jobs/prime-healthcare/clinical-lab-scientist-cls?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
-   "title": "Medical Lab Scientist I",
-   "employer": "Sonora Quest Laboratories",
-   "kinds": [
-    "medical-laboratory-scientist"
-   ],
-   "where": "Fallon, NV",
-   "states": [
-    "NV"
-   ],
-   "posted_on": "2026-11-05",
-   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
    "title": "Medical Technologist - Winnemucca, NV",
    "employer": "AB Staffing Solutions",
    "kinds": [
@@ -60820,6 +60922,19 @@
    "url": "https://carejobs.now/jobs/sanford-health/medical-laboratory-scientist-technician-evening?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
+   "title": "Medical Technologist (MLS/MT/MLT) - Microbiology",
+   "employer": "Kettering Health",
+   "kinds": [
+    "medical-laboratory-scientist"
+   ],
+   "where": "Kettering, OH",
+   "states": [
+    "OH"
+   ],
+   "posted_on": "2026-10-19",
+   "url": "https://carejobs.now/jobs/kettering-health/medical-technologist-mls-mt-mlt-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
    "title": "Travel Medical Technologist Medical Technologist — Grove City, OH — $1382 Est. Wkly - Grove City, OH",
    "employer": "ARMStaffing",
    "kinds": [
@@ -61281,19 +61396,6 @@
    ],
    "posted_on": "2026-12-04",
    "url": "https://carejobs.now/jobs/compunet-clinical-laboratories/medical-laboratory-scientist-technician?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Medical Technologist II-Core Lab",
-   "employer": "Kettering Health",
-   "kinds": [
-    "medical-laboratory-scientist"
-   ],
-   "where": "Wilmington, Troy and 1 more, OH",
-   "states": [
-    "OH"
-   ],
-   "posted_on": "2026-12-02",
-   "url": "https://carejobs.now/jobs/kettering-health/medical-technologist-ii-core-lab?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Hospital Clinical Laboratory Technologist - Float - Owasso, OK",
@@ -62088,6 +62190,19 @@
    "url": "https://carejobs.now/jobs/geisinger/medical-laboratory-scientist-or-medical-laboratory-technician-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
+   "title": "Medical Laboratory Scientist / Medical Laboratory Technician - Part Time, Overnight",
+   "employer": "Geisinger",
+   "kinds": [
+    "medical-laboratory-scientist"
+   ],
+   "where": "Danville, PA",
+   "states": [
+    "PA"
+   ],
+   "posted_on": "2026-11-10",
+   "url": "https://carejobs.now/jobs/geisinger/medical-laboratory-scientist-medical-laboratory-technician-part-time-overnight?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
    "title": "Travel:Medical Technologist ASCP - 8hr Nights",
    "employer": "AHS Staffing",
    "kinds": [
@@ -62313,19 +62428,6 @@
    ],
    "posted_on": "2026-12-09",
    "url": "https://carejobs.now/jobs/wellspan-health/certified-medical-laboratory-scientist-i?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Certified Medical Laboratory Scientist",
-   "employer": "WellSpan Health",
-   "kinds": [
-    "medical-laboratory-scientist"
-   ],
-   "where": "Waynesboro, York and 1 more, PA",
-   "states": [
-    "PA"
-   ],
-   "posted_on": "2026-12-09",
-   "url": "https://carejobs.now/jobs/wellspan-health/certified-medical-laboratory-scientist?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "MLS (Medical Lab Scientist) - SJH 0134",
@@ -66352,6 +66454,32 @@
    "url": "https://carejobs.now/jobs/kenaitze-indian-tribe/medical-laboratory-technician-per-diem?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
+   "title": "Medical Lab Technician",
+   "employer": "Sonora Quest Laboratories",
+   "kinds": [
+    "medical-laboratory-technician"
+   ],
+   "where": "Casa Grande, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2026-12-14",
+   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Medical Lab Technician - Microbiology",
+   "employer": "Sonora Quest Laboratories",
+   "kinds": [
+    "medical-laboratory-technician"
+   ],
+   "where": "Phoenix, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2026-12-14",
+   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
    "title": "LPNT-West Travel Tech: Lab MLT (6a-6p) Valley View Medical Center, Fort Mohave, AZ",
    "employer": "Concentric Healthcare Solutions",
    "kinds": [
@@ -66528,32 +66656,6 @@
    ],
    "posted_on": "2026-12-15",
    "url": "https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-i?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Medical Lab Technician",
-   "employer": "Sonora Quest Laboratories",
-   "kinds": [
-    "medical-laboratory-technician"
-   ],
-   "where": "Casa Grande, AZ",
-   "states": [
-    "AZ"
-   ],
-   "posted_on": "2026-12-14",
-   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Medical Lab Technician - Microbiology",
-   "employer": "Sonora Quest Laboratories",
-   "kinds": [
-    "medical-laboratory-technician"
-   ],
-   "where": "Phoenix, AZ",
-   "states": [
-    "AZ"
-   ],
-   "posted_on": "2026-12-14",
-   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/medical-lab-technician-microbiology?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Lead Laboratory Tech",
@@ -77221,6 +77323,19 @@
    "url": "https://carejobs.now/jobs/marshall-health/medical-laboratory-technician-marshall-health-teays-valley-lab?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
+   "title": "Medical Laboratory Technician",
+   "employer": "Burnett Medical Center",
+   "kinds": [
+    "medical-laboratory-technician"
+   ],
+   "where": "Grantsburg, WI",
+   "states": [
+    "WI"
+   ],
+   "posted_on": "2026-10-07",
+   "url": "https://carejobs.now/jobs/burnett-medical-center/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
    "title": "Laboratory Services: Medical Lab Technician - Janesville, WI",
    "employer": "Revolution Healthcare Services",
    "kinds": [
@@ -77517,19 +77632,6 @@
    ],
    "posted_on": "2026-10-07",
    "url": "https://carejobs.now/jobs/thedacare/medical-laboratory-technician-mt-nights?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Medical Laboratory Technician",
-   "employer": "Burnett Medical Center",
-   "kinds": [
-    "medical-laboratory-technician"
-   ],
-   "where": "Grantsburg, WI",
-   "states": [
-    "WI"
-   ],
-   "posted_on": "2026-10-07",
-   "url": "https://carejobs.now/jobs/burnett-medical-center/medical-laboratory-technician?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Lab Technician I",
@@ -78287,7 +78389,6 @@
    "where": "Anchorage, AK",
    "states": [
     "AK",
-    "AZ",
     "HI",
     "ID",
     "MD",
@@ -78301,6 +78402,111 @@
    "url": "https://carejobs.now/jobs/docs-health/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
+   "title": "Mobile Phlebotomist - Southern AZ",
+   "employer": "Sonora Quest Laboratories",
+   "kinds": [
+    "phlebotomist"
+   ],
+   "where": "Tucson, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2026-12-28",
+   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/mobile-phlebotomist-southern-az?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Phlebotomy Tech I Benson AZ",
+   "employer": "Sonora Quest Laboratories",
+   "kinds": [
+    "phlebotomist"
+   ],
+   "where": "Benson, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2026-12-22",
+   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomy-tech-i-benson-az?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Phlebotomy Tech",
+   "employer": "Sonora Quest Laboratories",
+   "kinds": [
+    "phlebotomist"
+   ],
+   "where": "Phoenix, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2026-12-15",
+   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomy-tech?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Phlebotomy Tech I",
+   "employer": "Sonora Quest Laboratories",
+   "kinds": [
+    "phlebotomist"
+   ],
+   "where": "Phoenix, AZ",
+   "states": [
+    "AZ",
+    "CO"
+   ],
+   "posted_on": "2026-12-15",
+   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomy-tech-i?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Phlebotomy Tech I - Bullhead City",
+   "employer": "Sonora Quest Laboratories",
+   "kinds": [
+    "phlebotomist"
+   ],
+   "where": "Bullhead City, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2026-12-10",
+   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomy-tech-i-bullhead-city?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Phlebotomy Tech I - Kingman",
+   "employer": "Sonora Quest Laboratories",
+   "kinds": [
+    "phlebotomist"
+   ],
+   "where": "Kingman, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2026-11-17",
+   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomy-tech-i-kingman?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Phlebotomist Float Phoenix Metro",
+   "employer": "Sonora Quest Laboratories",
+   "kinds": [
+    "phlebotomist"
+   ],
+   "where": "Phoenix, PSD and 2 more, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2026-11-13",
+   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomist-float-phoenix-metro?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Phlebotomist Prescott",
+   "employer": "Sonora Quest Laboratories",
+   "kinds": [
+    "phlebotomist"
+   ],
+   "where": "Prescott, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2026-11-08",
+   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomist-prescott?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
    "title": "Phlebotomy Technician - NEW Cancer Clinic",
    "employer": "Sonora Quest Laboratories",
    "kinds": [
@@ -78312,6 +78518,45 @@
    ],
    "posted_on": "2026-11-08",
    "url": "https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomy-technician-new-cancer-clinic?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Hospital Phlebotomy Technician",
+   "employer": "Sonora Quest Laboratories",
+   "kinds": [
+    "phlebotomist"
+   ],
+   "where": "Phoenix, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2026-10-21",
+   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/hospital-phlebotomy-technician?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Phlebotomist - Payson",
+   "employer": "Sonora Quest Laboratories",
+   "kinds": [
+    "phlebotomist"
+   ],
+   "where": "Payson, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2026-09-24",
+   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomist-payson?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
+   "title": "Phlebotomist Phoenix Metro",
+   "employer": "Sonora Quest Laboratories",
+   "kinds": [
+    "phlebotomist"
+   ],
+   "where": "Phoenix, PSD and 2 more, AZ",
+   "states": [
+    "AZ"
+   ],
+   "posted_on": "2026-10-26",
+   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomist-phoenix-metro?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Donor Center Phlebotomist",
@@ -78680,20 +78925,6 @@
    ],
    "posted_on": "2026-09-05",
    "url": "https://carejobs.now/jobs/el-rio-health/phlebotomist-float-congress-laboratory?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Phlebotomist",
-   "employer": "CVRMC",
-   "kinds": [
-    "phlebotomist"
-   ],
-   "where": "Globe, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": "$20.86/hr",
-   "posted_on": "2026-08-20",
-   "url": "https://carejobs.now/jobs/cvrmc/phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Phlebotomist 1",
@@ -79618,19 +79849,6 @@
    "pay": "$16–$19/hr",
    "posted_on": "2026-12-22",
    "url": "https://carejobs.now/jobs/biolife-plasma-services/medical-screener-phlebotomist?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Phlebotomy Tech I",
-   "employer": "Sonora Quest Laboratories",
-   "kinds": [
-    "phlebotomist"
-   ],
-   "where": "Sterling, CO",
-   "states": [
-    "CO"
-   ],
-   "posted_on": "2026-12-15",
-   "url": "https://carejobs.now/jobs/sonora-quest-laboratories/phlebotomy-tech-i?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Phlebotomy Technician PRN",
@@ -87223,6 +87441,20 @@
    "url": "https://carejobs.now/jobs/ansible-government-solutions/certified-phlebotomy-technician-sandia?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
+   "title": "Per Diem Phlebotomist - Albany, NY",
+   "employer": "Everleap Fertility",
+   "kinds": [
+    "phlebotomist"
+   ],
+   "where": "Albany, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$22-$23/hr",
+   "posted_on": "2026-10-15",
+   "url": "https://carejobs.now/jobs/everleap-fertility/per-diem-phlebotomist-albany-ny?utm_source=github&utm_medium=imaging-lab-jobs-list"
+  },
+  {
    "title": "Phlebotomist I - Laboratory Collection - Full Time",
    "employer": "Guthrie",
    "kinds": [
@@ -87593,20 +87825,6 @@
    ],
    "posted_on": "2026-12-14",
    "url": "https://carejobs.now/jobs/rochester-regional-health/registered-phlebotomist-canton-potsdam-hospital-full-time-variable-shifts-potsdam-ny?utm_source=github&utm_medium=imaging-lab-jobs-list"
-  },
-  {
-   "title": "Phlebotomist /Associate -Part Time",
-   "employer": "Stony Brook Southampton Hospital",
-   "kinds": [
-    "phlebotomist"
-   ],
-   "where": "Southampton, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$28.74–$32.04/hr",
-   "posted_on": "2026-12-10",
-   "url": "https://carejobs.now/jobs/stony-brook-southampton-hospital/phlebotomist-associate-part-time?utm_source=github&utm_medium=imaging-lab-jobs-list"
   },
   {
    "title": "Medical Assistant / Catawba Valley Cardiology / Full Time (Phlebotomy Required)",

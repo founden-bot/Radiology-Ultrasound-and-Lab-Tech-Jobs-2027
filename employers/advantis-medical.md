@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at Advantis Medical, with the pay
 
 # Advantis Medical: imaging and laboratory jobs (2027)
 
-**180 open imaging and laboratory jobs at Advantis Medical on this list. Updated Jan 1, 2027.** [Advantis Medical on CareJobs.Now](https://carejobs.now/employers/advantis-medical?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**182 open imaging and laboratory jobs at Advantis Medical on this list. Updated Jan 1, 2027.** [Advantis Medical on CareJobs.Now](https://carejobs.now/employers/advantis-medical?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -77,6 +77,7 @@ description: "Open imaging and laboratory jobs at Advantis Medical, with the pay
 | [Travel Vascular Tech - Santa Fe, NM](https://carejobs.now/jobs/advantis-medical/travel-vascular-tech-santa-fe-nm?utm_source=github&utm_medium=imaging-lab-jobs-list) | Santa Fe, NM | $2232/wk | Dec 28 |
 | [Travel X-Ray Tech - Metairie, LA](https://carejobs.now/jobs/advantis-medical/travel-x-ray-tech-metairie-la?utm_source=github&utm_medium=imaging-lab-jobs-list) | Metairie, LA | $2127/wk | Dec 28 |
 | [Travel MRI Tech - Atlanta, GA](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-atlanta-ga?utm_source=github&utm_medium=imaging-lab-jobs-list) | Atlanta, GA | $2,059-$2,741/wk | Dec 27 |
+| [Travel MRI Tech - Deerfield Beach, FL](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-deerfield-beach-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Deerfield Beach, FL | $2687/wk | Dec 26 |
 | [Travel MRI Tech - Kokomo, IN](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-kokomo-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Kokomo, IN | $1536/wk | Dec 26 |
 | [Travel MRI Tech - Lexington, KY](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-lexington-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lexington, KY | $2,075-$2,449/wk | Dec 25 |
 | [Travel MRI Tech - Oregon, OH](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-oregon-oh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Oregon, OH | $2554/wk | Dec 25 |
@@ -148,6 +149,7 @@ description: "Open imaging and laboratory jobs at Advantis Medical, with the pay
 | [Travel Vascular Tech - Independence, MO](https://carejobs.now/jobs/advantis-medical/travel-vascular-tech-independence-mo?utm_source=github&utm_medium=imaging-lab-jobs-list) | Independence, MO | $2014/wk | Dec 16 |
 | [Travel Vascular Tech - Jackson, TN](https://carejobs.now/jobs/advantis-medical/travel-vascular-tech-jackson-tn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Jackson, TN | $2249/wk | Dec 16 |
 | [Travel CT Tech - Reno, NV](https://carejobs.now/jobs/advantis-medical/travel-ct-tech-reno-nv?utm_source=github&utm_medium=imaging-lab-jobs-list) | Reno, NV | $2733/wk | Dec 15 |
+| [Travel Echo Tech - Baltimore, MD](https://carejobs.now/jobs/advantis-medical/travel-echo-tech-baltimore-md?utm_source=github&utm_medium=imaging-lab-jobs-list) | Baltimore, MD | $2819/wk | Dec 15 |
 | [Travel MRI Tech - Cookeville, TN](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-cookeville-tn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cookeville, TN | $2390/wk | Dec 15 |
 | [Travel MRI Tech - Wichita, KS](https://carejobs.now/jobs/advantis-medical/travel-mri-tech-wichita-ks?utm_source=github&utm_medium=imaging-lab-jobs-list) | Wichita, KS | $2,325-$2,573/wk | Dec 15 |
 | [Travel Vascular Tech - Burlington, VT](https://carejobs.now/jobs/advantis-medical/travel-vascular-tech-burlington-vt?utm_source=github&utm_medium=imaging-lab-jobs-list) | Burlington, VT | $2914/wk | Dec 15 |

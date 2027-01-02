@@ -5,7 +5,7 @@ description: "Open imaging and laboratory jobs at Malone Healthcare, with the pa
 
 # Malone Healthcare: imaging and laboratory jobs (2027)
 
-**127 open imaging and laboratory jobs at Malone Healthcare on this list. Updated Jan 1, 2027.** [Malone Healthcare on CareJobs.Now](https://carejobs.now/employers/malone-healthcare?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
+**125 open imaging and laboratory jobs at Malone Healthcare on this list. Updated Jan 1, 2027.** [Malone Healthcare on CareJobs.Now](https://carejobs.now/employers/malone-healthcare?utm_source=github&utm_medium=imaging-lab-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job was posted, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -16,7 +16,6 @@ description: "Open imaging and laboratory jobs at Malone Healthcare, with the pa
 | [CT Tech - Brookfield, WI](https://carejobs.now/jobs/malone-healthcare/ct-tech-brookfield-wi?utm_source=github&utm_medium=imaging-lab-jobs-list) | Brookfield, WI | $2,473.5/week | Jan 1 |
 | [CT Tech - Cleveland, OH](https://carejobs.now/jobs/malone-healthcare/ct-tech-cleveland-oh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Cleveland, OH | $2,070.9/week | Jan 1 |
 | [CT Tech - Columbia, SC](https://carejobs.now/jobs/malone-healthcare/ct-tech-columbia-sc?utm_source=github&utm_medium=imaging-lab-jobs-list) | Columbia, SC | $2,207.02/week | Jan 1 |
-| [CT Tech - Mt Shasta, CA](https://carejobs.now/jobs/malone-healthcare/ct-tech-mt-shasta-ca?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mount Shasta, CA | $2,654.99/week | Jan 1 |
 | [CT Tech - St. Cloud, MN](https://carejobs.now/jobs/malone-healthcare/ct-tech-st-cloud-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | St. Cloud, MN | $2,493.89/week | Jan 1 |
 | [CT Tech - Tallahassee, FL](https://carejobs.now/jobs/malone-healthcare/ct-tech-tallahassee-fl?utm_source=github&utm_medium=imaging-lab-jobs-list) | Tallahassee, FL | $1,878.23/week | Jan 1 |
 | [Medical Laboratory Technician - Tech - Rushville, IL](https://carejobs.now/jobs/malone-healthcare/medical-laboratory-technician-tech-rushville-il?utm_source=github&utm_medium=imaging-lab-jobs-list) | Rushville, IL | $1,952.53/week | Jan 1 |
@@ -34,7 +33,6 @@ description: "Open imaging and laboratory jobs at Malone Healthcare, with the pa
 | [CT Tech - Lone Tree, CO](https://carejobs.now/jobs/malone-healthcare/ct-tech-lone-tree-co?utm_source=github&utm_medium=imaging-lab-jobs-list) | Lone Tree, CO | $2,220.54/week | Dec 31 |
 | [CT Tech - Madelia, MN](https://carejobs.now/jobs/malone-healthcare/ct-tech-madelia-mn?utm_source=github&utm_medium=imaging-lab-jobs-list) | Madelia, MN | $2,413.34/week | Dec 31 |
 | [CT Tech - Mooresville, IN](https://carejobs.now/jobs/malone-healthcare/ct-tech-mooresville-in?utm_source=github&utm_medium=imaging-lab-jobs-list) | Mooresville, IN | $2,321.6/week | Dec 31 |
-| [CT Tech - Nashua, NH](https://carejobs.now/jobs/malone-healthcare/ct-tech-nashua-nh?utm_source=github&utm_medium=imaging-lab-jobs-list) | Nashua, NH | $3,155.7/week | Dec 31 |
 | [CT Tech - Uniontown, PA](https://carejobs.now/jobs/malone-healthcare/ct-tech-uniontown-pa?utm_source=github&utm_medium=imaging-lab-jobs-list) | Uniontown, PA | $2,607.29/week | Dec 31 |
 | [CT Tech - West Liberty, KY](https://carejobs.now/jobs/malone-healthcare/ct-tech-west-liberty-ky?utm_source=github&utm_medium=imaging-lab-jobs-list) | West Liberty, KY | $2,436.27/week | Dec 31 |
 | [MRI Tech - Boston, MA](https://carejobs.now/jobs/malone-healthcare/mri-tech-boston-ma?utm_source=github&utm_medium=imaging-lab-jobs-list) | Boston, MA | $2,748-$2,826/wk | Dec 31 |
